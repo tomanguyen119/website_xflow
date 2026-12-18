@@ -1,0 +1,973 @@
+- type: industry
+  key: construction
+  sort: 1
+  icon: hard-hat
+  visual: construction
+  related: "conbase,hronline"
+  vi:
+    slug: xay-dung
+    title: "Xây dựng"
+    subtitle: "CONSTRUCTION"
+    summary: "Quản trị dự án, dự toán, vật tư, thầu phụ và tài chính công trình cho tổng thầu, nhà thầu và chủ đầu tư."
+    sections:
+      - { type: hero, variant: industry, visual: construction, eyebrow: "CONSTRUCTION", title: "Giải pháp quản trị cho doanh nghiệp xây dựng", subtitle: "Kiểm soát chi phí, tiến độ và dòng tiền của từng công trình trên một hệ thống thống nhất – từ dự toán đến quyết toán.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=construction", style: primary }, { label: "Khám phá ConBase", link: "/vi/san-pham/conbase", style: secondary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Vận hành theo dự án, phân tán theo công trường"
+        variant: compact
+        items:
+          - { icon: map-pin, title: "Nhiều công trình song song", description: "Mỗi công trình có ban chỉ huy, ngân sách và tiến độ riêng." }
+          - { icon: handshake, title: "Chuỗi thầu phụ và nhà cung cấp", description: "Khối lượng, nghiệm thu và thanh toán liên quan đến nhiều bên." }
+          - { icon: calculator, title: "Chi phí biến động", description: "Giá vật tư, nhân công và phát sinh thay đổi liên tục trong quá trình thi công." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn doanh nghiệp xây dựng thường gặp"
+        items:
+          - { title: "Chi phí thực tế vượt dự toán nhưng phát hiện muộn" }
+          - { title: "Vật tư đề xuất, mua, xuất dùng không khớp khối lượng" }
+          - { title: "Theo dõi khối lượng và thanh toán thầu phụ thủ công" }
+          - { title: "Báo cáo tổng hợp nhiều công trình mất nhiều ngày" }
+          - { title: "Hồ sơ hợp đồng, nghiệm thu phân tán giữa các phòng ban" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "ConBase làm nền tảng, mở rộng theo quy trình riêng", body: "ConBase kết nối dự toán, đấu thầu, thi công, vật tư, thầu phụ, mua hàng, hợp đồng và tài chính dự án. Kết hợp HrOnline để quản lý nhân sự công trường, chấm công và tiền lương. Các quy trình đặc thù như phê duyệt nhiều cấp, báo cáo theo mẫu riêng được phát triển bổ sung theo yêu cầu.", visual: construction, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: folder-kanban, title: "Dự án & tiến độ" }
+          - { icon: calculator, title: "Dự toán & đấu thầu" }
+          - { icon: package, title: "Vật tư & mua hàng" }
+          - { icon: handshake, title: "Thầu phụ & hợp đồng" }
+          - { icon: landmark, title: "Tài chính dự án" }
+          - { icon: users, title: "Nhân sự công trường" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát quy trình tại văn phòng và công trường tiêu biểu." }
+          - { title: "Thiết kế", description: "Chuẩn hóa danh mục, định mức, luồng phê duyệt và báo cáo." }
+          - { title: "Cấu hình & phát triển", description: "Cấu hình ConBase và phát triển phần mở rộng theo yêu cầu." }
+          - { title: "Thí điểm", description: "Vận hành thí điểm trên một số công trình, hiệu chỉnh trước khi mở rộng." }
+          - { title: "Mở rộng & hỗ trợ", description: "Triển khai toàn bộ danh mục công trình, đào tạo và hỗ trợ vận hành." }
+      - { type: cta, variant: gradient, title: "Trao đổi về bài toán quản trị công trình của doanh nghiệp", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=construction", style: primary }, { label: "Đặt lịch Demo ConBase", link: "/vi/dang-ky-tu-van?type=demo&product=conbase", style: secondary } ] }
+  en:
+    slug: construction
+    title: "Construction"
+    subtitle: "CONSTRUCTION"
+    summary: "Project, estimating, materials, subcontractor and project finance management for general contractors, contractors and project owners."
+    sections:
+      - { type: hero, variant: industry, visual: construction, eyebrow: "CONSTRUCTION", title: "Management solutions for construction companies", subtitle: "Control the cost, schedule and cash flow of every project in one unified system – from estimate to final account.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=construction", style: primary }, { label: "Explore ConBase", link: "/en/products/conbase", style: secondary } ] }
+      - type: features
+        eyebrow: "HOW THE INDUSTRY OPERATES"
+        title: "Project-based, distributed across sites"
+        variant: compact
+        items:
+          - { icon: map-pin, title: "Many concurrent projects", description: "Each site has its own management team, budget and schedule." }
+          - { icon: handshake, title: "Chains of subcontractors and suppliers", description: "Quantities, acceptance and payments involve many parties." }
+          - { icon: calculator, title: "Volatile costs", description: "Material prices, labour and variations change throughout construction." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Challenges construction companies often face"
+        items:
+          - { title: "Cost overruns versus estimate discovered too late" }
+          - { title: "Material requests, purchases and usage not matching quantities" }
+          - { title: "Manual tracking of subcontractor quantities and payments" }
+          - { title: "Portfolio-wide reports that take days to compile" }
+          - { title: "Contracts and acceptance records scattered across departments" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "ConBase as the foundation, extended for your processes", body: "ConBase connects estimating, tendering, site execution, materials, subcontractors, procurement, contracts and project finance. Combined with HrOnline, it also covers site workforce, attendance and payroll. Specific processes such as multi-level approvals or custom report formats are developed on top as needed.", visual: construction, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: folder-kanban, title: "Projects & schedule" }
+          - { icon: calculator, title: "Estimating & tendering" }
+          - { icon: package, title: "Materials & procurement" }
+          - { icon: handshake, title: "Subcontractors & contracts" }
+          - { icon: landmark, title: "Project finance" }
+          - { icon: users, title: "Site workforce" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review processes at head office and representative sites." }
+          - { title: "Design", description: "Standardize master data, norms, approval flows and reports." }
+          - { title: "Configure & build", description: "Configure ConBase and develop the required extensions." }
+          - { title: "Pilot", description: "Pilot on selected projects and refine before scaling." }
+          - { title: "Scale & support", description: "Roll out across the portfolio with training and operational support." }
+      - { type: cta, variant: gradient, title: "Discuss your project management challenges with us", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=construction", style: primary }, { label: "Book a ConBase demo", link: "/en/consultation?type=demo&product=conbase", style: secondary } ] }
+
+- type: industry
+  key: real-estate
+  sort: 2
+  icon: building-2
+  visual: realestate
+  related: "landbase,crmlogistics"
+  vi:
+    slug: bat-dong-san
+    title: "Bất động sản"
+    subtitle: "REAL ESTATE"
+    summary: "Quản lý dự án, giỏ hàng, đại lý, booking, hợp đồng, thanh toán và hoa hồng cho chủ đầu tư và sàn giao dịch."
+    sections:
+      - { type: hero, variant: industry, visual: realestate, eyebrow: "REAL ESTATE", title: "Giải pháp quản trị cho doanh nghiệp bất động sản", subtitle: "Đồng bộ giỏ hàng, hệ thống đại lý, hợp đồng và dòng tiền thu từ khách hàng trên một nền tảng.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=real-estate", style: primary }, { label: "Khám phá LandBase", link: "/vi/san-pham/landbase", style: secondary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Tốc độ giao dịch cao, nhiều bên tham gia"
+        variant: compact
+        items:
+          - { icon: grid-3x3, title: "Giỏ hàng thay đổi liên tục", description: "Trạng thái sản phẩm cần cập nhật tức thì cho mọi kênh bán." }
+          - { icon: store, title: "Mạng lưới đại lý", description: "Phân bổ giỏ hàng, chính sách và hoa hồng theo từng đại lý." }
+          - { icon: credit-card, title: "Thanh toán theo tiến độ", description: "Mỗi hợp đồng có lịch thanh toán và điều kiện riêng." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn doanh nghiệp bất động sản thường gặp"
+        items:
+          - { title: "Trùng booking do giỏ hàng cập nhật không kịp" }
+          - { title: "Khó đối soát hoa hồng nhiều cấp với đại lý" }
+          - { title: "Nhắc thu và theo dõi công nợ khách hàng thủ công" }
+          - { title: "Dữ liệu khách hàng phân tán giữa các sàn và nhân viên" }
+          - { title: "Báo cáo kinh doanh theo dự án, kênh bán chậm" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "LandBase – từ giỏ hàng đến thanh toán", body: "LandBase quản lý dự án, sản phẩm, giỏ hàng, khách hàng, CRM bán hàng, đại lý, booking, hợp đồng, thanh toán và hoa hồng. Các yêu cầu như cổng thông tin khách hàng, cổng đại lý hoặc tích hợp hệ thống kế toán được thiết kế bổ sung theo nhu cầu.", visual: realestate, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: grid-3x3, title: "Dự án & giỏ hàng" }
+          - { icon: contact, title: "CRM bán hàng" }
+          - { icon: store, title: "Quản lý đại lý" }
+          - { icon: calendar-check, title: "Booking & hợp đồng" }
+          - { icon: credit-card, title: "Thanh toán & công nợ" }
+          - { icon: percent, title: "Hoa hồng" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát quy trình bán hàng, chính sách và mô hình đại lý." }
+          - { title: "Thiết kế", description: "Chuẩn hóa dữ liệu dự án, sản phẩm, bảng giá và luồng giao dịch." }
+          - { title: "Cấu hình & phát triển", description: "Cấu hình LandBase và phát triển phần mở rộng theo yêu cầu." }
+          - { title: "Mở bán thí điểm", description: "Vận hành trên một dự án hoặc đợt mở bán, hiệu chỉnh quy trình." }
+          - { title: "Mở rộng & hỗ trợ", description: "Áp dụng cho toàn bộ dự án, đào tạo đại lý và hỗ trợ vận hành." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống kinh doanh bất động sản của doanh nghiệp", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=real-estate", style: primary }, { label: "Đặt lịch Demo LandBase", link: "/vi/dang-ky-tu-van?type=demo&product=landbase", style: secondary } ] }
+  en:
+    slug: real-estate
+    title: "Real Estate"
+    subtitle: "REAL ESTATE"
+    summary: "Project, inventory, agency, booking, contract, payment and commission management for developers and brokerages."
+    sections:
+      - { type: hero, variant: industry, visual: realestate, eyebrow: "REAL ESTATE", title: "Management solutions for real estate businesses", subtitle: "Synchronize inventory, your agency network, contracts and customer cash flow on one platform.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=real-estate", style: primary }, { label: "Explore LandBase", link: "/en/products/landbase", style: secondary } ] }
+      - type: features
+        eyebrow: "HOW THE INDUSTRY OPERATES"
+        title: "Fast transactions, many parties"
+        variant: compact
+        items:
+          - { icon: grid-3x3, title: "Constantly changing inventory", description: "Unit status must update instantly for every sales channel." }
+          - { icon: store, title: "Agency networks", description: "Inventory allocation, policies and commissions per agency." }
+          - { icon: credit-card, title: "Progress-based payments", description: "Each contract has its own payment schedule and conditions." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Challenges real estate businesses often face"
+        items:
+          - { title: "Double bookings caused by inventory that updates too slowly" }
+          - { title: "Difficult reconciliation of multi-tier agency commissions" }
+          - { title: "Manual payment reminders and receivables tracking" }
+          - { title: "Customer data scattered across agencies and individual reps" }
+          - { title: "Slow sales reporting by project and channel" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "LandBase – from inventory to payment", body: "LandBase manages projects, units, inventory, customers, sales CRM, agencies, bookings, contracts, payments and commissions. Requirements such as customer portals, agency portals or accounting integration are designed on top as needed.", visual: realestate, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: grid-3x3, title: "Projects & inventory" }
+          - { icon: contact, title: "Sales CRM" }
+          - { icon: store, title: "Agency management" }
+          - { icon: calendar-check, title: "Bookings & contracts" }
+          - { icon: credit-card, title: "Payments & receivables" }
+          - { icon: percent, title: "Commissions" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review sales processes, policies and the agency model." }
+          - { title: "Design", description: "Standardize project, unit, price list and transaction data." }
+          - { title: "Configure & build", description: "Configure LandBase and develop the required extensions." }
+          - { title: "Pilot launch", description: "Run on one project or sales phase and refine processes." }
+          - { title: "Scale & support", description: "Roll out to all projects, train agencies and support operations." }
+      - { type: cta, variant: gradient, title: "Discuss your real estate sales system with us", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=real-estate", style: primary }, { label: "Book a LandBase demo", link: "/en/consultation?type=demo&product=landbase", style: secondary } ] }
+
+- type: industry
+  key: manufacturing
+  sort: 3
+  icon: factory
+  visual: erp
+  related: "hronline,crmlogistics"
+  vi:
+    slug: san-xuat
+    title: "Sản xuất"
+    subtitle: "MANUFACTURING"
+    summary: "ERP sản xuất, kế hoạch sản xuất, kho, mua hàng, chất lượng và báo cáo quản trị cho doanh nghiệp sản xuất."
+    sections:
+      - { type: hero, variant: industry, visual: erp, eyebrow: "MANUFACTURING", title: "Giải pháp quản trị cho doanh nghiệp sản xuất", subtitle: "Kết nối kế hoạch, mua hàng, kho, sản xuất và bán hàng để tối ưu tồn kho và năng lực sản xuất.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=manufacturing", style: primary }, { label: "Giải pháp ERP", link: "/vi/giai-phap/erp-doanh-nghiep", style: secondary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Nhiều công đoạn, nhiều ràng buộc"
+        variant: compact
+        items:
+          - { icon: boxes, title: "Định mức nguyên vật liệu", description: "Mỗi sản phẩm có định mức, công đoạn và tiêu chuẩn chất lượng riêng." }
+          - { icon: clock, title: "Kế hoạch theo đơn hàng", description: "Kế hoạch sản xuất thay đổi theo đơn hàng và năng lực máy móc, nhân công." }
+          - { icon: warehouse, title: "Tồn kho nhiều cấp", description: "Nguyên vật liệu, bán thành phẩm và thành phẩm trên nhiều kho." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn doanh nghiệp sản xuất thường gặp"
+        items:
+          - { title: "Thiếu hoặc thừa nguyên vật liệu do kế hoạch không đồng bộ" }
+          - { title: "Không xác định chính xác giá thành theo đơn hàng" }
+          - { title: "Tiến độ sản xuất được báo cáo thủ công, chậm" }
+          - { title: "Dữ liệu bán hàng, sản xuất và kho nằm ở các hệ thống khác nhau" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "ERP sản xuất thiết kế theo quy trình nhà máy", body: "xFlow AI thiết kế hệ thống ERP/MES theo quy trình sản xuất thực tế: định mức, kế hoạch, lệnh sản xuất, kho, mua hàng và chất lượng. HrOnline quản lý nhân sự, ca làm việc và tiền lương khối sản xuất; CrmLogistics hỗ trợ bán hàng, đơn hàng và giao vận.", visual: erp, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: clipboard-list, title: "Kế hoạch sản xuất" }
+          - { icon: factory, title: "Lệnh sản xuất & công đoạn" }
+          - { icon: warehouse, title: "Kho nguyên vật liệu & thành phẩm" }
+          - { icon: shopping-cart, title: "Mua hàng" }
+          - { icon: check-circle, title: "Quản lý chất lượng" }
+          - { icon: bar-chart-3, title: "Giá thành & báo cáo" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát nhà máy", description: "Khảo sát quy trình sản xuất, kho và dữ liệu định mức." }
+          - { title: "Thiết kế", description: "Thiết kế luồng kế hoạch, lệnh sản xuất, kho và báo cáo giá thành." }
+          - { title: "Phát triển", description: "Phát triển và cấu hình theo từng nhóm phân hệ." }
+          - { title: "Chạy thử", description: "Chạy thử trên một dây chuyền hoặc nhóm sản phẩm." }
+          - { title: "Mở rộng & hỗ trợ", description: "Mở rộng toàn nhà máy, đào tạo và hỗ trợ vận hành." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống quản trị sản xuất", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=manufacturing", style: primary }, { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary } ] }
+  en:
+    slug: manufacturing
+    title: "Manufacturing"
+    subtitle: "MANUFACTURING"
+    summary: "Manufacturing ERP, production planning, inventory, procurement, quality and management reporting for manufacturers."
+    sections:
+      - { type: hero, variant: industry, visual: erp, eyebrow: "MANUFACTURING", title: "Management solutions for manufacturers", subtitle: "Connect planning, procurement, inventory, production and sales to optimize stock and production capacity.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=manufacturing", style: primary }, { label: "ERP solutions", link: "/en/solutions/enterprise-erp", style: secondary } ] }
+      - type: features
+        eyebrow: "HOW THE INDUSTRY OPERATES"
+        title: "Many stages, many constraints"
+        variant: compact
+        items:
+          - { icon: boxes, title: "Bills of materials", description: "Each product has its own materials, routing and quality standards." }
+          - { icon: clock, title: "Order-driven planning", description: "Production plans change with orders and machine and labour capacity." }
+          - { icon: warehouse, title: "Multi-level inventory", description: "Raw materials, work in progress and finished goods across warehouses." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Challenges manufacturers often face"
+        items:
+          - { title: "Material shortages or excess caused by unsynchronized planning" }
+          - { title: "No accurate cost per order" }
+          - { title: "Slow, manual production progress reporting" }
+          - { title: "Sales, production and inventory data in separate systems" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "Manufacturing ERP designed around your plant", body: "xFlow AI designs ERP/MES systems around your real production process: bills of materials, planning, work orders, inventory, procurement and quality. HrOnline covers production workforce, shifts and payroll; CrmLogistics supports sales, orders and delivery.", visual: erp, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: clipboard-list, title: "Production planning" }
+          - { icon: factory, title: "Work orders & routing" }
+          - { icon: warehouse, title: "Materials & finished goods" }
+          - { icon: shopping-cart, title: "Procurement" }
+          - { icon: check-circle, title: "Quality management" }
+          - { icon: bar-chart-3, title: "Costing & reporting" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Plant discovery", description: "Review production processes, inventory and BOM data." }
+          - { title: "Design", description: "Design planning, work order, inventory and costing flows." }
+          - { title: "Build", description: "Develop and configure module group by module group." }
+          - { title: "Trial run", description: "Trial on one production line or product family." }
+          - { title: "Scale & support", description: "Roll out plant-wide with training and operational support." }
+      - { type: cta, variant: gradient, title: "Discuss your manufacturing management system", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=manufacturing", style: primary }, { label: "Submit a system request", link: "/en/solutions/custom-enterprise-software#request", style: secondary } ] }
+
+- type: industry
+  key: logistics
+  sort: 4
+  icon: truck
+  visual: logistics
+  related: "crmlogistics,hronline"
+  vi:
+    slug: logistics
+    title: "Logistics"
+    subtitle: "LOGISTICS"
+    summary: "Quản lý khách hàng, đơn hàng, vận chuyển, giao nhận, đội xe và kho cho doanh nghiệp vận tải, giao nhận và kho bãi."
+    sections:
+      - { type: hero, variant: industry, visual: logistics, eyebrow: "LOGISTICS", title: "Giải pháp quản trị cho doanh nghiệp logistics", subtitle: "Kết nối bán hàng, điều phối vận chuyển, đội xe và kho để phục vụ khách hàng nhanh và minh bạch hơn.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=logistics", style: primary }, { label: "Khám phá CrmLogistics", link: "/vi/san-pham/crmlogistics", style: secondary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Vận hành theo thời gian thực"
+        variant: compact
+        items:
+          - { icon: route, title: "Điều phối liên tục", description: "Đơn hàng, tuyến và phương tiện thay đổi trong ngày." }
+          - { icon: map-pin, title: "Nhiều điểm giao nhận", description: "Trạng thái đơn hàng cần cập nhật tại từng điểm." }
+          - { icon: receipt, title: "Biên lợi nhuận mỏng", description: "Chi phí nhiên liệu, phương tiện, nhân sự cần kiểm soát chặt." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn doanh nghiệp logistics thường gặp"
+        items:
+          - { title: "Khó trả lời khách hàng về trạng thái đơn hàng" }
+          - { title: "Báo giá và đơn hàng quản lý qua email, bảng tính" }
+          - { title: "Lịch điều xe, bảo dưỡng phương tiện theo dõi thủ công" }
+          - { title: "Không có số liệu chi phí và hiệu quả theo tuyến, theo khách hàng" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "CrmLogistics – kết nối bán hàng và vận hành", body: "CrmLogistics quản lý khách hàng, cơ hội, báo giá, đơn hàng, vận chuyển, giao nhận, đội xe, kho và dashboard vận hành. Cổng thông tin khách hàng hoặc tích hợp với hệ thống đối tác có thể được phát triển bổ sung theo yêu cầu.", visual: logistics, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: contact, title: "CRM & báo giá" }
+          - { icon: clipboard-list, title: "Quản lý đơn hàng" }
+          - { icon: route, title: "Vận chuyển & giao nhận" }
+          - { icon: truck, title: "Đội xe" }
+          - { icon: warehouse, title: "Kho" }
+          - { icon: layout-dashboard, title: "Dashboard vận hành" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát quy trình bán hàng, điều phối, kho và đội xe." }
+          - { title: "Thiết kế", description: "Chuẩn hóa trạng thái đơn hàng, bảng giá và báo cáo." }
+          - { title: "Cấu hình & phát triển", description: "Cấu hình CrmLogistics, phát triển phần mở rộng." }
+          - { title: "Thí điểm", description: "Vận hành thí điểm với một nhóm khách hàng hoặc tuyến." }
+          - { title: "Mở rộng & hỗ trợ", description: "Mở rộng toàn doanh nghiệp, đào tạo và hỗ trợ." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống quản trị logistics", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=logistics", style: primary }, { label: "Đặt lịch Demo CrmLogistics", link: "/vi/dang-ky-tu-van?type=demo&product=crmlogistics", style: secondary } ] }
+  en:
+    slug: logistics
+    title: "Logistics"
+    subtitle: "LOGISTICS"
+    summary: "Customer, order, transport, delivery, fleet and warehouse management for transport, forwarding and warehousing companies."
+    sections:
+      - { type: hero, variant: industry, visual: logistics, eyebrow: "LOGISTICS", title: "Management solutions for logistics companies", subtitle: "Connect sales, transport dispatching, fleet and warehouse to serve customers faster and more transparently.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=logistics", style: primary }, { label: "Explore CrmLogistics", link: "/en/products/crmlogistics", style: secondary } ] }
+      - type: features
+        eyebrow: "HOW THE INDUSTRY OPERATES"
+        title: "Real-time operations"
+        variant: compact
+        items:
+          - { icon: route, title: "Continuous dispatching", description: "Orders, routes and vehicles change throughout the day." }
+          - { icon: map-pin, title: "Many pickup and drop points", description: "Order status must update at every point." }
+          - { icon: receipt, title: "Thin margins", description: "Fuel, vehicle and staff costs require tight control." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Challenges logistics companies often face"
+        items:
+          - { title: "Difficulty telling customers where their order is" }
+          - { title: "Quotations and orders managed in email and spreadsheets" }
+          - { title: "Manual dispatch schedules and vehicle maintenance tracking" }
+          - { title: "No cost and profitability data by route or customer" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "CrmLogistics – connecting sales and operations", body: "CrmLogistics manages customers, opportunities, quotations, orders, transport, delivery, fleet, warehouse and operations dashboards. Customer portals or integration with partner systems can be developed on top as needed.", visual: logistics, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: contact, title: "CRM & quotations" }
+          - { icon: clipboard-list, title: "Order management" }
+          - { icon: route, title: "Transport & delivery" }
+          - { icon: truck, title: "Fleet" }
+          - { icon: warehouse, title: "Warehouse" }
+          - { icon: layout-dashboard, title: "Operations dashboard" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review sales, dispatching, warehouse and fleet processes." }
+          - { title: "Design", description: "Standardize order statuses, price lists and reports." }
+          - { title: "Configure & build", description: "Configure CrmLogistics and develop extensions." }
+          - { title: "Pilot", description: "Pilot with a customer group or set of routes." }
+          - { title: "Scale & support", description: "Roll out company-wide with training and support." }
+      - { type: cta, variant: gradient, title: "Discuss your logistics management system", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=logistics", style: primary }, { label: "Book a CrmLogistics demo", link: "/en/consultation?type=demo&product=crmlogistics", style: secondary } ] }
+
+- type: industry
+  key: retail
+  sort: 5
+  icon: store
+  visual: dashboard
+  related: "crmlogistics,hronline"
+  vi:
+    slug: ban-le-phan-phoi
+    title: "Bán lẻ & Phân phối"
+    subtitle: "RETAIL & DISTRIBUTION"
+    summary: "Quản lý chuỗi cửa hàng, nhà phân phối, đại lý, đơn hàng, kho và khách hàng cho doanh nghiệp bán lẻ và phân phối."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "RETAIL & DISTRIBUTION", title: "Giải pháp quản trị cho bán lẻ và phân phối", subtitle: "Đồng bộ dữ liệu bán hàng, kho, đại lý và khách hàng trên toàn chuỗi để ra quyết định nhanh hơn.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=retail", style: primary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Nhiều điểm bán, nhiều kênh"
+        variant: compact
+        items:
+          - { icon: store, title: "Chuỗi cửa hàng và đại lý", description: "Dữ liệu phát sinh tại nhiều điểm bán trên nhiều khu vực." }
+          - { icon: boxes, title: "Tồn kho phân tán", description: "Hàng hóa luân chuyển giữa kho tổng, kho vùng và điểm bán." }
+          - { icon: megaphone, title: "Chương trình khuyến mãi", description: "Chính sách giá, chiết khấu thay đổi theo kênh và thời điểm." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn thường gặp"
+        items:
+          - { title: "Không nắm tồn kho thực tế theo từng điểm bán" }
+          - { title: "Đơn hàng đại lý, nhà phân phối xử lý thủ công" }
+          - { title: "Dữ liệu khách hàng không được khai thác cho bán hàng" }
+          - { title: "Báo cáo doanh số theo kênh, khu vực chậm" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "Hệ thống phân phối và CRM thiết kế theo mô hình kinh doanh", body: "CrmLogistics hỗ trợ quản lý khách hàng, đơn hàng, giao vận và kho. Với mô hình chuỗi hoặc phân phối đặc thù, xFlow AI thiết kế hệ thống DMS, cổng đại lý, CRM và báo cáo quản trị riêng theo yêu cầu.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: network, title: "Quản lý nhà phân phối (DMS)" }
+          - { icon: globe, title: "Cổng đại lý" }
+          - { icon: clipboard-list, title: "Đơn hàng" }
+          - { icon: warehouse, title: "Kho đa cấp" }
+          - { icon: contact, title: "CRM khách hàng" }
+          - { icon: bar-chart-3, title: "Báo cáo bán hàng" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát mô hình kênh, chính sách và quy trình đơn hàng." }
+          - { title: "Thiết kế", description: "Thiết kế dữ liệu sản phẩm, giá, kênh và báo cáo." }
+          - { title: "Phát triển", description: "Phát triển và cấu hình các phân hệ ưu tiên." }
+          - { title: "Thí điểm", description: "Thí điểm tại một khu vực hoặc nhóm đại lý." }
+          - { title: "Mở rộng & hỗ trợ", description: "Mở rộng toàn chuỗi, đào tạo và hỗ trợ." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống bán lẻ và phân phối", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=retail", style: primary }, { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary } ] }
+  en:
+    slug: retail-distribution
+    title: "Retail & Distribution"
+    subtitle: "RETAIL & DISTRIBUTION"
+    summary: "Store chain, distributor, dealer, order, inventory and customer management for retail and distribution businesses."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "RETAIL & DISTRIBUTION", title: "Management solutions for retail and distribution", subtitle: "Synchronize sales, inventory, dealer and customer data across your network to decide faster.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=retail", style: primary } ] }
+      - type: features
+        eyebrow: "HOW THE INDUSTRY OPERATES"
+        title: "Many outlets, many channels"
+        variant: compact
+        items:
+          - { icon: store, title: "Store chains and dealers", description: "Data is generated at many points of sale across regions." }
+          - { icon: boxes, title: "Distributed inventory", description: "Goods move between central, regional warehouses and outlets." }
+          - { icon: megaphone, title: "Promotions", description: "Pricing and discounts vary by channel and over time." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Common challenges"
+        items:
+          - { title: "No real-time view of stock at each outlet" }
+          - { title: "Dealer and distributor orders processed manually" }
+          - { title: "Customer data not used to drive sales" }
+          - { title: "Slow sales reporting by channel and region" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "Distribution and CRM systems designed around your business model", body: "CrmLogistics supports customer, order, delivery and warehouse management. For chain or distinctive distribution models, xFlow AI designs dedicated DMS, dealer portals, CRM and management reporting.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: network, title: "Distributor management (DMS)" }
+          - { icon: globe, title: "Dealer portal" }
+          - { icon: clipboard-list, title: "Orders" }
+          - { icon: warehouse, title: "Multi-level inventory" }
+          - { icon: contact, title: "Customer CRM" }
+          - { icon: bar-chart-3, title: "Sales reporting" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review channel model, policies and order processes." }
+          - { title: "Design", description: "Design product, pricing, channel and reporting data." }
+          - { title: "Build", description: "Develop and configure priority modules." }
+          - { title: "Pilot", description: "Pilot in one region or dealer group." }
+          - { title: "Scale & support", description: "Roll out across the network with training and support." }
+      - { type: cta, variant: gradient, title: "Discuss your retail and distribution system", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=retail", style: primary }, { label: "Submit a system request", link: "/en/solutions/custom-enterprise-software#request", style: secondary } ] }
+
+- type: industry
+  key: education
+  sort: 6
+  icon: graduation-cap
+  visual: dashboard
+  related: "hronline"
+  vi:
+    slug: giao-duc
+    title: "Giáo dục"
+    subtitle: "EDUCATION"
+    summary: "Hệ thống quản lý trường học, học viên, đào tạo, tài chính học phí và nhân sự cho cơ sở giáo dục."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "EDUCATION", title: "Giải pháp quản trị cho cơ sở giáo dục", subtitle: "Số hóa quản lý tuyển sinh, học viên, lớp học, học phí và nhân sự trên một hệ thống thống nhất.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=education", style: primary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Vận hành theo năm học và chương trình đào tạo"
+        variant: compact
+        items:
+          - { icon: graduation-cap, title: "Vòng đời học viên", description: "Từ tuyển sinh, xếp lớp, học tập đến tốt nghiệp." }
+          - { icon: calendar-check, title: "Thời khóa biểu phức tạp", description: "Phân công giáo viên, phòng học và lịch học nhiều cơ sở." }
+          - { icon: wallet, title: "Học phí nhiều hình thức", description: "Thu theo khóa, theo kỳ, ưu đãi và hoàn phí." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn thường gặp"
+        items:
+          - { title: "Dữ liệu học viên nằm rải rác ở nhiều bộ phận" }
+          - { title: "Theo dõi học phí, công nợ học viên thủ công" }
+          - { title: "Phụ huynh, học viên thiếu kênh tra cứu thông tin" }
+          - { title: "Báo cáo tuyển sinh, đào tạo tổng hợp chậm" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "Hệ thống quản lý giáo dục thiết kế theo mô hình đào tạo", body: "xFlow AI thiết kế hệ thống quản lý trường học theo mô hình đào tạo của từng cơ sở: tuyển sinh, học viên, lớp học, thời khóa biểu, học phí và cổng thông tin phụ huynh – học viên. HrOnline quản lý nhân sự, giáo viên, chấm công và tiền lương.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: user-plus, title: "Tuyển sinh" }
+          - { icon: users, title: "Học viên & lớp học" }
+          - { icon: calendar-check, title: "Thời khóa biểu" }
+          - { icon: wallet, title: "Học phí" }
+          - { icon: globe, title: "Cổng phụ huynh – học viên" }
+          - { icon: user-check, title: "Nhân sự & giáo viên" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát quy trình tuyển sinh, đào tạo và tài chính." }
+          - { title: "Thiết kế", description: "Thiết kế dữ liệu học viên, chương trình và học phí." }
+          - { title: "Phát triển", description: "Phát triển các phân hệ theo mức độ ưu tiên." }
+          - { title: "Triển khai theo năm học", description: "Đưa vào vận hành đầu kỳ, chuyển đổi dữ liệu." }
+          - { title: "Hỗ trợ", description: "Đào tạo người dùng và hỗ trợ vận hành." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống quản lý giáo dục", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=education", style: primary }, { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary } ] }
+  en:
+    slug: education
+    title: "Education"
+    subtitle: "EDUCATION"
+    summary: "School, student, training, tuition and staff management systems for education providers."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "EDUCATION", title: "Management solutions for education providers", subtitle: "Digitize admissions, students, classes, tuition and staff management on one unified system.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=education", style: primary } ] }
+      - type: features
+        eyebrow: "HOW THE SECTOR OPERATES"
+        title: "Run by academic year and programme"
+        variant: compact
+        items:
+          - { icon: graduation-cap, title: "Student lifecycle", description: "From admission and class placement to study and graduation." }
+          - { icon: calendar-check, title: "Complex timetables", description: "Teachers, rooms and schedules across multiple campuses." }
+          - { icon: wallet, title: "Diverse tuition models", description: "Per course or term, with discounts and refunds." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Common challenges"
+        items:
+          - { title: "Student data scattered across departments" }
+          - { title: "Manual tracking of tuition and student balances" }
+          - { title: "No self-service channel for parents and students" }
+          - { title: "Slow admissions and academic reporting" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "Education management systems designed around your programmes", body: "xFlow AI designs school management systems around each institution's model: admissions, students, classes, timetables, tuition and a parent–student portal. HrOnline manages staff, teachers, attendance and payroll.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: user-plus, title: "Admissions" }
+          - { icon: users, title: "Students & classes" }
+          - { icon: calendar-check, title: "Timetabling" }
+          - { icon: wallet, title: "Tuition" }
+          - { icon: globe, title: "Parent–student portal" }
+          - { icon: user-check, title: "Staff & teachers" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review admissions, academic and finance processes." }
+          - { title: "Design", description: "Design student, programme and tuition data." }
+          - { title: "Build", description: "Develop modules in priority order." }
+          - { title: "Go live by term", description: "Launch at the start of a term with data migration." }
+          - { title: "Support", description: "User training and operational support." }
+      - { type: cta, variant: gradient, title: "Discuss your education management system", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=education", style: primary }, { label: "Submit a system request", link: "/en/solutions/custom-enterprise-software#request", style: secondary } ] }
+
+- type: industry
+  key: healthcare
+  sort: 7
+  icon: stethoscope
+  visual: dashboard
+  related: "hronline"
+  vi:
+    slug: y-te
+    title: "Y tế"
+    subtitle: "HEALTHCARE"
+    summary: "Hệ thống quản lý bệnh viện, phòng khám, vật tư y tế, nhân sự và báo cáo quản trị cho cơ sở y tế."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "HEALTHCARE", title: "Giải pháp quản trị cho cơ sở y tế", subtitle: "Hệ thống quản trị được thiết kế cho quy trình đặc thù của bệnh viện, phòng khám và chuỗi y tế.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=healthcare", style: primary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Quy trình nghiêm ngặt, dữ liệu nhạy cảm"
+        variant: compact
+        items:
+          - { icon: shield-check, title: "Bảo mật dữ liệu", description: "Thông tin người bệnh đòi hỏi phân quyền và kiểm soát truy cập chặt chẽ." }
+          - { icon: clock, title: "Vận hành liên tục", description: "Nhân sự làm việc theo ca, trực 24/7." }
+          - { icon: package, title: "Vật tư, thuốc đa dạng", description: "Kiểm soát nhập, xuất, hạn dùng và định mức sử dụng." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn thường gặp"
+        items:
+          - { title: "Quy trình nội bộ, phê duyệt dựa trên giấy tờ" }
+          - { title: "Phân ca, chấm công, tiền lương nhân viên y tế phức tạp" }
+          - { title: "Khó kiểm soát vật tư, thuốc theo khoa phòng" }
+          - { title: "Báo cáo quản trị tổng hợp thủ công từ nhiều hệ thống" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "Hệ thống quản trị cho y tế, thiết kế theo yêu cầu", body: "xFlow AI thiết kế các hệ thống quản trị nội bộ cho cơ sở y tế: quản lý khoa phòng, vật tư – thuốc, quy trình phê duyệt, báo cáo quản trị và tích hợp với hệ thống chuyên môn hiện hữu theo phạm vi được thống nhất. HrOnline đáp ứng quản lý nhân sự, phân ca, chấm công và tiền lương.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: users, title: "Nhân sự & phân ca" }
+          - { icon: package, title: "Vật tư – thuốc" }
+          - { icon: git-branch, title: "Quy trình phê duyệt" }
+          - { icon: file-text, title: "Quản lý văn bản" }
+          - { icon: plug, title: "Tích hợp hệ thống hiện hữu" }
+          - { icon: bar-chart-3, title: "Báo cáo quản trị" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát quy trình khoa phòng và hệ thống hiện hữu." }
+          - { title: "Thiết kế", description: "Thiết kế dữ liệu, phân quyền và tích hợp." }
+          - { title: "Phát triển", description: "Phát triển theo từng nhóm phân hệ." }
+          - { title: "Thí điểm", description: "Thí điểm tại một số khoa phòng." }
+          - { title: "Mở rộng & hỗ trợ", description: "Mở rộng toàn cơ sở, đào tạo và hỗ trợ." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống quản trị cho cơ sở y tế", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=healthcare", style: primary }, { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary } ] }
+  en:
+    slug: healthcare
+    title: "Healthcare"
+    subtitle: "HEALTHCARE"
+    summary: "Management systems for hospitals and clinics: medical supplies, workforce and management reporting."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "HEALTHCARE", title: "Management solutions for healthcare providers", subtitle: "Management systems designed for the specific processes of hospitals, clinics and healthcare chains.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=healthcare", style: primary } ] }
+      - type: features
+        eyebrow: "HOW THE SECTOR OPERATES"
+        title: "Strict processes, sensitive data"
+        variant: compact
+        items:
+          - { icon: shield-check, title: "Data protection", description: "Patient information requires strict permissions and access control." }
+          - { icon: clock, title: "Round-the-clock operation", description: "Staff work in shifts, 24/7." }
+          - { icon: package, title: "Diverse supplies and medicines", description: "Control of receipts, issues, expiry dates and usage norms." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Common challenges"
+        items:
+          - { title: "Paper-based internal processes and approvals" }
+          - { title: "Complex shifts, attendance and payroll for medical staff" }
+          - { title: "Hard to control supplies and medicines by department" }
+          - { title: "Management reports compiled manually from many systems" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "Custom management systems for healthcare", body: "xFlow AI designs internal management systems for healthcare providers: departments, supplies and medicines, approval workflows, management reporting and integration with existing clinical systems within an agreed scope. HrOnline covers HR, shift planning, attendance and payroll.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: users, title: "Workforce & shifts" }
+          - { icon: package, title: "Supplies & medicines" }
+          - { icon: git-branch, title: "Approval workflows" }
+          - { icon: file-text, title: "Document management" }
+          - { icon: plug, title: "Integration with existing systems" }
+          - { icon: bar-chart-3, title: "Management reporting" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review departmental processes and existing systems." }
+          - { title: "Design", description: "Design data, permissions and integrations." }
+          - { title: "Build", description: "Develop module group by module group." }
+          - { title: "Pilot", description: "Pilot in selected departments." }
+          - { title: "Scale & support", description: "Roll out facility-wide with training and support." }
+      - { type: cta, variant: gradient, title: "Discuss a management system for your healthcare facility", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=healthcare", style: primary }, { label: "Submit a system request", link: "/en/solutions/custom-enterprise-software#request", style: secondary } ] }
+
+- type: industry
+  key: hospitality
+  sort: 8
+  icon: hotel
+  visual: dashboard
+  related: "hronline,crmlogistics"
+  vi:
+    slug: nha-hang-khach-san
+    title: "Nhà hàng – Khách sạn"
+    subtitle: "HOSPITALITY"
+    summary: "Quản lý chuỗi nhà hàng, khách sạn, nhân sự theo ca, kho nguyên liệu, khách hàng và báo cáo vận hành."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "HOSPITALITY", title: "Giải pháp quản trị cho nhà hàng và khách sạn", subtitle: "Chuẩn hóa vận hành chuỗi, kiểm soát chi phí nguyên liệu, nhân sự và chăm sóc khách hàng.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=hospitality", style: primary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Dịch vụ liên tục, chi phí biến động"
+        variant: compact
+        items:
+          - { icon: clock, title: "Nhân sự theo ca", description: "Lịch làm việc linh hoạt, nhiều nhân viên bán thời gian." }
+          - { icon: utensils, title: "Định mức nguyên liệu", description: "Chi phí nguyên liệu cần kiểm soát theo món, theo chi nhánh." }
+          - { icon: users-round, title: "Trải nghiệm khách hàng", description: "Khách hàng thân thiết, phản hồi và chương trình ưu đãi." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn thường gặp"
+        items:
+          - { title: "Khó so sánh hiệu quả giữa các chi nhánh" }
+          - { title: "Hao hụt nguyên liệu không được phát hiện kịp thời" }
+          - { title: "Chấm công, tính lương theo ca phức tạp" }
+          - { title: "Dữ liệu khách hàng chưa được khai thác" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "Hệ thống quản trị chuỗi thiết kế theo mô hình kinh doanh", body: "xFlow AI thiết kế hệ thống quản trị chuỗi nhà hàng, khách sạn: kho nguyên liệu, định mức, mua hàng, CRM khách hàng, quy trình vận hành và báo cáo chi nhánh. HrOnline quản lý nhân sự theo ca, chấm công và tiền lương.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: users, title: "Nhân sự theo ca" }
+          - { icon: warehouse, title: "Kho nguyên liệu" }
+          - { icon: shopping-cart, title: "Mua hàng" }
+          - { icon: contact, title: "CRM khách hàng" }
+          - { icon: clipboard-list, title: "Quy trình vận hành" }
+          - { icon: bar-chart-3, title: "Báo cáo chi nhánh" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát vận hành tại chi nhánh tiêu biểu." }
+          - { title: "Thiết kế", description: "Chuẩn hóa danh mục, định mức và báo cáo." }
+          - { title: "Phát triển", description: "Phát triển và cấu hình các phân hệ ưu tiên." }
+          - { title: "Thí điểm", description: "Thí điểm tại một hoặc vài chi nhánh." }
+          - { title: "Mở rộng & hỗ trợ", description: "Mở rộng toàn chuỗi, đào tạo và hỗ trợ." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống quản trị chuỗi nhà hàng – khách sạn", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=hospitality", style: primary }, { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary } ] }
+  en:
+    slug: hospitality
+    title: "Hospitality"
+    subtitle: "HOSPITALITY"
+    summary: "Management for restaurant and hotel chains: shift-based staffing, ingredient inventory, customers and operational reporting."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "HOSPITALITY", title: "Management solutions for restaurants and hotels", subtitle: "Standardize chain operations and control ingredient, staff and customer care costs.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=hospitality", style: primary } ] }
+      - type: features
+        eyebrow: "HOW THE SECTOR OPERATES"
+        title: "Continuous service, variable costs"
+        variant: compact
+        items:
+          - { icon: clock, title: "Shift-based staff", description: "Flexible rosters with many part-time employees." }
+          - { icon: utensils, title: "Ingredient norms", description: "Ingredient cost must be controlled per dish and per outlet." }
+          - { icon: users-round, title: "Guest experience", description: "Loyal guests, feedback and promotions." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Common challenges"
+        items:
+          - { title: "Hard to compare performance across outlets" }
+          - { title: "Ingredient losses not detected in time" }
+          - { title: "Complex shift-based attendance and payroll" }
+          - { title: "Customer data left unused" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "Chain management systems designed around your business model", body: "xFlow AI designs management systems for restaurant and hotel chains: ingredient inventory, norms, procurement, guest CRM, operating procedures and outlet reporting. HrOnline manages shift-based staff, attendance and payroll.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: users, title: "Shift-based workforce" }
+          - { icon: warehouse, title: "Ingredient inventory" }
+          - { icon: shopping-cart, title: "Procurement" }
+          - { icon: contact, title: "Guest CRM" }
+          - { icon: clipboard-list, title: "Operating procedures" }
+          - { icon: bar-chart-3, title: "Outlet reporting" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review operations at a representative outlet." }
+          - { title: "Design", description: "Standardize master data, norms and reports." }
+          - { title: "Build", description: "Develop and configure priority modules." }
+          - { title: "Pilot", description: "Pilot in one or a few outlets." }
+          - { title: "Scale & support", description: "Roll out chain-wide with training and support." }
+      - { type: cta, variant: gradient, title: "Discuss your restaurant or hotel chain management system", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=hospitality", style: primary }, { label: "Submit a system request", link: "/en/solutions/custom-enterprise-software#request", style: secondary } ] }
+
+- type: industry
+  key: professional-services
+  sort: 9
+  icon: briefcase
+  visual: dashboard
+  related: "hronline,crmlogistics"
+  vi:
+    slug: dich-vu-chuyen-nghiep
+    title: "Dịch vụ chuyên nghiệp"
+    subtitle: "PROFESSIONAL SERVICES"
+    summary: "Quản lý dự án, nguồn lực, hợp đồng, khách hàng và hiệu suất cho doanh nghiệp tư vấn, kiểm toán, luật, kỹ thuật và dịch vụ."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "PROFESSIONAL SERVICES", title: "Giải pháp quản trị cho doanh nghiệp dịch vụ chuyên nghiệp", subtitle: "Quản lý dự án, nguồn lực chuyên gia, hợp đồng và khách hàng để tối ưu hiệu suất và biên lợi nhuận.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=professional-services", style: primary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Con người là tài sản chính"
+        variant: compact
+        items:
+          - { icon: users, title: "Nguồn lực chuyên gia", description: "Phân bổ chuyên gia cho nhiều dự án, nhiều khách hàng." }
+          - { icon: clock, title: "Thời gian là doanh thu", description: "Ghi nhận thời gian làm việc để tính phí và đánh giá hiệu quả." }
+          - { icon: file-signature, title: "Hợp đồng theo dịch vụ", description: "Phạm vi, giai đoạn thanh toán và cam kết dịch vụ đa dạng." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn thường gặp"
+        items:
+          - { title: "Không nắm được mức độ sử dụng nguồn lực" }
+          - { title: "Khó xác định lợi nhuận theo dự án, theo khách hàng" }
+          - { title: "Hồ sơ khách hàng, hợp đồng phân tán" }
+          - { title: "Đánh giá hiệu suất nhân sự thiếu dữ liệu" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "Hệ thống quản trị dự án dịch vụ và nguồn lực", body: "xFlow AI thiết kế hệ thống quản lý dự án dịch vụ, nguồn lực, timesheet, hợp đồng và báo cáo lợi nhuận theo mô hình của từng doanh nghiệp. HrOnline quản lý nhân sự, KPI/OKR và hiệu suất; CRM quản lý khách hàng và cơ hội kinh doanh.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: folder-kanban, title: "Dự án dịch vụ" }
+          - { icon: clock, title: "Timesheet" }
+          - { icon: users, title: "Phân bổ nguồn lực" }
+          - { icon: file-signature, title: "Hợp đồng" }
+          - { icon: contact, title: "CRM khách hàng" }
+          - { icon: target, title: "KPI/OKR" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Khảo sát", description: "Khảo sát mô hình dịch vụ, cách tính phí và quản lý dự án." }
+          - { title: "Thiết kế", description: "Thiết kế dữ liệu dự án, nguồn lực, hợp đồng và báo cáo." }
+          - { title: "Phát triển", description: "Phát triển các phân hệ ưu tiên." }
+          - { title: "Thí điểm", description: "Thí điểm với một bộ phận hoặc nhóm dự án." }
+          - { title: "Mở rộng & hỗ trợ", description: "Mở rộng toàn doanh nghiệp, đào tạo và hỗ trợ." }
+      - { type: cta, variant: gradient, title: "Trao đổi về hệ thống quản trị dịch vụ chuyên nghiệp", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=professional-services", style: primary }, { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary } ] }
+  en:
+    slug: professional-services
+    title: "Professional Services"
+    subtitle: "PROFESSIONAL SERVICES"
+    summary: "Project, resource, contract, client and performance management for consulting, audit, legal, engineering and service firms."
+    sections:
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "PROFESSIONAL SERVICES", title: "Management solutions for professional services firms", subtitle: "Manage projects, expert resources, contracts and clients to improve utilization and margins.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=professional-services", style: primary } ] }
+      - type: features
+        eyebrow: "HOW THE SECTOR OPERATES"
+        title: "People are the core asset"
+        variant: compact
+        items:
+          - { icon: users, title: "Expert resources", description: "Experts allocated across many projects and clients." }
+          - { icon: clock, title: "Time is revenue", description: "Time tracking drives billing and performance evaluation." }
+          - { icon: file-signature, title: "Service contracts", description: "Varied scopes, payment milestones and service commitments." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Common challenges"
+        items:
+          - { title: "No clear view of resource utilization" }
+          - { title: "Hard to measure profitability by project and client" }
+          - { title: "Client records and contracts scattered" }
+          - { title: "Performance reviews without data" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "Service project and resource management", body: "xFlow AI designs systems for service projects, resources, timesheets, contracts and profitability reporting around each firm's model. HrOnline manages people, KPI/OKR and performance; a CRM manages clients and opportunities.", visual: dashboard, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: folder-kanban, title: "Service projects" }
+          - { icon: clock, title: "Timesheets" }
+          - { icon: users, title: "Resource allocation" }
+          - { icon: file-signature, title: "Contracts" }
+          - { icon: contact, title: "Client CRM" }
+          - { icon: target, title: "KPI/OKR" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Discovery", description: "Review the service model, billing and project management." }
+          - { title: "Design", description: "Design project, resource, contract and reporting data." }
+          - { title: "Build", description: "Develop priority modules." }
+          - { title: "Pilot", description: "Pilot with one practice or project group." }
+          - { title: "Scale & support", description: "Roll out firm-wide with training and support." }
+      - { type: cta, variant: gradient, title: "Discuss your professional services management system", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=professional-services", style: primary }, { label: "Submit a system request", link: "/en/solutions/custom-enterprise-software#request", style: secondary } ] }
+
+- type: industry
+  key: multi-industry
+  sort: 10
+  icon: network
+  visual: architecture
+  related: "hronline,conbase,landbase,crmlogistics"
+  vi:
+    slug: tap-doan-da-nganh
+    title: "Tập đoàn đa ngành"
+    subtitle: "MULTI-INDUSTRY ENTERPRISE"
+    summary: "Kiến trúc hệ thống quản trị cho tập đoàn đa ngành: hợp nhất dữ liệu, phân quyền đa công ty, báo cáo quản trị hợp nhất và tích hợp hệ thống."
+    sections:
+      - { type: hero, variant: industry, visual: architecture, eyebrow: "MULTI-INDUSTRY ENTERPRISE", title: "Giải pháp quản trị cho tập đoàn đa ngành", subtitle: "Một kiến trúc thống nhất cho nhiều công ty thành viên, nhiều lĩnh vực – dữ liệu hợp nhất, quản trị tập trung, vận hành linh hoạt.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=multi-industry", style: primary } ] }
+      - type: features
+        eyebrow: "ĐẶC THÙ VẬN HÀNH"
+        title: "Nhiều đơn vị, một hệ thống quản trị"
+        variant: compact
+        items:
+          - { icon: building-2, title: "Nhiều công ty thành viên", description: "Mỗi đơn vị có nghiệp vụ, hệ thống và mức độ số hóa khác nhau." }
+          - { icon: network, title: "Giao dịch nội bộ", description: "Mua bán, điều chuyển và chia sẻ nguồn lực giữa các đơn vị." }
+          - { icon: bar-chart-3, title: "Báo cáo hợp nhất", description: "Ban lãnh đạo cần số liệu hợp nhất, nhất quán và kịp thời." }
+      - type: checklist
+        eyebrow: "BÀI TOÁN THƯỜNG GẶP"
+        title: "Những khó khăn thường gặp"
+        items:
+          - { title: "Mỗi công ty thành viên sử dụng hệ thống riêng, dữ liệu không đồng nhất" }
+          - { title: "Báo cáo hợp nhất mất nhiều thời gian và nhân lực" }
+          - { title: "Khó chuẩn hóa quy trình, chính sách chung của tập đoàn" }
+          - { title: "Phân quyền phức tạp theo đơn vị, vai trò" }
+      - { type: split, eyebrow: "GIẢI PHÁP CÔNG NGHỆ", title: "Kiến trúc nền tảng cho tập đoàn", body: "xFlow AI tư vấn kiến trúc hệ thống tổng thể: danh mục dùng chung, phân quyền đa công ty, tích hợp hệ thống của các đơn vị thành viên, kho dữ liệu và dashboard điều hành. Các sản phẩm HrOnline, ConBase, LandBase, CrmLogistics được triển khai cho từng lĩnh vực phù hợp và kết nối vào kiến trúc chung.", visual: architecture, variant: right }
+      - type: features
+        eyebrow: "PHÂN HỆ ĐỀ XUẤT"
+        title: "Các phân hệ đề xuất"
+        variant: cards
+        items:
+          - { icon: building-2, title: "Quản trị đa công ty" }
+          - { icon: database, title: "Danh mục dùng chung" }
+          - { icon: plug, title: "Tích hợp hệ thống" }
+          - { icon: server, title: "Kho dữ liệu" }
+          - { icon: layout-dashboard, title: "Executive Dashboard" }
+          - { icon: git-branch, title: "Quy trình phê duyệt tập đoàn" }
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Triển khai theo giai đoạn"
+        items:
+          - { title: "Đánh giá tổng thể", description: "Đánh giá hệ thống, dữ liệu và quy trình của các đơn vị." }
+          - { title: "Kiến trúc mục tiêu", description: "Thiết kế kiến trúc hệ thống và dữ liệu tập đoàn." }
+          - { title: "Lộ trình", description: "Xác định thứ tự triển khai theo đơn vị và lĩnh vực." }
+          - { title: "Triển khai", description: "Triển khai, tích hợp theo từng giai đoạn." }
+          - { title: "Vận hành & phát triển", description: "Giám sát, tối ưu và phát triển liên tục." }
+      - { type: cta, variant: gradient, title: "Trao đổi về kiến trúc hệ thống quản trị tập đoàn", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=multi-industry", style: primary }, { label: "Dịch vụ chuyển đổi số", link: "/vi/giai-phap/chuyen-doi-so", style: secondary } ] }
+  en:
+    slug: multi-industry-enterprise
+    title: "Multi-industry Enterprise"
+    subtitle: "MULTI-INDUSTRY ENTERPRISE"
+    summary: "Management system architecture for diversified groups: consolidated data, multi-company permissions, consolidated reporting and system integration."
+    sections:
+      - { type: hero, variant: industry, visual: architecture, eyebrow: "MULTI-INDUSTRY ENTERPRISE", title: "Management solutions for diversified groups", subtitle: "One architecture for many member companies and sectors – consolidated data, central governance, flexible operations.", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=multi-industry", style: primary } ] }
+      - type: features
+        eyebrow: "HOW GROUPS OPERATE"
+        title: "Many entities, one management system"
+        variant: compact
+        items:
+          - { icon: building-2, title: "Many member companies", description: "Each entity has different processes, systems and digital maturity." }
+          - { icon: network, title: "Intercompany transactions", description: "Trading, transfers and shared resources between entities." }
+          - { icon: bar-chart-3, title: "Consolidated reporting", description: "Leadership needs consolidated, consistent and timely figures." }
+      - type: checklist
+        eyebrow: "COMMON CHALLENGES"
+        title: "Common challenges"
+        items:
+          - { title: "Each member company runs its own systems with inconsistent data" }
+          - { title: "Consolidated reports take significant time and people" }
+          - { title: "Hard to standardize group-wide processes and policies" }
+          - { title: "Complex permissions by entity and role" }
+      - { type: split, eyebrow: "TECHNOLOGY SOLUTION", title: "A platform architecture for groups", body: "xFlow AI advises on enterprise architecture: shared master data, multi-company permissions, integration of member companies' systems, data warehouse and executive dashboards. HrOnline, ConBase, LandBase and CrmLogistics are deployed in the relevant sectors and connected to the common architecture.", visual: architecture, variant: right }
+      - type: features
+        eyebrow: "RECOMMENDED MODULES"
+        title: "Recommended modules"
+        variant: cards
+        items:
+          - { icon: building-2, title: "Multi-company management" }
+          - { icon: database, title: "Shared master data" }
+          - { icon: plug, title: "System integration" }
+          - { icon: server, title: "Data warehouse" }
+          - { icon: layout-dashboard, title: "Executive dashboard" }
+          - { icon: git-branch, title: "Group approval workflows" }
+      - type: steps
+        eyebrow: "IMPLEMENTATION"
+        title: "Phased implementation"
+        items:
+          - { title: "Group assessment", description: "Assess systems, data and processes across entities." }
+          - { title: "Target architecture", description: "Design the group system and data architecture." }
+          - { title: "Roadmap", description: "Sequence the rollout by entity and sector." }
+          - { title: "Implementation", description: "Deploy and integrate phase by phase." }
+          - { title: "Operate & evolve", description: "Monitor, optimize and evolve continuously." }
+      - { type: cta, variant: gradient, title: "Discuss your group management architecture", buttons: [ { label: "Request a consultation", link: "/en/consultation?industry=multi-industry", style: primary }, { label: "Digital transformation services", link: "/en/solutions/digital-transformation", style: secondary } ] }

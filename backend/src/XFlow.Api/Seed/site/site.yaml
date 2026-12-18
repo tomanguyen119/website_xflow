@@ -1,0 +1,131 @@
+# Initial website configuration. Seeded only when a key/menu/category does not exist yet;
+# afterwards everything is managed in the CMS.
+settings:
+  site_name: "xFlow AI"
+  site_tagline: "ENTERPRISE AI PLATFORM"
+  company_legal_name: ""
+  company_description_vi: "xFlow AI nghiên cứu, phát triển và triển khai nền tảng phần mềm quản trị doanh nghiệp, ERP chuyên ngành, giải pháp AI Automation và phần mềm thiết kế riêng theo đặc thù vận hành của từng doanh nghiệp."
+  company_description_en: "xFlow AI researches, builds and delivers enterprise management platforms, industry-specific ERP, AI automation and custom software designed around the way each organization actually operates."
+  contact_email: ""
+  sales_email: ""
+  contact_phone: ""
+  hotline: ""
+  zalo_phone: ""
+  address_vi: ""
+  address_en: ""
+  website_url: ""
+  business_hours_vi: ""
+  business_hours_en: ""
+  tax_code: ""
+  social_facebook: ""
+  social_linkedin: ""
+  social_youtube: ""
+  social_zalo_oa: ""
+  logo_light_url: ""
+  logo_dark_url: ""
+  seo_og_image: ""
+  map_embed_url: ""
+  lang_en_enabled: "true"
+  lead_notify_emails: ""
+  webhook_url: ""
+  webhook_secret: ""
+  seo_default_title_vi: "Nền tảng phần mềm quản trị doanh nghiệp thế hệ AI"
+  seo_default_title_en: "Enterprise AI Platform for business management"
+  seo_default_description_vi: "xFlow AI cung cấp nền tảng quản trị doanh nghiệp, ERP chuyên ngành, AI Automation và thiết kế phần mềm theo yêu cầu cho doanh nghiệp vừa, lớn và tập đoàn."
+  seo_default_description_en: "xFlow AI delivers enterprise management platforms, industry ERP, AI automation and custom enterprise software for mid-sized companies, large enterprises and groups."
+  google_site_verification: ""
+  bing_site_verification: ""
+  robots_extra: ""
+
+categories:
+  - { key: enterprise-technology, viName: "Công nghệ doanh nghiệp", viSlug: cong-nghe-doanh-nghiep, enName: "Enterprise Technology", enSlug: enterprise-technology }
+  - { key: erp, viName: "ERP", viSlug: erp, enName: "ERP", enSlug: erp }
+  - { key: crm, viName: "CRM", viSlug: crm, enName: "CRM", enSlug: crm }
+  - { key: hrm, viName: "HRM", viSlug: hrm, enName: "HRM", enSlug: hrm }
+  - { key: construction-technology, viName: "Công nghệ xây dựng", viSlug: cong-nghe-xay-dung, enName: "Construction Technology", enSlug: construction-technology }
+  - { key: real-estate-technology, viName: "Công nghệ bất động sản", viSlug: cong-nghe-bat-dong-san, enName: "Real Estate Technology", enSlug: real-estate-technology }
+  - { key: ai-automation, viName: "AI & Tự động hóa", viSlug: ai-tu-dong-hoa, enName: "AI & Automation", enSlug: ai-automation }
+  - { key: digital-transformation, viName: "Chuyển đổi số", viSlug: chuyen-doi-so, enName: "Digital Transformation", enSlug: digital-transformation }
+  - { key: business-management, viName: "Quản trị doanh nghiệp", viSlug: quan-tri-doanh-nghiep, enName: "Business Management", enSlug: business-management }
+
+menus:
+  header:
+    vi:
+      - { label: "Trang chủ", url: "/vi" }
+      - { label: "Giới thiệu", url: "/vi/gioi-thieu" }
+      - { label: "Sản phẩm", url: "/vi/san-pham", mega: products }
+      - { label: "Giải pháp", url: "/vi/giai-phap", mega: solutions }
+      - { label: "Công nghệ AI", url: "/vi/giai-phap/ai-automation" }
+      - { label: "Dự án", url: "/vi/du-an" }
+      - label: "Tin tức"
+        url: "/vi/tin-tuc"
+        children:
+          - { label: "Tin tức xFlow AI", url: "/vi/tin-tuc" }
+          - { label: "Kiến thức công nghệ", url: "/vi/kien-thuc" }
+      - { label: "Liên hệ", url: "/vi/lien-he" }
+    en:
+      - { label: "Home", url: "/en" }
+      - { label: "About", url: "/en/about" }
+      - { label: "Products", url: "/en/products", mega: products }
+      - { label: "Solutions", url: "/en/solutions", mega: solutions }
+      - { label: "AI Technology", url: "/en/solutions/ai-automation" }
+      - { label: "Projects", url: "/en/projects" }
+      - label: "News"
+        url: "/en/news"
+        children:
+          - { label: "xFlow AI News", url: "/en/news" }
+          - { label: "Insights", url: "/en/insights" }
+      - { label: "Contact", url: "/en/contact" }
+  footer:
+    vi:
+      - label: "Sản phẩm"
+        children:
+          - { label: "HrOnline", url: "/vi/san-pham/hronline" }
+          - { label: "ConBase", url: "/vi/san-pham/conbase" }
+          - { label: "LandBase", url: "/vi/san-pham/landbase" }
+          - { label: "CrmLogistics", url: "/vi/san-pham/crmlogistics" }
+      - label: "Giải pháp"
+        children:
+          - { label: "Enterprise ERP", url: "/vi/giai-phap/erp-doanh-nghiep" }
+          - { label: "Phần mềm theo yêu cầu", url: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau" }
+          - { label: "AI & Automation", url: "/vi/giai-phap/ai-automation" }
+          - { label: "Chuyển đổi số", url: "/vi/giai-phap/chuyen-doi-so" }
+          - { label: "Giải pháp theo ngành", url: "/vi/nganh-nghe" }
+      - label: "Công ty"
+        children:
+          - { label: "Giới thiệu", url: "/vi/gioi-thieu" }
+          - { label: "Năng lực", url: "/vi/gioi-thieu#nang-luc" }
+          - { label: "Dự án", url: "/vi/du-an" }
+          - { label: "Tin tức", url: "/vi/tin-tuc" }
+          - { label: "Kiến thức công nghệ", url: "/vi/kien-thuc" }
+          - { label: "Liên hệ", url: "/vi/lien-he" }
+      - label: "Pháp lý"
+        children:
+          - { label: "Chính sách bảo mật", url: "/vi/chinh-sach-bao-mat" }
+          - { label: "Điều khoản sử dụng", url: "/vi/dieu-khoan-su-dung" }
+    en:
+      - label: "Products"
+        children:
+          - { label: "HrOnline", url: "/en/products/hronline" }
+          - { label: "ConBase", url: "/en/products/conbase" }
+          - { label: "LandBase", url: "/en/products/landbase" }
+          - { label: "CrmLogistics", url: "/en/products/crmlogistics" }
+      - label: "Solutions"
+        children:
+          - { label: "Enterprise ERP", url: "/en/solutions/enterprise-erp" }
+          - { label: "Custom Software", url: "/en/solutions/custom-enterprise-software" }
+          - { label: "AI & Automation", url: "/en/solutions/ai-automation" }
+          - { label: "Digital Transformation", url: "/en/solutions/digital-transformation" }
+          - { label: "Industry Solutions", url: "/en/industries" }
+      - label: "Company"
+        children:
+          - { label: "About", url: "/en/about" }
+          - { label: "Capabilities", url: "/en/about#capabilities" }
+          - { label: "Projects", url: "/en/projects" }
+          - { label: "News", url: "/en/news" }
+          - { label: "Insights", url: "/en/insights" }
+          - { label: "Contact", url: "/en/contact" }
+      - label: "Legal"
+        children:
+          - { label: "Privacy Policy", url: "/en/privacy-policy" }
+          - { label: "Terms of Use", url: "/en/terms-of-use" }

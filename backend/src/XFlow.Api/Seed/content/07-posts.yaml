@@ -1,0 +1,415 @@
+- type: post
+  postKind: knowledge
+  category: erp
+  date: "2026-12-10"
+  sort: 1
+  vi:
+    slug: phan-mem-dong-goi-hay-he-thong-thiet-ke-rieng
+    title: "Phần mềm đóng gói hay hệ thống thiết kế riêng: doanh nghiệp nên chọn thế nào?"
+    summary: "Năm câu hỏi giúp ban lãnh đạo quyết định giữa phần mềm quản trị có sẵn, hệ thống thiết kế riêng hoặc mô hình kết hợp."
+    tags: "ERP, Phần mềm theo yêu cầu, Chuyển đổi số"
+    body: |
+      Khi bắt đầu số hóa hoạt động quản trị, câu hỏi đầu tiên của nhiều doanh nghiệp là: nên mua một phần mềm có sẵn hay xây dựng hệ thống riêng? Không có câu trả lời đúng cho mọi trường hợp. Lựa chọn phù hợp phụ thuộc vào mức độ đặc thù của quy trình, quy mô và lộ trình phát triển của doanh nghiệp.
+
+      ## 1. Quy trình của doanh nghiệp có phải là lợi thế cạnh tranh?
+
+      Nếu quy trình là cách làm phổ biến trong ngành – chẳng hạn tính lương, chấm công, quản lý kho cơ bản – phần mềm đóng gói thường đáp ứng tốt và triển khai nhanh. Ngược lại, nếu cách doanh nghiệp kiểm soát chi phí công trình, phân bổ giỏ hàng cho đại lý hay điều phối đội xe chính là điều tạo nên khác biệt, việc ép quy trình vào một phần mềm chung có thể làm mất lợi thế đó.
+
+      ## 2. Có bao nhiêu hệ thống cần kết nối?
+
+      Doanh nghiệp càng có nhiều hệ thống – kế toán, bán hàng, nhân sự, phần mềm chuyên ngành – thì chi phí "nối" các hệ thống càng lớn. Một hệ thống được thiết kế với kiến trúc tích hợp ngay từ đầu giúp tránh việc nhập liệu lặp lại và báo cáo tổng hợp thủ công.
+
+      ## 3. Mô hình tổ chức có phức tạp không?
+
+      Mô hình đa công ty, đa chi nhánh hoặc tập đoàn đòi hỏi phân quyền theo đơn vị, danh mục dùng chung và báo cáo hợp nhất. Đây là điểm mà nhiều phần mềm phổ thông gặp giới hạn.
+
+      ## 4. Tổng chi phí sở hữu trong 3–5 năm
+
+      Phần mềm đóng gói có chi phí ban đầu thấp, nhưng chi phí tùy biến, bản quyền theo người dùng và các công cụ bổ trợ có thể tăng theo thời gian. Hệ thống thiết kế riêng có chi phí đầu tư ban đầu cao hơn nhưng doanh nghiệp kiểm soát được lộ trình phát triển. Cần so sánh trên cùng một khoảng thời gian và cùng phạm vi chức năng.
+
+      ## 5. Mô hình kết hợp – thường là lựa chọn thực tế nhất
+
+      Với phần lớn doanh nghiệp vừa và lớn, phương án hiệu quả là sử dụng một nền tảng sản phẩm đã chuẩn hóa cho các nghiệp vụ phổ biến, sau đó mở rộng bằng các module riêng cho phần đặc thù. Cách tiếp cận này rút ngắn thời gian triển khai mà vẫn giữ được sự linh hoạt.
+
+      ## Gợi ý bước tiếp theo
+
+      Trước khi quyết định, hãy lập danh sách các quy trình quan trọng nhất, đánh dấu quy trình nào là "chuẩn ngành" và quy trình nào là "đặc thù". Danh sách này sẽ là đầu vào tốt cho buổi tư vấn với đơn vị triển khai.
+  en:
+    slug: packaged-software-or-custom-system
+    title: "Packaged software or a custom-built system: how should you choose?"
+    summary: "Five questions to help leadership decide between off-the-shelf management software, a custom system or a hybrid approach."
+    tags: "ERP, Custom software, Digital transformation"
+    body: |
+      When organizations start digitizing their management processes, the first question is often whether to buy packaged software or build their own system. There is no single right answer. The best choice depends on how distinctive your processes are, your scale and your growth roadmap.
+
+      ## 1. Are your processes a competitive advantage?
+
+      If a process follows common industry practice – payroll, attendance or basic inventory – packaged software usually fits well and deploys quickly. But if the way you control project costs, allocate inventory to agencies or dispatch your fleet is what sets you apart, forcing that process into generic software can erode the advantage.
+
+      ## 2. How many systems need to be connected?
+
+      The more systems you run – accounting, sales, HR, industry tools – the higher the cost of stitching them together. A system designed with an integration architecture from the start avoids repeated data entry and manual consolidated reporting.
+
+      ## 3. How complex is your organizational structure?
+
+      Multi-company, multi-branch or group structures require permissions by entity, shared master data and consolidated reporting. This is where many generic products reach their limits.
+
+      ## 4. Total cost of ownership over 3–5 years
+
+      Packaged software has a lower upfront cost, but customization, per-user licensing and add-on tools can grow over time. A custom system requires more initial investment, but you control its roadmap. Compare both over the same period and the same functional scope.
+
+      ## 5. A hybrid model is often the most practical
+
+      For most mid-sized and large organizations, the effective approach is to use a standardized product platform for common processes and extend it with custom modules for what is distinctive. This shortens implementation while keeping flexibility.
+
+      ## Suggested next step
+
+      Before deciding, list your most important processes and mark which are "industry standard" and which are "distinctive". That list is excellent input for a consultation with an implementation partner.
+
+- type: post
+  postKind: knowledge
+  category: construction-technology
+  date: "2026-12-03"
+  sort: 2
+  vi:
+    slug: kiem-soat-chi-phi-cong-trinh-bang-erp-xay-dung
+    title: "Kiểm soát chi phí công trình: vì sao doanh nghiệp xây dựng cần ERP chuyên ngành"
+    summary: "Chi phí công trình chỉ được kiểm soát khi dự toán, vật tư, thầu phụ và thanh toán cùng nằm trên một luồng dữ liệu."
+    tags: "Xây dựng, ERP, Chi phí công trình"
+    body: |
+      Với doanh nghiệp xây dựng, lợi nhuận được quyết định ở từng công trình. Tuy nhiên, ở nhiều đơn vị, số liệu chi phí thực tế chỉ được tổng hợp đầy đủ khi công trình đã gần quyết toán – lúc mọi điều chỉnh đã muộn.
+
+      ## Dự toán phải trở thành "đường cơ sở" sống
+
+      Dự toán thường được lập kỹ lưỡng ở giai đoạn đấu thầu rồi nằm yên trong một file. Một hệ thống ERP xây dựng biến dự toán thành đường cơ sở: mọi đề xuất vật tư, đơn mua hàng, khối lượng giao thầu phụ đều được đối chiếu với hạng mục dự toán tương ứng.
+
+      ## Vật tư: từ đề xuất đến xuất dùng
+
+      Chênh lệch lớn nhất thường nằm ở vật tư. Khi đề xuất tại công trường, phê duyệt, mua hàng, nhập kho và xuất dùng được ghi nhận trên cùng một hệ thống, ban chỉ huy và văn phòng có thể thấy ngay vật tư nào đang vượt định mức.
+
+      ## Thầu phụ và hợp đồng
+
+      Khối lượng giao khoán, biên bản nghiệm thu và đề nghị thanh toán của thầu phụ cần được liên kết với nhau. Điều này giúp tránh thanh toán vượt khối lượng và rút ngắn thời gian đối chiếu cuối kỳ.
+
+      ## Tài chính dự án và dòng tiền
+
+      Khi chi phí và doanh thu được ghi nhận theo dự án, doanh nghiệp có thể theo dõi dòng tiền, tạm ứng và công nợ cho từng công trình, thay vì chỉ nhìn thấy con số tổng hợp của toàn công ty.
+
+      ## Dashboard cho ban điều hành
+
+      Giá trị cuối cùng của ERP xây dựng là khả năng nhìn toàn bộ danh mục công trình trên một màn hình: tiến độ, chi phí so với dự toán, công nợ và các cảnh báo cần xử lý.
+
+      ConBase được xây dựng xoay quanh luồng dữ liệu này, kết nối dự toán, đấu thầu, thi công, vật tư, thầu phụ, mua hàng, hợp đồng và tài chính dự án.
+  en:
+    slug: construction-cost-control-with-industry-erp
+    title: "Construction cost control: why contractors need an industry-specific ERP"
+    summary: "Project costs can only be controlled when estimates, materials, subcontractors and payments live on one data flow."
+    tags: "Construction, ERP, Project costs"
+    body: |
+      For construction companies, profit is decided project by project. Yet in many firms, actual cost data is only fully consolidated when a project is close to its final account – when it is too late to correct course.
+
+      ## The estimate must become a living baseline
+
+      Estimates are prepared carefully at tender stage and then sit in a file. A construction ERP turns the estimate into a baseline: every material request, purchase order and subcontracted quantity is checked against the corresponding work item.
+
+      ## Materials: from request to usage
+
+      The largest variances usually come from materials. When site requests, approvals, purchasing, receipts and issues are recorded in one system, site managers and the head office can immediately see which materials exceed their norms.
+
+      ## Subcontractors and contracts
+
+      Subcontracted quantities, acceptance records and payment claims need to be linked. This prevents over-payment and shortens period-end reconciliation.
+
+      ## Project finance and cash flow
+
+      When costs and revenue are recorded by project, you can follow cash flow, advances and balances for each site, instead of seeing only company-wide totals.
+
+      ## A dashboard for leadership
+
+      The ultimate value of a construction ERP is seeing the whole project portfolio on one screen: progress, cost versus estimate, balances and alerts that need action.
+
+      ConBase is built around this data flow, connecting estimating, tendering, site execution, materials, subcontractors, procurement, contracts and project finance.
+
+- type: post
+  postKind: knowledge
+  category: ai-automation
+  date: "2026-11-26"
+  sort: 3
+  vi:
+    slug: ai-agent-trong-doanh-nghiep-bat-dau-tu-dau
+    title: "AI Agent trong doanh nghiệp: bắt đầu từ đâu để tạo ra giá trị thực?"
+    summary: "AI Agent chỉ mang lại hiệu quả khi được đặt vào đúng quy trình, với dữ liệu, quyền hạn và chỉ số đo lường rõ ràng."
+    tags: "AI Agent, Tự động hóa, AI doanh nghiệp"
+    body: |
+      AI Agent – các hệ thống AI có khả năng thực hiện chuỗi tác vụ thay vì chỉ trả lời câu hỏi – đang được nhiều doanh nghiệp quan tâm. Tuy nhiên, khoảng cách giữa một bản demo ấn tượng và một giải pháp vận hành ổn định trong doanh nghiệp là rất lớn.
+
+      ## Chọn quy trình trước, chọn công nghệ sau
+
+      Ứng viên tốt cho AI Agent thường có ba đặc điểm: khối lượng lớn, lặp lại, và dựa trên thông tin dạng văn bản hoặc chứng từ. Ví dụ: tiếp nhận và kiểm tra hồ sơ đề nghị thanh toán, phân loại yêu cầu hỗ trợ, tổng hợp báo cáo định kỳ.
+
+      ## Xác định rõ dữ liệu và quyền hạn
+
+      Agent cần biết được phép đọc dữ liệu nào, ghi vào đâu và hành động nào phải có người xác nhận. Nguyên tắc an toàn là AI kế thừa quyền của người dùng mà nó hỗ trợ, và các tác vụ có ảnh hưởng tài chính luôn cần phê duyệt của con người.
+
+      ## Kết nối với hệ thống quản trị
+
+      Giá trị của AI Agent tăng mạnh khi nó làm việc trực tiếp với ERP, CRM, HRM thông qua API – đọc dữ liệu thật, tạo bản ghi nháp, cập nhật trạng thái – thay vì hoạt động như một công cụ tách rời.
+
+      ## Đo lường trước khi mở rộng
+
+      Trước khi triển khai, cần xác định chỉ số: thời gian xử lý mỗi hồ sơ, tỷ lệ cần chỉnh sửa, khối lượng công việc được giảm. Chạy thí điểm trên một nhóm người dùng, so sánh với cách làm cũ rồi mới mở rộng.
+
+      ## Ghi nhật ký mọi hành động
+
+      Mỗi hành động của agent cần được ghi lại để kiểm tra, giải thích và cải tiến. Đây cũng là yêu cầu quan trọng với bộ phận kiểm soát nội bộ.
+
+      Bắt đầu nhỏ, đo lường rõ ràng và tích hợp sâu với hệ thống hiện hữu là con đường bền vững nhất để AI thực sự "làm việc" trong doanh nghiệp.
+  en:
+    slug: enterprise-ai-agents-where-to-start
+    title: "AI agents in the enterprise: where to start to create real value"
+    summary: "AI agents only deliver when they are placed in the right process, with clear data access, permissions and success metrics."
+    tags: "AI agents, Automation, Enterprise AI"
+    body: |
+      AI agents – AI systems that carry out chains of tasks rather than just answering questions – are attracting a lot of attention. But the gap between an impressive demo and a reliable solution running inside an organization is large.
+
+      ## Choose the process first, the technology second
+
+      Good candidates for AI agents share three traits: high volume, repetition, and reliance on text or documents. Examples include receiving and checking payment requests, classifying support tickets and compiling periodic reports.
+
+      ## Define data access and permissions
+
+      An agent needs to know which data it may read, where it may write and which actions require human confirmation. A safe principle is that the AI inherits the permissions of the user it assists, and that actions with financial impact always require human approval.
+
+      ## Connect to your management systems
+
+      The value of an AI agent rises sharply when it works directly with ERP, CRM and HRM via APIs – reading real data, creating draft records and updating statuses – rather than acting as a disconnected tool.
+
+      ## Measure before you scale
+
+      Before rollout, define metrics: processing time per case, share of outputs needing correction, workload reduced. Pilot with one user group, compare with the previous way of working, then scale.
+
+      ## Log every action
+
+      Every agent action should be logged so it can be reviewed, explained and improved. This is also a key requirement for internal control teams.
+
+      Starting small, measuring clearly and integrating deeply with existing systems is the most sustainable way to make AI genuinely "do work" in the enterprise.
+
+- type: post
+  postKind: knowledge
+  category: digital-transformation
+  date: "2026-11-18"
+  sort: 4
+  vi:
+    slug: lo-trinh-chuyen-doi-so-cho-doanh-nghiep-vua-va-lon
+    title: "Lộ trình chuyển đổi số cho doanh nghiệp vừa và lớn: 5 giai đoạn thực tế"
+    summary: "Chuyển đổi số không phải một dự án phần mềm duy nhất mà là chuỗi giai đoạn có mục tiêu và chỉ số đo lường riêng."
+    tags: "Chuyển đổi số, Lộ trình, Quản trị doanh nghiệp"
+    body: |
+      Nhiều chương trình chuyển đổi số không đạt kỳ vọng vì bắt đầu bằng việc mua phần mềm thay vì xác định rõ doanh nghiệp muốn thay đổi điều gì. Dưới đây là lộ trình năm giai đoạn giúp kiểm soát rủi ro và tạo kết quả sớm.
+
+      ## Giai đoạn 1 – Đánh giá hiện trạng
+
+      Khảo sát quy trình, hệ thống, dữ liệu và năng lực của từng bộ phận. Kết quả là bức tranh rõ ràng: đâu là điểm nghẽn, đâu là dữ liệu bị nhập lặp, báo cáo nào đang tốn nhiều công sức nhất.
+
+      ## Giai đoạn 2 – Xác định mục tiêu và ưu tiên
+
+      Chuyển các điểm nghẽn thành mục tiêu quản trị cụ thể, ví dụ: rút ngắn thời gian lập báo cáo tháng, kiểm soát chi phí theo dự án, minh bạch công nợ. Ưu tiên những bài toán có giá trị cao và khả thi.
+
+      ## Giai đoạn 3 – Thiết kế kiến trúc mục tiêu
+
+      Xác định hệ thống nào là nguồn dữ liệu gốc cho khách hàng, nhân sự, sản phẩm, dự án; các hệ thống kết nối với nhau ra sao. Kiến trúc này tránh việc mỗi phòng ban tự mua một phần mềm riêng lẻ.
+
+      ## Giai đoạn 4 – Triển khai theo từng làn sóng
+
+      Chia lộ trình thành các dự án 3–6 tháng, mỗi dự án tạo ra kết quả có thể đo lường. Thành công sớm giúp tạo niềm tin và động lực cho các giai đoạn sau.
+
+      ## Giai đoạn 5 – Quản lý thay đổi và cải tiến liên tục
+
+      Hệ thống chỉ có giá trị khi được sử dụng. Đào tạo theo vai trò, người dùng nòng cốt ở từng bộ phận và theo dõi mức độ sử dụng là những yếu tố quyết định.
+
+      Chuyển đổi số là hành trình dài hạn. Một lộ trình rõ ràng giúp doanh nghiệp đầu tư đúng chỗ và đo lường được hiệu quả của từng bước.
+  en:
+    slug: digital-transformation-roadmap-for-enterprises
+    title: "A digital transformation roadmap for mid-sized and large enterprises: 5 practical phases"
+    summary: "Digital transformation is not a single software project but a sequence of phases, each with its own goals and metrics."
+    tags: "Digital transformation, Roadmap, Business management"
+    body: |
+      Many digital transformation programmes fall short because they start by buying software instead of defining what the organization wants to change. Here is a five-phase roadmap that controls risk and delivers early results.
+
+      ## Phase 1 – Assess the current state
+
+      Review processes, systems, data and capabilities in each department. The result is a clear picture of bottlenecks, duplicated data entry and the reports that cost the most effort.
+
+      ## Phase 2 – Set goals and priorities
+
+      Turn bottlenecks into concrete management goals, such as shortening monthly reporting, controlling cost by project or making receivables transparent. Prioritize challenges that are both valuable and feasible.
+
+      ## Phase 3 – Design the target architecture
+
+      Decide which system is the source of truth for customers, people, products and projects, and how systems connect. This architecture prevents each department from buying isolated tools.
+
+      ## Phase 4 – Deliver in waves
+
+      Split the roadmap into 3–6 month projects, each with measurable results. Early wins build trust and momentum for later phases.
+
+      ## Phase 5 – Manage change and improve continuously
+
+      Systems only create value when they are used. Role-based training, key users in each department and adoption tracking are decisive.
+
+      Digital transformation is a long-term journey. A clear roadmap helps you invest in the right places and measure the impact of every step.
+
+- type: post
+  postKind: knowledge
+  category: hrm
+  date: "2026-11-10"
+  sort: 5
+  vi:
+    slug: kpi-va-okr-trong-phan-mem-quan-tri-nhan-su
+    title: "KPI và OKR trong phần mềm quản trị nhân sự: kết hợp thế nào cho hiệu quả?"
+    summary: "KPI đo lường vận hành, OKR thúc đẩy mục tiêu đột phá. Hệ thống HRM giúp hai công cụ này gắn với dữ liệu công việc thực tế."
+    tags: "HRM, KPI, OKR"
+    body: |
+      KPI và OKR thường được nhắc đến như hai phương pháp thay thế nhau. Trên thực tế, nhiều doanh nghiệp sử dụng kết hợp: KPI để duy trì chất lượng vận hành, OKR để tập trung nguồn lực vào các mục tiêu thay đổi.
+
+      ## KPI – thước đo sức khỏe vận hành
+
+      KPI phản ánh những chỉ số cần duy trì ổn định: doanh số, tỷ lệ giao hàng đúng hạn, thời gian xử lý hồ sơ. KPI phù hợp để đánh giá hiệu suất định kỳ và gắn với chính sách thưởng.
+
+      ## OKR – định hướng cho mục tiêu mới
+
+      OKR gồm mục tiêu định tính và các kết quả then chốt đo lường được, thường theo quý. OKR khuyến khích đặt mục tiêu tham vọng và minh bạch giữa các cấp.
+
+      ## Vai trò của hệ thống HRM
+
+      Khó khăn lớn nhất khi áp dụng KPI/OKR là dữ liệu. Nếu số liệu được tổng hợp thủ công cuối kỳ, việc đánh giá dễ thiếu khách quan. Một hệ thống HRM như HrOnline giúp:
+
+      - Thiết lập mục tiêu theo cấp tổ chức, liên kết từ công ty đến cá nhân.
+      - Theo dõi tiến độ định kỳ thay vì chỉ cuối kỳ.
+      - Lưu lịch sử đánh giá để phục vụ đào tạo, đề bạt.
+      - Kết nối kết quả đánh giá với chính sách lương thưởng.
+
+      ## Lưu ý khi triển khai
+
+      Bắt đầu với số lượng chỉ tiêu vừa phải, thống nhất định nghĩa và nguồn dữ liệu cho từng chỉ tiêu, và đào tạo quản lý trực tiếp về cách trao đổi kết quả với nhân viên. Công cụ tốt chỉ phát huy tác dụng khi quy trình đánh giá được thiết kế rõ ràng.
+  en:
+    slug: kpi-and-okr-in-hr-management-software
+    title: "KPI and OKR in HR management software: how to combine them effectively"
+    summary: "KPIs measure operations; OKRs drive breakthrough goals. An HRM system ties both to real work data."
+    tags: "HRM, KPI, OKR"
+    body: |
+      KPIs and OKRs are often discussed as alternatives. In practice, many organizations combine them: KPIs to sustain operational quality, OKRs to focus resources on goals for change.
+
+      ## KPIs – measuring operational health
+
+      KPIs reflect metrics that must stay stable: sales, on-time delivery, processing time. They suit periodic performance reviews and link naturally to incentive policies.
+
+      ## OKRs – direction for new goals
+
+      OKRs combine a qualitative objective with measurable key results, usually per quarter. They encourage ambitious goals and transparency across levels.
+
+      ## The role of an HRM system
+
+      The biggest challenge in applying KPIs and OKRs is data. When figures are compiled manually at period end, evaluations easily lose objectivity. An HRM system such as HrOnline helps you:
+
+      - Set objectives by organizational level, cascading from company to individual.
+      - Track progress regularly instead of only at period end.
+      - Keep evaluation history to support training and promotion decisions.
+      - Connect evaluation results to compensation policies.
+
+      ## Implementation tips
+
+      Start with a moderate number of metrics, agree on the definition and data source of each one, and train line managers on how to discuss results with their teams. Good tools only work when the evaluation process itself is clearly designed.
+
+- type: post
+  postKind: news
+  category: enterprise-technology
+  date: "2026-12-18"
+  sort: 1
+  vi:
+    slug: xflow-ai-ra-mat-website-chinh-thuc
+    title: "xFlow AI ra mắt website chính thức"
+    summary: "Website mới giới thiệu hệ sinh thái sản phẩm HrOnline, ConBase, LandBase, CrmLogistics cùng các giải pháp ERP, AI & Automation và thiết kế phần mềm theo yêu cầu."
+    tags: "xFlow AI, Thông báo"
+    body: |
+      xFlow AI chính thức ra mắt website song ngữ Việt – Anh, nơi giới thiệu đầy đủ định hướng **Enterprise AI Platform** – nền tảng phần mềm quản trị doanh nghiệp thế hệ AI.
+
+      ## Nội dung chính trên website
+
+      - **Hệ sinh thái sản phẩm:** HrOnline (quản trị nhân sự), ConBase (ERP xây dựng), LandBase (quản trị bất động sản) và CrmLogistics (CRM & logistics).
+      - **Giải pháp doanh nghiệp:** Enterprise ERP, thiết kế phần mềm theo yêu cầu, AI & Automation và dịch vụ chuyển đổi số.
+      - **Giải pháp theo ngành:** từ xây dựng, bất động sản, sản xuất, logistics đến giáo dục, y tế và tập đoàn đa ngành.
+      - **Kiến thức công nghệ:** các bài viết chia sẻ kinh nghiệm về ERP, AI và quản trị doanh nghiệp.
+
+      ## Kết nối với xFlow AI
+
+      Doanh nghiệp có thể đăng ký tư vấn, đặt lịch demo, yêu cầu báo giá hoặc gửi yêu cầu xây dựng hệ thống riêng trực tiếp trên website. Mỗi yêu cầu được cấp mã theo dõi và được chuyên viên tư vấn phản hồi.
+  en:
+    slug: xflow-ai-launches-official-website
+    title: "xFlow AI launches its official website"
+    summary: "The new website presents the HrOnline, ConBase, LandBase and CrmLogistics product ecosystem along with ERP, AI & Automation and custom software solutions."
+    tags: "xFlow AI, Announcement"
+    body: |
+      xFlow AI has officially launched its bilingual Vietnamese–English website, presenting its vision as an **Enterprise AI Platform** – AI-era software for enterprise management.
+
+      ## What you will find
+
+      - **Product ecosystem:** HrOnline (HR management), ConBase (construction ERP), LandBase (real estate management) and CrmLogistics (CRM & logistics).
+      - **Enterprise solutions:** Enterprise ERP, custom software development, AI & Automation and digital transformation services.
+      - **Industry solutions:** from construction, real estate, manufacturing and logistics to education, healthcare and multi-industry groups.
+      - **Insights:** articles sharing practical experience on ERP, AI and enterprise management.
+
+      ## Connect with xFlow AI
+
+      Organizations can request a consultation, book a demo, ask for a quotation or submit a custom system request directly on the website. Every request receives a tracking reference and a response from a consultant.
+
+- type: project
+  key: demo-construction-erp
+  sort: 1
+  demo: true
+  icon: hard-hat
+  visual: construction
+  related: "conbase,hronline"
+  vi:
+    slug: mau-du-an-erp-xay-dung
+    title: "[DEMO] Mẫu case study – Triển khai ERP cho doanh nghiệp xây dựng"
+    subtitle: "Xây dựng"
+    summary: "NỘI DUNG MẪU: Đây là bản ghi demo để minh họa cấu trúc trang case study. Không phải dự án thực tế. Thay thế bằng dự án đã được khách hàng cho phép công bố trước khi xuất bản."
+    body: |
+      > **Nội dung demo – không xuất bản.** Bản ghi này chỉ minh họa cấu trúc trang dự án trong CMS. Hãy thay thế toàn bộ nội dung bằng thông tin dự án thực tế đã được khách hàng đồng ý công bố, sau đó bỏ đánh dấu "Demo".
+
+      ## Bài toán doanh nghiệp
+      Mô tả bối cảnh, quy mô và khó khăn của khách hàng.
+
+      ## Giải pháp triển khai
+      Mô tả phạm vi giải pháp và cách tiếp cận.
+
+      ## Kiến trúc công nghệ
+      Mô tả kiến trúc hệ thống, tích hợp, hạ tầng.
+
+      ## Các phân hệ
+      Liệt kê các phân hệ đã triển khai.
+
+      ## Kết quả
+      Chỉ ghi kết quả có số liệu được khách hàng xác nhận.
+  en:
+    slug: sample-construction-erp-project
+    title: "[DEMO] Sample case study – ERP for a construction company"
+    subtitle: "Construction"
+    summary: "SAMPLE CONTENT: this demo record illustrates the case study page structure. It is not a real project. Replace it with a project the client has approved for publication before publishing."
+    body: |
+      > **Demo content – do not publish.** This record only illustrates the project page structure in the CMS. Replace all content with real project information approved by the client, then clear the "Demo" flag.
+
+      ## Business challenge
+      Describe the client's context, scale and challenges.
+
+      ## Solution
+      Describe the solution scope and approach.
+
+      ## Technology architecture
+      Describe the system architecture, integrations and infrastructure.
+
+      ## Modules
+      List the modules delivered.
+
+      ## Results
+      Only include results with figures confirmed by the client.

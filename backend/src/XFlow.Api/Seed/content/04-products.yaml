@@ -1,0 +1,515 @@
+- type: product
+  key: hronline
+  sort: 1
+  icon: users
+  color: "#2F80ED"
+  visual: hr
+  featured: true
+  vi:
+    slug: hronline
+    title: HrOnline
+    subtitle: "HR MANAGEMENT PLATFORM"
+    summary: "Hệ sinh thái quản trị nhân sự doanh nghiệp: hồ sơ nhân sự, chấm công, tiền lương, bảo hiểm – thuế, tuyển dụng, đào tạo, KPI/OKR và AI HR."
+    tags: "Quản lý nhân sự, Chấm công, Tiền lương, Bảo hiểm và thuế, Tuyển dụng, Đào tạo, KPI/OKR, Quản lý hiệu suất, AI HR, Quy trình nhân sự"
+    seoTitle: "HrOnline – Phần mềm quản trị nhân sự doanh nghiệp (HRM)"
+    seoDescription: "HrOnline là nền tảng quản trị nhân sự toàn diện: hồ sơ nhân sự, chấm công, tiền lương, bảo hiểm và thuế, tuyển dụng, đào tạo, KPI/OKR, quản lý hiệu suất và AI HR."
+    sections:
+      - type: hero
+        variant: product
+        visual: hr
+        eyebrow: "HR MANAGEMENT PLATFORM"
+        title: "HrOnline – Hệ sinh thái quản trị nhân sự doanh nghiệp"
+        subtitle: "Quản lý trọn vòng đời nhân sự trên một nền tảng: từ tuyển dụng, hồ sơ, chấm công, tiền lương đến đánh giá hiệu suất – giảm thao tác thủ công cho phòng nhân sự và minh bạch thông tin cho người lao động."
+        buttons:
+          - { label: "Đặt lịch Demo HrOnline", link: "/vi/dang-ky-tu-van?type=demo&product=hronline", style: primary }
+          - { label: "Yêu cầu báo giá", link: "/vi/dang-ky-tu-van?type=quote&product=hronline", style: secondary }
+      - type: features
+        eyebrow: "BÀI TOÁN"
+        title: "Khi quy mô nhân sự tăng, quản trị thủ công trở thành điểm nghẽn"
+        variant: compact
+        items:
+          - { icon: file-text, title: "Dữ liệu phân tán", description: "Hồ sơ, hợp đồng, quyết định nằm rải rác trong file và email, khó tra cứu và cập nhật." }
+          - { icon: calculator, title: "Tính lương mất nhiều ngày", description: "Tổng hợp công, phụ cấp, bảo hiểm và thuế bằng bảng tính dễ sai sót mỗi kỳ lương." }
+          - { icon: target, title: "Đánh giá thiếu căn cứ", description: "KPI/OKR không gắn với dữ liệu công việc thực tế, khó đánh giá công bằng." }
+      - type: checklist
+        eyebrow: "TÍNH NĂNG"
+        title: "Các phân hệ của HrOnline"
+        visual: hr
+        items:
+          - { title: "Quản lý nhân sự", description: "Hồ sơ nhân viên, hợp đồng lao động, quyết định, sơ đồ tổ chức và lịch sử công tác." }
+          - { title: "Chấm công", description: "Tổng hợp dữ liệu công, ca làm việc, nghỉ phép, làm thêm giờ và bảng công theo kỳ." }
+          - { title: "Tiền lương", description: "Cấu hình công thức lương, phụ cấp, khấu trừ và lập bảng lương theo kỳ." }
+          - { title: "Bảo hiểm và thuế", description: "Theo dõi bảo hiểm xã hội, bảo hiểm y tế và thuế thu nhập cá nhân của người lao động." }
+          - { title: "Tuyển dụng", description: "Quản lý nhu cầu tuyển dụng, hồ sơ ứng viên, lịch phỏng vấn và kết quả." }
+          - { title: "Đào tạo", description: "Kế hoạch đào tạo, khóa học, học viên và kết quả đào tạo." }
+          - { title: "KPI/OKR", description: "Thiết lập mục tiêu theo cấp tổ chức, theo dõi tiến độ và kết quả." }
+          - { title: "Quản lý hiệu suất", description: "Chu kỳ đánh giá, tiêu chí, kết quả đánh giá và lịch sử hiệu suất." }
+          - { title: "AI HR", description: "Trợ lý AI hỗ trợ tra cứu chính sách, tổng hợp thông tin và hỗ trợ nghiệp vụ nhân sự." }
+          - { title: "Quy trình nhân sự", description: "Quy trình đề xuất, phê duyệt nhân sự được số hóa và theo dõi trạng thái." }
+      - type: showcase
+        visual: hr
+        title: "Một màn hình tổng quan cho phòng nhân sự và ban lãnh đạo"
+        subtitle: "Theo dõi biến động nhân sự, tình hình chấm công, chi phí lương và tiến độ mục tiêu theo thời gian thực."
+      - type: features
+        eyebrow: "PHÙ HỢP VỚI"
+        title: "Ai sử dụng HrOnline?"
+        variant: cards
+        items:
+          - { icon: users, title: "Phòng Nhân sự – C&B", description: "Giảm thời gian tổng hợp công, tính lương và báo cáo nhân sự định kỳ." }
+          - { icon: layout-dashboard, title: "Ban lãnh đạo", description: "Nắm bắt cơ cấu, biến động và chi phí nhân sự để ra quyết định." }
+          - { icon: user-check, title: "Quản lý trực tiếp", description: "Phê duyệt đề xuất, theo dõi mục tiêu và hiệu suất của đội ngũ." }
+          - { icon: users-round, title: "Người lao động", description: "Tra cứu thông tin cá nhân, bảng công, phiếu lương và gửi đề xuất." }
+      - type: cta
+        variant: gradient
+        title: "Xem HrOnline hoạt động với quy trình nhân sự của doanh nghiệp bạn"
+        buttons:
+          - { label: "Đặt lịch Demo", link: "/vi/dang-ky-tu-van?type=demo&product=hronline", style: primary }
+          - { label: "Tư vấn triển khai", link: "/vi/dang-ky-tu-van?product=hronline", style: secondary }
+  en:
+    slug: hronline
+    title: HrOnline
+    subtitle: "HR MANAGEMENT PLATFORM"
+    summary: "An enterprise HR management ecosystem: employee records, time & attendance, payroll, insurance & tax, recruitment, training, KPI/OKR and AI HR."
+    tags: "Employee management, Time & attendance, Payroll, Insurance & tax, Recruitment, Training, KPI/OKR, Performance management, AI HR, HR workflows"
+    seoTitle: "HrOnline – Enterprise HR management software (HRM)"
+    seoDescription: "HrOnline is a complete HR management platform: employee records, time and attendance, payroll, insurance and tax, recruitment, training, KPI/OKR, performance management and AI HR."
+    sections:
+      - type: hero
+        variant: product
+        visual: hr
+        eyebrow: "HR MANAGEMENT PLATFORM"
+        title: "HrOnline – The enterprise HR management ecosystem"
+        subtitle: "Manage the entire employee lifecycle on one platform – from recruitment, records and attendance to payroll and performance – reducing manual work for HR and giving employees transparent information."
+        buttons:
+          - { label: "Book a HrOnline demo", link: "/en/consultation?type=demo&product=hronline", style: primary }
+          - { label: "Request a quote", link: "/en/consultation?type=quote&product=hronline", style: secondary }
+      - type: features
+        eyebrow: "THE CHALLENGE"
+        title: "As headcount grows, manual HR becomes a bottleneck"
+        variant: compact
+        items:
+          - { icon: file-text, title: "Scattered data", description: "Records, contracts and decisions live in files and emails, hard to find and keep current." }
+          - { icon: calculator, title: "Payroll takes days", description: "Consolidating attendance, allowances, insurance and tax in spreadsheets is error-prone every pay period." }
+          - { icon: target, title: "Evaluations without evidence", description: "KPIs and OKRs are not linked to actual work data, making fair evaluation difficult." }
+      - type: checklist
+        eyebrow: "FEATURES"
+        title: "HrOnline modules"
+        visual: hr
+        items:
+          - { title: "Employee management", description: "Employee records, labour contracts, decisions, organization chart and employment history." }
+          - { title: "Time & attendance", description: "Attendance data, shifts, leave, overtime and period timesheets." }
+          - { title: "Payroll", description: "Configurable salary formulas, allowances, deductions and payroll per period." }
+          - { title: "Insurance & tax", description: "Tracking of social insurance, health insurance and personal income tax for employees." }
+          - { title: "Recruitment", description: "Hiring requests, candidate profiles, interview schedules and outcomes." }
+          - { title: "Training", description: "Training plans, courses, participants and results." }
+          - { title: "KPI/OKR", description: "Objectives by organizational level with progress and result tracking." }
+          - { title: "Performance management", description: "Review cycles, criteria, evaluation results and performance history." }
+          - { title: "AI HR", description: "An AI assistant to look up policies, summarize information and support HR tasks." }
+          - { title: "HR workflows", description: "Digitized HR requests and approvals with status tracking." }
+      - type: showcase
+        visual: hr
+        title: "One overview for HR and leadership"
+        subtitle: "Follow headcount changes, attendance, payroll cost and objective progress in real time."
+      - type: features
+        eyebrow: "BUILT FOR"
+        title: "Who uses HrOnline?"
+        variant: cards
+        items:
+          - { icon: users, title: "HR & C&B teams", description: "Less time spent on attendance, payroll and periodic HR reporting." }
+          - { icon: layout-dashboard, title: "Executives", description: "Clear view of structure, workforce changes and people costs for decision-making." }
+          - { icon: user-check, title: "Line managers", description: "Approve requests and follow the objectives and performance of their teams." }
+          - { icon: users-round, title: "Employees", description: "Self-service access to personal data, timesheets, payslips and requests." }
+      - type: cta
+        variant: gradient
+        title: "See HrOnline working with your own HR processes"
+        buttons:
+          - { label: "Book a demo", link: "/en/consultation?type=demo&product=hronline", style: primary }
+          - { label: "Implementation advice", link: "/en/consultation?product=hronline", style: secondary }
+
+- type: product
+  key: conbase
+  sort: 2
+  icon: hard-hat
+  color: "#F2994A"
+  visual: construction
+  featured: true
+  vi:
+    slug: conbase
+    title: ConBase
+    subtitle: "CONSTRUCTION ERP PLATFORM"
+    summary: "Nền tảng quản trị tổng thể doanh nghiệp xây dựng: dự án, dự toán, đấu thầu, thi công, chi phí công trình, vật tư, thầu phụ, mua hàng, hợp đồng và tài chính dự án."
+    tags: "Quản lý dự án, Lập dự toán, Quản lý đấu thầu, Quản lý thi công, Chi phí công trình, Quản lý vật tư, Quản lý thầu phụ, Quản lý mua hàng, Quản lý hợp đồng, Tài chính dự án, Dashboard quản trị"
+    seoTitle: "ConBase – Phần mềm ERP cho doanh nghiệp xây dựng"
+    seoDescription: "ConBase là nền tảng ERP xây dựng: quản lý dự án, lập dự toán, đấu thầu, thi công, chi phí công trình, vật tư, thầu phụ, mua hàng, hợp đồng, tài chính dự án và dashboard quản trị."
+    sections:
+      - type: hero
+        variant: product
+        visual: construction
+        eyebrow: "CONSTRUCTION ERP PLATFORM"
+        title: "ConBase – Nền tảng quản trị tổng thể doanh nghiệp xây dựng"
+        subtitle: "Kết nối dự toán, đấu thầu, thi công, vật tư, thầu phụ, hợp đồng và tài chính dự án trên một hệ thống – giúp doanh nghiệp xây dựng kiểm soát chi phí và tiến độ từng công trình."
+        buttons:
+          - { label: "Đặt lịch Demo ConBase", link: "/vi/dang-ky-tu-van?type=demo&product=conbase", style: primary }
+          - { label: "Tư vấn giải pháp ERP", link: "/vi/dang-ky-tu-van?type=erp_consulting&product=conbase", style: secondary }
+      - type: features
+        eyebrow: "BÀI TOÁN"
+        title: "Kiểm soát chi phí công trình là bài toán sống còn"
+        variant: compact
+        items:
+          - { icon: calculator, title: "Dự toán và thực tế lệch nhau", description: "Chi phí phát sinh chỉ được phát hiện khi công trình đã quyết toán." }
+          - { icon: package, title: "Vật tư khó kiểm soát", description: "Đề xuất, mua hàng, nhập xuất vật tư tại công trường không đồng bộ với dự toán." }
+          - { icon: handshake, title: "Nhiều thầu phụ, nhiều hợp đồng", description: "Khối lượng, nghiệm thu và thanh toán thầu phụ theo dõi thủ công, dễ sai lệch." }
+      - type: checklist
+        eyebrow: "TÍNH NĂNG"
+        title: "Các phân hệ của ConBase"
+        visual: construction
+        items:
+          - { title: "Quản lý dự án", description: "Danh mục công trình, hạng mục, kế hoạch và tiến độ dự án." }
+          - { title: "Lập dự toán", description: "Dự toán theo hạng mục, định mức và đơn giá; làm căn cứ kiểm soát chi phí." }
+          - { title: "Quản lý đấu thầu", description: "Hồ sơ dự thầu, giá dự thầu và kết quả đấu thầu." }
+          - { title: "Quản lý thi công", description: "Nhật ký thi công, khối lượng thực hiện và nghiệm thu." }
+          - { title: "Quản lý chi phí công trình", description: "So sánh chi phí thực tế với dự toán theo từng hạng mục." }
+          - { title: "Quản lý vật tư", description: "Đề xuất, nhập, xuất, tồn vật tư theo công trình." }
+          - { title: "Quản lý thầu phụ", description: "Hồ sơ thầu phụ, khối lượng giao khoán, nghiệm thu và thanh toán." }
+          - { title: "Quản lý mua hàng", description: "Yêu cầu mua hàng, báo giá nhà cung cấp, đơn mua hàng và phê duyệt." }
+          - { title: "Quản lý hợp đồng", description: "Hợp đồng chủ đầu tư, nhà cung cấp, thầu phụ và phụ lục hợp đồng." }
+          - { title: "Quản trị tài chính dự án", description: "Dòng tiền, tạm ứng, thanh toán và công nợ theo dự án." }
+          - { title: "Dashboard quản trị", description: "Tổng quan tiến độ, chi phí, công nợ của toàn bộ danh mục công trình." }
+      - type: showcase
+        visual: construction
+        title: "Toàn cảnh danh mục công trình trên một dashboard"
+        subtitle: "Ban điều hành theo dõi tiến độ, chi phí so với dự toán và dòng tiền của từng dự án."
+      - type: features
+        eyebrow: "PHÙ HỢP VỚI"
+        title: "Dành cho doanh nghiệp xây dựng"
+        variant: cards
+        items:
+          - { icon: building-2, title: "Tổng thầu và nhà thầu chính", description: "Quản lý đồng thời nhiều công trình, nhiều thầu phụ và nhà cung cấp." }
+          - { icon: hard-hat, title: "Nhà thầu chuyên ngành", description: "Kiểm soát khối lượng, vật tư và chi phí theo từng hạng mục thi công." }
+          - { icon: landmark, title: "Chủ đầu tư", description: "Theo dõi hợp đồng, giá trị nghiệm thu và thanh toán theo dự án." }
+          - { icon: briefcase, title: "Ban điều hành", description: "Báo cáo quản trị tập trung cho toàn bộ danh mục công trình." }
+      - type: cta
+        variant: gradient
+        title: "Đưa toàn bộ công trình về một hệ thống quản trị"
+        buttons:
+          - { label: "Đặt lịch Demo", link: "/vi/dang-ky-tu-van?type=demo&product=conbase", style: primary }
+          - { label: "Yêu cầu báo giá", link: "/vi/dang-ky-tu-van?type=quote&product=conbase", style: secondary }
+  en:
+    slug: conbase
+    title: ConBase
+    subtitle: "CONSTRUCTION ERP PLATFORM"
+    summary: "An end-to-end management platform for construction companies: projects, estimating, tendering, site execution, project costs, materials, subcontractors, procurement, contracts and project finance."
+    tags: "Project management, Cost estimating, Tender management, Site execution, Project cost control, Materials management, Subcontractor management, Procurement, Contract management, Project finance, Management dashboard"
+    seoTitle: "ConBase – Construction ERP software"
+    seoDescription: "ConBase is a construction ERP platform: project management, estimating, tendering, site execution, project cost control, materials, subcontractors, procurement, contracts, project finance and dashboards."
+    sections:
+      - type: hero
+        variant: product
+        visual: construction
+        eyebrow: "CONSTRUCTION ERP PLATFORM"
+        title: "ConBase – The end-to-end management platform for construction companies"
+        subtitle: "Connect estimating, tendering, site execution, materials, subcontractors, contracts and project finance in one system, so construction companies can control the cost and schedule of every project."
+        buttons:
+          - { label: "Book a ConBase demo", link: "/en/consultation?type=demo&product=conbase", style: primary }
+          - { label: "ERP consulting", link: "/en/consultation?type=erp_consulting&product=conbase", style: secondary }
+      - type: features
+        eyebrow: "THE CHALLENGE"
+        title: "Controlling project costs is mission-critical"
+        variant: compact
+        items:
+          - { icon: calculator, title: "Estimates drift from reality", description: "Cost overruns are only discovered when the project is closed out." }
+          - { icon: package, title: "Materials are hard to control", description: "Requests, purchasing and on-site material movements are not linked to the estimate." }
+          - { icon: handshake, title: "Many subcontractors, many contracts", description: "Quantities, acceptance and subcontractor payments are tracked by hand and easily diverge." }
+      - type: checklist
+        eyebrow: "FEATURES"
+        title: "ConBase modules"
+        visual: construction
+        items:
+          - { title: "Project management", description: "Project portfolio, work packages, plans and progress." }
+          - { title: "Cost estimating", description: "Estimates by work item, norms and unit prices – the baseline for cost control." }
+          - { title: "Tender management", description: "Bid documents, bid prices and tender results." }
+          - { title: "Site execution", description: "Site diaries, executed quantities and acceptance." }
+          - { title: "Project cost control", description: "Actual costs compared with the estimate for every work item." }
+          - { title: "Materials management", description: "Material requests, receipts, issues and stock per project." }
+          - { title: "Subcontractor management", description: "Subcontractor records, assigned quantities, acceptance and payments." }
+          - { title: "Procurement", description: "Purchase requests, supplier quotations, purchase orders and approvals." }
+          - { title: "Contract management", description: "Owner, supplier and subcontractor contracts and amendments." }
+          - { title: "Project finance", description: "Cash flow, advances, payments and receivables/payables per project." }
+          - { title: "Management dashboard", description: "Progress, cost and debt overview across the entire project portfolio." }
+      - type: showcase
+        visual: construction
+        title: "Your entire project portfolio on one dashboard"
+        subtitle: "Leadership follows progress, cost versus estimate and cash flow for every project."
+      - type: features
+        eyebrow: "BUILT FOR"
+        title: "Designed for construction businesses"
+        variant: cards
+        items:
+          - { icon: building-2, title: "General and main contractors", description: "Run many projects, subcontractors and suppliers at the same time." }
+          - { icon: hard-hat, title: "Specialist contractors", description: "Control quantities, materials and cost for each work package." }
+          - { icon: landmark, title: "Project owners", description: "Follow contracts, accepted values and payments per project." }
+          - { icon: briefcase, title: "Executive boards", description: "Central management reporting across the whole portfolio." }
+      - type: cta
+        variant: gradient
+        title: "Bring every project into one management system"
+        buttons:
+          - { label: "Book a demo", link: "/en/consultation?type=demo&product=conbase", style: primary }
+          - { label: "Request a quote", link: "/en/consultation?type=quote&product=conbase", style: secondary }
+
+- type: product
+  key: landbase
+  sort: 3
+  icon: building-2
+  color: "#27AE60"
+  visual: realestate
+  featured: true
+  vi:
+    slug: landbase
+    title: LandBase
+    subtitle: "REAL ESTATE MANAGEMENT PLATFORM"
+    summary: "Nền tảng quản trị kinh doanh và vận hành bất động sản: dự án, sản phẩm, giỏ hàng, khách hàng, CRM bán hàng, đại lý, booking, hợp đồng, thanh toán và hoa hồng."
+    tags: "Quản lý dự án bất động sản, Quản lý sản phẩm, Quản lý giỏ hàng, Quản lý khách hàng, CRM bán hàng, Quản lý đại lý, Quản lý booking, Quản lý hợp đồng, Quản lý thanh toán, Quản lý hoa hồng, Báo cáo kinh doanh"
+    seoTitle: "LandBase – Phần mềm quản lý kinh doanh bất động sản"
+    seoDescription: "LandBase là nền tảng quản trị bất động sản: dự án, sản phẩm, giỏ hàng, khách hàng, CRM bán hàng, đại lý, booking, hợp đồng, thanh toán, hoa hồng và báo cáo kinh doanh."
+    sections:
+      - type: hero
+        variant: product
+        visual: realestate
+        eyebrow: "REAL ESTATE MANAGEMENT PLATFORM"
+        title: "LandBase – Nền tảng quản trị kinh doanh và vận hành bất động sản"
+        subtitle: "Quản lý giỏ hàng theo thời gian thực, kết nối chủ đầu tư với hệ thống đại lý, theo dõi booking, hợp đồng, tiến độ thanh toán và hoa hồng trên một nền tảng duy nhất."
+        buttons:
+          - { label: "Đặt lịch Demo LandBase", link: "/vi/dang-ky-tu-van?type=demo&product=landbase", style: primary }
+          - { label: "Yêu cầu báo giá", link: "/vi/dang-ky-tu-van?type=quote&product=landbase", style: secondary }
+      - type: features
+        eyebrow: "BÀI TOÁN"
+        title: "Giỏ hàng thay đổi từng giờ, dữ liệu phải theo kịp"
+        variant: compact
+        items:
+          - { icon: grid-3x3, title: "Giỏ hàng không đồng bộ", description: "Trạng thái căn/lô giữa chủ đầu tư và các đại lý cập nhật chậm, dễ trùng booking." }
+          - { icon: credit-card, title: "Thanh toán nhiều đợt", description: "Lịch thanh toán theo hợp đồng, nhắc thu và công nợ theo dõi thủ công." }
+          - { icon: percent, title: "Hoa hồng phức tạp", description: "Chính sách hoa hồng nhiều cấp, nhiều đại lý khó đối soát và quyết toán." }
+      - type: checklist
+        eyebrow: "TÍNH NĂNG"
+        title: "Các phân hệ của LandBase"
+        visual: realestate
+        items:
+          - { title: "Quản lý dự án bất động sản", description: "Thông tin dự án, phân khu, tòa, tầng và chính sách bán hàng." }
+          - { title: "Quản lý sản phẩm", description: "Danh mục căn hộ, lô đất, nhà phố với thuộc tính và bảng giá." }
+          - { title: "Quản lý giỏ hàng", description: "Trạng thái sản phẩm theo thời gian thực: còn trống, giữ chỗ, đã đặt cọc, đã bán." }
+          - { title: "Quản lý khách hàng", description: "Hồ sơ khách hàng, nhu cầu và lịch sử giao dịch." }
+          - { title: "CRM bán hàng", description: "Quản lý cơ hội, lịch hẹn, chăm sóc khách hàng và phễu bán hàng." }
+          - { title: "Quản lý đại lý", description: "Danh sách đại lý, phân bổ giỏ hàng và hiệu quả bán hàng theo đại lý." }
+          - { title: "Quản lý booking", description: "Giữ chỗ, đặt cọc và kiểm soát trùng lặp giao dịch." }
+          - { title: "Quản lý hợp đồng", description: "Hợp đồng mua bán, phụ lục và tiến độ thực hiện." }
+          - { title: "Quản lý thanh toán", description: "Lịch thanh toán theo đợt, theo dõi thu tiền và công nợ." }
+          - { title: "Quản lý hoa hồng", description: "Chính sách hoa hồng, tính toán và đối soát với đại lý, nhân viên kinh doanh." }
+          - { title: "Báo cáo kinh doanh", description: "Báo cáo doanh số, giỏ hàng, công nợ và hiệu quả kênh bán." }
+      - type: showcase
+        visual: realestate
+        title: "Giỏ hàng trực quan cho chủ đầu tư và đại lý"
+        subtitle: "Theo dõi trạng thái sản phẩm, doanh số và tiến độ thu tiền của từng dự án."
+      - type: features
+        eyebrow: "PHÙ HỢP VỚI"
+        title: "Dành cho doanh nghiệp bất động sản"
+        variant: cards
+        items:
+          - { icon: landmark, title: "Chủ đầu tư", description: "Quản lý dự án, giỏ hàng, hợp đồng và dòng tiền thu từ khách hàng." }
+          - { icon: store, title: "Sàn giao dịch & đại lý", description: "Nhận giỏ hàng, quản lý khách hàng và theo dõi hoa hồng minh bạch." }
+          - { icon: megaphone, title: "Đội ngũ kinh doanh", description: "Quản lý cơ hội, lịch hẹn và chăm sóc khách hàng trên CRM." }
+          - { icon: bar-chart-3, title: "Ban lãnh đạo", description: "Báo cáo kinh doanh tổng hợp theo dự án và kênh bán." }
+      - type: cta
+        variant: gradient
+        title: "Quản trị toàn bộ chu trình kinh doanh bất động sản trên LandBase"
+        buttons:
+          - { label: "Đặt lịch Demo", link: "/vi/dang-ky-tu-van?type=demo&product=landbase", style: primary }
+          - { label: "Tư vấn triển khai", link: "/vi/dang-ky-tu-van?product=landbase", style: secondary }
+  en:
+    slug: landbase
+    title: LandBase
+    subtitle: "REAL ESTATE MANAGEMENT PLATFORM"
+    summary: "A sales and operations platform for real estate: projects, units, inventory, customers, sales CRM, agencies, bookings, contracts, payments and commissions."
+    tags: "Real estate project management, Product management, Inventory management, Customer management, Sales CRM, Agency management, Booking management, Contract management, Payment management, Commission management, Sales reporting"
+    seoTitle: "LandBase – Real estate sales and operations software"
+    seoDescription: "LandBase is a real estate management platform: projects, units, inventory, customers, sales CRM, agencies, bookings, contracts, payments, commissions and sales reporting."
+    sections:
+      - type: hero
+        variant: product
+        visual: realestate
+        eyebrow: "REAL ESTATE MANAGEMENT PLATFORM"
+        title: "LandBase – Real estate sales and operations on one platform"
+        subtitle: "Manage real-time inventory, connect developers with their agency network, and track bookings, contracts, payment schedules and commissions on a single platform."
+        buttons:
+          - { label: "Book a LandBase demo", link: "/en/consultation?type=demo&product=landbase", style: primary }
+          - { label: "Request a quote", link: "/en/consultation?type=quote&product=landbase", style: secondary }
+      - type: features
+        eyebrow: "THE CHALLENGE"
+        title: "Inventory changes by the hour – your data must keep up"
+        variant: compact
+        items:
+          - { icon: grid-3x3, title: "Out-of-sync inventory", description: "Unit status between the developer and agencies updates slowly, leading to double bookings." }
+          - { icon: credit-card, title: "Multi-stage payments", description: "Contract payment schedules, reminders and receivables tracked by hand." }
+          - { icon: percent, title: "Complex commissions", description: "Multi-tier commission policies across many agencies are hard to reconcile." }
+      - type: checklist
+        eyebrow: "FEATURES"
+        title: "LandBase modules"
+        visual: realestate
+        items:
+          - { title: "Real estate project management", description: "Project information, zones, buildings, floors and sales policies." }
+          - { title: "Product management", description: "Apartments, land plots and townhouses with attributes and price lists." }
+          - { title: "Inventory management", description: "Real-time unit status: available, on hold, deposited, sold." }
+          - { title: "Customer management", description: "Customer profiles, needs and transaction history." }
+          - { title: "Sales CRM", description: "Opportunities, appointments, customer care and the sales pipeline." }
+          - { title: "Agency management", description: "Agency list, inventory allocation and sales performance by agency." }
+          - { title: "Booking management", description: "Reservations, deposits and prevention of duplicate transactions." }
+          - { title: "Contract management", description: "Sale and purchase agreements, addenda and execution progress." }
+          - { title: "Payment management", description: "Instalment schedules, collections and receivables tracking." }
+          - { title: "Commission management", description: "Commission policies, calculation and reconciliation with agencies and sales staff." }
+          - { title: "Sales reporting", description: "Reports on sales, inventory, receivables and channel performance." }
+      - type: showcase
+        visual: realestate
+        title: "A visual inventory for developers and agencies"
+        subtitle: "Track unit status, sales and collection progress for every project."
+      - type: features
+        eyebrow: "BUILT FOR"
+        title: "Designed for real estate businesses"
+        variant: cards
+        items:
+          - { icon: landmark, title: "Developers", description: "Manage projects, inventory, contracts and customer cash flow." }
+          - { icon: store, title: "Brokerages & agencies", description: "Receive inventory, manage customers and track commissions transparently." }
+          - { icon: megaphone, title: "Sales teams", description: "Manage opportunities, appointments and customer care in the CRM." }
+          - { icon: bar-chart-3, title: "Leadership", description: "Consolidated sales reporting by project and channel." }
+      - type: cta
+        variant: gradient
+        title: "Manage the full real estate sales cycle on LandBase"
+        buttons:
+          - { label: "Book a demo", link: "/en/consultation?type=demo&product=landbase", style: primary }
+          - { label: "Implementation advice", link: "/en/consultation?product=landbase", style: secondary }
+
+- type: product
+  key: crmlogistics
+  sort: 4
+  icon: truck
+  color: "#8B5CF6"
+  visual: logistics
+  featured: true
+  vi:
+    slug: crmlogistics
+    title: CrmLogistics
+    subtitle: "CRM & LOGISTICS MANAGEMENT"
+    summary: "Nền tảng quản trị khách hàng và hoạt động logistics: khách hàng, cơ hội, báo giá, đơn hàng, vận chuyển, giao nhận, đội xe, kho và theo dõi trạng thái đơn hàng."
+    tags: "Quản lý khách hàng, Cơ hội kinh doanh, Quản lý báo giá, Quản lý đơn hàng, Quản lý vận chuyển, Quản lý giao nhận, Quản lý đội xe, Quản lý kho, Theo dõi trạng thái đơn hàng, Dashboard vận hành"
+    seoTitle: "CrmLogistics – Phần mềm CRM và quản lý logistics"
+    seoDescription: "CrmLogistics là nền tảng CRM & logistics: quản lý khách hàng, cơ hội kinh doanh, báo giá, đơn hàng, vận chuyển, giao nhận, đội xe, kho, theo dõi đơn hàng và dashboard vận hành."
+    sections:
+      - type: hero
+        variant: product
+        visual: logistics
+        eyebrow: "CRM & LOGISTICS MANAGEMENT"
+        title: "CrmLogistics – Quản trị khách hàng và vận hành logistics trên một nền tảng"
+        subtitle: "Kết nối hoạt động bán hàng với vận hành: từ cơ hội kinh doanh, báo giá, đơn hàng đến vận chuyển, giao nhận, đội xe và kho – minh bạch trạng thái cho cả doanh nghiệp và khách hàng."
+        buttons:
+          - { label: "Đặt lịch Demo CrmLogistics", link: "/vi/dang-ky-tu-van?type=demo&product=crmlogistics", style: primary }
+          - { label: "Yêu cầu báo giá", link: "/vi/dang-ky-tu-van?type=quote&product=crmlogistics", style: secondary }
+      - type: features
+        eyebrow: "BÀI TOÁN"
+        title: "Bán hàng và vận hành cần nói cùng một ngôn ngữ dữ liệu"
+        variant: compact
+        items:
+          - { icon: contact, title: "Khách hàng nằm trong file cá nhân", description: "Thông tin khách hàng, báo giá phụ thuộc vào từng nhân viên kinh doanh." }
+          - { icon: route, title: "Trạng thái đơn hàng mù mờ", description: "Khó trả lời nhanh khách hàng đơn hàng đang ở đâu, giao lúc nào." }
+          - { icon: warehouse, title: "Đội xe và kho rời rạc", description: "Điều phối xe, tồn kho và chi phí vận hành không được tổng hợp kịp thời." }
+      - type: checklist
+        eyebrow: "TÍNH NĂNG"
+        title: "Các phân hệ của CrmLogistics"
+        visual: logistics
+        items:
+          - { title: "Quản lý khách hàng", description: "Hồ sơ khách hàng, người liên hệ và lịch sử giao dịch." }
+          - { title: "Quản lý cơ hội kinh doanh", description: "Phễu bán hàng, giai đoạn cơ hội và dự báo doanh thu." }
+          - { title: "Quản lý báo giá", description: "Lập báo giá, phiên bản báo giá và phê duyệt." }
+          - { title: "Quản lý đơn hàng", description: "Tiếp nhận, xử lý và theo dõi đơn hàng." }
+          - { title: "Quản lý vận chuyển", description: "Kế hoạch vận chuyển, tuyến và chi phí vận chuyển." }
+          - { title: "Quản lý giao nhận", description: "Điều phối giao nhận, xác nhận giao hàng." }
+          - { title: "Quản lý đội xe", description: "Danh sách phương tiện, tài xế, lịch điều xe và bảo dưỡng." }
+          - { title: "Quản lý kho", description: "Nhập, xuất, tồn kho và vị trí hàng hóa." }
+          - { title: "Theo dõi trạng thái đơn hàng", description: "Cập nhật trạng thái theo từng bước xử lý đơn hàng." }
+          - { title: "Dashboard vận hành", description: "Chỉ số bán hàng, đơn hàng, vận chuyển và kho trên một màn hình." }
+      - type: showcase
+        visual: logistics
+        title: "Dashboard vận hành theo thời gian thực"
+        subtitle: "Theo dõi đơn hàng, chuyến xe và tồn kho để điều phối kịp thời."
+      - type: features
+        eyebrow: "PHÙ HỢP VỚI"
+        title: "Dành cho doanh nghiệp logistics và phân phối"
+        variant: cards
+        items:
+          - { icon: truck, title: "Doanh nghiệp vận tải", description: "Điều phối đội xe, tuyến và chi phí vận chuyển." }
+          - { icon: boxes, title: "Doanh nghiệp giao nhận – kho bãi", description: "Quản lý đơn hàng, giao nhận và tồn kho cho nhiều khách hàng." }
+          - { icon: store, title: "Doanh nghiệp thương mại – phân phối", description: "Kết nối bán hàng, đơn hàng và giao vận trên một hệ thống." }
+          - { icon: megaphone, title: "Đội ngũ kinh doanh", description: "Quản lý khách hàng, cơ hội và báo giá tập trung." }
+      - type: cta
+        variant: gradient
+        title: "Kết nối bán hàng và vận hành logistics với CrmLogistics"
+        buttons:
+          - { label: "Đặt lịch Demo", link: "/vi/dang-ky-tu-van?type=demo&product=crmlogistics", style: primary }
+          - { label: "Tư vấn triển khai", link: "/vi/dang-ky-tu-van?product=crmlogistics", style: secondary }
+  en:
+    slug: crmlogistics
+    title: CrmLogistics
+    subtitle: "CRM & LOGISTICS MANAGEMENT"
+    summary: "A platform for customer and logistics management: customers, opportunities, quotations, orders, transport, delivery, fleet, warehouse and order status tracking."
+    tags: "Customer management, Sales opportunities, Quotation management, Order management, Transport management, Delivery management, Fleet management, Warehouse management, Order status tracking, Operations dashboard"
+    seoTitle: "CrmLogistics – CRM and logistics management software"
+    seoDescription: "CrmLogistics is a CRM and logistics platform: customers, sales opportunities, quotations, orders, transport, delivery, fleet, warehouse, order tracking and operations dashboards."
+    sections:
+      - type: hero
+        variant: product
+        visual: logistics
+        eyebrow: "CRM & LOGISTICS MANAGEMENT"
+        title: "CrmLogistics – Customer and logistics management on one platform"
+        subtitle: "Connect sales with operations: from opportunities, quotations and orders to transport, delivery, fleet and warehouse – with transparent status for your team and your customers."
+        buttons:
+          - { label: "Book a CrmLogistics demo", link: "/en/consultation?type=demo&product=crmlogistics", style: primary }
+          - { label: "Request a quote", link: "/en/consultation?type=quote&product=crmlogistics", style: secondary }
+      - type: features
+        eyebrow: "THE CHALLENGE"
+        title: "Sales and operations need to speak the same data language"
+        variant: compact
+        items:
+          - { icon: contact, title: "Customers in personal files", description: "Customer details and quotations depend on individual sales reps." }
+          - { icon: route, title: "Unclear order status", description: "It is hard to tell customers quickly where their order is and when it will arrive." }
+          - { icon: warehouse, title: "Disconnected fleet and warehouse", description: "Dispatching, stock and operating costs are not consolidated in time." }
+      - type: checklist
+        eyebrow: "FEATURES"
+        title: "CrmLogistics modules"
+        visual: logistics
+        items:
+          - { title: "Customer management", description: "Customer profiles, contacts and transaction history." }
+          - { title: "Sales opportunities", description: "Sales pipeline, opportunity stages and revenue forecasting." }
+          - { title: "Quotation management", description: "Quotations, quote versions and approvals." }
+          - { title: "Order management", description: "Order intake, processing and tracking." }
+          - { title: "Transport management", description: "Transport plans, routes and transport costs." }
+          - { title: "Delivery management", description: "Delivery dispatching and proof of delivery." }
+          - { title: "Fleet management", description: "Vehicles, drivers, dispatch schedules and maintenance." }
+          - { title: "Warehouse management", description: "Receipts, issues, stock levels and storage locations." }
+          - { title: "Order status tracking", description: "Status updates at every step of order processing." }
+          - { title: "Operations dashboard", description: "Sales, order, transport and warehouse metrics on one screen." }
+      - type: showcase
+        visual: logistics
+        title: "A real-time operations dashboard"
+        subtitle: "Follow orders, trips and stock levels to dispatch on time."
+      - type: features
+        eyebrow: "BUILT FOR"
+        title: "Designed for logistics and distribution businesses"
+        variant: cards
+        items:
+          - { icon: truck, title: "Transport companies", description: "Dispatch fleets, plan routes and control transport costs." }
+          - { icon: boxes, title: "Freight forwarders & warehousing", description: "Manage orders, deliveries and stock for many customers." }
+          - { icon: store, title: "Trading & distribution", description: "Connect sales, orders and delivery in a single system." }
+          - { icon: megaphone, title: "Sales teams", description: "Central management of customers, opportunities and quotations." }
+      - type: cta
+        variant: gradient
+        title: "Connect sales and logistics operations with CrmLogistics"
+        buttons:
+          - { label: "Book a demo", link: "/en/consultation?type=demo&product=crmlogistics", style: primary }
+          - { label: "Implementation advice", link: "/en/consultation?product=crmlogistics", style: secondary }

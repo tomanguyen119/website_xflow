@@ -1,0 +1,189 @@
+- type: page
+  key: privacy
+  sort: 20
+  vi:
+    slug: chinh-sach-bao-mat
+    title: "Chính sách bảo mật"
+    summary: "Chính sách bảo mật mô tả cách xFlow AI thu thập, sử dụng và bảo vệ dữ liệu cá nhân của người truy cập website."
+    sections:
+      - type: hero
+        variant: compact
+        eyebrow: "LEGAL"
+        title: "Chính sách bảo mật"
+        subtitle: "Cách xFlow AI thu thập, sử dụng và bảo vệ dữ liệu cá nhân khi anh/chị sử dụng website này."
+      - type: richtext
+        body: |
+          ## 1. Phạm vi áp dụng
+
+          Chính sách này áp dụng cho dữ liệu cá nhân được thu thập thông qua website xFlow AI, bao gồm các biểu mẫu đăng ký tư vấn, đặt lịch demo, yêu cầu báo giá, yêu cầu thiết kế phần mềm và liên hệ. Chính sách được xây dựng phù hợp với quy định pháp luật Việt Nam về bảo vệ dữ liệu cá nhân.
+
+          ## 2. Dữ liệu chúng tôi thu thập
+
+          - **Thông tin anh/chị cung cấp:** họ tên, chức vụ, tên doanh nghiệp, website, email, số điện thoại, ngành nghề, quy mô nhân sự, nhu cầu và mô tả bài toán, ngân sách và thời gian dự kiến (nếu có).
+          - **Tài liệu đính kèm:** các tệp mô tả nghiệp vụ mà anh/chị chủ động tải lên.
+          - **Thông tin kỹ thuật:** trang gửi yêu cầu, nguồn truy cập (tham số UTM, trang giới thiệu), loại trình duyệt. Địa chỉ IP chỉ được lưu dưới dạng mã băm một chiều để phòng chống spam.
+
+          Website không sử dụng cookie quảng cáo hoặc cookie theo dõi của bên thứ ba. Cookie kỹ thuật chỉ được sử dụng cho khu vực quản trị nội bộ.
+
+          ## 3. Mục đích sử dụng
+
+          - Liên hệ, tư vấn và trình bày giải pháp theo yêu cầu của anh/chị.
+          - Chuẩn bị đề xuất, báo giá và lịch demo.
+          - Gửi email xác nhận và thông tin liên quan trực tiếp đến yêu cầu.
+          - Cải thiện chất lượng nội dung và dịch vụ trên website.
+
+          xFlow AI không bán, cho thuê hoặc trao đổi dữ liệu cá nhân của anh/chị cho bên thứ ba vì mục đích thương mại.
+
+          ## 4. Lưu trữ và bảo vệ dữ liệu
+
+          Dữ liệu được lưu trữ trên hệ thống do xFlow AI quản lý, chỉ nhân sự có thẩm quyền mới được truy cập theo phân quyền vai trò. Mọi thao tác truy cập và thay đổi trong hệ thống quản trị đều được ghi nhật ký. Tài liệu đính kèm được lưu ở khu vực riêng, không công khai trên internet.
+
+          Dữ liệu được lưu giữ trong thời gian cần thiết để phục vụ mục đích nêu trên hoặc theo yêu cầu của pháp luật.
+
+          ## 5. Chia sẻ dữ liệu
+
+          Dữ liệu chỉ có thể được chia sẻ với nhà cung cấp dịch vụ hạ tầng (máy chủ, email) phục vụ vận hành website, với nghĩa vụ bảo mật tương đương, hoặc khi có yêu cầu của cơ quan nhà nước có thẩm quyền.
+
+          ## 6. Quyền của chủ thể dữ liệu
+
+          Anh/chị có quyền yêu cầu truy cập, chỉnh sửa, xóa dữ liệu cá nhân, rút lại sự đồng ý hoặc phản đối việc xử lý dữ liệu. Vui lòng gửi yêu cầu qua trang [Liên hệ](/vi/lien-he); chúng tôi sẽ phản hồi trong thời hạn theo quy định.
+
+          ## 7. Cập nhật chính sách
+
+          xFlow AI có thể cập nhật chính sách này khi có thay đổi về dịch vụ hoặc quy định pháp luật. Phiên bản mới có hiệu lực kể từ khi được đăng tải trên website.
+  en:
+    slug: privacy-policy
+    title: "Privacy Policy"
+    summary: "This privacy policy explains how xFlow AI collects, uses and protects personal data of website visitors."
+    sections:
+      - type: hero
+        variant: compact
+        eyebrow: "LEGAL"
+        title: "Privacy Policy"
+        subtitle: "How xFlow AI collects, uses and protects personal data when you use this website."
+      - type: richtext
+        body: |
+          ## 1. Scope
+
+          This policy applies to personal data collected through the xFlow AI website, including the consultation, demo booking, quotation, custom software request and contact forms. It has been prepared in line with Vietnamese personal data protection regulations.
+
+          ## 2. Data we collect
+
+          - **Information you provide:** name, job title, company name, website, email, phone number, industry, company size, your needs and problem description, and expected budget and timeline (optional).
+          - **Attachments:** documents describing your business processes that you choose to upload.
+          - **Technical information:** the page the request was sent from, traffic source (UTM parameters, referring page) and browser type. IP addresses are stored only as a one-way hash for spam prevention.
+
+          The website does not use advertising cookies or third-party tracking cookies. Technical cookies are used only for the internal administration area.
+
+          ## 3. How we use your data
+
+          - To contact you, advise you and present solutions you requested.
+          - To prepare proposals, quotations and demo sessions.
+          - To send confirmation emails and information directly related to your request.
+          - To improve the quality of our content and services.
+
+          xFlow AI does not sell, rent or trade your personal data to third parties for commercial purposes.
+
+          ## 4. Storage and protection
+
+          Data is stored on systems managed by xFlow AI and can only be accessed by authorized staff according to role-based permissions. All access and changes in the administration system are logged. Attachments are stored in a private area that is not publicly accessible.
+
+          Data is retained only as long as necessary for the purposes above or as required by law.
+
+          ## 5. Data sharing
+
+          Data may only be shared with infrastructure providers (hosting, email) that operate the website under equivalent confidentiality obligations, or when required by a competent authority.
+
+          ## 6. Your rights
+
+          You may request access to, correction or deletion of your personal data, withdraw your consent or object to processing. Please send your request through the [Contact](/en/contact) page and we will respond within the legally required timeframe.
+
+          ## 7. Changes to this policy
+
+          xFlow AI may update this policy when our services or applicable regulations change. The new version takes effect when published on this website.
+
+- type: page
+  key: terms
+  sort: 21
+  vi:
+    slug: dieu-khoan-su-dung
+    title: "Điều khoản sử dụng"
+    summary: "Điều khoản sử dụng website xFlow AI."
+    sections:
+      - type: hero
+        variant: compact
+        eyebrow: "LEGAL"
+        title: "Điều khoản sử dụng"
+        subtitle: "Vui lòng đọc kỹ các điều khoản dưới đây trước khi sử dụng website xFlow AI."
+      - type: richtext
+        body: |
+          ## 1. Chấp thuận điều khoản
+
+          Khi truy cập và sử dụng website xFlow AI, anh/chị đồng ý tuân thủ các điều khoản sử dụng này. Nếu không đồng ý, vui lòng ngừng sử dụng website.
+
+          ## 2. Nội dung website
+
+          Nội dung trên website nhằm mục đích giới thiệu sản phẩm, giải pháp và dịch vụ của xFlow AI. Phạm vi tính năng, tích hợp và điều kiện triển khai cụ thể của từng sản phẩm được xác định trong đề xuất giải pháp và hợp đồng giữa xFlow AI với khách hàng. Hình ảnh giao diện trên website có thể là hình minh họa và có thể khác với phiên bản triển khai thực tế.
+
+          ## 3. Quyền sở hữu trí tuệ
+
+          Tên thương hiệu xFlow AI, logo, tên sản phẩm HrOnline, ConBase, LandBase, CrmLogistics, nội dung, thiết kế và mã nguồn của website thuộc quyền sở hữu của xFlow AI hoặc bên cấp phép. Không được sao chép, phân phối hay sử dụng cho mục đích thương mại khi chưa có sự chấp thuận bằng văn bản.
+
+          ## 4. Trách nhiệm của người sử dụng
+
+          - Cung cấp thông tin chính xác khi gửi biểu mẫu.
+          - Không tải lên tệp chứa mã độc, nội dung vi phạm pháp luật hoặc thông tin không thuộc quyền của mình.
+          - Không thực hiện hành vi gây ảnh hưởng đến hoạt động, bảo mật của website.
+
+          ## 5. Giới hạn trách nhiệm
+
+          xFlow AI nỗ lực đảm bảo thông tin trên website chính xác và cập nhật, nhưng không cam kết thông tin luôn đầy đủ tại mọi thời điểm. xFlow AI không chịu trách nhiệm đối với thiệt hại phát sinh từ việc sử dụng thông tin trên website mà không có sự tư vấn trực tiếp.
+
+          ## 6. Liên kết đến website khác
+
+          Website có thể chứa liên kết đến website của bên thứ ba. xFlow AI không chịu trách nhiệm về nội dung hoặc chính sách của các website đó.
+
+          ## 7. Thay đổi điều khoản
+
+          xFlow AI có thể điều chỉnh các điều khoản này vào bất kỳ thời điểm nào. Phiên bản cập nhật có hiệu lực khi được đăng tải. Mọi thắc mắc vui lòng gửi qua trang [Liên hệ](/vi/lien-he).
+  en:
+    slug: terms-of-use
+    title: "Terms of Use"
+    summary: "Terms of use for the xFlow AI website."
+    sections:
+      - type: hero
+        variant: compact
+        eyebrow: "LEGAL"
+        title: "Terms of Use"
+        subtitle: "Please read these terms carefully before using the xFlow AI website."
+      - type: richtext
+        body: |
+          ## 1. Acceptance of terms
+
+          By accessing and using the xFlow AI website you agree to these terms of use. If you do not agree, please stop using the website.
+
+          ## 2. Website content
+
+          Content on this website is intended to present xFlow AI products, solutions and services. The specific feature scope, integrations and implementation conditions of each product are defined in the solution proposal and the contract between xFlow AI and the client. Interface images on the website may be illustrations and can differ from deployed versions.
+
+          ## 3. Intellectual property
+
+          The xFlow AI brand name and logo, the product names HrOnline, ConBase, LandBase and CrmLogistics, and the content, design and source code of this website belong to xFlow AI or its licensors. They may not be copied, distributed or used commercially without prior written consent.
+
+          ## 4. User responsibilities
+
+          - Provide accurate information when submitting forms.
+          - Do not upload files containing malware, unlawful content or information you have no right to share.
+          - Do not take any action that disrupts the operation or security of the website.
+
+          ## 5. Limitation of liability
+
+          xFlow AI strives to keep information on the website accurate and up to date but does not guarantee that it is complete at all times. xFlow AI is not liable for losses arising from the use of website information without direct consultation.
+
+          ## 6. Third-party links
+
+          The website may contain links to third-party websites. xFlow AI is not responsible for the content or policies of those websites.
+
+          ## 7. Changes to these terms
+
+          xFlow AI may amend these terms at any time. Updated terms take effect once published. Please send any questions through the [Contact](/en/contact) page.

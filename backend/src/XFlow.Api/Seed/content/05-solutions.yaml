@@ -1,0 +1,537 @@
+- type: solution
+  key: custom-software
+  sort: 1
+  icon: code-2
+  color: "#0B3D91"
+  visual: custom
+  featured: true
+  related: "hronline,conbase,landbase,crmlogistics"
+  vi:
+    slug: thiet-ke-phan-mem-theo-yeu-cau
+    title: "Thiết kế phần mềm theo yêu cầu"
+    subtitle: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+    summary: "Thiết kế và phát triển hệ thống phần mềm theo yêu cầu doanh nghiệp: ERP, CRM, BPM, cổng thông tin, BI và ứng dụng AI – từ khảo sát, phân tích nghiệp vụ đến triển khai và vận hành."
+    seoTitle: "Thiết kế phần mềm theo yêu cầu doanh nghiệp – Custom Enterprise Software"
+    seoDescription: "xFlow AI thiết kế và phát triển hệ thống phần mềm theo yêu cầu: ERP, CRM, HRM, BPM, DMS, WMS, MES, BI và ứng dụng AI theo đúng quy trình vận hành thực tế của doanh nghiệp."
+    sections:
+      - type: hero
+        variant: solution
+        visual: custom
+        eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+        title: "Hệ thống riêng. Quy trình riêng. Giải pháp công nghệ riêng."
+        subtitle: "Không phải doanh nghiệp nào cũng có thể vận hành hiệu quả bằng một phần mềm đóng gói. xFlow AI giúp doanh nghiệp chuyển đổi các quy trình vận hành đặc thù thành hệ thống phần mềm chuyên nghiệp, bảo mật, linh hoạt và có khả năng mở rộng."
+        buttons:
+          - { label: "Đăng ký tư vấn giải pháp", link: "/vi/dang-ky-tu-van?type=custom_software", style: primary }
+          - { label: "Gửi yêu cầu xây dựng hệ thống", link: "#yeu-cau", style: secondary }
+      - type: statement
+        eyebrow: "THÔNG ĐIỆP"
+        title: "Mỗi doanh nghiệp có một cách vận hành riêng. Hệ thống công nghệ cũng cần được thiết kế riêng."
+        body: "xFlow AI cung cấp dịch vụ khảo sát, tư vấn, phân tích nghiệp vụ, thiết kế kiến trúc, phát triển và triển khai phần mềm theo quy trình vận hành thực tế của từng doanh nghiệp."
+      - type: features
+        eyebrow: "KHI NÀO CẦN HỆ THỐNG RIÊNG"
+        title: "Dấu hiệu doanh nghiệp đã vượt khỏi phần mềm đóng gói"
+        variant: compact
+        items:
+          - { icon: puzzle, title: "Quy trình đặc thù", description: "Phần mềm có sẵn buộc doanh nghiệp thay đổi cách làm việc đã được chứng minh hiệu quả." }
+          - { icon: layers, title: "Quá nhiều hệ thống rời rạc", description: "Dữ liệu phải nhập lại nhiều lần giữa các phần mềm và bảng tính." }
+          - { icon: building-2, title: "Mô hình đa công ty, đa chi nhánh", description: "Cần hợp nhất dữ liệu, phân quyền và báo cáo theo cấu trúc tập đoàn." }
+          - { icon: brain-circuit, title: "Muốn ứng dụng AI vào nghiệp vụ", description: "Cần AI làm việc trực tiếp với dữ liệu và quy trình nội bộ, có kiểm soát." }
+      - type: groups
+        eyebrow: "CÁC NHÓM HỆ THỐNG CÓ THỂ PHÁT TRIỂN"
+        title: "Từ ERP tổng thể đến ứng dụng AI chuyên biệt"
+        subtitle: "Mỗi nhóm giải pháp có thể được phát triển độc lập hoặc kết hợp thành nền tảng quản trị thống nhất."
+        items:
+          - icon: database
+            subtitle: "A"
+            title: "Enterprise ERP"
+            description: "Hệ thống hoạch định nguồn lực doanh nghiệp, kết nối tài chính, chuỗi cung ứng và vận hành."
+            tags: ["ERP tổng thể", "Quản trị tài chính", "Quản trị mua hàng", "Quản trị bán hàng", "Quản lý kho", "Quản lý sản xuất", "Quản lý chuỗi cung ứng", "Quản trị đa công ty", "Hợp nhất báo cáo quản trị"]
+          - icon: workflow
+            subtitle: "B"
+            title: "Business Management System"
+            description: "Hệ thống điều hành nội bộ giúp chuẩn hóa công việc, phê duyệt và quản trị mục tiêu."
+            tags: ["Hệ thống quản trị doanh nghiệp", "Hệ thống điều hành nội bộ", "Quản lý công việc", "Quản lý dự án", "Quản lý KPI", "Quản lý OKR", "Quản lý phê duyệt", "Quản lý văn bản", "Quản lý quy trình nghiệp vụ"]
+          - icon: handshake
+            subtitle: "C"
+            title: "CRM & Customer Experience"
+            description: "Quản trị quan hệ khách hàng và trải nghiệm khách hàng theo đặc thù ngành."
+            tags: ["CRM theo ngành", "Quản lý khách hàng", "Quản lý bán hàng", "Quản lý đại lý", "Quản lý chăm sóc khách hàng", "Marketing Automation", "Omnichannel CRM"]
+          - icon: factory
+            subtitle: "D"
+            title: "Industry-specific Software"
+            description: "Phần mềm chuyên ngành được thiết kế theo quy trình và quy định riêng của từng lĩnh vực."
+            tags: ["Quản lý bệnh viện", "Quản lý trường học", "Quản lý giáo dục", "Quản lý sản xuất", "Quản lý chuỗi bán lẻ", "Quản lý chuỗi nhà hàng", "Quản lý khách sạn", "Quản lý khu công nghiệp", "Quản lý vận tải", "Quản lý năng lượng"]
+          - icon: globe
+            subtitle: "E"
+            title: "Portal & Digital Platform"
+            description: "Cổng thông tin và nền tảng số kết nối doanh nghiệp với khách hàng, đối tác, nhà cung cấp và nhân viên."
+            tags: ["Customer Portal", "Supplier Portal", "Partner Portal", "Employee Portal", "Vendor Management", "E-commerce Platform", "B2B Trading Platform", "Marketplace", "Hệ thống quản lý thành viên"]
+          - icon: bar-chart-3
+            subtitle: "F"
+            title: "Data & Business Intelligence"
+            description: "Tập trung, chuẩn hóa và khai thác dữ liệu để phục vụ điều hành và ra quyết định."
+            tags: ["Data Warehouse", "Business Intelligence", "Executive Dashboard", "Báo cáo quản trị", "Data Integration", "Data Analytics", "Hệ thống báo cáo đa chiều"]
+          - icon: bot
+            subtitle: "G"
+            title: "AI Application Development"
+            description: "Ứng dụng AI làm việc trực tiếp với dữ liệu và quy trình của doanh nghiệp."
+            tags: ["AI Agent", "AI Chatbot", "AI Workflow", "AI Document Processing", "AI OCR", "AI Knowledge Base", "AI Business Assistant", "AI Report Generator", "AI Integration"]
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Quy trình 7 bước từ khảo sát đến phát triển liên tục"
+        items:
+          - { title: "Business Discovery", subtitle: "Khảo sát doanh nghiệp", description: "Phỏng vấn các bên liên quan, khảo sát quy trình, chứng từ và hệ thống hiện hữu." }
+          - { title: "Requirement Analysis", subtitle: "Phân tích nghiệp vụ", description: "Mô hình hóa quy trình, đặc tả chức năng, phân quyền và tiêu chí nghiệm thu." }
+          - { title: "Solution Architecture", subtitle: "Thiết kế kiến trúc hệ thống", description: "Kiến trúc ứng dụng, cơ sở dữ liệu, tích hợp, bảo mật và hạ tầng triển khai." }
+          - { title: "UI/UX Design", subtitle: "Thiết kế giao diện", description: "Thiết kế luồng trải nghiệm và giao diện theo từng vai trò người dùng." }
+          - { title: "Development", subtitle: "Phát triển phần mềm", description: "Phát triển theo sprint, demo định kỳ và quản lý thay đổi yêu cầu minh bạch." }
+          - { title: "Testing & Deployment", subtitle: "Kiểm thử và triển khai", description: "Kiểm thử chức năng, hiệu năng, bảo mật; chuyển đổi dữ liệu, đào tạo và go-live." }
+          - { title: "Support & Evolution", subtitle: "Bảo trì và phát triển", description: "Hỗ trợ vận hành, giám sát, tối ưu và phát triển tính năng mới." }
+      - type: checklist
+        eyebrow: "NGUYÊN TẮC KỸ THUẬT"
+        title: "Hệ thống được xây dựng để vận hành lâu dài"
+        visual: architecture
+        items:
+          - { title: "Kiến trúc module", description: "Dễ dàng bổ sung phân hệ mới khi doanh nghiệp mở rộng." }
+          - { title: "Phân quyền theo vai trò", description: "Kiểm soát truy cập đến từng chức năng và phạm vi dữ liệu." }
+          - { title: "Nhật ký kiểm toán", description: "Ghi nhận các thao tác quan trọng phục vụ kiểm soát nội bộ." }
+          - { title: "API & tích hợp", description: "Kết nối với ERP, CRM, kế toán và hệ thống hiện hữu qua API." }
+          - { title: "Sẵn sàng tích hợp AI", description: "Dữ liệu và quy trình được thiết kế để ứng dụng AI khi cần." }
+          - { title: "Triển khai linh hoạt", description: "Triển khai trên hạ tầng của doanh nghiệp hoặc trên cloud theo yêu cầu bảo mật." }
+      - type: form
+        formType: custom_software
+        anchor: yeu-cau
+        eyebrow: "YÊU CẦU THIẾT KẾ PHẦN MỀM"
+        title: "Gửi yêu cầu xây dựng hệ thống"
+        subtitle: "Mô tả bài toán của doanh nghiệp – đội ngũ giải pháp xFlow AI sẽ nghiên cứu và liên hệ để trao đổi chi tiết. Thông tin được bảo mật theo Chính sách bảo mật."
+      - type: faq
+        eyebrow: "CÂU HỎI THƯỜNG GẶP"
+        title: "Câu hỏi thường gặp"
+        items:
+          - { title: "Doanh nghiệp cần chuẩn bị gì trước buổi tư vấn đầu tiên?", description: "Chỉ cần mô tả ngắn gọn bài toán, các phần mềm đang sử dụng và mục tiêu mong muốn. Nếu có quy trình, biểu mẫu hoặc báo cáo hiện tại, tài liệu đó sẽ giúp buổi trao đổi hiệu quả hơn." }
+          - { title: "Chi phí và thời gian triển khai được xác định như thế nào?", description: "Chi phí và thời gian phụ thuộc vào phạm vi chức năng, số lượng tích hợp và yêu cầu hạ tầng. Sau giai đoạn khảo sát và phân tích, xFlow AI đưa ra đề xuất phạm vi, lộ trình và báo giá chi tiết." }
+          - { title: "Có thể kết hợp sản phẩm có sẵn với phát triển riêng không?", description: "Có. Doanh nghiệp có thể sử dụng HrOnline, ConBase, LandBase hoặc CrmLogistics làm nền tảng và bổ sung các module, báo cáo, quy trình riêng theo nhu cầu." }
+          - { title: "Doanh nghiệp có sở hữu dữ liệu của mình không?", description: "Dữ liệu nghiệp vụ thuộc về doanh nghiệp. Hình thức triển khai, quyền sử dụng mã nguồn và các điều kiện liên quan được thỏa thuận cụ thể trong hợp đồng." }
+      - type: cta
+        variant: gradient
+        title: "Biến quy trình đặc thù thành lợi thế cạnh tranh"
+        buttons:
+          - { label: "Đăng ký tư vấn giải pháp", link: "/vi/dang-ky-tu-van?type=custom_software", style: primary }
+          - { label: "Gửi yêu cầu xây dựng hệ thống", link: "#yeu-cau", style: secondary }
+  en:
+    slug: custom-enterprise-software
+    title: "Custom enterprise software"
+    subtitle: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+    summary: "Design and development of custom enterprise systems: ERP, CRM, BPM, portals, BI and AI applications – from discovery and business analysis to deployment and operation."
+    seoTitle: "Custom Enterprise Software Development"
+    seoDescription: "xFlow AI designs and builds custom enterprise systems – ERP, CRM, HRM, BPM, DMS, WMS, MES, BI and AI applications – around the way your organization actually operates."
+    sections:
+      - type: hero
+        variant: solution
+        visual: custom
+        eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+        title: "Your systems. Your processes. Your technology."
+        subtitle: "Not every organization can run effectively on packaged software. xFlow AI turns your distinctive operating processes into professional software that is secure, flexible and built to scale."
+        buttons:
+          - { label: "Request a solution consultation", link: "/en/consultation?type=custom_software", style: primary }
+          - { label: "Submit a system request", link: "#request", style: secondary }
+      - type: statement
+        eyebrow: "OUR BELIEF"
+        title: "Every business operates in its own way. Its technology should be designed that way too."
+        body: "xFlow AI provides discovery, consulting, business analysis, solution architecture, development and deployment of software that reflects each organization's real operating processes."
+      - type: features
+        eyebrow: "WHEN YOU NEED A CUSTOM SYSTEM"
+        title: "Signs you have outgrown packaged software"
+        variant: compact
+        items:
+          - { icon: puzzle, title: "Distinctive processes", description: "Off-the-shelf software forces you to change ways of working that already deliver results." }
+          - { icon: layers, title: "Too many disconnected systems", description: "Data is re-entered several times across applications and spreadsheets." }
+          - { icon: building-2, title: "Multi-company, multi-branch", description: "You need consolidated data, permissions and reporting across a group structure." }
+          - { icon: brain-circuit, title: "AI in core operations", description: "You want AI that works directly with internal data and processes, under control." }
+      - type: groups
+        eyebrow: "SYSTEMS WE CAN BUILD"
+        title: "From enterprise-wide ERP to specialized AI applications"
+        subtitle: "Each solution family can be developed on its own or combined into a unified management platform."
+        items:
+          - icon: database
+            subtitle: "A"
+            title: "Enterprise ERP"
+            description: "Enterprise resource planning connecting finance, supply chain and operations."
+            tags: ["Enterprise-wide ERP", "Financial management", "Procurement management", "Sales management", "Inventory management", "Manufacturing management", "Supply chain management", "Multi-company management", "Consolidated management reporting"]
+          - icon: workflow
+            subtitle: "B"
+            title: "Business Management System"
+            description: "Internal operations systems that standardize work, approvals and objective management."
+            tags: ["Business management system", "Internal operations system", "Task management", "Project management", "KPI management", "OKR management", "Approval management", "Document management", "Business process management"]
+          - icon: handshake
+            subtitle: "C"
+            title: "CRM & Customer Experience"
+            description: "Customer relationship and customer experience management tailored to your industry."
+            tags: ["Industry CRM", "Customer management", "Sales management", "Dealer management", "Customer care management", "Marketing Automation", "Omnichannel CRM"]
+          - icon: factory
+            subtitle: "D"
+            title: "Industry-specific Software"
+            description: "Specialized software designed around the processes and regulations of each sector."
+            tags: ["Hospital management", "School management", "Education management", "Manufacturing management", "Retail chain management", "Restaurant chain management", "Hotel management", "Industrial park management", "Transportation management", "Energy management"]
+          - icon: globe
+            subtitle: "E"
+            title: "Portal & Digital Platform"
+            description: "Portals and digital platforms connecting you with customers, partners, suppliers and employees."
+            tags: ["Customer Portal", "Supplier Portal", "Partner Portal", "Employee Portal", "Vendor Management", "E-commerce Platform", "B2B Trading Platform", "Marketplace", "Membership management system"]
+          - icon: bar-chart-3
+            subtitle: "F"
+            title: "Data & Business Intelligence"
+            description: "Centralize, standardize and use your data to run the business and make decisions."
+            tags: ["Data Warehouse", "Business Intelligence", "Executive Dashboard", "Management reporting", "Data Integration", "Data Analytics", "Multi-dimensional reporting"]
+          - icon: bot
+            subtitle: "G"
+            title: "AI Application Development"
+            description: "AI applications that work directly with your organization's data and processes."
+            tags: ["AI Agent", "AI Chatbot", "AI Workflow", "AI Document Processing", "AI OCR", "AI Knowledge Base", "AI Business Assistant", "AI Report Generator", "AI Integration"]
+      - type: steps
+        eyebrow: "DELIVERY PROCESS"
+        title: "A 7-step process from discovery to continuous evolution"
+        items:
+          - { title: "Business Discovery", subtitle: "Understand the business", description: "Stakeholder interviews and review of processes, documents and existing systems." }
+          - { title: "Requirement Analysis", subtitle: "Analyse the requirements", description: "Process modelling, functional specifications, access rights and acceptance criteria." }
+          - { title: "Solution Architecture", subtitle: "Design the system", description: "Application, database, integration, security and deployment architecture." }
+          - { title: "UI/UX Design", subtitle: "Design the interface", description: "User journeys and interfaces designed for each user role." }
+          - { title: "Development", subtitle: "Build the software", description: "Sprint-based development, regular demos and transparent change management." }
+          - { title: "Testing & Deployment", subtitle: "Test and deploy", description: "Functional, performance and security testing; data migration, training and go-live." }
+          - { title: "Support & Evolution", subtitle: "Maintain and evolve", description: "Operational support, monitoring, optimization and new features." }
+      - type: checklist
+        eyebrow: "ENGINEERING PRINCIPLES"
+        title: "Systems built to run for the long term"
+        visual: architecture
+        items:
+          - { title: "Modular architecture", description: "New modules can be added as the business grows." }
+          - { title: "Role-based access control", description: "Access controlled down to individual functions and data scopes." }
+          - { title: "Audit trails", description: "Key actions are logged for internal control." }
+          - { title: "APIs & integration", description: "Connect to ERP, CRM, accounting and existing systems via APIs." }
+          - { title: "AI-ready", description: "Data and processes are designed so AI can be applied when needed." }
+          - { title: "Flexible deployment", description: "Deploy on your own infrastructure or in the cloud, according to your security requirements." }
+      - type: form
+        formType: custom_software
+        anchor: request
+        eyebrow: "SOFTWARE DEVELOPMENT REQUEST"
+        title: "Submit a system request"
+        subtitle: "Describe your business challenge – the xFlow AI solutions team will review it and contact you to discuss the details. Your information is protected under our Privacy Policy."
+      - type: faq
+        eyebrow: "FAQ"
+        title: "Frequently asked questions"
+        items:
+          - { title: "What should we prepare before the first consultation?", description: "A short description of your challenge, the software you currently use and the outcome you want is enough. Existing process documents, forms or reports will make the conversation even more productive." }
+          - { title: "How are cost and timeline determined?", description: "They depend on functional scope, the number of integrations and infrastructure requirements. After discovery and analysis, xFlow AI provides a detailed scope, roadmap and quotation." }
+          - { title: "Can we combine an existing product with custom development?", description: "Yes. You can use HrOnline, ConBase, LandBase or CrmLogistics as a foundation and add custom modules, reports and workflows as needed." }
+          - { title: "Do we own our data?", description: "Your business data belongs to you. Deployment model, source code usage rights and related conditions are agreed explicitly in the contract." }
+      - type: cta
+        variant: gradient
+        title: "Turn your distinctive processes into a competitive advantage"
+        buttons:
+          - { label: "Request a solution consultation", link: "/en/consultation?type=custom_software", style: primary }
+          - { label: "Submit a system request", link: "#request", style: secondary }
+
+- type: solution
+  key: ai-automation
+  sort: 2
+  icon: brain-circuit
+  color: "#8B5CF6"
+  visual: ai
+  featured: true
+  vi:
+    slug: ai-automation
+    title: "AI & Automation"
+    subtitle: "AI & INTELLIGENT AUTOMATION"
+    summary: "AI Agent, chatbot, tự động hóa quy trình, xử lý chứng từ, quản trị tri thức, phân tích dữ liệu và tích hợp AI vào ERP/CRM/HRM – bao gồm giải pháp AI triển khai riêng tư."
+    seoTitle: "AI & Automation cho doanh nghiệp – AI Agent, xử lý chứng từ, tự động hóa quy trình"
+    seoDescription: "Giải pháp AI & Automation của xFlow AI: AI Agent, AI Chatbot, Intelligent Workflow Automation, AI Document Processing, Knowledge Management, Business Analytics, tích hợp AI với ERP/CRM/HRM và Private AI."
+    sections:
+      - type: hero
+        variant: solution
+        visual: ai
+        eyebrow: "AI & AUTOMATION SOLUTIONS"
+        title: "AI không chỉ để trả lời câu hỏi. AI còn giúp doanh nghiệp thực hiện công việc."
+        subtitle: "xFlow AI thiết kế và tích hợp các giải pháp AI vào đúng quy trình nghiệp vụ – với dữ liệu của doanh nghiệp, quyền truy cập được kiểm soát và kết quả có thể đo lường."
+        buttons:
+          - { label: "Tư vấn AI cho doanh nghiệp", link: "/vi/dang-ky-tu-van?type=ai_consulting", style: primary }
+          - { label: "Xem tình huống ứng dụng", link: "#ung-dung", style: secondary }
+      - type: features
+        eyebrow: "DỊCH VỤ AI"
+        title: "8 nhóm dịch vụ AI & Automation"
+        variant: cards
+        items:
+          - { icon: bot, title: "AI Agent Development", description: "Xây dựng AI Agent có khả năng thực hiện chuỗi tác vụ nghiệp vụ theo quy tắc và quyền hạn được cấp." }
+          - { icon: message-square, title: "AI Chatbot Integration", description: "Chatbot hỗ trợ khách hàng và nhân viên, trả lời dựa trên dữ liệu và tài liệu của doanh nghiệp." }
+          - { icon: workflow, title: "Intelligent Workflow Automation", description: "Tự động hóa quy trình nhiều bước, kết hợp quy tắc nghiệp vụ với khả năng hiểu ngôn ngữ của AI." }
+          - { icon: scan-text, title: "AI Document Processing", description: "Đọc, phân loại và trích xuất dữ liệu từ hóa đơn, hợp đồng, chứng từ bằng OCR và AI." }
+          - { icon: book-open, title: "AI Knowledge Management", description: "Kho tri thức nội bộ có thể hỏi đáp, giúp nhân viên tìm đúng quy định và tài liệu." }
+          - { icon: line-chart, title: "AI Business Analytics", description: "Phân tích dữ liệu kinh doanh, phát hiện xu hướng và tạo báo cáo bằng ngôn ngữ tự nhiên." }
+          - { icon: plug, title: "AI Integration with ERP/CRM/HRM", description: "Đưa năng lực AI vào hệ thống quản trị đang vận hành thông qua API và quy trình tích hợp." }
+          - { icon: lock, title: "Private AI Solutions", description: "Triển khai AI trên hạ tầng riêng hoặc môi trường được kiểm soát khi dữ liệu có yêu cầu bảo mật cao." }
+      - type: features
+        anchor: ung-dung
+        eyebrow: "TÌNH HUỐNG ỨNG DỤNG"
+        title: "AI làm việc trong quy trình thực tế"
+        variant: numbered
+        items:
+          - { icon: scan-text, title: "Tự động xử lý chứng từ", description: "AI đọc hóa đơn, phiếu đề nghị, hợp đồng; trích xuất dữ liệu và đưa vào hệ thống để người phụ trách kiểm tra, xác nhận." }
+          - { icon: line-chart, title: "Phân tích dữ liệu doanh nghiệp", description: "Lãnh đạo đặt câu hỏi bằng ngôn ngữ tự nhiên về doanh thu, chi phí, tiến độ và nhận câu trả lời từ dữ liệu hệ thống." }
+          - { icon: git-branch, title: "Tự động hóa quy trình phê duyệt", description: "AI kiểm tra tính đầy đủ của hồ sơ, tóm tắt nội dung và định tuyến đến người phê duyệt phù hợp." }
+          - { icon: sparkles, title: "Trợ lý AI cho lãnh đạo", description: "Tổng hợp báo cáo, điểm bất thường và việc cần quyết định trong ngày." }
+          - { icon: users, title: "Trợ lý AI nhân sự", description: "Giải đáp chính sách, quy trình nhân sự cho nhân viên; hỗ trợ phòng nhân sự tổng hợp thông tin." }
+          - { icon: file-text, title: "Tự động hóa báo cáo", description: "Tạo báo cáo định kỳ từ nhiều nguồn dữ liệu kèm nhận định ban đầu." }
+          - { icon: plug, title: "Tích hợp AI vào hệ thống quản trị hiện hữu", description: "Bổ sung năng lực AI cho ERP, CRM, HRM đang vận hành mà không cần thay thế toàn bộ hệ thống." }
+      - type: checklist
+        eyebrow: "AI CÓ KIỂM SOÁT"
+        title: "Nguyên tắc triển khai AI trong doanh nghiệp"
+        visual: ai
+        items:
+          - { title: "Dữ liệu doanh nghiệp được kiểm soát", description: "Xác định rõ dữ liệu nào AI được truy cập, theo quyền của người dùng." }
+          - { title: "Con người ra quyết định cuối cùng", description: "AI đề xuất, người có thẩm quyền xác nhận với các tác vụ quan trọng." }
+          - { title: "Nhật ký và truy vết", description: "Ghi nhận thao tác của AI để kiểm tra và cải tiến." }
+          - { title: "Đo lường hiệu quả", description: "Xác định chỉ số đánh giá trước khi triển khai: thời gian xử lý, tỷ lệ chính xác, khối lượng công việc." }
+          - { title: "Lựa chọn mô hình phù hợp", description: "Sử dụng mô hình AI phù hợp yêu cầu chất lượng, chi phí và bảo mật; hỗ trợ phương án triển khai riêng tư." }
+      - type: cta
+        variant: gradient
+        title: "Bắt đầu từ một quy trình cụ thể"
+        subtitle: "Chọn một quy trình tốn nhiều thời gian nhất – xFlow AI sẽ cùng doanh nghiệp đánh giá khả năng ứng dụng AI và lộ trình triển khai."
+        buttons:
+          - { label: "Tư vấn AI cho doanh nghiệp", link: "/vi/dang-ky-tu-van?type=ai_consulting", style: primary }
+  en:
+    slug: ai-automation
+    title: "AI & Automation"
+    subtitle: "AI & INTELLIGENT AUTOMATION"
+    summary: "AI agents, chatbots, workflow automation, document processing, knowledge management, analytics and AI integration with ERP/CRM/HRM – including private AI deployments."
+    seoTitle: "Enterprise AI & Automation – AI agents, document processing, workflow automation"
+    seoDescription: "xFlow AI's AI & Automation solutions: AI Agent Development, AI Chatbots, Intelligent Workflow Automation, AI Document Processing, Knowledge Management, Business Analytics, AI integration with ERP/CRM/HRM and Private AI."
+    sections:
+      - type: hero
+        variant: solution
+        visual: ai
+        eyebrow: "AI & AUTOMATION SOLUTIONS"
+        title: "AI is not just for answering questions. It gets work done."
+        subtitle: "xFlow AI designs and integrates AI into the right business processes – using your data, with controlled access and measurable results."
+        buttons:
+          - { label: "Talk to an AI consultant", link: "/en/consultation?type=ai_consulting", style: primary }
+          - { label: "See use cases", link: "#use-cases", style: secondary }
+      - type: features
+        eyebrow: "AI SERVICES"
+        title: "8 AI & Automation service lines"
+        variant: cards
+        items:
+          - { icon: bot, title: "AI Agent Development", description: "AI agents that carry out chains of business tasks according to defined rules and permissions." }
+          - { icon: message-square, title: "AI Chatbot Integration", description: "Chatbots for customers and employees that answer from your own data and documents." }
+          - { icon: workflow, title: "Intelligent Workflow Automation", description: "Multi-step process automation combining business rules with AI language understanding." }
+          - { icon: scan-text, title: "AI Document Processing", description: "Read, classify and extract data from invoices, contracts and documents with OCR and AI." }
+          - { icon: book-open, title: "AI Knowledge Management", description: "A searchable internal knowledge base that helps staff find the right policies and documents." }
+          - { icon: line-chart, title: "AI Business Analytics", description: "Analyse business data, surface trends and generate reports in natural language." }
+          - { icon: plug, title: "AI Integration with ERP/CRM/HRM", description: "Bring AI capabilities into the management systems you already run, through APIs and integration workflows." }
+          - { icon: lock, title: "Private AI Solutions", description: "AI deployed on private infrastructure or controlled environments when data requires high security." }
+      - type: features
+        anchor: use-cases
+        eyebrow: "USE CASES"
+        title: "AI working inside real processes"
+        variant: numbered
+        items:
+          - { icon: scan-text, title: "Automated document processing", description: "AI reads invoices, payment requests and contracts, extracts the data and enters it into the system for staff to review and confirm." }
+          - { icon: line-chart, title: "Business data analysis", description: "Executives ask questions in plain language about revenue, cost or progress and get answers from system data." }
+          - { icon: git-branch, title: "Approval workflow automation", description: "AI checks that submissions are complete, summarizes them and routes them to the right approver." }
+          - { icon: sparkles, title: "AI assistant for executives", description: "Daily summaries of reports, anomalies and decisions that need attention." }
+          - { icon: users, title: "AI assistant for HR", description: "Answers employees' questions on HR policies and processes; helps HR teams compile information." }
+          - { icon: file-text, title: "Report automation", description: "Periodic reports generated from multiple data sources with initial insights." }
+          - { icon: plug, title: "AI in existing management systems", description: "Add AI capabilities to the ERP, CRM or HRM you already operate without replacing the whole system." }
+      - type: checklist
+        eyebrow: "CONTROLLED AI"
+        title: "Our principles for enterprise AI"
+        visual: ai
+        items:
+          - { title: "Controlled business data", description: "Clear rules on which data AI can access, following each user's permissions." }
+          - { title: "Humans make the final call", description: "AI proposes; authorized people confirm for important actions." }
+          - { title: "Logging and traceability", description: "AI actions are logged for review and improvement." }
+          - { title: "Measured impact", description: "Success metrics defined before rollout: processing time, accuracy, workload." }
+          - { title: "The right model for the job", description: "Models chosen for quality, cost and security needs, with private deployment options." }
+      - type: cta
+        variant: gradient
+        title: "Start with one concrete process"
+        subtitle: "Pick the process that consumes the most time – xFlow AI will assess the AI opportunity and implementation roadmap with you."
+        buttons:
+          - { label: "Talk to an AI consultant", link: "/en/consultation?type=ai_consulting", style: primary }
+
+- type: solution
+  key: enterprise-erp
+  sort: 3
+  icon: database
+  color: "#00C2FF"
+  visual: erp
+  featured: true
+  related: "conbase,hronline,crmlogistics"
+  vi:
+    slug: erp-doanh-nghiep
+    title: "Enterprise ERP"
+    subtitle: "ENTERPRISE RESOURCE PLANNING"
+    summary: "Tư vấn và triển khai ERP cho doanh nghiệp vừa, lớn và tập đoàn: tài chính, mua hàng, bán hàng, kho, sản xuất, chuỗi cung ứng, đa công ty và hợp nhất báo cáo quản trị."
+    seoTitle: "Giải pháp ERP doanh nghiệp – Tư vấn và triển khai Enterprise ERP"
+    sections:
+      - type: hero
+        variant: solution
+        visual: erp
+        eyebrow: "ENTERPRISE ERP"
+        title: "ERP được thiết kế theo cấu trúc và quy trình của doanh nghiệp"
+        subtitle: "xFlow AI tư vấn, thiết kế và triển khai hệ thống ERP kết nối tài chính, mua hàng, bán hàng, kho, sản xuất và báo cáo quản trị – từ một đơn vị đến mô hình tập đoàn đa công ty."
+        buttons:
+          - { label: "Tư vấn giải pháp ERP", link: "/vi/dang-ky-tu-van?type=erp_consulting", style: primary }
+          - { label: "Yêu cầu báo giá", link: "/vi/dang-ky-tu-van?type=quote", style: secondary }
+      - type: features
+        eyebrow: "PHẠM VI ERP"
+        title: "Các phân hệ ERP doanh nghiệp"
+        variant: cards
+        items:
+          - { icon: landmark, title: "Quản trị tài chính", description: "Ngân sách, dòng tiền, công nợ, chi phí và kiểm soát tài chính theo đơn vị." }
+          - { icon: shopping-cart, title: "Quản trị mua hàng", description: "Yêu cầu mua hàng, nhà cung cấp, báo giá, đơn mua và phê duyệt." }
+          - { icon: receipt, title: "Quản trị bán hàng", description: "Báo giá, đơn bán, hợp đồng, giao hàng và công nợ khách hàng." }
+          - { icon: warehouse, title: "Quản lý kho", description: "Nhập, xuất, tồn kho, điều chuyển và kiểm kê theo nhiều kho." }
+          - { icon: factory, title: "Quản lý sản xuất", description: "Định mức, kế hoạch sản xuất, lệnh sản xuất và theo dõi tiến độ." }
+          - { icon: network, title: "Chuỗi cung ứng", description: "Kết nối kế hoạch mua hàng, tồn kho, sản xuất và phân phối." }
+          - { icon: building-2, title: "Quản trị đa công ty", description: "Phân quyền, danh mục dùng chung và giao dịch nội bộ giữa các đơn vị." }
+          - { icon: bar-chart-3, title: "Hợp nhất báo cáo quản trị", description: "Báo cáo hợp nhất theo công ty, chi nhánh, dự án và ngành hàng." }
+      - type: split
+        eyebrow: "TIẾP CẬN"
+        title: "Bắt đầu từ ERP chuyên ngành, mở rộng theo nhu cầu"
+        body: |
+          Với doanh nghiệp xây dựng, nhân sự hoặc logistics, xFlow AI có thể sử dụng ConBase, HrOnline và CrmLogistics làm nền tảng, rút ngắn thời gian triển khai. Với các mô hình đặc thù, hệ thống ERP được thiết kế riêng theo quy trình đã được phân tích.
+
+          Mỗi dự án ERP được triển khai theo giai đoạn, ưu tiên các phân hệ mang lại hiệu quả quản trị sớm nhất, kèm kế hoạch chuyển đổi dữ liệu và đào tạo người dùng.
+        visual: dashboard
+        variant: right
+      - type: cta
+        variant: gradient
+        title: "Lên kế hoạch ERP cho giai đoạn tăng trưởng tiếp theo"
+        buttons:
+          - { label: "Tư vấn giải pháp ERP", link: "/vi/dang-ky-tu-van?type=erp_consulting", style: primary }
+  en:
+    slug: enterprise-erp
+    title: "Enterprise ERP"
+    subtitle: "ENTERPRISE RESOURCE PLANNING"
+    summary: "ERP consulting and implementation for mid-sized companies, large enterprises and groups: finance, procurement, sales, inventory, manufacturing, supply chain, multi-company and consolidated reporting."
+    seoTitle: "Enterprise ERP solutions – Consulting and implementation"
+    sections:
+      - type: hero
+        variant: solution
+        visual: erp
+        eyebrow: "ENTERPRISE ERP"
+        title: "ERP designed around your structure and processes"
+        subtitle: "xFlow AI consults on, designs and implements ERP systems that connect finance, procurement, sales, inventory, manufacturing and management reporting – from a single entity to a multi-company group."
+        buttons:
+          - { label: "ERP consulting", link: "/en/consultation?type=erp_consulting", style: primary }
+          - { label: "Request a quote", link: "/en/consultation?type=quote", style: secondary }
+      - type: features
+        eyebrow: "ERP SCOPE"
+        title: "Enterprise ERP modules"
+        variant: cards
+        items:
+          - { icon: landmark, title: "Financial management", description: "Budgets, cash flow, receivables and payables, costs and financial control by entity." }
+          - { icon: shopping-cart, title: "Procurement", description: "Purchase requests, suppliers, quotations, purchase orders and approvals." }
+          - { icon: receipt, title: "Sales", description: "Quotations, sales orders, contracts, deliveries and customer receivables." }
+          - { icon: warehouse, title: "Inventory", description: "Receipts, issues, stock, transfers and stocktakes across warehouses." }
+          - { icon: factory, title: "Manufacturing", description: "Bills of materials, production plans, work orders and progress tracking." }
+          - { icon: network, title: "Supply chain", description: "Linking purchasing plans, inventory, production and distribution." }
+          - { icon: building-2, title: "Multi-company management", description: "Permissions, shared master data and intercompany transactions." }
+          - { icon: bar-chart-3, title: "Consolidated reporting", description: "Consolidated reports by company, branch, project and product line." }
+      - type: split
+        eyebrow: "APPROACH"
+        title: "Start from industry ERP, extend as you grow"
+        body: |
+          For construction, HR or logistics-driven businesses, xFlow AI can use ConBase, HrOnline and CrmLogistics as a foundation to shorten implementation time. For distinctive operating models, the ERP is designed specifically around the analysed processes.
+
+          Every ERP project is delivered in phases, prioritizing the modules that bring management value soonest, with a data migration plan and user training.
+        visual: dashboard
+        variant: right
+      - type: cta
+        variant: gradient
+        title: "Plan your ERP for the next stage of growth"
+        buttons:
+          - { label: "ERP consulting", link: "/en/consultation?type=erp_consulting", style: primary }
+
+- type: solution
+  key: digital-transformation
+  sort: 4
+  icon: refresh-cw
+  color: "#00A3D9"
+  visual: transformation
+  featured: true
+  vi:
+    slug: chuyen-doi-so
+    title: "Dịch vụ chuyển đổi số"
+    subtitle: "DIGITAL TRANSFORMATION CONSULTING"
+    summary: "Đánh giá hiện trạng, xây dựng lộ trình chuyển đổi số, kiến trúc hệ thống tổng thể và đồng hành triển khai, quản lý thay đổi cho doanh nghiệp."
+    seoTitle: "Dịch vụ tư vấn chuyển đổi số doanh nghiệp"
+    sections:
+      - type: hero
+        variant: solution
+        visual: transformation
+        eyebrow: "DIGITAL TRANSFORMATION"
+        title: "Chuyển đổi số bắt đầu từ lộ trình đúng"
+        subtitle: "xFlow AI giúp doanh nghiệp đánh giá hiện trạng, xác định ưu tiên và xây dựng lộ trình chuyển đổi số khả thi – kết nối con người, quy trình, dữ liệu và công nghệ."
+        buttons:
+          - { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van", style: primary }
+      - type: steps
+        eyebrow: "PHƯƠNG PHÁP"
+        title: "Lộ trình chuyển đổi số theo giai đoạn"
+        items:
+          - { title: "Assessment", subtitle: "Đánh giá hiện trạng", description: "Khảo sát quy trình, hệ thống, dữ liệu và năng lực số của từng bộ phận." }
+          - { title: "Vision & Priorities", subtitle: "Mục tiêu và ưu tiên", description: "Xác định mục tiêu quản trị và các bài toán ưu tiên theo giá trị mang lại." }
+          - { title: "Target Architecture", subtitle: "Kiến trúc mục tiêu", description: "Thiết kế kiến trúc hệ thống và dữ liệu tổng thể cho doanh nghiệp." }
+          - { title: "Roadmap", subtitle: "Lộ trình triển khai", description: "Phân chia giai đoạn, nguồn lực, ngân sách và chỉ số đánh giá." }
+          - { title: "Implementation & Change", subtitle: "Triển khai và quản lý thay đổi", description: "Đồng hành triển khai, đào tạo và hỗ trợ người dùng thích nghi với cách làm mới." }
+      - type: features
+        eyebrow: "ĐẦU RA"
+        title: "Doanh nghiệp nhận được gì?"
+        variant: compact
+        items:
+          - { icon: file-check, title: "Báo cáo đánh giá hiện trạng", description: "Bức tranh rõ ràng về quy trình, hệ thống và dữ liệu hiện tại." }
+          - { icon: network, title: "Kiến trúc hệ thống mục tiêu", description: "Sơ đồ các hệ thống, luồng dữ liệu và điểm tích hợp." }
+          - { icon: folder-kanban, title: "Lộ trình theo giai đoạn", description: "Danh mục dự án ưu tiên, nguồn lực và mốc thời gian." }
+          - { icon: gauge, title: "Bộ chỉ số đo lường", description: "Chỉ số đánh giá hiệu quả cho từng giai đoạn chuyển đổi." }
+      - type: cta
+        variant: gradient
+        title: "Xây dựng lộ trình chuyển đổi số cùng xFlow AI"
+        buttons:
+          - { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van", style: primary }
+  en:
+    slug: digital-transformation
+    title: "Digital transformation services"
+    subtitle: "DIGITAL TRANSFORMATION CONSULTING"
+    summary: "Current-state assessment, transformation roadmaps, enterprise architecture and hands-on support for implementation and change management."
+    seoTitle: "Enterprise digital transformation consulting"
+    sections:
+      - type: hero
+        variant: solution
+        visual: transformation
+        eyebrow: "DIGITAL TRANSFORMATION"
+        title: "Digital transformation starts with the right roadmap"
+        subtitle: "xFlow AI helps you assess where you are, set priorities and build a realistic transformation roadmap that connects people, processes, data and technology."
+        buttons:
+          - { label: "Request a consultation", link: "/en/consultation", style: primary }
+      - type: steps
+        eyebrow: "METHODOLOGY"
+        title: "A phased transformation roadmap"
+        items:
+          - { title: "Assessment", subtitle: "Current-state review", description: "Review of processes, systems, data and digital capabilities in each department." }
+          - { title: "Vision & Priorities", subtitle: "Goals and priorities", description: "Define management goals and prioritize challenges by the value they deliver." }
+          - { title: "Target Architecture", subtitle: "Future-state design", description: "Design the overall system and data architecture for the organization." }
+          - { title: "Roadmap", subtitle: "Implementation plan", description: "Phases, resources, budget and success metrics." }
+          - { title: "Implementation & Change", subtitle: "Delivery and adoption", description: "Hands-on implementation, training and support so people adopt new ways of working." }
+      - type: features
+        eyebrow: "DELIVERABLES"
+        title: "What you receive"
+        variant: compact
+        items:
+          - { icon: file-check, title: "Current-state assessment", description: "A clear picture of today's processes, systems and data." }
+          - { icon: network, title: "Target system architecture", description: "A map of systems, data flows and integration points." }
+          - { icon: folder-kanban, title: "Phased roadmap", description: "Prioritized project portfolio, resources and milestones." }
+          - { icon: gauge, title: "Success metrics", description: "Measures of impact for each transformation phase." }
+      - type: cta
+        variant: gradient
+        title: "Build your transformation roadmap with xFlow AI"
+        buttons:
+          - { label: "Request a consultation", link: "/en/consultation", style: primary }

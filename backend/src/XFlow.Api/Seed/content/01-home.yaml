@@ -1,0 +1,241 @@
+- type: page
+  key: home
+  sort: 0
+  vi:
+    slug: ""
+    title: "Trang chủ"
+    seoTitle: "xFlow AI – Nền tảng phần mềm quản trị doanh nghiệp thế hệ AI"
+    seoDescription: "xFlow AI đồng hành cùng doanh nghiệp xây dựng hệ thống quản trị thông minh: HrOnline, ConBase, LandBase, CrmLogistics, ERP chuyên ngành, AI Automation và phần mềm thiết kế theo yêu cầu."
+    sections:
+      - type: hero
+        variant: home
+        visual: ecosystem
+        eyebrow: "ENTERPRISE AI PLATFORM"
+        title: "Kiến tạo tương lai quản trị doanh nghiệp bằng AI"
+        subtitle: "xFlow AI đồng hành cùng doanh nghiệp xây dựng hệ thống quản trị thông minh, tự động hóa quy trình và khai thác sức mạnh dữ liệu thông qua nền tảng công nghệ thế hệ mới."
+        buttons:
+          - { label: "Khám phá giải pháp", link: "/vi/giai-phap", style: primary }
+          - { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van", style: secondary }
+          - { label: "Xem hệ sinh thái", link: "/vi/san-pham", style: ghost }
+        items:
+          - { icon: layers, title: "Nền tảng quản trị hợp nhất" }
+          - { icon: hard-hat, title: "ERP chuyên ngành" }
+          - { icon: brain-circuit, title: "AI & Automation" }
+          - { icon: code-2, title: "Thiết kế theo yêu cầu" }
+      - type: features
+        eyebrow: "NĂNG LỰC CỐT LÕI"
+        title: "Công nghệ phù hợp với cách doanh nghiệp vận hành."
+        subtitle: "Bốn năng lực bổ trợ cho nhau giúp xFlow AI đồng hành cùng doanh nghiệp từ khảo sát, tư vấn đến triển khai và vận hành lâu dài."
+        variant: cards
+        items:
+          - icon: layout-dashboard
+            title: "Enterprise Software"
+            description: "Nền tảng quản trị nhân sự, xây dựng, bất động sản, CRM và logistics được thiết kế cho quy mô doanh nghiệp vừa và lớn."
+            link: "/vi/san-pham"
+          - icon: brain-circuit
+            title: "AI & Intelligent Automation"
+            description: "AI Agent, xử lý chứng từ, trợ lý nghiệp vụ và quy trình tự động được tích hợp trực tiếp vào hệ thống quản trị."
+            link: "/vi/giai-phap/ai-automation"
+          - icon: code-2
+            title: "Custom Software Development"
+            description: "Thiết kế và phát triển ERP, CRM, BPM, cổng thông tin và ứng dụng chuyên ngành theo đúng quy trình thực tế."
+            link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau"
+          - icon: compass
+            title: "Digital Transformation Consulting"
+            description: "Đánh giá hiện trạng, xây dựng lộ trình chuyển đổi số và kiến trúc hệ thống tổng thể cho doanh nghiệp."
+            link: "/vi/giai-phap/chuyen-doi-so"
+      - type: product-grid
+        eyebrow: "HỆ SINH THÁI SẢN PHẨM"
+        title: "Bốn nền tảng chủ lực, một hệ sinh thái quản trị"
+        subtitle: "Mỗi sản phẩm giải quyết trọn vẹn một miền nghiệp vụ và có thể kết nối với nhau hoặc với hệ thống hiện hữu của doanh nghiệp."
+        variant: detailed
+      - type: split
+        anchor: custom-software
+        eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+        title: "Mỗi doanh nghiệp có một cách vận hành riêng. Hệ thống công nghệ cũng cần được thiết kế riêng."
+        body: "xFlow AI khảo sát, phân tích nghiệp vụ, thiết kế kiến trúc, phát triển và triển khai phần mềm theo quy trình vận hành thực tế của từng doanh nghiệp – từ ERP tổng thể đến các ứng dụng AI chuyên biệt."
+        visual: custom
+        variant: right
+        items:
+          - { icon: database, title: "Enterprise ERP" }
+          - { icon: workflow, title: "Business Management System" }
+          - { icon: handshake, title: "CRM & Customer Experience" }
+          - { icon: factory, title: "Industry-specific Software" }
+          - { icon: globe, title: "Portal & Digital Platform" }
+          - { icon: bar-chart-3, title: "Data & Business Intelligence" }
+          - { icon: bot, title: "AI Application Development" }
+        buttons:
+          - { label: "Tìm hiểu dịch vụ", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau", style: primary }
+          - { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary }
+      - type: split
+        eyebrow: "AI & AUTOMATION"
+        title: "AI không chỉ để trả lời câu hỏi. AI còn giúp doanh nghiệp thực hiện công việc."
+        body: "xFlow AI đưa AI vào đúng chỗ trong quy trình: đọc và xử lý chứng từ, tổng hợp báo cáo, hỗ trợ phê duyệt, trả lời nghiệp vụ dựa trên tri thức nội bộ – với quyền truy cập và nhật ký kiểm soát rõ ràng."
+        visual: ai
+        variant: left
+        items:
+          - { icon: scan-text, title: "Tự động xử lý chứng từ" }
+          - { icon: line-chart, title: "Phân tích dữ liệu doanh nghiệp" }
+          - { icon: git-branch, title: "Tự động hóa quy trình phê duyệt" }
+          - { icon: sparkles, title: "Trợ lý AI cho lãnh đạo" }
+          - { icon: users, title: "Trợ lý AI nhân sự" }
+          - { icon: plug, title: "Tích hợp AI vào hệ thống hiện hữu" }
+        buttons:
+          - { label: "Khám phá AI & Automation", link: "/vi/giai-phap/ai-automation", style: primary }
+          - { label: "Tư vấn AI cho doanh nghiệp", link: "/vi/dang-ky-tu-van?type=ai_consulting", style: secondary }
+      - type: industry-grid
+        eyebrow: "GIẢI PHÁP THEO NGÀNH"
+        title: "Am hiểu đặc thù vận hành của từng ngành"
+        subtitle: "Sản phẩm chủ lực kết hợp năng lực thiết kế hệ thống riêng giúp xFlow AI đáp ứng bài toán của nhiều lĩnh vực kinh doanh."
+      - type: steps
+        eyebrow: "QUY TRÌNH TRIỂN KHAI"
+        title: "Từ khảo sát đến vận hành – một quy trình minh bạch"
+        subtitle: "Mỗi giai đoạn có đầu ra rõ ràng và được doanh nghiệp xác nhận trước khi chuyển sang bước tiếp theo."
+        items:
+          - { title: "Business Discovery", subtitle: "Khảo sát doanh nghiệp", description: "Làm việc với các phòng ban để hiểu mô hình kinh doanh, quy trình và mục tiêu quản trị." }
+          - { title: "Requirement Analysis", subtitle: "Phân tích nghiệp vụ", description: "Chuẩn hóa yêu cầu, luồng dữ liệu, phân quyền và tiêu chí nghiệm thu." }
+          - { title: "Solution Architecture", subtitle: "Thiết kế kiến trúc", description: "Thiết kế kiến trúc ứng dụng, dữ liệu, tích hợp và bảo mật." }
+          - { title: "UI/UX Design", subtitle: "Thiết kế giao diện", description: "Thiết kế trải nghiệm theo vai trò người dùng, thử nghiệm với người dùng thực tế." }
+          - { title: "Development", subtitle: "Phát triển phần mềm", description: "Phát triển theo từng giai đoạn, demo định kỳ để doanh nghiệp theo dõi tiến độ." }
+          - { title: "Testing & Deployment", subtitle: "Kiểm thử và triển khai", description: "Kiểm thử chức năng, hiệu năng, bảo mật; chuyển đổi dữ liệu và đào tạo người dùng." }
+          - { title: "Support & Evolution", subtitle: "Bảo trì và phát triển", description: "Hỗ trợ vận hành, giám sát hệ thống và phát triển tính năng theo nhu cầu mới." }
+      - type: features
+        eyebrow: "Ý NGHĨA THƯƠNG HIỆU"
+        title: "xFlow AI – dòng chảy số cho toàn bộ doanh nghiệp"
+        variant: compact
+        items:
+          - { icon: workflow, title: "Flow", description: "Dòng chảy số, kết nối liền mạch toàn bộ hoạt động doanh nghiệp – từ nhân sự, dự án, bán hàng đến vận hành." }
+          - { icon: sparkles, title: "AI", description: "Trí tuệ nhân tạo giúp tự động hóa công việc lặp lại và hỗ trợ ra quyết định dựa trên dữ liệu." }
+          - { icon: layers, title: "xFlow AI", description: "Nền tảng hợp nhất, xây dựng hệ sinh thái phần mềm quản trị doanh nghiệp toàn diện và có khả năng mở rộng." }
+      - type: post-list
+        source: knowledge
+        eyebrow: "KIẾN THỨC CÔNG NGHỆ"
+        title: "Góc nhìn từ đội ngũ xFlow AI"
+        buttons:
+          - { label: "Xem tất cả bài viết", link: "/vi/kien-thuc", style: ghost }
+      - type: cta
+        variant: gradient
+        title: "Doanh nghiệp của bạn đang cần một hệ thống quản trị phù hợp?"
+        subtitle: "Từ phần mềm quản trị, hệ thống ERP đến nền tảng công nghệ được thiết kế riêng – xFlow AI đồng hành từ tư vấn đến triển khai hoàn chỉnh."
+        buttons:
+          - { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van", style: primary }
+          - { label: "Đặt lịch Demo", link: "/vi/dang-ky-tu-van?type=demo", style: secondary }
+  en:
+    slug: ""
+    title: "Home"
+    seoTitle: "xFlow AI – Enterprise AI Platform for business management"
+    seoDescription: "xFlow AI helps enterprises build intelligent management systems: HrOnline, ConBase, LandBase, CrmLogistics, industry ERP, AI automation and custom enterprise software."
+    sections:
+      - type: hero
+        variant: home
+        visual: ecosystem
+        eyebrow: "ENTERPRISE AI PLATFORM"
+        title: "Shaping the future of enterprise management with AI"
+        subtitle: "xFlow AI partners with organizations to build intelligent management systems, automate business processes and unlock the value of their data on a next-generation technology platform."
+        buttons:
+          - { label: "Explore solutions", link: "/en/solutions", style: primary }
+          - { label: "Request a consultation", link: "/en/consultation", style: secondary }
+          - { label: "View the ecosystem", link: "/en/products", style: ghost }
+        items:
+          - { icon: layers, title: "Unified management platform" }
+          - { icon: hard-hat, title: "Industry ERP" }
+          - { icon: brain-circuit, title: "AI & Automation" }
+          - { icon: code-2, title: "Custom-built systems" }
+      - type: features
+        eyebrow: "CORE CAPABILITIES"
+        title: "Technology that fits the way your business operates."
+        subtitle: "Four complementary capabilities allow xFlow AI to support you from discovery and consulting through implementation and long-term operation."
+        variant: cards
+        items:
+          - icon: layout-dashboard
+            title: "Enterprise Software"
+            description: "Platforms for HR, construction, real estate, CRM and logistics, designed for mid-sized and large organizations."
+            link: "/en/products"
+          - icon: brain-circuit
+            title: "AI & Intelligent Automation"
+            description: "AI agents, document processing, business assistants and automated workflows embedded directly in your management systems."
+            link: "/en/solutions/ai-automation"
+          - icon: code-2
+            title: "Custom Software Development"
+            description: "ERP, CRM, BPM, portals and industry applications designed and built around your real operating processes."
+            link: "/en/solutions/custom-enterprise-software"
+          - icon: compass
+            title: "Digital Transformation Consulting"
+            description: "Current-state assessment, transformation roadmaps and enterprise architecture for the whole organization."
+            link: "/en/solutions/digital-transformation"
+      - type: product-grid
+        eyebrow: "PRODUCT ECOSYSTEM"
+        title: "Four flagship platforms, one management ecosystem"
+        subtitle: "Each product covers a complete business domain and can connect with the others or with the systems you already run."
+        variant: detailed
+      - type: split
+        anchor: custom-software
+        eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+        title: "Every business operates in its own way. Its technology should be designed that way too."
+        body: "xFlow AI runs discovery, business analysis, solution architecture, development and rollout of software that mirrors how your organization actually works – from enterprise-wide ERP to specialized AI applications."
+        visual: custom
+        variant: right
+        items:
+          - { icon: database, title: "Enterprise ERP" }
+          - { icon: workflow, title: "Business Management System" }
+          - { icon: handshake, title: "CRM & Customer Experience" }
+          - { icon: factory, title: "Industry-specific Software" }
+          - { icon: globe, title: "Portal & Digital Platform" }
+          - { icon: bar-chart-3, title: "Data & Business Intelligence" }
+          - { icon: bot, title: "AI Application Development" }
+        buttons:
+          - { label: "Explore the service", link: "/en/solutions/custom-enterprise-software", style: primary }
+          - { label: "Submit a system request", link: "/en/solutions/custom-enterprise-software#request", style: secondary }
+      - type: split
+        eyebrow: "AI & AUTOMATION"
+        title: "AI is not just for answering questions. It gets work done."
+        body: "xFlow AI places AI exactly where it adds value in your processes: reading and processing documents, compiling reports, supporting approvals and answering operational questions from your internal knowledge – with clear access control and audit trails."
+        visual: ai
+        variant: left
+        items:
+          - { icon: scan-text, title: "Automated document processing" }
+          - { icon: line-chart, title: "Business data analysis" }
+          - { icon: git-branch, title: "Approval workflow automation" }
+          - { icon: sparkles, title: "AI assistant for executives" }
+          - { icon: users, title: "AI assistant for HR" }
+          - { icon: plug, title: "AI inside your existing systems" }
+        buttons:
+          - { label: "Explore AI & Automation", link: "/en/solutions/ai-automation", style: primary }
+          - { label: "Talk to an AI consultant", link: "/en/consultation?type=ai_consulting", style: secondary }
+      - type: industry-grid
+        eyebrow: "INDUSTRY SOLUTIONS"
+        title: "Built on an understanding of how each industry operates"
+        subtitle: "Flagship products combined with custom system design allow xFlow AI to address the needs of a wide range of sectors."
+      - type: steps
+        eyebrow: "DELIVERY APPROACH"
+        title: "From discovery to operation – a transparent process"
+        subtitle: "Every phase has clear deliverables that you sign off before we move to the next one."
+        items:
+          - { title: "Business Discovery", subtitle: "Understand the business", description: "Work with each department to understand your business model, processes and management goals." }
+          - { title: "Requirement Analysis", subtitle: "Define the requirements", description: "Formalize requirements, data flows, access rights and acceptance criteria." }
+          - { title: "Solution Architecture", subtitle: "Design the architecture", description: "Design the application, data, integration and security architecture." }
+          - { title: "UI/UX Design", subtitle: "Design the experience", description: "Role-based user experience, validated with real users." }
+          - { title: "Development", subtitle: "Build iteratively", description: "Incremental delivery with regular demos so you can follow progress." }
+          - { title: "Testing & Deployment", subtitle: "Test and go live", description: "Functional, performance and security testing; data migration and user training." }
+          - { title: "Support & Evolution", subtitle: "Operate and evolve", description: "Operational support, monitoring and new features as your needs change." }
+      - type: features
+        eyebrow: "BRAND MEANING"
+        title: "xFlow AI – a digital flow across the entire enterprise"
+        variant: compact
+        items:
+          - { icon: workflow, title: "Flow", description: "A seamless digital flow connecting every part of the business – from people and projects to sales and operations." }
+          - { icon: sparkles, title: "AI", description: "Artificial intelligence that automates repetitive work and supports data-driven decisions." }
+          - { icon: layers, title: "xFlow AI", description: "A unified platform for building a complete, scalable ecosystem of enterprise management software." }
+      - type: post-list
+        source: knowledge
+        eyebrow: "INSIGHTS"
+        title: "Perspectives from the xFlow AI team"
+        buttons:
+          - { label: "View all articles", link: "/en/insights", style: ghost }
+      - type: cta
+        variant: gradient
+        title: "Looking for a management system that truly fits your business?"
+        subtitle: "From management software and ERP to a fully custom technology platform – xFlow AI is with you from consulting to complete implementation."
+        buttons:
+          - { label: "Request a consultation", link: "/en/consultation", style: primary }
+          - { label: "Book a demo", link: "/en/consultation?type=demo", style: secondary }

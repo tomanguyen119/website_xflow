@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 88px;
+  }
+  body {
+    font-feature-settings: 'cv11', 'ss01';
+    text-rendering: optimizeLegibility;
+  }
+  :focus-visible {
+    outline: 2px solid #00c2ff;
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Long-form content (articles, legal pages, rich text sections) */
+  .prose-xf {
+    @apply text-[1.0625rem] leading-[1.8] text-ink-soft;
+  }
+  .prose-xf > * + * {
+    @apply mt-5;
+  }
+  .prose-xf h2 {
+    @apply mt-12 font-display text-2xl font-bold leading-snug tracking-tight text-ink md:text-[1.75rem];
+  }
+  .prose-xf h3 {
+    @apply mt-9 font-display text-xl font-bold leading-snug text-ink;
+  }
+  .prose-xf h4 {
+    @apply mt-7 font-semibold text-ink;
+  }
+  .prose-xf h2:first-child,
+  .prose-xf h3:first-child {
+    @apply mt-0;
+  }
+  .prose-xf a {
+    @apply font-medium text-cobalt underline decoration-cyan/50 underline-offset-2 hover:decoration-cyan;
+  }
+  .prose-xf strong {
+    @apply font-semibold text-ink;
+  }
+  .prose-xf ul {
+    @apply list-none space-y-2 pl-0;
+  }
+  .prose-xf ul > li {
+    @apply relative pl-6;
+  }
+  .prose-xf ul > li::before {
+    content: '';
+    @apply absolute left-1 top-[0.72em] h-1.5 w-1.5 rounded-full bg-gradient-to-r from-cyan to-violet;
+  }
+  .prose-xf ol {
+    @apply list-decimal space-y-2 pl-6 marker:font-semibold marker:text-cobalt-500;
+  }
+  .prose-xf blockquote {
+    @apply rounded-r-xl border-l-4 border-cyan bg-surface px-5 py-4 italic text-ink-soft;
+  }
+  .prose-xf code {
+    @apply rounded bg-surface px-1.5 py-0.5 font-mono text-[0.9em] text-cobalt-700;
+  }
+  .prose-xf pre {
+    @apply overflow-x-auto rounded-xl bg-navy p-4 text-sm text-slate-100;
+  }
+  .prose-xf pre code {
+    @apply bg-transparent p-0 text-inherit;
+  }
+  .prose-xf img {
+    @apply rounded-2xl shadow-card;
+  }
+  .prose-xf hr {
+    @apply my-10 border-line;
+  }
+  .prose-xf table {
+    @apply w-full border-collapse overflow-hidden rounded-xl text-sm ring-1 ring-line;
+  }
+  .prose-xf th {
+    @apply bg-surface px-4 py-2.5 text-left font-semibold text-ink;
+  }
+  .prose-xf td {
+    @apply border-t border-line px-4 py-2.5;
+  }
+}

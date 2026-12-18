@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8254B1C5-59D3-4CDA-97A1-4BD62FC8BF03}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XFlow.Api", "src\XFlow.Api\XFlow.Api.csproj", "{FD208892-785E-45B1-9672-B6726468FD48}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{54D94F6D-1981-4D1C-A46C-616100089531}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XFlow.Api.Tests", "tests\XFlow.Api.Tests\XFlow.Api.Tests.csproj", "{8E9D8084-A5D4-4F33-9159-61120D2F124E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD208892-785E-45B1-9672-B6726468FD48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD208892-785E-45B1-9672-B6726468FD48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD208892-785E-45B1-9672-B6726468FD48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD208892-785E-45B1-9672-B6726468FD48}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E9D8084-A5D4-4F33-9159-61120D2F124E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E9D8084-A5D4-4F33-9159-61120D2F124E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E9D8084-A5D4-4F33-9159-61120D2F124E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E9D8084-A5D4-4F33-9159-61120D2F124E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FD208892-785E-45B1-9672-B6726468FD48} = {8254B1C5-59D3-4CDA-97A1-4BD62FC8BF03}
+		{8E9D8084-A5D4-4F33-9159-61120D2F124E} = {54D94F6D-1981-4D1C-A46C-616100089531}
+	EndGlobalSection
+EndGlobal

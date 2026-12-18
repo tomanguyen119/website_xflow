@@ -1,0 +1,23 @@
+# Build output
+**/bin/
+**/obj/
+backend/src/XFlow.Api/wwwroot/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo
+# Runtime data (uploads, private attachments, data-protection keys)
+**/App_Data/
+# Secrets / local config
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+**/appsettings.Production.json
+*.user
+.vs/
+.idea/
+.vscode/
+# Tests
+frontend/test-results/
+frontend/playwright-report/
