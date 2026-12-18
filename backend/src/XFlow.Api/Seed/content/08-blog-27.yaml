@@ -1,0 +1,1217 @@
+- type: post
+  postKind: knowledge
+  key: blog-multi-project-construction-portfolio
+  category: construction-technology
+  date: "2025-11-03"
+  sort: 230
+  cover: /images/blog/multi-project-construction-portfolio.webp
+  coverIcon: LayoutDashboard
+  vi:
+    slug: quan-tri-nhieu-cong-trinh-cung-luc
+    title: "Quản trị nhiều công trình cùng lúc: góc nhìn cho ban giám đốc nhà thầu"
+    seoTitle: "Quản trị nhiều công trình cùng lúc cho nhà thầu"
+    seoDescription: "Quản trị nhiều công trình cùng lúc: cách ban giám đốc nhà thầu nhìn toàn danh mục dự án, phân bổ nguồn lực, cảnh báo sớm rủi ro và ra quyết định nhanh hơn."
+    summary: "Khi nhà thầu chạy song song nhiều công trình, ban giám đốc cần một góc nhìn danh mục: chỉ số chung, nhịp họp, cơ chế điều phối nguồn lực và cảnh báo sớm thay vì đi theo từng dự án."
+    tags: "Quản lý danh mục dự án, Nhà thầu xây dựng, Ban giám đốc, Phần mềm xây dựng, Điều phối nguồn lực"
+    figure:
+      type: cycle
+      title: "Nhịp quản trị danh mục công trình của ban giám đốc"
+      alt: "Sơ đồ vòng lặp quản trị nhiều công trình cùng lúc: cập nhật dữ liệu, chấm điểm sức khỏe dự án, họp danh mục, điều phối nguồn lực và theo dõi hành động"
+      caption: "Ban giám đốc không cần biết mọi chi tiết của từng công trường, nhưng cần một nhịp lặp đều đặn để thấy công trình nào đang lệch và quyết định kịp thời."
+      items:
+        - { title: "Cập nhật dữ liệu", text: "Chỉ huy trưởng cập nhật tiến độ, chi phí, khối lượng theo kỳ cố định" }
+        - { title: "Chấm sức khỏe dự án", text: "Mỗi công trình được gắn trạng thái xanh, vàng, đỏ theo tiêu chí chung" }
+        - { title: "Họp danh mục", text: "Ban giám đốc chỉ đi sâu vào các công trình vàng và đỏ" }
+        - { title: "Điều phối nguồn lực", text: "Chuyển nhân sự, máy, vốn giữa các công trình theo thứ tự ưu tiên" }
+        - { title: "Theo dõi hành động", text: "Mỗi quyết định có người chịu trách nhiệm và hạn hoàn thành" }
+    body: |
+      Khi một nhà thầu chỉ có hai hoặc ba công trình, giám đốc có thể nắm mọi thứ bằng điện thoại và những chuyến đi công trường. Nhưng khi số công trình chạy song song tăng lên, cách làm đó nhanh chóng quá tải. **Quản trị nhiều công trình cùng lúc** đòi hỏi ban giám đốc chuyển từ tư duy "quản lý từng dự án" sang tư duy "quản trị danh mục": nhìn toàn bộ các công trình như một rổ tài sản, so sánh được với nhau, phát hiện công trình đang lệch và phân bổ lại nguồn lực có giới hạn.
+
+      Bài viết này không đi vào kỹ thuật lập tiến độ hay kiểm soát chi phí của một công trình đơn lẻ, vì các chủ đề đó đã có trong bài [quản lý tiến độ công trình](/vi/kien-thuc/quan-ly-tien-do-cong-trinh) và [dự toán và kiểm soát chi phí dự án](/vi/kien-thuc/du-toan-va-kiem-soat-chi-phi-du-an). Trọng tâm ở đây là góc nhìn của tổng giám đốc, giám đốc tài chính và giám đốc điều hành dự án ở cấp công ty.
+
+      ![Sơ đồ vòng lặp quản trị nhiều công trình cùng lúc gồm cập nhật dữ liệu, chấm sức khỏe dự án, họp danh mục, điều phối nguồn lực và theo dõi hành động](/images/blog/multi-project-construction-portfolio-vi.webp)
+
+      ## Vì sao quản trị nhiều công trình khác hẳn quản lý một công trình
+
+      Một chỉ huy trưởng giỏi tập trung tối ưu công trình của mình: đủ người, đủ vật tư, đúng tiến độ. Ban giám đốc lại phải trả lời những câu hỏi khác:
+
+      - Trong tất cả công trình đang chạy, công trình nào có nguy cơ lỗ hoặc trễ hạn lớn nhất?
+      - Nếu chỉ còn một đội thi công giỏi hoặc một khoản vốn lưu động hạn chế, nên ưu tiên cho đâu?
+      - Dòng tiền toàn công ty trong vài tháng tới sẽ ra sao khi cộng tất cả công trình lại?
+      - Năng lực hiện tại có đủ để nhận thêm hợp đồng mới không?
+
+      Những câu hỏi này không thể trả lời bằng cách đọc lần lượt từng báo cáo công trình, vì mỗi chỉ huy trưởng báo cáo theo một kiểu, một mốc thời gian và một mức độ lạc quan khác nhau. Vấn đề cốt lõi là **khả năng so sánh**: nếu dữ liệu không cùng chuẩn, ban giám đốc sẽ ra quyết định dựa trên cảm giác và người nói to nhất trong cuộc họp.
+
+      ## Bộ chỉ số chung cho mọi công trình
+
+      Bước đầu tiên là thống nhất một bộ chỉ số ngắn mà mọi công trình đều phải báo cáo theo cùng định nghĩa. Không cần nhiều, nhưng phải nhất quán:
+
+      | Nhóm chỉ số | Câu hỏi trả lời | Ví dụ cách đo |
+      |---|---|---|
+      | Tiến độ | Công trình đang sớm hay trễ so với kế hoạch? | Khối lượng hoàn thành thực tế so với kế hoạch tại cùng thời điểm |
+      | Chi phí | Chi phí thực tế có vượt dự toán theo phần việc đã làm không? | Chi phí đã phát sinh so với dự toán của khối lượng đã thực hiện |
+      | Dòng tiền | Công trình đang đóng góp hay đang "hút" vốn của công ty? | Tiền đã thu từ chủ đầu tư trừ tiền đã chi, cộng công nợ đến hạn |
+      | Nghiệm thu, thanh toán | Khối lượng đã làm có được nghiệm thu và thu tiền kịp không? | Giá trị khối lượng đã làm nhưng chưa nghiệm thu, chưa xuất hồ sơ thanh toán |
+      | Phát sinh, rủi ro | Có vấn đề nào có thể làm thay đổi kết quả công trình? | Số phát sinh chưa được chủ đầu tư chấp thuận, sự cố an toàn, tranh chấp |
+
+      Điều quan trọng là định nghĩa phải được viết ra và áp dụng giống nhau. Ví dụ, "tiến độ hoàn thành" của công trình A tính theo giá trị, còn của công trình B tính theo số ngày đã trôi qua thì không thể đặt cạnh nhau.
+
+      ## Chấm điểm sức khỏe và nguyên tắc quản trị theo ngoại lệ
+
+      Với bộ chỉ số chung, công ty có thể gắn cho mỗi công trình một trạng thái đơn giản như xanh, vàng, đỏ. Ngưỡng cụ thể do ban giám đốc tự quyết định theo khẩu vị rủi ro, ví dụ:
+
+      - **Xanh:** tiến độ và chi phí nằm trong biên độ cho phép, không có phát sinh lớn treo quá lâu.
+      - **Vàng:** một chỉ số vượt ngưỡng cảnh báo, hoặc có khối lượng lớn đã làm nhưng chưa nghiệm thu.
+      - **Đỏ:** nhiều chỉ số cùng xấu đi, hoặc có rủi ro có thể làm công trình lỗ, trễ mốc hợp đồng.
+
+      Từ đó áp dụng nguyên tắc **quản trị theo ngoại lệ**: cuộc họp ban giám đốc không nghe lần lượt tất cả công trình mà chỉ đi sâu vào công trình vàng và đỏ. Công trình xanh chỉ cần xác nhận nhanh. Cách này giúp thời gian của lãnh đạo được dùng cho đúng chỗ, đồng thời tạo động lực để các chỉ huy trưởng giữ công trình ở trạng thái xanh.
+
+      Một lưu ý thực tế: trạng thái nên được tính từ dữ liệu, không để chỉ huy trưởng tự chọn màu. Nếu để tự đánh giá, nhiều công trình sẽ "xanh" cho đến ngày vấn đề bùng nổ.
+
+      ## Điều phối nguồn lực dùng chung giữa các công trình
+
+      Nhân sự chủ chốt, tổ đội thi công, máy móc thiết bị và vốn lưu động là những nguồn lực mà các công trình tranh nhau. Khi thiếu một cơ chế chung, nguồn lực thường chảy về công trình có người quản lý "mạnh tiếng" hơn, chứ chưa chắc là công trình quan trọng hơn.
+
+      Một số nguyên tắc giúp điều phối minh bạch hơn:
+
+      1. **Lập thứ tự ưu tiên công trình** dựa trên giá trị hợp đồng, mốc bàn giao cam kết, mức độ quan trọng của chủ đầu tư và rủi ro phạt hợp đồng.
+      2. **Có lịch phân bổ nguồn lực ở cấp công ty**: ai, máy nào, đang ở công trình nào và dự kiến rời đi khi nào. Bài [quản lý máy móc thiết bị thi công](/vi/kien-thuc/quan-ly-may-moc-thiet-bi-thi-cong) mô tả chi tiết cho riêng mảng thiết bị.
+      3. **Gom nhu cầu mua sắm**: khi nhiều công trình cần cùng loại vật tư, phòng mua hàng có thể đàm phán theo khối lượng lớn hơn thay vì từng công trình tự mua.
+      4. **Kế hoạch dòng tiền gộp**: phòng tài chính cộng nhu cầu chi và kế hoạch thu của tất cả công trình để biết tháng nào thiếu vốn, từ đó chủ động làm việc với ngân hàng hoặc đẩy nhanh hồ sơ thanh toán.
+
+      ## Nhịp họp và luồng thông tin cho ban giám đốc
+
+      Công cụ tốt mà không có nhịp vận hành thì vẫn không hiệu quả. Một nhịp đơn giản cho nhà thầu quy mô vừa có thể như sau:
+
+      - **Hằng ngày:** chỉ huy trưởng cập nhật nhật ký công trường, khối lượng, nhân công, sự cố.
+      - **Hằng tuần:** giám đốc dự án rà soát từng công trình mình phụ trách, xử lý vướng mắc trong thẩm quyền.
+      - **Hai tuần hoặc hằng tháng:** họp danh mục cấp ban giám đốc, đi sâu vào công trình vàng, đỏ và quyết định điều phối nguồn lực.
+      - **Hằng quý:** đánh giá lại năng lực, kế hoạch đấu thầu và lợi nhuận dự kiến của toàn danh mục.
+
+      Mỗi quyết định trong cuộc họp cần được ghi lại với người chịu trách nhiệm và hạn xử lý, rồi được kiểm tra ở cuộc họp sau. Nếu không, cuộc họp danh mục sẽ chỉ là nơi nghe báo cáo.
+
+      ## Hệ thống thông tin hỗ trợ quản trị danh mục
+
+      Để có số liệu so sánh được mà không bắt kế toán và văn phòng dự án tổng hợp thủ công mỗi tháng, dữ liệu cần được ghi nhận ngay tại nguồn: dự toán, hợp đồng, khối lượng, đề xuất vật tư, chi phí, nghiệm thu và thu tiền đều nằm trên cùng một hệ thống. Khi đó, bảng tổng hợp danh mục chỉ là một góc nhìn khác của cùng một bộ dữ liệu, không phải một file Excel riêng phải "đuổi" theo thực tế.
+
+      Các yêu cầu nên có ở một hệ thống phục vụ ban giám đốc:
+
+      - Bảng điều khiển toàn danh mục với trạng thái từng công trình và khả năng đi sâu xuống chi tiết.
+      - Cảnh báo tự động khi một chỉ số vượt ngưỡng đã định.
+      - Phân quyền rõ: chỉ huy trưởng thấy công trình của mình, ban giám đốc thấy toàn bộ.
+      - Lịch sử thay đổi để biết số liệu được cập nhật khi nào, bởi ai.
+
+      [ConBase](/vi/san-pham/conbase) được thiết kế theo hướng này: quản lý dự án, dự toán, vật tư, thầu phụ, hợp đồng và tài chính dự án trên một nền tảng, nên báo cáo danh mục được lấy trực tiếp từ dữ liệu vận hành. Bạn có thể xem thêm cách tiếp cận cho ngành tại trang [giải pháp cho ngành xây dựng](/vi/nganh-nghe/xay-dung).
+
+      ## Những sai lầm thường gặp
+
+      - **Bắt đầu bằng dashboard đẹp** trong khi dữ liệu nền vẫn nhập tay, chậm và không thống nhất.
+      - **Quá nhiều chỉ số**, khiến ai cũng báo cáo nhưng không ai hành động.
+      - **Không có ngưỡng rõ ràng**, nên công trình nào cũng "đang ổn" cho đến khi quá muộn.
+      - **Họp danh mục nhưng không ra quyết định**, hoặc quyết định không được theo dõi.
+
+      ## Câu hỏi thường gặp
+
+      ### Bao nhiêu công trình thì nên bắt đầu quản trị theo danh mục?
+
+      Không có con số cố định. Dấu hiệu rõ nhất là khi ban giám đốc không còn trả lời nhanh được câu hỏi "công trình nào đang có vấn đề lớn nhất" mà phải đi hỏi nhiều người.
+
+      ### Có cần thay toàn bộ phần mềm đang dùng không?
+
+      Không nhất thiết. Có thể bắt đầu bằng việc thống nhất bộ chỉ số và quy trình cập nhật, sau đó chuyển dần các nghiệp vụ cốt lõi lên một nền tảng chung để giảm tổng hợp thủ công.
+
+      ### Ai nên sở hữu bảng điều khiển danh mục?
+
+      Thường là văn phòng quản lý dự án hoặc phòng kế hoạch, phối hợp với tài chính. Họ chịu trách nhiệm về định nghĩa chỉ số và chất lượng dữ liệu, còn ban giám đốc chịu trách nhiệm ra quyết định.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc liệt kê các công trình đang chạy, chọn năm chỉ số chung và thử chấm trạng thái trong một kỳ họp. Nếu bạn muốn trao đổi cách số hóa toàn bộ luồng dữ liệu từ công trường đến ban giám đốc, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: multi-project-construction-portfolio
+    title: "Running many construction projects at once: a contractor leadership view"
+    seoTitle: "Managing multiple construction projects at once"
+    seoDescription: "Managing multiple construction projects at once: how contractor leaders compare sites, share scarce resources, spot trouble early and decide faster."
+    summary: "When a contractor runs many sites in parallel, leadership needs a portfolio view: shared metrics, a meeting rhythm, clear rules for sharing resources and early warnings."
+    tags: "Project portfolio, Construction contractors, Executive management, Construction software, Resource planning"
+    figure:
+      type: cycle
+      title: "The leadership rhythm for a construction portfolio"
+      alt: "Cycle diagram for managing multiple construction projects: update data, score project health, portfolio review, reallocate resources and track actions"
+      caption: "Leaders do not need every site detail, but they do need a steady rhythm that shows which projects are drifting and prompts timely decisions."
+      items:
+        - { title: "Update data", text: "Site managers update progress, cost and quantities on a fixed cycle" }
+        - { title: "Score project health", text: "Each project gets green, amber or red status against shared criteria" }
+        - { title: "Portfolio review", text: "Leadership digs into amber and red projects only" }
+        - { title: "Reallocate resources", text: "Move people, equipment and cash between sites by priority" }
+        - { title: "Track actions", text: "Every decision has an owner and a due date" }
+    body: |
+      With two or three sites, a contractor's managing director can keep everything in their head, on the phone and in weekly site visits. As the number of parallel projects grows, that approach breaks down. **Managing multiple construction projects at once** requires leadership to move from managing individual projects to governing a portfolio: seeing every site side by side, spotting the ones that are drifting and deciding where limited people, equipment and cash should go.
+
+      This article does not cover scheduling or cost control on a single site; those are covered in [construction schedule tracking](/en/insights/construction-schedule-tracking) and [construction cost estimation and control](/en/insights/construction-cost-estimation-control). The focus here is the view from the CEO, CFO and operations director.
+
+      ![Cycle diagram of managing multiple construction projects: update data, score project health, portfolio review, reallocate resources and track actions](/images/blog/multi-project-construction-portfolio-en.webp)
+
+      ## Why a portfolio is not just many projects
+
+      A good site manager optimises their own project. Leadership has different questions:
+
+      - Across all live projects, which one carries the biggest risk of loss or delay?
+      - If there is only one strong crew or a limited pool of working capital, where should it go?
+      - What will company-wide cash flow look like over the next few months?
+      - Do we have the capacity to take on another contract?
+
+      You cannot answer these by reading each site report in turn, because every site manager reports in a different format, on a different date and with a different degree of optimism. The core problem is **comparability**. Without a common standard, decisions get made on gut feel and on whoever speaks loudest in the meeting.
+
+      ## A shared set of metrics for every site
+
+      Start by agreeing a short list of metrics that every project reports using the same definitions:
+
+      | Metric group | Question it answers | Example measure |
+      |---|---|---|
+      | Progress | Is the project ahead of or behind plan? | Actual completed quantities against planned at the same date |
+      | Cost | Is actual cost above budget for the work done? | Cost incurred against the budget for work performed |
+      | Cash | Is the project funding itself or draining company cash? | Cash received minus cash paid, plus payables falling due |
+      | Billing | Is completed work being certified and billed on time? | Value of work done but not yet certified or invoiced |
+      | Risk | Is anything likely to change the outcome? | Unapproved variations, safety incidents, open disputes |
+
+      Write the definitions down. If one site measures progress by value and another by elapsed days, the numbers cannot sit in the same table.
+
+      ## Health scoring and management by exception
+
+      With shared metrics, each project can carry a simple status. Leadership sets the thresholds to match its risk appetite, for example:
+
+      - **Green:** progress and cost within tolerance, no large variations left pending too long.
+      - **Amber:** one metric past a warning threshold, or a large block of uncertified work.
+      - **Red:** several metrics deteriorating together, or a risk that could push the project into loss or past a contractual milestone.
+
+      Then apply **management by exception**: the leadership meeting does not walk through every site, it digs into amber and red. Green projects get a quick confirmation. Status should be calculated from data rather than chosen by the site manager; self-assessed projects tend to stay green right up to the day the problem surfaces.
+
+      ## Sharing scarce resources across sites
+
+      Key staff, crews, equipment and working capital are contested between projects. Without a company-level mechanism, they tend to flow to whichever manager pushes hardest, not to the project that matters most. A few principles help:
+
+      1. **Rank projects** by contract value, committed handover dates, client importance and penalty exposure.
+      2. **Keep a company-level allocation plan** showing who and which machines are on which site and when they are expected to move. See [construction equipment management](/en/insights/construction-equipment-management) for the equipment side.
+      3. **Pool purchasing** when several sites need the same materials, so procurement can negotiate on combined volume.
+      4. **Consolidate the cash plan** so finance can see which months are short and act early with lenders or push billing forward.
+
+      ## A meeting rhythm that drives decisions
+
+      Tools without a rhythm achieve little. A simple cadence for a mid-sized contractor:
+
+      - **Daily:** site managers update the site diary, quantities, labour and incidents.
+      - **Weekly:** project directors review their own sites and resolve issues within their authority.
+      - **Fortnightly or monthly:** a leadership portfolio review focused on amber and red projects and on reallocation.
+      - **Quarterly:** a review of capacity, the bidding pipeline and expected portfolio margin.
+
+      Record each decision with an owner and a deadline, and check it at the next meeting. Otherwise the review becomes a listening exercise.
+
+      ## Systems that make the portfolio view possible
+
+      To get comparable numbers without finance and the project office consolidating spreadsheets every month, data must be captured at source: estimates, contracts, quantities, material requests, costs, certifications and receipts all on one platform. The portfolio dashboard then becomes simply another view of the same data. Useful capabilities include:
+
+      - A portfolio dashboard with status per project and drill-down to detail.
+      - Automatic alerts when a metric crosses its threshold.
+      - Role-based access: site managers see their projects, leadership sees everything.
+      - An audit trail of who changed what and when.
+
+      [ConBase](/en/products/conbase) follows this approach, managing projects, estimates, materials, subcontractors, contracts and project finance on one platform so portfolio reporting comes straight from operational data. More on the sector at [construction industry solutions](/en/industries/construction).
+
+      ## Common mistakes
+
+      - **Starting with a polished dashboard** while the underlying data is still typed in late and inconsistently.
+      - **Too many metrics**, so everyone reports and nobody acts.
+      - **No clear thresholds**, so every project looks fine until it is too late.
+      - **Reviews without decisions**, or decisions nobody follows up.
+
+      ## Frequently asked questions
+
+      ### How many projects before portfolio management is worth it?
+
+      There is no magic number. The clearest sign is when leadership can no longer quickly answer which project has the biggest problem without calling several people.
+
+      ### Do we need to replace all our current software?
+
+      Not necessarily. Start by agreeing metrics and an update routine, then move core processes onto a shared platform to cut manual consolidation.
+
+      ### Who should own the portfolio dashboard?
+
+      Usually the project management office or planning team, working with finance. They own metric definitions and data quality; leadership owns the decisions.
+
+      ## Next steps
+
+      List your live projects, pick five shared metrics and try scoring them in one review cycle. To discuss digitising the full flow from site to boardroom, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-construction-labor-management
+  category: construction-technology
+  date: "2025-11-06"
+  sort: 231
+  cover: /images/blog/construction-labor-management.webp
+  coverIcon: HardHat
+  vi:
+    slug: quan-ly-nhan-cong-to-doi-thi-cong
+    title: "Quản lý nhân công và tổ đội thi công: chấm công, khối lượng và thanh toán"
+    seoTitle: "Quản lý nhân công, tổ đội thi công: chấm công, khoán"
+    seoDescription: "Quản lý nhân công và tổ đội thi công: cách chấm công tại công trường, giao khoán khối lượng, đối chiếu nghiệm thu nội bộ và thanh toán cho tổ đội minh bạch."
+    summary: "Chi phí nhân công là khoản dễ thất thoát nhất ở công trường. Bài viết hướng dẫn quản lý tổ đội từ hồ sơ, chấm công, giao khoán đến đối chiếu khối lượng và thanh toán."
+    tags: "Quản lý nhân công, Tổ đội thi công, Chấm công công trường, Giao khoán, Chi phí nhân công"
+    figure:
+      type: steps
+      title: "Quy trình quản lý nhân công và tổ đội thi công"
+      alt: "Sơ đồ các bước quản lý nhân công tổ đội thi công: lập hồ sơ tổ đội, giao khoán, chấm công tại công trường, nghiệm thu nội bộ và thanh toán"
+      caption: "Mỗi khoản thanh toán cho tổ đội nên truy ngược được về hợp đồng khoán, ngày công và khối lượng đã nghiệm thu."
+      items:
+        - { title: "Lập hồ sơ tổ đội", text: "Tổ trưởng, thành viên, giấy tờ, chứng chỉ an toàn, tài khoản nhận tiền" }
+        - { title: "Giao khoán", text: "Phiếu giao việc ghi rõ phạm vi, đơn giá, khối lượng dự kiến, thời hạn" }
+        - { title: "Chấm công tại chỗ", text: "Điểm danh theo ngày tại công trường, có ảnh và vị trí" }
+        - { title: "Nghiệm thu nội bộ", text: "Kỹ thuật xác nhận khối lượng và chất lượng phần việc đã làm" }
+        - { title: "Thanh toán", text: "Đối chiếu, trừ tạm ứng, duyệt chi và lưu hồ sơ theo công trình" }
+    body: |
+      Ở nhiều nhà thầu, vật tư được kiểm soát khá chặt bằng phiếu nhập xuất, nhưng **quản lý nhân công và tổ đội thi công** vẫn dựa vào sổ tay của tổ trưởng và vài tin nhắn gửi chỉ huy trưởng. Đến cuối kỳ, công ty nhận một bảng tổng hợp ngày công và khối lượng khó kiểm chứng, trong khi chi phí nhân công lại chiếm phần đáng kể trong giá thành công trình. Đây là nơi dễ phát sinh tranh cãi, thanh toán trùng và thất thoát nhất.
+
+      Bài viết tập trung vào tổ đội nhân công trực tiếp hoặc nhân công khoán mà nhà thầu tự quản lý. Với các đơn vị nhận thầu lại cả phần việc kèm vật tư, bạn có thể xem bài [quản lý thầu phụ](/vi/kien-thuc/quan-ly-thau-phu).
+
+      ![Sơ đồ các bước quản lý nhân công và tổ đội thi công từ lập hồ sơ, giao khoán, chấm công, nghiệm thu nội bộ đến thanh toán](/images/blog/construction-labor-management-vi.webp)
+
+      ## Ba hình thức sử dụng nhân công phổ biến và rủi ro của từng loại
+
+      Trước khi số hóa, cần phân biệt rõ hình thức sử dụng nhân công, vì mỗi hình thức cần cách ghi nhận và thanh toán khác nhau:
+
+      | Hình thức | Cách tính tiền | Rủi ro chính | Dữ liệu cần ghi nhận |
+      |---|---|---|---|
+      | Công nhật | Theo ngày công, giờ công | Khai khống ngày công, năng suất thấp | Điểm danh hằng ngày, công việc thực hiện |
+      | Khoán khối lượng | Theo khối lượng nghiệm thu nhân đơn giá | Đo khối lượng không chuẩn, thanh toán vượt | Phiếu giao khoán, biên bản nghiệm thu nội bộ |
+      | Khoán gọn hạng mục | Trọn gói theo hạng mục | Phạm vi mơ hồ, phát sinh tranh cãi | Phạm vi chi tiết, mốc thanh toán theo tiến độ |
+
+      Trên thực tế, một công trình thường dùng cả ba. Điều quan trọng là mỗi tổ đội ở mỗi phần việc phải được gắn với một hình thức rõ ràng ngay từ đầu.
+
+      ## Hồ sơ tổ đội: nền móng của mọi kiểm soát
+
+      Nhiều vấn đề phát sinh chỉ vì công ty không biết chính xác ai đang làm việc trên công trường. Hồ sơ tổ đội tối thiểu nên có:
+
+      - Tổ trưởng, số điện thoại, thông tin giấy tờ tùy thân.
+      - Danh sách thành viên và tay nghề chính (cốp pha, cốt thép, xây trát, điện nước…).
+      - Chứng chỉ huấn luyện an toàn còn hiệu lực với những công việc yêu cầu.
+      - Tài khoản nhận tiền, ưu tiên chuyển khoản thay vì tiền mặt.
+      - Lịch sử làm việc: công trình đã tham gia, đánh giá chất lượng và tiến độ.
+
+      Lịch sử đánh giá giúp chỉ huy trưởng các công trình sau chọn được tổ đội phù hợp, thay vì phụ thuộc vào quan hệ cá nhân. Về nghĩa vụ hợp đồng lao động, bảo hiểm và thuế với từng nhóm lao động, doanh nghiệp cần áp dụng theo quy định hiện hành và nên tham khảo ý kiến bộ phận nhân sự, kế toán hoặc chuyên gia pháp lý.
+
+      ## Chấm công tại công trường: đơn giản nhưng phải kiểm chứng được
+
+      Công trường không phải văn phòng, nên máy chấm công cố định thường không phù hợp: lối ra vào thay đổi, bụi bẩn, mất điện. Cách làm khả thi hơn là **chấm công qua điện thoại của tổ trưởng hoặc cán bộ kỹ thuật**:
+
+      1. Đầu ca, tổ trưởng điểm danh thành viên có mặt, kèm ảnh tập thể tại vị trí làm việc.
+      2. Hệ thống ghi nhận thời gian và vị trí, so với phạm vi công trường đã khai báo.
+      3. Cán bộ kỹ thuật xác nhận trong ngày, ghi chú nếu có người về sớm hoặc làm thêm giờ.
+      4. Dữ liệu gắn với công trình và hạng mục, để biết ngày công thực sự dùng cho phần việc nào.
+
+      Nguyên tắc then chốt là **xác nhận trong ngày**. Ngày công được xác nhận sau một tuần gần như không còn ai nhớ chính xác. Cách tiếp cận này tương tự bài [chấm công đa chi nhánh](/vi/kien-thuc/cham-cong-da-chi-nhanh), nhưng ở công trường cần linh hoạt hơn về thiết bị và vị trí.
+
+      ## Giao khoán và đo khối lượng: tách rõ "làm được" và "được thanh toán"
+
+      Với nhân công khoán, mọi tranh cãi đều xoay quanh khối lượng. Một phiếu giao khoán tốt cần ghi:
+
+      - Phạm vi công việc cụ thể, gắn với bản vẽ hoặc hạng mục trong dự toán.
+      - Đơn giá, đơn vị tính và cách đo.
+      - Khối lượng dự kiến và thời hạn hoàn thành.
+      - Tiêu chí chất lượng để được nghiệm thu, các khoản bị trừ nếu phải làm lại.
+
+      Đến kỳ, cán bộ kỹ thuật nghiệm thu nội bộ khối lượng đã làm đạt yêu cầu. Chỉ khối lượng này mới được đưa vào thanh toán. Khi khối lượng nghiệm thu với tổ đội được đặt cạnh khối lượng nhà thầu nghiệm thu với chủ đầu tư, ban chỉ huy sẽ thấy ngay hạng mục nào đang trả cho tổ đội nhiều hơn mức được chủ đầu tư thanh toán, một tín hiệu sớm của lỗ hạng mục. Phần nghiệm thu với chủ đầu tư được trình bày trong bài [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong).
+
+      ## Thanh toán cho tổ đội: đối chiếu trước khi chi
+
+      Một bảng thanh toán tổ đội rõ ràng nên trình bày:
+
+      - Tổng giá trị theo ngày công đã xác nhận hoặc khối lượng đã nghiệm thu.
+      - Các khoản tạm ứng đã nhận trong kỳ và lũy kế.
+      - Các khoản khấu trừ: làm hỏng, vi phạm an toàn, vật tư dùng vượt định mức nếu có thỏa thuận.
+      - Số còn được thanh toán và lũy kế từ đầu hợp đồng khoán.
+
+      Luồng duyệt thường đi từ chỉ huy trưởng, qua phòng kỹ thuật hoặc quản lý dự án, đến kế toán. Khi các bước này nằm trên hệ thống, kế toán không phải đối chiếu lại từ đầu, và tổ trưởng cũng có thể xem trạng thái thanh toán của mình, giảm hẳn các cuộc gọi hỏi tiền.
+
+      ## Chỉ số theo dõi chi phí nhân công
+
+      Khi dữ liệu đã đi vào nề nếp, ban chỉ huy và ban giám đốc có thể theo dõi:
+
+      - Chi phí nhân công thực tế so với dự toán nhân công theo hạng mục.
+      - Năng suất: khối lượng đạt được trên mỗi ngày công ở các tổ đội làm cùng loại việc.
+      - Tỷ lệ ngày công không gắn được với hạng mục cụ thể, dấu hiệu của việc ghi nhận lỏng lẻo.
+      - Tạm ứng còn treo chưa được trừ vào khối lượng.
+
+      So sánh năng suất giữa các tổ đội và các công trình là cơ sở để đàm phán đơn giá và chọn tổ đội cho dự án sau.
+
+      ## Những sai lầm thường gặp khi siết quản lý nhân công
+
+      - **Chỉ siết ở khâu thanh toán:** nếu ngày công và khối lượng không được xác nhận hằng ngày, đến kỳ thanh toán kế toán chỉ có thể tin vào bảng tổng hợp của tổ trưởng.
+      - **Một người vừa chấm công vừa duyệt chi:** cần tách người ghi nhận, người xác nhận và người duyệt để giảm rủi ro thông đồng.
+      - **Phiếu giao khoán chung chung:** những cụm từ như "làm phần thô tầng ba" mà không có khối lượng, bản vẽ đi kèm gần như chắc chắn dẫn đến tranh cãi.
+      - **Không trừ tạm ứng đúng hạn:** tạm ứng để treo lâu khiến tổ đội nhận vượt giá trị thực làm, và rất khó thu hồi khi tổ rời công trường.
+      - **Áp dụng đồng loạt cho mọi công trình ngay từ đầu:** nên thí điểm ở một công trình, điều chỉnh mẫu biểu cho sát thực tế rồi mới nhân rộng.
+
+      ## Công cụ hỗ trợ
+
+      Nhân công liên quan cùng lúc đến công trường, kỹ thuật, nhân sự và kế toán, nên một bảng tính riêng lẻ khó đáp ứng. [ConBase](/vi/san-pham/conbase) quản lý tổ đội, giao khoán, khối lượng và chi phí theo từng công trình; còn với lao động có hợp đồng dài hạn cần tính lương, bảo hiểm, [HrOnline](/vi/san-pham/hronline) đảm nhận phần nhân sự và tiền lương. Hai luồng dữ liệu này nên được kết nối để chi phí nhân công phản ánh đầy đủ vào giá thành công trình.
+
+      ## Câu hỏi thường gặp
+
+      ### Tổ trưởng không quen dùng điện thoại thông minh thì sao?
+
+      Giao việc chấm công cho cán bộ kỹ thuật hoặc thủ kho công trường, và thiết kế màn hình thật đơn giản: chọn tổ, đánh dấu người có mặt, chụp ảnh. Đào tạo tại chỗ trong một buổi thường là đủ.
+
+      ### Có nên thanh toán cho tổ đội bằng tiền mặt?
+
+      Nên hạn chế. Chuyển khoản tạo dấu vết rõ ràng, giảm rủi ro thất thoát và giúp đối chiếu dễ hơn. Các yêu cầu về chứng từ chi phí cần tuân theo quy định hiện hành.
+
+      ### Làm sao tránh thanh toán vượt khối lượng?
+
+      Luôn đặt lũy kế khối lượng thanh toán cho tổ đội cạnh khối lượng hợp đồng khoán và khối lượng đã nghiệm thu với chủ đầu tư; hệ thống nên cảnh báo khi vượt.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một công trình đang chạy, chuẩn hóa hồ sơ tổ đội và phiếu giao khoán, rồi thử chấm công qua điện thoại trong một tháng. Để được tư vấn cách số hóa toàn bộ luồng nhân công gắn với chi phí công trình, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-labor-management
+    title: "Managing construction crews: attendance, work quantities and pay"
+    seoTitle: "Construction labour management: crews and pay"
+    seoDescription: "Construction labour management for contractors: site attendance, piecework packages, internal quantity sign-off and transparent crew payments in one flow."
+    summary: "Labour is one of the easiest site costs to lose control of. This guide covers crew records, site attendance, piecework packages, quantity sign-off and payment."
+    tags: "Construction labour, Site crews, Site attendance, Piecework, Labour cost"
+    figure:
+      type: steps
+      title: "Construction crew management process"
+      alt: "Step diagram of construction labour management: crew records, work packages, on-site attendance, internal sign-off and crew payment"
+      caption: "Every payment to a crew should trace back to a work package, confirmed attendance and signed-off quantities."
+      items:
+        - { title: "Crew records", text: "Leader, members, IDs, safety training and payment account" }
+        - { title: "Work packages", text: "Scope, unit rate, expected quantity and deadline in writing" }
+        - { title: "On-site attendance", text: "Daily roll call on site with photo and location" }
+        - { title: "Internal sign-off", text: "Engineers confirm quantity and quality of completed work" }
+        - { title: "Payment", text: "Reconcile, deduct advances, approve and file by project" }
+    body: |
+      Many contractors control materials tightly with goods receipts and issue slips, yet **construction labour management** still runs on a crew leader's notebook and a few messages to the site manager. At period end the company receives a summary of days worked and quantities that is hard to verify, even though labour is a substantial part of project cost. It is where disputes, double payments and leakage most often happen.
+
+      This article covers direct and piecework crews that the contractor manages itself. For trade contractors who supply both labour and materials, see [subcontractor management](/en/insights/subcontractor-management).
+
+      ![Step diagram of construction labour management from crew records and work packages to on-site attendance, internal sign-off and payment](/images/blog/construction-labor-management-en.webp)
+
+      ## Three ways of engaging labour, three different risks
+
+      | Arrangement | How pay is calculated | Main risk | Data to capture |
+      |---|---|---|---|
+      | Day rate | Days or hours worked | Inflated attendance, low output | Daily roll call and tasks done |
+      | Piecework | Signed-off quantity times unit rate | Loose measurement, overpayment | Work package, internal sign-off record |
+      | Lump-sum package | Fixed price per work item | Vague scope, disputes | Detailed scope, progress-based milestones |
+
+      Most sites use all three. What matters is that every crew on every work item is tied to one arrangement from day one.
+
+      ## Crew records: the basis of all control
+
+      Many problems start because the company does not know exactly who is on site. A minimum crew record includes:
+
+      - Crew leader, phone number and ID details.
+      - Members and main trades (formwork, rebar, masonry, MEP and so on).
+      - Valid safety training where the work requires it.
+      - A bank account for payment, preferred over cash.
+      - Work history: past projects and ratings for quality and speed.
+
+      Ratings help future site managers pick crews on evidence rather than personal contacts. Obligations around labour contracts, insurance and tax differ by worker group; apply them under current regulations and check with HR, accounting or legal advisers.
+
+      ## Site attendance that can be verified
+
+      Fixed time clocks rarely work on site: access points move, dust and power cuts are common. A more practical approach is **attendance on the crew leader's or site engineer's phone**:
+
+      1. At the start of the shift, the leader marks who is present and takes a group photo at the work location.
+      2. The system records time and location and checks them against the site boundary.
+      3. The site engineer confirms the same day and notes early departures or overtime.
+      4. Each record is linked to a project and work item, so you know which task the labour went into.
+
+      The key rule is **same-day confirmation**; a week later nobody remembers exactly. The idea mirrors [multi-branch timekeeping](/en/insights/multi-branch-timekeeping), with more flexibility on devices and location.
+
+      ## Work packages and quantities: separate "done" from "payable"
+
+      For piecework, every dispute is about quantity. A good work package states:
+
+      - The specific scope, linked to drawings or estimate items.
+      - Unit rate, unit of measure and measurement method.
+      - Expected quantity and deadline.
+      - Acceptance criteria and deductions for rework.
+
+      Each period, the site engineer signs off quantities that meet the standard, and only those are payable. Placing crew quantities next to the quantities certified by the client shows immediately where you are paying crews more than the client is paying you, an early sign of a loss-making item. Client certification is covered in [construction progress payment](/en/insights/construction-progress-payment).
+
+      ## Paying crews: reconcile before you pay
+
+      A clear crew payment sheet shows:
+
+      - Total value from confirmed days or signed-off quantities.
+      - Advances in the period and to date.
+      - Deductions for rework, safety breaches or excess material use where agreed.
+      - Amount payable now and cumulative paid against the package.
+
+      Approval usually runs from site manager to the project or technical team and then accounts. With these steps in one system, accounts no longer re-check everything from scratch, and crew leaders can see payment status themselves.
+
+      ## Metrics worth tracking
+
+      - Actual labour cost against the labour budget per work item.
+      - Productivity: output per labour day across crews doing similar work.
+      - Labour days not tied to any work item, a sign of loose recording.
+      - Open advances not yet offset against quantities.
+
+      Comparing productivity across crews and sites gives you a basis for negotiating rates and choosing crews next time.
+
+      ## Common mistakes when tightening labour control
+
+      - **Controlling only at payment time:** if days and quantities are not confirmed daily, accounts can only trust the crew leader's summary at period end.
+      - **One person records, confirms and approves:** separate these roles to reduce the risk of collusion.
+      - **Vague work packages:** wording like "structure for level three" with no quantities or drawings almost guarantees a dispute.
+      - **Advances left open:** advances that are not offset on time mean crews receive more than the value of their work, and recovery is hard once they leave site.
+      - **Rolling out everywhere at once:** pilot on one project, adjust the forms to reality, then scale.
+
+      Each of these is easy to fix on paper but needs discipline on site. A short weekly check by the project director, looking only at exceptions such as unconfirmed days, unsigned quantities and overdue advances, keeps the routine alive after the initial enthusiasm fades.
+
+      ## Tools that help
+
+      Labour touches the site, engineering, HR and accounts at once. [ConBase](/en/products/conbase) manages crews, work packages, quantities and costs per project, while [HrOnline](/en/products/hronline) handles payroll and insurance for long-term employees. Linking the two ensures labour cost is fully reflected in project cost.
+
+      ## Frequently asked questions
+
+      ### What if crew leaders are not comfortable with smartphones?
+
+      Let a site engineer or storekeeper take attendance, and keep the screen simple: pick the crew, tick who is present, take a photo. One on-site session is usually enough training.
+
+      ### Should crews be paid in cash?
+
+      Avoid it where possible. Bank transfers leave a clear trail and make reconciliation easier. Documentation requirements for expenses follow current regulations.
+
+      ### How do we avoid paying for more than was done?
+
+      Always compare cumulative quantities paid to the crew against the package quantity and quantities certified by the client, and have the system warn on overruns.
+
+      ## Next steps
+
+      Pick one live project, standardise crew records and work packages, and trial phone-based attendance for a month. To discuss digitising labour end to end and tying it to project cost, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-sales-team-management
+  category: real-estate-technology
+  date: "2025-11-09"
+  sort: 232
+  cover: /images/blog/real-estate-sales-team-management.webp
+  coverIcon: Users
+  vi:
+    slug: quan-ly-doi-ngu-kinh-doanh-bat-dong-san
+    title: "Quản lý đội ngũ kinh doanh bất động sản: phân khách, giỏ hàng và hiệu suất"
+    seoTitle: "Quản lý đội ngũ kinh doanh bất động sản hiệu quả"
+    seoDescription: "Quản lý đội ngũ kinh doanh bất động sản: quy tắc phân khách công bằng, quyền truy cập giỏ hàng, nhịp hoạt động hằng ngày và cách đo hiệu suất từng chuyên viên."
+    summary: "Đội kinh doanh bất động sản hiệu quả cần luật chơi rõ: phân khách công bằng, giỏ hàng cập nhật tức thời, hoạt động được ghi nhận và hiệu suất đo bằng dữ liệu thay vì cảm tính."
+    tags: "Quản lý đội ngũ kinh doanh, Bất động sản, Phân bổ khách hàng, CRM bất động sản, Hiệu suất bán hàng"
+    figure:
+      type: layers
+      title: "Bốn lớp nền tảng của một đội kinh doanh bất động sản"
+      alt: "Sơ đồ các lớp quản lý đội ngũ kinh doanh bất động sản: hiệu suất và huấn luyện, nhịp hoạt động, phân khách và giỏ hàng, dữ liệu khách hàng tập trung"
+      caption: "Đo hiệu suất chỉ có ý nghĩa khi ba lớp bên dưới đã vững: dữ liệu khách tập trung, luật phân khách rõ và hoạt động được ghi nhận đều đặn."
+      items:
+        - { title: "Hiệu suất và huấn luyện", text: "Chỉ số theo từng người, nhóm; huấn luyện dựa trên điểm nghẽn thực tế" }
+        - { title: "Nhịp hoạt động", text: "Cuộc gọi, lịch hẹn, dẫn khách xem nhà được ghi nhận hằng ngày" }
+        - { title: "Phân khách và giỏ hàng", text: "Luật phân khách công bằng, giỏ hàng cập nhật theo thời gian thực" }
+        - { title: "Dữ liệu khách tập trung", text: "Mọi khách hàng nằm trên một hệ thống, không nằm trong điện thoại cá nhân" }
+    body: |
+      Đội kinh doanh là bộ phận tạo ra doanh thu trực tiếp cho chủ đầu tư và đơn vị phân phối, nhưng cũng là bộ phận khó quản lý nhất: nhân sự biến động, cạnh tranh nội bộ gay gắt, khách hàng nằm trong điện thoại cá nhân. **Quản lý đội ngũ kinh doanh bất động sản** hiệu quả không chỉ là đặt chỉ tiêu và thưởng nóng, mà là xây dựng một "luật chơi" minh bạch về phân khách, quyền tiếp cận giỏ hàng và cách đo hiệu suất.
+
+      Bài viết dành cho giám đốc kinh doanh, trưởng phòng và trưởng nhóm tại chủ đầu tư hoặc công ty môi giới có đội bán hàng nội bộ. Việc quản lý các sàn, đại lý bên ngoài đã được trình bày trong bài [quản lý sàn, đại lý phân phối](/vi/kien-thuc/quan-ly-san-dai-ly-phan-phoi), còn cách tính thưởng chi tiết nằm ở bài [quản lý hoa hồng môi giới](/vi/kien-thuc/quan-ly-hoa-hong-moi-gioi).
+
+      ![Sơ đồ bốn lớp quản lý đội ngũ kinh doanh bất động sản gồm dữ liệu khách tập trung, phân khách và giỏ hàng, nhịp hoạt động, hiệu suất và huấn luyện](/images/blog/real-estate-sales-team-management-vi.webp)
+
+      ## Những vấn đề quen thuộc của đội kinh doanh bất động sản
+
+      Nếu ban lãnh đạo nghe thấy những câu sau thường xuyên, đó là dấu hiệu luật chơi chưa rõ:
+
+      - "Khách này em chăm từ trước, sao lại giao cho bạn khác?" – tranh chấp khách giữa các chuyên viên.
+      - "Căn này báo còn, em dẫn khách đến thì đã có người giữ." – giỏ hàng không cập nhật kịp.
+      - "Em nghỉ thì khách cũng đi theo em." – dữ liệu khách nằm ngoài hệ thống của công ty.
+      - "Tháng này nhóm em không có khách." – không biết vấn đề nằm ở nguồn khách hay ở năng lực chốt.
+
+      Mỗi vấn đề đều có thể giải quyết bằng một quy tắc rõ ràng cộng với một hệ thống ghi nhận dữ liệu đáng tin cậy.
+
+      ## Dữ liệu khách hàng phải thuộc về công ty
+
+      Nguyên tắc đầu tiên: mọi khách hàng tiềm năng, dù đến từ quảng cáo của công ty hay quan hệ cá nhân của chuyên viên, đều được ghi nhận trên hệ thống chung ngay từ lần tiếp xúc đầu tiên. Điều này không nhằm tước quyền lợi của chuyên viên, mà để:
+
+      - Xác định ai là người chăm sóc trước, làm cơ sở giải quyết tranh chấp.
+      - Giữ lịch sử tương tác khi nhân sự nghỉ việc hoặc chuyển nhóm.
+      - Đo được nguồn khách và hiệu quả chăm sóc.
+
+      Để chuyên viên sẵn lòng nhập dữ liệu, hệ thống phải bảo vệ quyền lợi của họ: khách đã đăng ký và đang được chăm sóc tích cực sẽ được "giữ" cho người đó trong một khoảng thời gian nhất định. Kinh nghiệm thúc đẩy việc sử dụng hệ thống có trong bài [để đội sales sử dụng CRM](/vi/kien-thuc/de-doi-sales-su-dung-crm).
+
+      ## Luật phân khách công bằng và minh bạch
+
+      Khách đến từ nguồn của công ty (quảng cáo, sự kiện, tổng đài) cần được phân bổ theo quy tắc ai cũng biết trước. Một số cách phổ biến:
+
+      | Cách phân khách | Ưu điểm | Lưu ý |
+      |---|---|---|
+      | Xoay vòng lần lượt | Đơn giản, công bằng về số lượng | Không tính đến năng lực, dễ lãng phí khách tốt |
+      | Theo năng lực, kết quả gần đây | Khách tốt đến tay người chốt giỏi | Người mới khó có cơ hội, cần cơ chế bù |
+      | Theo khu vực, dòng sản phẩm | Chuyên viên am hiểu sâu sản phẩm | Cần cân đối khi một dự án "nóng" hơn dự án khác |
+      | Nhận khách chủ động có giới hạn | Tạo động lực phản hồi nhanh | Phải giới hạn số khách đang giữ mỗi người |
+
+      Dù chọn cách nào, cần quy định thêm: thời gian tối đa để liên hệ khách sau khi được phân, điều kiện thu hồi khách nếu không chăm sóc, và quy trình xử lý khi hai người cùng khai báo một khách. Tất cả nên được hệ thống thực thi tự động thay vì phụ thuộc vào trưởng nhóm.
+
+      ## Giỏ hàng: một nguồn sự thật cho cả đội
+
+      Bán sai căn đã giữ chỗ, báo giá theo chính sách cũ là lỗi gây mất uy tín nghiêm trọng. Đội kinh doanh cần nhìn thấy cùng một giỏ hàng, với trạng thái từng căn cập nhật ngay khi có thay đổi: còn trống, đang giữ chỗ, đã đặt cọc, đã ký hợp đồng. Quy định ai được giữ chỗ, giữ trong bao lâu và tự động nhả căn khi hết hạn cũng cần thống nhất. Chi tiết về quản lý trạng thái căn có trong bài [quản lý giỏ hàng bất động sản](/vi/kien-thuc/quan-ly-gio-hang-bat-dong-san).
+
+      ## Nhịp hoạt động hằng ngày và hằng tuần
+
+      Kết quả bán hàng bất động sản có độ trễ lớn: một giao dịch có thể mất nhiều tuần. Nếu chỉ nhìn doanh số, nhà quản lý luôn phản ứng muộn. Vì vậy cần theo dõi **chỉ số hoạt động** dẫn tới kết quả:
+
+      1. Số khách mới được liên hệ trong thời hạn quy định.
+      2. Số cuộc hẹn tư vấn và lượt dẫn khách xem nhà mẫu, dự án.
+      3. Số khách chuyển sang giai đoạn giữ chỗ, đặt cọc.
+      4. Số khách được chăm sóc lại sau khi đã xem nhà.
+
+      Nhịp quản lý gợi ý: họp nhóm ngắn đầu ngày để thống nhất ưu tiên, trưởng nhóm rà soát danh sách khách quá hạn chăm sóc giữa tuần, và họp đánh giá cuối tuần theo phễu của từng người.
+
+      ## Đo hiệu suất và huấn luyện theo điểm nghẽn
+
+      Hiệu suất không chỉ là doanh số. Khi đặt phễu của từng chuyên viên cạnh nhau, nhà quản lý sẽ thấy điểm nghẽn khác nhau:
+
+      - Người có nhiều khách nhưng ít lịch hẹn: cần cải thiện kỹ năng gọi điện, khai thác nhu cầu.
+      - Người dẫn nhiều khách xem nhưng ít đặt cọc: cần hỗ trợ kỹ năng xử lý phản đối, hiểu chính sách bán hàng.
+      - Người chốt tốt nhưng ít khách: có thể phân thêm khách hoặc giao khách khó.
+
+      Huấn luyện dựa trên dữ liệu này hiệu quả hơn nhiều so với các buổi đào tạo chung cho cả đội. Đồng thời, nên đánh giá cả chất lượng: tỷ lệ khách hủy cọc, khiếu nại về tư vấn sai thông tin.
+
+      ## Hội nhập chuyên viên mới và giữ chân người giỏi
+
+      Nhân sự kinh doanh bất động sản biến động nhanh, nên tốc độ đưa một chuyên viên mới đến giao dịch đầu tiên ảnh hưởng trực tiếp đến doanh thu. Một chương trình hội nhập gọn có thể gồm:
+
+      - **Tuần đầu:** học sản phẩm, pháp lý dự án, chính sách bán hàng hiện hành và cách dùng hệ thống.
+      - **Tuần thứ hai:** đi kèm chuyên viên giỏi trong các buổi tư vấn, dẫn khách; được giao một số khách có mức độ quan tâm vừa phải.
+      - **Từ tuần thứ ba:** nhận khách theo luật chung, có trưởng nhóm theo dõi phễu hằng tuần.
+
+      Với người giỏi, điều giữ chân họ thường không chỉ là thu nhập mà còn là cảm giác công bằng: khách không bị lấy mất, giỏ hàng chính xác, hoa hồng được tính đúng và đúng hạn. Một hệ thống minh bạch vì thế cũng là công cụ giữ người.
+
+      ## Ranh giới về hành vi và tuân thủ
+
+      Áp lực chốt giao dịch có thể khiến chuyên viên hứa những điều chủ đầu tư không cam kết: chiết khấu ngoài chính sách, cam kết lợi nhuận cho thuê, ngày bàn giao chưa được xác nhận. Có thể hạn chế rủi ro này bằng cách:
+
+      - Chỉ phát hành chính sách bán hàng hiện hành qua hệ thống, để không ai báo giá theo phiên bản cũ.
+      - Ghi nhận các cam kết quan trọng với khách vào hồ sơ khách hàng.
+      - Rà soát khiếu nại và các trường hợp hủy cọc hằng tháng để phát hiện xu hướng theo người hoặc nhóm.
+
+      ## Công cụ hỗ trợ quản lý đội kinh doanh
+
+      Các quy tắc trên khó duy trì bằng bảng tính và nhóm chat. [LandBase](/vi/san-pham/landbase) hỗ trợ quản lý khách hàng, phân khách theo quy tắc, giỏ hàng thời gian thực, booking, hợp đồng và hoa hồng trên cùng một nền tảng, giúp giám đốc kinh doanh nhìn được phễu của từng người và từng nhóm. Tham khảo thêm cách tiếp cận cho [ngành bất động sản](/vi/nganh-nghe/bat-dong-san).
+
+      ## Câu hỏi thường gặp
+
+      ### Làm sao xử lý khi hai chuyên viên cùng khai báo một khách?
+
+      Quy định ưu tiên theo thời điểm đăng ký trên hệ thống và bằng chứng tương tác gần nhất. Khi luật được công bố trước và hệ thống ghi nhận thời gian, tranh chấp giảm đáng kể.
+
+      ### Có nên công khai bảng xếp hạng doanh số?
+
+      Có thể, nếu kèm cả chỉ số hoạt động và chất lượng. Chỉ công khai doanh số dễ khuyến khích tranh khách và tư vấn quá đà.
+
+      ### Chuyên viên nghỉ việc thì khách xử lý thế nào?
+
+      Khách đang chăm sóc được chuyển cho người khác theo quy tắc, kèm toàn bộ lịch sử tương tác, để khách không phải kể lại từ đầu.
+
+      ## Bước tiếp theo
+
+      Hãy viết ra luật phân khách và luật giữ chỗ hiện tại của bạn, rồi kiểm tra xem đội ngũ có hiểu giống nhau không. Nếu bạn muốn số hóa toàn bộ quy trình quản lý đội kinh doanh, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-sales-team-management
+    title: "Managing a real estate sales team: lead allocation, inventory and performance"
+    seoTitle: "Real estate sales team management that works"
+    seoDescription: "Real estate sales team management: fair lead allocation rules, shared real-time inventory, a daily activity rhythm and data-based performance coaching."
+    summary: "An effective property sales team needs clear rules: fair lead allocation, live inventory, consistently logged activity and performance measured with data rather than gut feel."
+    tags: "Sales team management, Real estate, Lead allocation, Real estate CRM, Sales performance"
+    figure:
+      type: layers
+      title: "Four foundations of a real estate sales team"
+      alt: "Layered diagram of real estate sales team management: performance and coaching, activity rhythm, lead allocation and inventory, central customer data"
+      caption: "Measuring performance only makes sense once the layers beneath are solid: central customer data, clear allocation rules and consistently logged activity."
+      items:
+        - { title: "Performance and coaching", text: "Metrics per person and team; coaching based on real bottlenecks" }
+        - { title: "Activity rhythm", text: "Calls, meetings and site visits logged every day" }
+        - { title: "Leads and inventory", text: "Fair allocation rules and unit availability updated in real time" }
+        - { title: "Central customer data", text: "Every customer in one system, not in personal phones" }
+    body: |
+      The sales team generates revenue directly for developers and distributors, yet it is often the hardest team to manage: high turnover, fierce internal competition and customers kept in personal phones. Effective **real estate sales team management** is not just about targets and spot bonuses. It is about clear rules for lead allocation, access to inventory and how performance is measured.
+
+      This article is for sales directors and team leads at developers or brokerages with in-house teams. Managing external agencies is covered in [real estate agency network management](/en/insights/real-estate-agency-network-management), and commission design in [real estate commission management](/en/insights/real-estate-commission-management).
+
+      ![Layered diagram of real estate sales team management: central customer data, lead allocation and inventory, activity rhythm, performance and coaching](/images/blog/real-estate-sales-team-management-en.webp)
+
+      ## Familiar problems
+
+      If leadership hears these regularly, the rules are not clear enough:
+
+      - "I've been working this client for weeks, why was she given to someone else?"
+      - "The unit showed as available, but when I brought the client it was already on hold."
+      - "If I leave, my clients leave with me."
+      - "Our team had no leads this month."
+
+      Each has a fix: a clear rule plus a system that records data reliably.
+
+      ## Customer data belongs to the company
+
+      Every prospect, whether from company advertising or an agent's personal network, is recorded in the shared system from the first contact. This is not about taking anything away from agents. It lets you:
+
+      - Establish who engaged the client first, which settles disputes.
+      - Keep interaction history when someone leaves or changes teams.
+      - Measure lead sources and follow-up quality.
+
+      For agents to cooperate, the system must protect them: a registered client who is being actively followed up stays with that agent for an agreed period. See [getting sales teams to adopt CRM](/en/insights/crm-adoption-by-sales-teams) for adoption tactics.
+
+      ## Fair, transparent lead allocation
+
+      Leads from company channels such as ads, events and the hotline should follow rules everyone knows in advance:
+
+      | Method | Strength | Watch out for |
+      |---|---|---|
+      | Round robin | Simple and fair on volume | Ignores skill; good leads can be wasted |
+      | By recent results | Good leads reach strong closers | New agents struggle; add a balancing rule |
+      | By area or product | Deep product knowledge | Rebalance when one project is hotter |
+      | Claim with limits | Rewards fast response | Cap how many active leads each person holds |
+
+      Whichever you choose, define the maximum time to first contact, when an idle lead is reassigned and how double registrations are resolved. Let the system enforce these automatically rather than leaving it to team leads.
+
+      ## One version of the inventory
+
+      Selling a unit already on hold or quoting an outdated price policy does serious damage to trust. The whole team should see the same inventory with unit status updated the moment it changes: available, on hold, deposit paid, contract signed. Agree who can place holds, for how long, and auto-release on expiry. More in [real estate inventory management](/en/insights/real-estate-inventory-management).
+
+      ## A daily and weekly activity rhythm
+
+      Property sales have long lead times. If you only watch closed deals, you always react late. Track the **activity metrics** that lead to results:
+
+      1. New leads contacted within the agreed time.
+      2. Consultations held and site or show-unit visits.
+      3. Clients moving to hold or deposit.
+      4. Follow-ups after a visit.
+
+      A workable rhythm: a short team huddle each morning, a mid-week check of overdue follow-ups by the team lead and a weekly review of each person's funnel.
+
+      ## Measuring performance and coaching the bottleneck
+
+      Performance is more than sales value. Put each agent's funnel side by side and different bottlenecks appear:
+
+      - Many leads but few meetings: work on calling and discovery skills.
+      - Many visits but few deposits: work on objection handling and knowledge of the sales policy.
+      - Strong closer with few leads: allocate more or give them harder cases.
+
+      Coaching on these specifics works far better than generic training sessions for the whole team. Measure quality too: cancelled deposits and complaints about misleading advice. A high closer with frequent cancellations may be creating more work for the legal and customer care teams than the deals are worth.
+
+      ## Onboarding new agents and keeping the best ones
+
+      Turnover in property sales is high, so how quickly a new agent reaches a first deal has a direct effect on revenue. A compact onboarding plan might look like this:
+
+      - **Week one:** product knowledge, the legal status of each project, the current sales policy and how to use the system.
+      - **Week two:** shadow a strong agent in consultations and site visits, and take on a few moderately warm leads.
+      - **Week three onward:** receive leads under the standard rules, with the team lead reviewing the funnel each week.
+
+      For high performers, what keeps them is often less about pay and more about fairness: clients are not taken away, inventory is accurate, and commission is calculated correctly and paid on time. A transparent system is therefore also a retention tool.
+
+      ## Guardrails for conduct and compliance
+
+      Pressure to close can push agents toward promises the developer cannot keep, such as unofficial discounts, guaranteed rental yields or unconfirmed handover dates. Reduce this risk by:
+
+      - Making the current sales policy available only from the system, so nobody quotes an old version.
+      - Logging key commitments made to the client in the customer record.
+      - Reviewing complaints and cancelled deposits monthly to spot patterns by person or team.
+
+      ## Tools that support the team
+
+      These rules are hard to sustain on spreadsheets and chat groups. [LandBase](/en/products/landbase) handles customers, rule-based allocation, live inventory, bookings, contracts and commissions on one platform, so sales directors can see every person's and team's funnel. See also our approach for [real estate](/en/industries/real-estate).
+
+      ## Frequently asked questions
+
+      ### What happens when two agents register the same client?
+
+      Priority goes by registration time in the system and the most recent evidence of contact. With published rules and timestamps, disputes drop sharply.
+
+      ### Should we publish a sales leaderboard?
+
+      It can help if it also shows activity and quality. A revenue-only leaderboard encourages lead grabbing and overselling.
+
+      ### What happens to clients when an agent leaves?
+
+      Active clients are reassigned by rule, with full interaction history, so the client does not have to start over.
+
+      ## Next steps
+
+      Write down your current lead allocation and hold rules, then check whether everyone on the team understands them the same way. To digitise the whole sales team workflow, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-sales-contracts
+  category: real-estate-technology
+  date: "2025-11-12"
+  sort: 233
+  cover: /images/blog/real-estate-sales-contracts.webp
+  coverIcon: FileText
+  vi:
+    slug: quan-ly-hop-dong-mua-ban-bat-dong-san
+    title: "Quản lý hợp đồng mua bán bất động sản và hồ sơ pháp lý khách hàng"
+    seoTitle: "Quản lý hợp đồng mua bán bất động sản, hồ sơ khách"
+    seoDescription: "Quản lý hợp đồng mua bán bất động sản: chuẩn hóa mẫu, kiểm soát phụ lục, hồ sơ pháp lý khách hàng, chuyển nhượng và bàn giao để giảm sai sót, tranh chấp."
+    summary: "Mỗi căn hộ bán ra kéo theo một bộ hồ sơ sống nhiều năm. Bài viết hướng dẫn quản lý hợp đồng mua bán và hồ sơ khách hàng từ đặt cọc đến bàn giao và cấp giấy chứng nhận."
+    tags: "Hợp đồng mua bán, Bất động sản, Hồ sơ khách hàng, Quản lý hợp đồng, Pháp lý dự án"
+    figure:
+      type: steps
+      title: "Vòng đời hợp đồng mua bán bất động sản"
+      alt: "Sơ đồ quản lý hợp đồng mua bán bất động sản: đặt cọc, soạn từ mẫu, ký kết, thanh toán và phụ lục, bàn giao và hồ sơ cấp giấy"
+      caption: "Hợp đồng không kết thúc khi khách ký. Nó còn đi cùng thanh toán, phụ lục, chuyển nhượng và bàn giao trong nhiều năm."
+      items:
+        - { title: "Thỏa thuận đặt cọc", text: "Thông tin căn, giá, chính sách áp dụng và giấy tờ khách hàng" }
+        - { title: "Soạn từ mẫu chuẩn", text: "Dữ liệu điền tự động từ giỏ hàng và hồ sơ khách, hạn chế gõ tay" }
+        - { title: "Rà soát và ký kết", text: "Pháp chế kiểm tra, ký theo thẩm quyền, lưu bản đã ký" }
+        - { title: "Thanh toán và phụ lục", text: "Theo dõi đợt thu, quản lý phụ lục và chuyển nhượng" }
+        - { title: "Bàn giao, cấp giấy", text: "Biên bản bàn giao, quyết toán, hồ sơ đề nghị cấp giấy chứng nhận" }
+    body: |
+      Với chủ đầu tư, mỗi căn hộ, nhà phố bán ra không chỉ là một giao dịch mà là một bộ hồ sơ sống nhiều năm: thỏa thuận đặt cọc, hợp đồng mua bán, các phụ lục, chứng từ thanh toán, văn bản chuyển nhượng, biên bản bàn giao và hồ sơ cấp giấy chứng nhận. **Quản lý hợp đồng mua bán bất động sản** bằng file Word, thư mục chung và tủ hồ sơ giấy dễ dẫn đến sai thông tin, thất lạc giấy tờ và tranh chấp kéo dài.
+
+      Bài viết này tập trung vào hợp đồng với khách mua và hồ sơ pháp lý của khách. Giai đoạn giữ chỗ trước đó được trình bày trong bài [quy trình booking bất động sản](/vi/kien-thuc/quy-trinh-booking-bat-dong-san), còn quản lý hợp đồng nói chung cho mọi loại hợp đồng của doanh nghiệp có ở bài [phần mềm quản lý hợp đồng](/vi/kien-thuc/phan-mem-quan-ly-hop-dong).
+
+      ![Sơ đồ vòng đời quản lý hợp đồng mua bán bất động sản từ thỏa thuận đặt cọc, soạn từ mẫu chuẩn, ký kết, thanh toán và phụ lục đến bàn giao và cấp giấy](/images/blog/real-estate-sales-contracts-vi.webp)
+
+      ## Vì sao hợp đồng mua bán bất động sản dễ sai sót
+
+      Hợp đồng mua bán bất động sản có một số đặc điểm khiến việc quản lý thủ công rất rủi ro:
+
+      - **Khối lượng lớn trong thời gian ngắn:** một đợt mở bán có thể tạo ra hàng loạt hợp đồng chỉ trong vài tuần.
+      - **Nhiều biến thể:** cùng một dự án nhưng mỗi khách có thể áp dụng chính sách thanh toán, chiết khấu, quà tặng khác nhau.
+      - **Thông tin lấy từ nhiều nguồn:** thông tin căn từ giỏ hàng, giá từ chính sách bán hàng, thông tin khách từ giấy tờ tùy thân.
+      - **Vòng đời dài:** từ ký đến bàn giao và cấp giấy có thể kéo dài nhiều năm, qua nhiều thế hệ nhân sự.
+
+      Những lỗi thường gặp gồm sai diện tích, sai giá, sai tên hoặc số giấy tờ của khách, dùng nhầm mẫu cũ, phụ lục không khớp với hợp đồng gốc. Mỗi lỗi nhỏ đều có thể trở thành căn cứ tranh chấp.
+
+      ## Chuẩn hóa mẫu hợp đồng và dữ liệu điền tự động
+
+      Nguyên tắc quan trọng nhất là **không gõ tay những thông tin đã có trong hệ thống**. Hợp đồng nên được sinh ra từ:
+
+      1. **Mẫu chuẩn đã được pháp chế phê duyệt**, có phiên bản và ngày hiệu lực. Khi mẫu thay đổi, hợp đồng mới tự dùng phiên bản mới.
+      2. **Dữ liệu căn** từ giỏ hàng: mã căn, diện tích, vị trí, giá theo chính sách đang áp dụng.
+      3. **Dữ liệu khách hàng** từ hồ sơ đã được kiểm tra.
+      4. **Lịch thanh toán** sinh ra từ chính sách thanh toán khách đã chọn.
+
+      Người soạn chỉ kiểm tra và bổ sung các điều khoản đặc thù nếu được phép. Mọi thay đổi ngoài mẫu phải qua phê duyệt của pháp chế. Cách này vừa giảm lỗi, vừa rút ngắn thời gian từ đặt cọc đến ký hợp đồng.
+
+      ## Hồ sơ pháp lý khách hàng: đủ, đúng và bảo mật
+
+      Hồ sơ khách hàng thường gồm giấy tờ tùy thân, giấy tờ về tình trạng hôn nhân hoặc ủy quyền khi cần, giấy tờ của tổ chức nếu khách là doanh nghiệp. Yêu cầu cụ thể phụ thuộc loại sản phẩm và cần áp dụng theo quy định hiện hành. Một hệ thống tốt nên có:
+
+      | Chức năng | Mục đích |
+      |---|---|
+      | Danh mục giấy tờ bắt buộc theo loại khách | Biết ngay hồ sơ nào còn thiếu trước khi ký |
+      | Bản scan gắn với từng khách, từng hợp đồng | Không phải lục tủ hồ sơ khi cần đối chiếu |
+      | Trạng thái kiểm tra (đã đối chiếu bản gốc, người kiểm tra) | Truy được trách nhiệm khi có sai sót |
+      | Phân quyền xem theo vai trò | Bảo vệ dữ liệu cá nhân của khách hàng |
+      | Nhắc giấy tờ sắp hết hạn | Tránh vướng mắc khi làm thủ tục ở giai đoạn sau |
+
+      Dữ liệu cá nhân của khách mua bất động sản rất nhạy cảm. Chỉ những người thực sự cần mới được xem bản scan giấy tờ, và mọi lượt truy cập nên được ghi nhật ký. Bài [phân quyền theo vai trò](/vi/kien-thuc/phan-quyen-theo-vai-tro) có hướng dẫn thiết kế quyền truy cập.
+
+      ## Ký kết và lưu trữ
+
+      Quy trình ký cần rõ thẩm quyền: ai được ký thay mặt chủ đầu tư, trong giới hạn nào, khi nào cần ủy quyền. Sau khi ký, bản hợp đồng đã ký phải được lưu thành bản điện tử gắn với hồ sơ căn và hồ sơ khách, còn bản giấy được lưu kho có mã vị trí để tìm lại nhanh. Nếu doanh nghiệp sử dụng chữ ký số cho một số loại văn bản, cần xác định phạm vi áp dụng phù hợp với quy định hiện hành và tư vấn của chuyên gia pháp lý.
+
+      ## Phụ lục, chuyển nhượng và thay đổi trong vòng đời hợp đồng
+
+      Trong vài năm từ ký đến bàn giao, nhiều thay đổi có thể phát sinh:
+
+      - Phụ lục điều chỉnh tiến độ thanh toán, chính sách hỗ trợ lãi suất, thay đổi thông tin khách.
+      - Chuyển nhượng hợp đồng cho người mua mới, kèm thủ tục xác nhận của chủ đầu tư.
+      - Điều chỉnh diện tích, giá trị khi bàn giao thực tế khác thiết kế trong biên độ hợp đồng cho phép.
+      - Thanh lý hợp đồng khi khách không tiếp tục thanh toán.
+
+      Mỗi thay đổi phải được gắn vào hợp đồng gốc theo trình tự thời gian, để tại bất kỳ thời điểm nào, nhân viên chăm sóc khách hàng đều biết **phiên bản hiện hành** của nghĩa vụ hai bên. Đặc biệt, lịch thanh toán phải tự cập nhật theo phụ lục; quy trình thu tiền được trình bày trong bài [quản lý tiến độ thanh toán khách mua](/vi/kien-thuc/quan-ly-tien-do-thanh-toan-khach-mua).
+
+      ## Bàn giao và hồ sơ cấp giấy chứng nhận
+
+      Giai đoạn cuối thường bị xem nhẹ nhưng lại dễ phát sinh khiếu nại. Cần theo dõi cho từng căn:
+
+      - Điều kiện bàn giao: khách đã thanh toán đủ đợt theo hợp đồng, căn đã hoàn thiện và nghiệm thu.
+      - Lịch hẹn, biên bản bàn giao và danh sách lỗi cần khắc phục.
+      - Quyết toán diện tích, giá trị cuối cùng.
+      - Trạng thái hồ sơ đề nghị cấp giấy chứng nhận: đã nộp, đang xử lý, đã có kết quả, đã trao cho khách.
+
+      Khách hàng hỏi về tiến độ cấp giấy rất thường xuyên. Khi trạng thái nằm trên hệ thống, bộ phận chăm sóc có thể trả lời ngay thay vì chuyển qua nhiều phòng ban.
+
+      ## Kiểm soát và báo cáo cho ban lãnh đạo
+
+      Khi hợp đồng và hồ sơ đã nằm trên hệ thống, ban lãnh đạo và pháp chế có thể theo dõi những chỉ báo rủi ro thay vì chờ khiếu nại:
+
+      - Số thỏa thuận đặt cọc đã quá hạn ký hợp đồng mua bán, theo dự án và theo nhóm kinh doanh.
+      - Hợp đồng đã ký nhưng hồ sơ khách còn thiếu hoặc chưa đối chiếu bản gốc.
+      - Hợp đồng có điều khoản ngoài mẫu, ai đề xuất và ai phê duyệt.
+      - Phụ lục đang chờ ký, chuyển nhượng đang chờ xác nhận.
+      - Căn đủ điều kiện bàn giao nhưng chưa hẹn lịch, hồ sơ cấp giấy đang chậm.
+
+      Một danh sách ngoại lệ ngắn, được rà soát hằng tuần, thường đủ để phát hiện sớm phần lớn vấn đề trước khi chúng trở thành tranh chấp.
+
+      ## Công cụ hỗ trợ
+
+      [LandBase](/vi/san-pham/landbase) quản lý giỏ hàng, booking, hợp đồng, lịch thanh toán và hoa hồng trên một nền tảng, nên hợp đồng được sinh ra từ dữ liệu đã có và mọi phụ lục, khoản thu đều gắn với đúng căn, đúng khách. Với những doanh nghiệp cần quy trình pháp lý đặc thù, phần mở rộng có thể được thiết kế theo [giải pháp phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau).
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên để kinh doanh tự soạn hợp đồng?
+
+      Kinh doanh có thể khởi tạo hợp đồng từ mẫu với dữ liệu tự điền, nhưng việc chỉnh sửa điều khoản ngoài mẫu nên thuộc thẩm quyền pháp chế.
+
+      ### Làm sao biết hợp đồng nào đang thiếu hồ sơ?
+
+      Gắn danh mục giấy tờ bắt buộc với từng loại khách và hợp đồng, sau đó lập báo cáo các hồ sơ còn thiếu theo dự án, theo người phụ trách.
+
+      ### Có cần số hóa hồ sơ cũ của các dự án đã bàn giao?
+
+      Nên ưu tiên các dự án còn nghĩa vụ đang mở như chưa cấp giấy, còn công nợ hoặc còn bảo hành. Hồ sơ đã khép lại hoàn toàn có thể số hóa dần.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một dự án đang bán, liệt kê các mẫu hợp đồng, phụ lục đang dùng và kiểm tra xem dữ liệu nào vẫn đang gõ tay. Để được tư vấn cách số hóa vòng đời hợp đồng mua bán, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-sales-contracts
+    title: "Managing property sales contracts and buyer documents"
+    seoTitle: "Property sales contract and buyer document management"
+    seoDescription: "Property sales contract management for developers: standard templates, controlled amendments, secure buyer files, transfers and handover with fewer errors."
+    summary: "Every unit sold creates a file that lives for years. This guide covers managing sales contracts and buyer documents from deposit to handover and title application."
+    tags: "Sales contracts, Real estate, Buyer documents, Contract management, Project legal"
+    figure:
+      type: steps
+      title: "The lifecycle of a property sales contract"
+      alt: "Step diagram of property sales contract management: deposit agreement, contract from template, review and signing, payments and amendments, handover and title"
+      caption: "A contract does not end at signing. It carries payments, amendments, transfers and handover for years."
+      items:
+        - { title: "Deposit agreement", text: "Unit, price, applicable policy and buyer documents" }
+        - { title: "Draft from template", text: "Data filled from inventory and buyer file, minimal retyping" }
+        - { title: "Review and sign", text: "Legal checks, signing within authority, signed copy stored" }
+        - { title: "Payments, amendments", text: "Track instalments, manage amendments and transfers" }
+        - { title: "Handover and title", text: "Handover record, final settlement, title application file" }
+    body: |
+      For a developer, every apartment or townhouse sold is not a single transaction but a file that lives for years: the deposit agreement, the sales contract, amendments, payment records, transfer documents, the handover record and the title certificate application. **Property sales contract management** based on Word files, shared folders and paper cabinets leads to wrong details, lost documents and drawn-out disputes.
+
+      This article focuses on buyer contracts and buyer documents. The earlier reservation stage is covered in [real estate booking process](/en/insights/real-estate-booking-process), and general contract management across a business in [contract management system](/en/insights/contract-management-system).
+
+      ![Step diagram of property sales contract management from deposit agreement and template drafting to signing, payments and amendments, handover and title](/images/blog/real-estate-sales-contracts-en.webp)
+
+      ## Why property contracts go wrong
+
+      - **High volume in a short time:** a launch can generate a large batch of contracts within weeks.
+      - **Many variants:** in the same project, buyers may have different payment plans, discounts and incentives.
+      - **Data from many sources:** unit details from inventory, prices from the sales policy, buyer details from ID documents.
+      - **Long lifecycle:** from signing to handover and title can take years and several generations of staff.
+
+      Typical errors include wrong floor area, wrong price, misspelled names or ID numbers, an outdated template, or amendments that do not match the original contract. Each can become grounds for a dispute.
+
+      ## Standard templates and auto-filled data
+
+      The key rule is **never retype data the system already holds**. Contracts should be generated from:
+
+      1. **Legally approved templates** with version numbers and effective dates.
+      2. **Unit data** from inventory: code, area, location and price under the active policy.
+      3. **Buyer data** from a verified file.
+      4. **A payment schedule** generated from the plan the buyer selected.
+
+      The person drafting only checks and adds permitted special terms. Anything outside the template goes to legal for approval. This cuts errors and shortens the time from deposit to signing.
+
+      ## Buyer documents: complete, correct and secure
+
+      Buyer files usually include ID documents, marital status or power of attorney where needed, and corporate documents when the buyer is a company. Exact requirements depend on the product and should follow current regulations. A good system provides:
+
+      | Feature | Purpose |
+      |---|---|
+      | Required document list by buyer type | See what is missing before signing |
+      | Scans linked to each buyer and contract | No searching cabinets to check details |
+      | Verification status and verifier | Clear accountability for errors |
+      | Role-based viewing rights | Protects buyers' personal data |
+      | Expiry reminders | Avoids problems at later procedures |
+
+      Buyer personal data is sensitive. Only people who need it should see scans, and every access should be logged. See [role-based access control](/en/insights/role-based-access-control).
+
+      ## Signing and storage
+
+      Signing authority must be clear: who signs for the developer, within what limits, and when a power of attorney is needed. Once signed, store an electronic copy linked to the unit and buyer, and file the paper original with a location code. Where digital signatures are used for some documents, define their scope in line with current regulations and legal advice.
+
+      ## Amendments, transfers and changes over the contract's life
+
+      Between signing and handover, many things can change:
+
+      - Amendments to the payment schedule, interest support or buyer details.
+      - Transfer of the contract to a new buyer, with developer confirmation.
+      - Area or value adjustments at handover within the tolerance the contract allows.
+      - Termination when the buyer stops paying.
+
+      Each change must be attached to the original contract in date order, so customer care always knows the **current version** of both parties' obligations. The payment schedule should update automatically from amendments; collections are covered in [property buyer payment schedule](/en/insights/property-buyer-payment-schedule).
+
+      ## Handover and title application
+
+      The final stage is often underestimated and generates many complaints. Track for each unit:
+
+      - Handover conditions: payments due under the contract received, unit finished and inspected.
+      - Appointment, handover record and snag list.
+      - Final settlement of area and value.
+      - Title application status: submitted, in progress, issued, delivered to the buyer.
+
+      Buyers ask about title progress constantly. With status in the system, customer care can answer immediately instead of chasing several departments.
+
+      ## Controls and reports for leadership
+
+      Once contracts and files live in one system, leadership and the legal team can watch risk indicators instead of waiting for complaints:
+
+      - Deposit agreements past their deadline for signing the sales contract, by project and by sales team.
+      - Signed contracts where buyer documents are incomplete or originals have not been checked.
+      - Contracts with non-standard terms, who proposed them and who approved them.
+      - Amendments awaiting signature and transfers awaiting confirmation.
+      - Units eligible for handover with no appointment yet, and title applications running late.
+
+      A short exception list reviewed every week is usually enough to catch most issues before they turn into disputes. It also gives the legal team a clear workload view, so they can prioritise the contracts that carry real risk rather than reviewing everything with the same intensity.
+
+      ## Practical rollout tips
+
+      - **Start with templates.** Collect every template and amendment form in use, retire duplicates and agree one approved version per product type.
+      - **Clean the buyer data once.** Before migrating, check names, ID numbers and contact details against the documents on file.
+      - **Link, do not copy.** Contracts, payments and documents should reference the same unit and buyer records rather than holding their own copies.
+      - **Train by role.** Sales, legal, finance and customer care each need a short session focused on the screens they use.
+
+      ## Tools that help
+
+      [LandBase](/en/products/landbase) manages inventory, bookings, contracts, payment schedules and commissions on one platform, so contracts are generated from existing data and every amendment and receipt is tied to the right unit and buyer. Developers with specific legal workflows can extend this through [custom enterprise software](/en/solutions/custom-enterprise-software).
+
+      ## Frequently asked questions
+
+      ### Should sales staff draft contracts?
+
+      They can create contracts from templates with auto-filled data, but editing terms outside the template should stay with legal.
+
+      ### How do we know which contracts are missing documents?
+
+      Attach a required document list to each buyer and contract type, then report missing items by project and by owner.
+
+      ### Should we digitise files from projects already handed over?
+
+      Prioritise projects with open obligations such as pending titles, outstanding balances or active warranties. Fully closed files can follow later.
+
+      ## Next steps
+
+      Pick a project currently selling, list the contract and amendment templates in use and check which data is still typed by hand. To discuss digitising the full contract lifecycle, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-marketing-attribution
+  category: real-estate-technology
+  date: "2025-11-15"
+  sort: 234
+  cover: /images/blog/real-estate-marketing-attribution.webp
+  coverIcon: Target
+  vi:
+    slug: do-luong-nguon-khach-bat-dong-san
+    title: "Đo lường nguồn khách hàng bất động sản: kênh nào thật sự ra giao dịch"
+    seoTitle: "Đo lường nguồn khách bất động sản theo giao dịch"
+    seoDescription: "Đo lường nguồn khách hàng bất động sản: gắn nguồn cho từng khách, nối dữ liệu quảng cáo với giao dịch, chọn mô hình ghi nhận và tính chi phí trên mỗi giao dịch."
+    summary: "Chi phí trên mỗi khách tiềm năng chưa nói lên kênh nào hiệu quả. Bài viết hướng dẫn nối dữ liệu nguồn khách với giao dịch thực tế để phân bổ ngân sách marketing bất động sản đúng chỗ."
+    tags: "Nguồn khách hàng, Marketing bất động sản, Đo lường kênh, Chi phí trên giao dịch, CRM bất động sản"
+    figure:
+      type: steps
+      title: "Từ nguồn khách đến giao dịch: chuỗi dữ liệu cần nối"
+      alt: "Sơ đồ đo lường nguồn khách hàng bất động sản: gắn mã nguồn, ghi nhận vào CRM, theo dõi phễu, nối với giao dịch và tính chi phí trên giao dịch theo kênh"
+      caption: "Chỉ khi chuỗi dữ liệu từ quảng cáo đến hợp đồng không bị đứt, doanh nghiệp mới biết kênh nào thật sự mang lại doanh thu."
+      items:
+        - { title: "Gắn mã nguồn", text: "Mỗi chiến dịch, form, số hotline, sự kiện có mã nguồn riêng" }
+        - { title: "Ghi nhận vào CRM", text: "Khách vào hệ thống kèm nguồn, không qua file trung gian" }
+        - { title: "Theo dõi phễu", text: "Liên hệ, hẹn, xem nhà, giữ chỗ, đặt cọc được cập nhật" }
+        - { title: "Nối với giao dịch", text: "Hợp đồng ký kết truy ngược được về nguồn ban đầu" }
+        - { title: "Chi phí trên giao dịch", text: "Chia chi phí kênh cho số giao dịch, không chỉ số khách" }
+    body: |
+      Phòng marketing báo cáo số khách tiềm năng thu được từ từng kênh, phòng kinh doanh báo cáo số giao dịch, nhưng hai báo cáo hiếm khi nối được với nhau. Kết quả là ngân sách tiếp tục đổ vào kênh mang lại nhiều khách nhất, chưa chắc là kênh mang lại nhiều giao dịch nhất. **Đo lường nguồn khách hàng bất động sản** đúng nghĩa là trả lời được câu hỏi: mỗi hợp đồng đã ký đến từ đâu, và mỗi kênh tốn bao nhiêu chi phí để tạo ra một giao dịch.
+
+      Bài viết dành cho giám đốc marketing, giám đốc kinh doanh và giám đốc tài chính của chủ đầu tư, đơn vị phân phối. Nếu bạn muốn hiểu toàn bộ các điểm chạm của khách, hãy xem thêm bài [hành trình khách hàng bất động sản](/vi/kien-thuc/hanh-trinh-khach-hang-bat-dong-san).
+
+      ![Sơ đồ đo lường nguồn khách hàng bất động sản từ gắn mã nguồn, ghi nhận vào CRM, theo dõi phễu, nối với giao dịch đến tính chi phí trên giao dịch](/images/blog/real-estate-marketing-attribution-vi.webp)
+
+      ## Vì sao chi phí trên mỗi khách tiềm năng dễ gây hiểu lầm
+
+      Trong bất động sản, quãng đường từ lúc khách để lại số điện thoại đến lúc ký hợp đồng rất dài và có nhiều điểm rơi. Hai kênh có chi phí trên mỗi khách tiềm năng giống nhau có thể cho kết quả rất khác:
+
+      - Kênh A mang về nhiều số điện thoại, nhưng phần lớn là khách tò mò, sai số hoặc không đủ tài chính.
+      - Kênh B mang về ít khách hơn, nhưng khách đã tìm hiểu kỹ dự án và sẵn sàng đi xem nhà.
+
+      Nếu chỉ nhìn chi phí trên mỗi khách, kênh A trông có vẻ tốt hơn. Nếu nhìn chi phí trên mỗi giao dịch, kết luận có thể ngược lại. Vì vậy, chỉ số cần hướng tới là **chi phí trên mỗi giao dịch** và **doanh thu theo kênh**, còn chi phí trên mỗi khách chỉ là chỉ số trung gian.
+
+      ## Bước 1: Thiết kế hệ thống mã nguồn thống nhất
+
+      Mọi khách hàng phải được gắn nguồn ngay khi vào hệ thống. Một danh mục nguồn thực tế thường có hai cấp:
+
+      | Nhóm kênh | Ví dụ nguồn chi tiết | Cách ghi nhận |
+      |---|---|---|
+      | Quảng cáo trực tuyến | Từng chiến dịch, nhóm quảng cáo | Tham số trên đường dẫn, form tự động đẩy vào CRM |
+      | Website, trang dự án | Form đăng ký, chat | Form gắn sẵn mã nguồn theo trang |
+      | Tổng đài, hotline | Từng số hotline theo kênh | Mỗi kênh dùng số riêng, cuộc gọi tạo khách |
+      | Sự kiện, nhà mẫu | Từng sự kiện, ngày mở bán | Quét mã hoặc nhập tại quầy đón tiếp |
+      | Sàn, đại lý | Từng đơn vị phân phối | Đăng ký khách qua cổng đại lý |
+      | Giới thiệu, quan hệ | Khách cũ giới thiệu, nhân viên | Chọn nguồn bắt buộc khi tạo khách |
+
+      Danh mục nguồn nên do một người sở hữu và kiểm soát, tránh tình trạng mỗi người đặt tên một kiểu khiến báo cáo bị phân mảnh. Đây cũng là bài toán [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc) áp dụng cho marketing.
+
+      ## Bước 2: Đưa khách vào CRM không qua trung gian
+
+      Điểm đứt phổ biến nhất là khách từ quảng cáo được tải về file, chia cho nhân viên qua nhóm chat, và mất nguồn từ đó. Nguyên tắc là khách đi thẳng từ form, tổng đài, cổng đại lý vào CRM, kèm theo mã nguồn và thời điểm. Kinh doanh chỉ được tạo khách thủ công khi khách đến từ quan hệ cá nhân hoặc trực tiếp tại nhà mẫu, và khi đó trường nguồn là bắt buộc.
+
+      Cần thêm quy tắc xử lý **khách trùng**: một người có thể điền form trên quảng cáo, gọi hotline, rồi đến nhà mẫu. Hệ thống nên nhận diện trùng theo số điện thoại, giữ lại toàn bộ các lần tiếp xúc và xác định nguồn theo mô hình đã chọn.
+
+      ## Bước 3: Chọn mô hình ghi nhận phù hợp
+
+      Khi khách có nhiều điểm chạm, giao dịch được "tính công" cho kênh nào? Một số mô hình đơn giản:
+
+      - **Điểm chạm đầu tiên:** ghi nhận cho kênh đã đưa khách đến lần đầu. Phù hợp khi muốn đánh giá kênh tạo nhận biết và khách mới.
+      - **Điểm chạm cuối trước khi giữ chỗ:** ghi nhận cho kênh trực tiếp thúc đẩy quyết định. Phù hợp để đánh giá sự kiện, chương trình ưu đãi.
+      - **Chia đều cho các điểm chạm chính:** cân bằng hơn nhưng khó giải thích với đội ngũ.
+
+      Với đa số doanh nghiệp vừa, nên bắt đầu bằng điểm chạm đầu tiên làm báo cáo chính, đồng thời lưu toàn bộ lịch sử điểm chạm để phân tích sâu khi cần. Điều quan trọng là thống nhất một mô hình và không đổi liên tục, để các kỳ có thể so sánh với nhau.
+
+      ## Bước 4: Nối phễu với giao dịch và chi phí
+
+      Khi nguồn được giữ nguyên từ đầu đến cuối, báo cáo theo kênh có thể hiển thị đầy đủ phễu:
+
+      1. Số khách tiềm năng hợp lệ (đã loại trùng, sai số).
+      2. Số khách được tư vấn, hẹn gặp.
+      3. Số khách đi xem nhà mẫu hoặc dự án.
+      4. Số giữ chỗ, đặt cọc.
+      5. Số hợp đồng ký và giá trị.
+
+      Đặt chi phí kênh cạnh từng tầng phễu, ban lãnh đạo sẽ thấy kênh nào rơi khách ở đâu. Ví dụ, một kênh có nhiều khách hợp lệ nhưng ít người đi xem nhà có thể đang nhắm sai đối tượng; một sự kiện có ít khách nhưng nhiều đặt cọc có thể đáng được tăng ngân sách. Chi phí kênh nên bao gồm cả chi phí cố định như sản xuất nội dung, thuê địa điểm, phí dịch vụ đại lý, không chỉ tiền chạy quảng cáo.
+
+      ## Những lưu ý khi đọc số liệu
+
+      - **Độ trễ:** giao dịch thường đến sau chiến dịch nhiều tuần. Hãy so sánh theo nhóm khách vào cùng thời điểm thay vì theo tháng phát sinh giao dịch.
+      - **Chất lượng chăm sóc:** kênh kém có thể do khách không được gọi lại kịp, không phải do kênh. Theo dõi thêm thời gian phản hồi đầu tiên theo kênh.
+      - **Sản phẩm khác nhau:** cùng một kênh có thể hiệu quả với căn hộ nhưng kém với sản phẩm cao cấp. Nên tách báo cáo theo dự án, dòng sản phẩm.
+      - **Quy mô mẫu nhỏ:** với dự án ít sản phẩm, vài giao dịch có thể làm báo cáo dao động mạnh. Đừng vội cắt kênh chỉ sau một kỳ.
+
+      ## Công cụ hỗ trợ
+
+      Để chuỗi dữ liệu không bị đứt, CRM cần nhận khách trực tiếp từ các kênh, quản lý phễu và nối được với booking, hợp đồng. [LandBase](/vi/san-pham/landbase) quản lý khách hàng, CRM bán hàng, sàn đại lý, booking và hợp đồng trên một nền tảng, nên báo cáo nguồn khách có thể đi đến tận giao dịch. Các kết nối với nền tảng quảng cáo, tổng đài có thể bổ sung qua [giải pháp AI & Automation](/vi/giai-phap/ai-automation).
+
+      ## Câu hỏi thường gặp
+
+      ### Khách đến từ sàn nhưng trước đó đã thấy quảng cáo của chủ đầu tư thì tính cho ai?
+
+      Tùy mô hình ghi nhận đã chọn. Điều quan trọng là quy tắc được thống nhất trước và tách bạch với quy tắc tính hoa hồng cho sàn, vì hai mục đích này khác nhau.
+
+      ### Bao lâu nên đánh giá lại ngân sách theo kênh?
+
+      Nên rà soát chỉ số trung gian hằng tuần và đánh giá phân bổ ngân sách theo chu kỳ dài hơn, khi đã đủ thời gian để khách chuyển thành giao dịch.
+
+      ### Có cần đội phân tích dữ liệu riêng không?
+
+      Không bắt buộc ở giai đoạn đầu. Một danh mục nguồn chuẩn và báo cáo phễu theo kênh trên CRM đã giúp trả lời phần lớn câu hỏi của ban lãnh đạo.
+
+      ## Bước tiếp theo
+
+      Hãy lấy danh sách hợp đồng của quý gần nhất và thử truy ngược nguồn khách của từng hợp đồng. Nếu nhiều hợp đồng không xác định được nguồn, đó là điểm cần bắt đầu. Để được tư vấn xây dựng chuỗi đo lường từ kênh đến giao dịch, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-marketing-attribution
+    title: "Real estate marketing attribution: which channels really close deals"
+    seoTitle: "Real estate marketing attribution: from lead to deal"
+    seoDescription: "Real estate marketing attribution: tag every lead's source, connect ad data to signed contracts, choose an attribution model and track cost per deal by channel."
+    summary: "Cost per lead does not tell you which channel works. This guide shows how to connect lead sources to signed deals so property marketing budgets go where they pay off."
+    tags: "Marketing attribution, Real estate marketing, Lead sources, Cost per deal, Real estate CRM"
+    figure:
+      type: steps
+      title: "From lead source to signed deal: the data chain"
+      alt: "Step diagram of real estate marketing attribution: tag the source, capture in CRM, track the funnel, link to deals and calculate cost per deal by channel"
+      caption: "Only when the data chain from ad to contract stays unbroken can a business tell which channels actually produce revenue."
+      items:
+        - { title: "Tag the source", text: "Every campaign, form, hotline and event has its own source code" }
+        - { title: "Capture in CRM", text: "Leads enter the system with their source, no spreadsheets in between" }
+        - { title: "Track the funnel", text: "Contact, meeting, visit, hold and deposit are all updated" }
+        - { title: "Link to deals", text: "Every signed contract traces back to its original source" }
+        - { title: "Cost per deal", text: "Divide channel cost by deals, not just by leads" }
+    body: |
+      Marketing reports leads by channel, sales reports deals, and the two reports rarely connect. As a result, budget keeps flowing to the channel that produces the most leads, which is not necessarily the one that produces the most deals. Proper **real estate marketing attribution** answers two questions: where did each signed contract come from, and how much does each channel cost to produce one deal?
+
+      This article is for marketing, sales and finance leaders at developers and distributors. For the full set of touchpoints a buyer goes through, see [the real estate customer journey](/en/insights/real-estate-customer-journey).
+
+      ![Step diagram of real estate marketing attribution from tagging the source and capturing in CRM to tracking the funnel, linking to deals and cost per deal](/images/blog/real-estate-marketing-attribution-en.webp)
+
+      ## Why cost per lead is misleading
+
+      In property, the path from leaving a phone number to signing a contract is long, and buyers drop out at many points along the way. Two channels with the same cost per lead can perform very differently:
+
+      - Channel A brings plenty of phone numbers, but many are curious browsers, wrong numbers or buyers without the budget.
+      - Channel B brings fewer leads, but they have researched the project and are ready to visit.
+
+      On cost per lead, channel A looks better. On cost per deal, the conclusion may flip. The metrics that matter are **cost per deal** and **revenue by channel**; cost per lead is only an intermediate signal that helps you react before deals arrive.
+
+      ## Step 1: Design one consistent source taxonomy
+
+      Every lead needs a source the moment it enters the system. A practical taxonomy has two levels:
+
+      | Channel group | Detailed source examples | How it is captured |
+      |---|---|---|
+      | Paid online ads | Each campaign and ad group | Link parameters, forms pushed straight to CRM |
+      | Website and project pages | Sign-up forms, chat | Forms pre-tagged by page |
+      | Hotline | A separate number per channel | Each call creates or updates a lead |
+      | Events and show units | Each event or launch day | QR check-in or entry at reception |
+      | Agencies | Each distributor | Lead registration through an agency portal |
+      | Referrals | Past buyers, staff | Mandatory source field on manual entry |
+
+      One person should own the taxonomy. Otherwise everyone names sources differently and reports fragment into dozens of near-duplicates. This is [master data governance](/en/insights/master-data-governance) applied to marketing.
+
+      ## Step 2: Get leads into the CRM with nothing in between
+
+      The most common break in the chain happens when ad leads are downloaded to a spreadsheet, shared out in a chat group and lose their source from that point on. Leads should flow directly from forms, the hotline and the agency portal into the CRM with source and timestamp attached. Sales staff should create leads manually only for personal referrals or walk-ins, with the source field required.
+
+      You also need rules for **duplicates**. One person may fill in an ad form, call the hotline and then visit the show unit. The system should match on phone number, keep every touchpoint and assign the source using your chosen model, rather than creating three separate records.
+
+      ## Step 3: Choose an attribution model you can explain
+
+      When a buyer has several touchpoints, which channel gets the credit?
+
+      - **First touch:** credit goes to the channel that first brought the buyer in. Good for judging awareness and new-buyer channels.
+      - **Last touch before hold:** credit goes to the channel that triggered the decision. Useful for judging events and promotions.
+      - **Even split across key touches:** more balanced, but harder to explain to the team.
+
+      Most mid-sized businesses should start with first touch as the main report, while keeping the full touchpoint history for deeper analysis later. What matters most is to pick one model and stick with it, so periods remain comparable. Write the rule down, share it with marketing, sales and agencies, and resist the temptation to switch models whenever a channel owner dislikes the result.
+
+      ## Step 4: Connect the funnel to deals and cost
+
+      With the source preserved end to end, a channel report can show the whole funnel:
+
+      1. Valid leads, after removing duplicates and wrong numbers.
+      2. Leads contacted and meetings booked.
+      3. Visits to the show unit or site.
+      4. Holds and deposits.
+      5. Signed contracts and their value.
+
+      Put channel cost next to each stage and leadership can see where each channel loses buyers. A channel with many valid leads but few visits may be targeting the wrong audience. An event with few leads but many deposits may deserve more budget. Channel cost should include fixed costs such as content production, venue hire and agency fees, not just ad spend.
+
+      ## Reading the numbers carefully
+
+      - **Time lag:** deals often arrive weeks after a campaign. Compare cohorts of leads that arrived in the same period, not deals by the month they closed.
+      - **Follow-up quality:** a weak channel may simply reflect slow call-backs. Track time to first contact by channel as well.
+      - **Product mix:** a channel can work for apartments but not for premium products. Split reports by project and product line.
+      - **Small samples:** in a small project, a handful of deals can swing the numbers. Do not cut a channel after one period.
+
+      ## Tools that keep the chain intact
+
+      To avoid breaks, the CRM must receive leads directly from each channel, manage the funnel and connect to bookings and contracts. [LandBase](/en/products/landbase) handles customers, sales CRM, agencies, bookings and contracts on one platform, so source reporting runs all the way to the deal. Connections to ad platforms and call systems can be added through [AI and automation solutions](/en/solutions/ai-automation).
+
+      ## Frequently asked questions
+
+      ### A buyer came through an agency but first saw the developer's ad. Who gets credit?
+
+      That depends on your chosen model. The key is agreeing the rule in advance and keeping it separate from agency commission rules, which serve a different purpose.
+
+      ### How often should we rebalance channel budgets?
+
+      Review intermediate metrics weekly, but rebalance budgets over a longer cycle, once leads have had time to turn into deals.
+
+      ### Do we need a dedicated analytics team?
+
+      Not at first. A clean source taxonomy and a channel funnel report in the CRM answer most of leadership's questions.
+
+      ## Next steps
+
+      Take last quarter's signed contracts and try to trace each one back to its lead source. If many cannot be traced, that is where to start. To build a measurement chain from channel to deal, [book a consultation with xFlow AI](/en/consultation?product=landbase).

@@ -1,0 +1,1196 @@
+- type: post
+  postKind: knowledge
+  key: blog-supplier-evaluation-management
+  category: business-management
+  date: "2025-08-20"
+  sort: 205
+  cover: /images/blog/supplier-evaluation-management.webp
+  coverIcon: Handshake
+  vi:
+    slug: danh-gia-va-quan-ly-nha-cung-cap
+    title: "Đánh giá và quản lý nhà cung cấp trên hệ thống: từ lựa chọn đến chấm điểm định kỳ"
+    seoTitle: "Đánh giá và quản lý nhà cung cấp trên hệ thống"
+    seoDescription: "Đánh giá và quản lý nhà cung cấp trên hệ thống: hồ sơ tập trung, tiêu chí lựa chọn, chấm điểm định kỳ từ dữ liệu giao dịch và phân loại để giảm rủi ro mua hàng."
+    summary: "Nhà cung cấp tốt là lợi thế cạnh tranh, nhưng chỉ khi được quản lý bằng dữ liệu. Cách xây hồ sơ tập trung, chấm điểm định kỳ từ giao dịch thực và phân loại nhà cung cấp trên hệ thống."
+    tags: "Quản lý nhà cung cấp, Mua hàng, Đánh giá nhà cung cấp, Quản trị rủi ro, ERP"
+    figure:
+      type: cycle
+      title: "Vòng đời quản lý nhà cung cấp trên hệ thống"
+      alt: "Sơ đồ vòng đời đánh giá và quản lý nhà cung cấp: đăng ký hồ sơ, thẩm định, phê duyệt, giao dịch, chấm điểm định kỳ và cải tiến hoặc loại bỏ"
+      caption: "Mỗi vòng chấm điểm dựa trên dữ liệu giao dịch thực, giúp danh sách nhà cung cấp luôn được làm mới thay vì chỉ được lập một lần."
+      items:
+        - { title: "Đăng ký hồ sơ", text: "Thông tin pháp lý, năng lực, mặt hàng, người liên hệ, tài khoản" }
+        - { title: "Thẩm định", text: "Kiểm tra năng lực, mẫu thử, tài chính, thăm nhà máy nếu cần" }
+        - { title: "Phê duyệt", text: "Đưa vào danh sách nhà cung cấp được phép giao dịch theo nhóm hàng" }
+        - { title: "Giao dịch", text: "Đơn mua, nhận hàng, kiểm tra chất lượng, thanh toán trên hệ thống" }
+        - { title: "Chấm điểm định kỳ", text: "Chất lượng, đúng hạn, giá, phục vụ tính từ dữ liệu thực" }
+        - { title: "Cải tiến hoặc loại", text: "Kế hoạch khắc phục, tăng tỷ trọng hoặc ngừng hợp tác" }
+    body: |
+      Với nhiều doanh nghiệp, chi phí mua hàng chiếm phần lớn giá vốn, và chất lượng sản phẩm cuối cùng phụ thuộc trực tiếp vào chất lượng đầu vào. Vậy mà thông tin về nhà cung cấp thường nằm rải rác: hồ sơ năng lực trong email, giá trong file của nhân viên mua hàng, khiếu nại chất lượng trong sổ của kho. **Đánh giá và quản lý nhà cung cấp trên hệ thống** giúp gom những mảnh này lại, để quyết định chọn ai, mua bao nhiêu và khi nào cần thay đổi được dựa trên dữ liệu.
+
+      Bài viết dành cho giám đốc mua hàng, giám đốc tài chính và trưởng bộ phận chất lượng ở doanh nghiệp sản xuất, thương mại và dịch vụ. Phạm vi là nhà cung cấp hàng hóa, vật tư và dịch vụ nói chung; với thầu phụ thi công trong ngành xây dựng, có thể tham khảo bài [quản lý thầu phụ](/vi/kien-thuc/quan-ly-thau-phu).
+
+      ![Sơ đồ vòng đời đánh giá và quản lý nhà cung cấp từ đăng ký hồ sơ, thẩm định, phê duyệt, giao dịch đến chấm điểm định kỳ](/images/blog/supplier-evaluation-management-vi.webp)
+
+      ## Dấu hiệu doanh nghiệp đang quản lý nhà cung cấp bằng cảm tính
+
+      - Danh sách nhà cung cấp là "ai mà nhân viên mua hàng quen", không có tiêu chí lựa chọn rõ ràng.
+      - Khi người phụ trách nghỉ việc, doanh nghiệp mất luôn lịch sử đàm phán và đầu mối liên hệ.
+      - Một nhà cung cấp giao trễ liên tục nhưng vẫn được đặt hàng vì không ai tổng hợp số liệu.
+      - Cùng một mặt hàng, mỗi chi nhánh mua của một nhà cung cấp với giá khác nhau.
+      - Phụ thuộc vào một nguồn duy nhất cho vật tư quan trọng mà không có phương án dự phòng.
+      - Đánh giá nhà cung cấp cuối năm chỉ là một biểu mẫu điền theo trí nhớ.
+
+      Mỗi dấu hiệu là một rủi ro: về giá, về chất lượng, về gián đoạn cung ứng, và cả về kiểm soát nội bộ.
+
+      ## Hồ sơ nhà cung cấp tập trung
+
+      Bước đầu tiên là một hồ sơ duy nhất cho mỗi nhà cung cấp, dùng chung cho mua hàng, kho, chất lượng và kế toán:
+
+      - **Thông tin pháp lý:** tên, mã số thuế, địa chỉ, người đại diện, giấy phép liên quan theo quy định hiện hành của từng ngành hàng.
+      - **Năng lực:** nhóm hàng cung cấp, công suất, chứng nhận chất lượng mà nhà cung cấp tự công bố, thời gian giao hàng tiêu chuẩn.
+      - **Điều khoản thương mại:** bảng giá hiệu lực, điều kiện thanh toán, chính sách đổi trả.
+      - **Tài khoản ngân hàng:** chỉ được thay đổi qua quy trình có phê duyệt, vì đây là điểm dễ bị lợi dụng để gian lận.
+      - **Tài liệu đính kèm:** hợp đồng khung, biên bản thẩm định, kết quả kiểm tra mẫu.
+      - **Trạng thái:** đang thẩm định, được phép giao dịch, tạm ngừng, ngừng hợp tác.
+
+      Hồ sơ nhà cung cấp là một phần của dữ liệu danh mục dùng chung; nguyên tắc tạo mới, sửa và chống trùng lặp nên tuân theo khung trong bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc).
+
+      ## Thẩm định và phê duyệt nhà cung cấp mới
+
+      Không phải nhà cung cấp nào cũng cần thẩm định như nhau. Mức độ nên tương xứng với rủi ro của nhóm hàng:
+
+      | Nhóm hàng | Ví dụ | Mức thẩm định gợi ý |
+      |---|---|---|
+      | Chiến lược | Nguyên liệu chính, linh kiện quan trọng | Hồ sơ năng lực, mẫu thử, đánh giá tài chính, thăm cơ sở sản xuất |
+      | Quan trọng | Bao bì, vật tư phụ có ảnh hưởng chất lượng | Hồ sơ năng lực, mẫu thử, đơn hàng thử |
+      | Thông thường | Văn phòng phẩm, dịch vụ phổ thông | Hồ sơ pháp lý, so sánh báo giá |
+
+      Kết quả thẩm định được lưu vào hồ sơ và đi qua luồng phê duyệt trên hệ thống. Chỉ nhà cung cấp ở trạng thái "được phép giao dịch" cho nhóm hàng tương ứng mới được chọn khi tạo đơn mua. Đây là một điểm kiểm soát đơn giản nhưng hiệu quả, bổ sung cho [quy trình mua hàng và phê duyệt](/vi/kien-thuc/quy-trinh-mua-hang-va-phe-duyet).
+
+      ## Chấm điểm định kỳ từ dữ liệu giao dịch
+
+      Sức mạnh thực sự của hệ thống là chấm điểm dựa trên dữ liệu đã phát sinh, thay vì điền biểu mẫu theo trí nhớ. Bộ tiêu chí gợi ý:
+
+      - **Chất lượng:** số lô bị từ chối hoặc nhận có điều kiện so với tổng số lô nhận, số khiếu nại phát sinh trong sản xuất hoặc từ khách hàng.
+      - **Giao hàng:** số lần giao đúng hạn, đúng số lượng so với tổng số đơn.
+      - **Giá:** biến động giá so với kỳ trước và so với các nhà cung cấp khác cùng mặt hàng.
+      - **Phục vụ:** tốc độ phản hồi báo giá, xử lý khiếu nại, cung cấp chứng từ đầy đủ. Tiêu chí này thường cần đánh giá của người dùng.
+      - **Tuân thủ:** chứng từ, hóa đơn hợp lệ theo quy định hiện hành, đúng điều khoản hợp đồng.
+
+      Mỗi tiêu chí có trọng số theo nhóm hàng. Với nguyên liệu chính, chất lượng và giao hàng thường được ưu tiên; với hàng thông thường, giá có thể quan trọng hơn. Hệ thống tự tính điểm theo kỳ (quý hoặc nửa năm), người phụ trách chỉ cần bổ sung phần đánh giá định tính.
+
+      ### Ví dụ một bảng điểm đơn giản
+
+      Giả sử một doanh nghiệp sản xuất chấm điểm nhà cung cấp nguyên liệu chính trên thang 100 điểm: chất lượng tối đa 40 điểm, giao hàng 30 điểm, giá 20 điểm, phục vụ 10 điểm. Một nhà cung cấp có chất lượng ổn định nhưng giao trễ nhiều lần trong quý sẽ mất điểm ở nhóm giao hàng, và tổng điểm rơi xuống nhóm cần cải thiện dù giá rất cạnh tranh. Bảng điểm như vậy giúp cuộc trao đổi với nhà cung cấp đi thẳng vào vấn đề: không phải "chúng tôi chưa hài lòng", mà là "trong quý có bao nhiêu đơn giao trễ, và kế hoạch khắc phục là gì".
+
+      Để có dữ liệu cho chấm điểm, quy trình nhận hàng phải ghi nhận đầy đủ: ngày giao thực tế, số lượng đạt, số lượng lỗi và lý do. Đây là lý do việc quản lý nhà cung cấp không thể tách rời khỏi kho và chất lượng.
+
+      ## Phân loại và hành động sau đánh giá
+
+      Kết quả chấm điểm chỉ có giá trị khi dẫn đến hành động:
+
+      1. **Nhóm ưu tiên:** điểm cao ổn định, cân nhắc tăng tỷ trọng đơn hàng, đàm phán hợp đồng dài hạn.
+      2. **Nhóm đạt:** duy trì, theo dõi các tiêu chí còn yếu.
+      3. **Nhóm cần cải thiện:** gửi kết quả đánh giá, yêu cầu kế hoạch khắc phục có thời hạn, tăng mức kiểm tra đầu vào.
+      4. **Nhóm loại bỏ:** sau khi không cải thiện, chuyển sang trạng thái tạm ngừng hoặc ngừng hợp tác, đồng thời phát triển nguồn thay thế.
+
+      Chia sẻ kết quả đánh giá với nhà cung cấp là thực hành tốt. Nhà cung cấp biết mình được đo bằng gì thì có động lực cải thiện, và mối quan hệ trở nên minh bạch hơn.
+
+      ## Quản trị rủi ro nguồn cung
+
+      Bên cạnh điểm số, hệ thống nên giúp nhận diện rủi ro tập trung: những vật tư chỉ có một nhà cung cấp được phê duyệt, những nhà cung cấp chiếm phần lớn giá trị mua của một nhóm hàng, hay hợp đồng khung sắp hết hạn. Danh sách này nên được rà soát định kỳ cùng ban giám đốc. Với các hợp đồng khung và phụ lục giá, tham khảo thêm bài [phần mềm quản lý hợp đồng](/vi/kien-thuc/phan-mem-quan-ly-hop-dong).
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhỏ có cần chấm điểm nhà cung cấp không?
+
+      Có, nhưng nên đơn giản: chỉ áp dụng cho nhóm hàng chiến lược và dùng vài tiêu chí lấy tự động từ dữ liệu nhận hàng. Mục tiêu là có căn cứ khi chọn hoặc thay nhà cung cấp.
+
+      ### Bao lâu nên chấm điểm một lần?
+
+      Theo quý hoặc nửa năm là phổ biến. Với nhà cung cấp chiến lược hoặc đang trong kế hoạch khắc phục, có thể theo dõi hằng tháng.
+
+      ### Ai chịu trách nhiệm đánh giá?
+
+      Mua hàng điều phối, nhưng dữ liệu đến từ kho, chất lượng và kế toán. Kết quả cuối cùng nên được trưởng bộ phận mua hàng và chất lượng cùng xác nhận để đảm bảo khách quan.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc liệt kê mười nhà cung cấp có giá trị mua lớn nhất và kiểm tra xem doanh nghiệp đã có đủ dữ liệu để chấm điểm họ chưa. Nếu muốn xây dựng quy trình quản lý nhà cung cấp gắn với mua hàng, kho và kế toán trên một nền tảng, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với đội ngũ [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI.
+  en:
+    slug: supplier-evaluation-management
+    title: "Supplier evaluation and management in one system: from onboarding to periodic scoring"
+    seoTitle: "Supplier evaluation and management in one system"
+    seoDescription: "Supplier evaluation and management in one system: a single supplier record, risk-based onboarding, scoring from real transactions and clear follow-up actions."
+    summary: "Good suppliers are a competitive edge, but only when managed with data. Build one supplier record, score suppliers from real transactions and act on the results in one system."
+    tags: "Supplier management, Procurement, Supplier evaluation, Risk management, ERP"
+    figure:
+      type: cycle
+      title: "The supplier management lifecycle in one system"
+      alt: "Cycle diagram of supplier evaluation and management: registration, qualification, approval, transactions, periodic scoring and improvement or exit"
+      caption: "Each scoring round uses real transaction data, so the supplier list is renewed continuously instead of being drawn up once."
+      items:
+        - { title: "Registration", text: "Legal details, capabilities, categories, contacts and bank account" }
+        - { title: "Qualification", text: "Capability checks, samples, financial review, site visit if needed" }
+        - { title: "Approval", text: "Added to the approved supplier list for specific categories" }
+        - { title: "Transactions", text: "Orders, receipts, quality checks and payments in the system" }
+        - { title: "Periodic scoring", text: "Quality, on-time delivery, price and service from real data" }
+        - { title: "Improve or exit", text: "Corrective plans, more business, or ending the relationship" }
+    body: |
+      For many companies, purchased goods and services make up most of the cost base, and the quality of the final product depends directly on what comes in. Yet supplier information is usually scattered: capability profiles in email, prices in a buyer's spreadsheet, quality complaints in the warehouse logbook. **Supplier evaluation and management in one system** pulls these pieces together so decisions about whom to buy from, how much and when to change are based on data.
+
+      This article is for procurement directors, CFOs and quality managers in manufacturing, trading and service businesses. It covers suppliers of goods, materials and services in general. For construction subcontractors, see our article on [subcontractor management](/en/insights/subcontractor-management).
+
+      ![Cycle diagram of supplier evaluation and management from registration and qualification to approval, transactions and periodic scoring](/images/blog/supplier-evaluation-management-en.webp)
+
+      ## Signs you are managing suppliers by gut feeling
+
+      - The supplier list is "whoever the buyer knows", with no clear selection criteria.
+      - When a buyer leaves, the negotiation history and contacts leave too.
+      - A supplier delivers late again and again but keeps getting orders because nobody adds up the data.
+      - Each branch buys the same item from a different supplier at a different price.
+      - A critical material depends on a single source with no backup.
+      - The year-end supplier review is a form filled in from memory.
+
+      Each of these is a risk: to price, to quality, to continuity of supply and to internal control.
+
+      ## One supplier record for everyone
+
+      Start with a single record per supplier, shared by purchasing, warehouse, quality and finance:
+
+      - **Legal details:** name, tax code, address, legal representative and any licenses required for the category under current regulations.
+      - **Capabilities:** categories supplied, capacity, quality certifications the supplier declares, standard lead time.
+      - **Commercial terms:** current price lists, payment terms, returns policy.
+      - **Bank accounts:** changeable only through an approved workflow, because this is a classic fraud point.
+      - **Attachments:** framework agreements, qualification reports, sample test results.
+      - **Status:** under qualification, approved, on hold, inactive.
+
+      The supplier record is part of your shared master data, so creation, changes and duplicate checks should follow the rules in [master data governance](/en/insights/master-data-governance).
+
+      ## Qualifying and approving new suppliers
+
+      Not every supplier needs the same scrutiny. Match the effort to the risk of the category:
+
+      | Category | Examples | Suggested qualification |
+      |---|---|---|
+      | Strategic | Main raw materials, critical components | Capability profile, samples, financial review, site visit |
+      | Important | Packaging, consumables that affect quality | Capability profile, samples, trial order |
+      | Routine | Office supplies, general services | Legal documents, quote comparison |
+
+      Qualification results are stored on the record and routed through approval in the system. Only suppliers marked "approved" for a given category can be selected on a purchase order. It is a simple control that works, and it complements your [purchasing and approval workflow](/en/insights/purchase-approval-workflow).
+
+      ## Periodic scoring from transaction data
+
+      The real power of a system is scoring based on what actually happened rather than on memory. A suggested set of criteria:
+
+      - **Quality:** lots rejected or accepted with concessions against total lots received, plus complaints from production or customers.
+      - **Delivery:** orders delivered on time and in full against total orders.
+      - **Price:** movement against the previous period and against other suppliers of the same item.
+      - **Service:** speed of quotes, complaint handling and completeness of documents. This usually needs user input.
+      - **Compliance:** valid invoices and documents under current regulations, adherence to contract terms.
+
+      Weight each criterion by category. For main materials, quality and delivery usually come first; for routine items, price may matter more. The system calculates scores each quarter or half-year, and the buyer adds the qualitative part.
+
+      ### A simple scorecard example
+
+      Suppose a manufacturer scores its main raw material suppliers out of 100 points: up to 40 for quality, 30 for delivery, 20 for price and 10 for service. A supplier with steady quality but several late deliveries in the quarter loses points on delivery and drops into the "needs improvement" group, even with very competitive prices. A scorecard like this keeps the supplier conversation concrete. Instead of "we are not satisfied", the buyer can say "this many orders arrived late this quarter; what is your corrective plan?" It also protects the buyer: when a cheaper supplier is turned down, the decision is backed by evidence rather than personal preference.
+
+      To feed the scores, goods receipt must be recorded properly: actual delivery date, accepted quantity, rejected quantity and the reason. That is why supplier management cannot be separated from the warehouse and quality teams.
+
+      ## Segmenting suppliers and acting on results
+
+      Scores only matter if they lead to action:
+
+      1. **Preferred:** consistently high scores. Consider giving them more volume and negotiating longer-term agreements.
+      2. **Approved:** maintain the relationship and monitor weaker criteria.
+      3. **Needs improvement:** share the evaluation, request a corrective plan with a deadline and tighten incoming inspection.
+      4. **Exit:** if there is no improvement, set the supplier on hold or inactive and develop alternatives.
+
+      Sharing results with suppliers is good practice. Suppliers who know how they are measured have a reason to improve, and the relationship becomes more transparent.
+
+      ## Managing supply risk
+
+      Beyond scores, the system should highlight concentration risk: materials with only one approved supplier, suppliers that account for most of a category's spend, and framework agreements about to expire. Review this list with leadership regularly. For framework agreements and price annexes, see [contract management software](/en/insights/contract-management-system).
+
+      ## Frequently asked questions
+
+      ### Does a small company need supplier scoring?
+
+      Yes, but keep it simple: apply it only to strategic categories and use a few criteria taken automatically from receiving data. The aim is to have evidence when choosing or replacing suppliers.
+
+      ### How often should we score suppliers?
+
+      Quarterly or half-yearly is common. Strategic suppliers, or those on a corrective plan, can be tracked monthly.
+
+      ### Who is responsible for evaluation?
+
+      Procurement coordinates, but the data comes from the warehouse, quality and finance. The final result should be confirmed jointly by the heads of procurement and quality to keep it objective.
+
+      ## Next steps
+
+      Start by listing your ten largest suppliers by spend and checking whether you already have the data to score them. If you want supplier management connected to purchasing, stock and finance on one platform, [book a consultation](/en/consultation) with the xFlow AI [enterprise ERP](/en/solutions/enterprise-erp) team.
+- type: post
+  postKind: knowledge
+  key: blog-expense-and-advance-management
+  category: business-management
+  date: "2025-08-23"
+  sort: 206
+  cover: /images/blog/expense-and-advance-management.webp
+  coverIcon: Receipt
+  vi:
+    slug: quan-ly-tam-ung-hoan-ung-de-nghi-thanh-toan
+    title: "Quản lý tạm ứng, hoàn ứng và đề nghị thanh toán trong doanh nghiệp"
+    seoTitle: "Quản lý tạm ứng, hoàn ứng và đề nghị thanh toán"
+    seoDescription: "Quản lý tạm ứng, hoàn ứng và đề nghị thanh toán trên hệ thống: luồng phê duyệt theo hạn mức, đối chiếu ngân sách, hạn hoàn ứng và kiểm soát chứng từ."
+    summary: "Tạm ứng không được hoàn, đề nghị thanh toán chờ ký nhiều ngày, chứng từ thất lạc là chuyện thường gặp. Cách số hóa toàn bộ luồng để kiểm soát chi tiêu mà không làm chậm công việc."
+    tags: "Tạm ứng, Hoàn ứng, Đề nghị thanh toán, Kiểm soát chi phí, Phê duyệt"
+    figure:
+      type: steps
+      title: "Luồng tạm ứng, hoàn ứng và thanh toán trên hệ thống"
+      alt: "Sơ đồ các bước quản lý tạm ứng, hoàn ứng và đề nghị thanh toán: đề nghị, kiểm tra ngân sách, phê duyệt, chi tiền, hoàn ứng và đối chiếu"
+      caption: "Mỗi khoản chi đi qua cùng một luồng: kiểm tra ngân sách trước khi duyệt, chi đúng người, và tạm ứng nào cũng có hạn hoàn ứng được theo dõi."
+      items:
+        - { title: "Lập đề nghị", text: "Nhân viên tạo đề nghị tạm ứng hoặc thanh toán, đính kèm căn cứ" }
+        - { title: "Kiểm tra ngân sách", text: "Hệ thống đối chiếu ngân sách còn lại của phòng ban, dự án" }
+        - { title: "Phê duyệt", text: "Luồng duyệt theo loại chi phí và hạn mức, trên điện thoại" }
+        - { title: "Chi tiền", text: "Kế toán chi qua ngân hàng, ghi nhận công nợ tạm ứng" }
+        - { title: "Hoàn ứng", text: "Nộp chứng từ, quyết toán chênh lệch trước hạn quy định" }
+        - { title: "Đối chiếu", text: "Cảnh báo tạm ứng quá hạn, báo cáo chi phí theo đối tượng" }
+    body: |
+      Tạm ứng đi công tác, đề nghị thanh toán cho nhà cung cấp, hoàn tiền chi phí tiếp khách: đây là những giao dịch nhỏ nhưng diễn ra hằng ngày ở mọi doanh nghiệp. Khi còn làm trên giấy hoặc qua tin nhắn, **quản lý tạm ứng, hoàn ứng và đề nghị thanh toán** trở thành nguồn gây chậm trễ, tranh cãi và thất thoát. Nhân viên phải chờ chữ ký, kế toán đuổi theo chứng từ, còn ban giám đốc không biết tổng cộng đang có bao nhiêu tiền tạm ứng chưa quyết toán.
+
+      Bài viết này dành cho giám đốc tài chính, kế toán trưởng và quản lý hành chính. Chúng tôi phân tích những điểm yếu thường gặp, thiết kế luồng xử lý trên hệ thống và các nguyên tắc kiểm soát cần có. Phần thiết kế luồng phê duyệt nói chung đã được bàn trong bài [tự động hóa quy trình phê duyệt](/vi/kien-thuc/tu-dong-hoa-quy-trinh-phe-duyet); ở đây chúng tôi tập trung vào đặc thù của dòng tiền chi ra.
+
+      ![Sơ đồ các bước quản lý tạm ứng, hoàn ứng và đề nghị thanh toán trên hệ thống từ lập đề nghị đến đối chiếu](/images/blog/expense-and-advance-management-vi.webp)
+
+      ## Phân biệt ba loại giao dịch
+
+      Ba khái niệm này thường bị dùng lẫn lộn, dẫn đến quy trình rối:
+
+      | Loại | Bản chất | Ví dụ | Điểm kiểm soát chính |
+      |---|---|---|---|
+      | Tạm ứng | Chi trước cho nhân viên, nhân viên phải quyết toán sau | Công tác phí, mua vật tư lẻ tại công trường | Hạn hoàn ứng, số dư tạm ứng tối đa mỗi người |
+      | Hoàn ứng (quyết toán tạm ứng) | Nhân viên nộp chứng từ để bù trừ khoản đã tạm ứng | Nộp hóa đơn khách sạn, vé xe sau chuyến công tác | Chứng từ hợp lệ, chênh lệch được thu hoặc chi bù |
+      | Đề nghị thanh toán | Yêu cầu chi tiền cho một nghĩa vụ đã phát sinh | Trả nhà cung cấp theo hợp đồng, hoàn tiền nhân viên tự ứng | Căn cứ chi (hợp đồng, hóa đơn, biên bản nghiệm thu), ngân sách |
+
+      Tách bạch ba loại giúp thiết kế biểu mẫu, luồng duyệt và báo cáo phù hợp cho từng loại.
+
+      ## Những vấn đề thường gặp khi xử lý thủ công
+
+      - **Tạm ứng không được hoàn đúng hạn:** nhân viên tạm ứng nhiều lần, số dư tích lũy, đến khi nghỉ việc mới phát hiện.
+      - **Phê duyệt chậm:** người duyệt đi công tác, giấy tờ nằm trên bàn nhiều ngày, nhân viên phải ứng tiền túi.
+      - **Không kiểm tra ngân sách:** khoản chi được duyệt dù phòng ban đã vượt ngân sách, kế toán chỉ phát hiện khi tổng hợp cuối tháng.
+      - **Chứng từ thất lạc hoặc không hợp lệ:** hóa đơn sai thông tin, thiếu chữ ký, không được tính vào chi phí hợp lệ theo quy định hiện hành.
+      - **Chi trùng:** cùng một hóa đơn được đề nghị thanh toán hai lần qua hai kênh khác nhau.
+      - **Không biết chi phí thực theo dự án hay khách hàng:** khoản chi không được gắn với đối tượng chịu chi phí.
+
+      ## Thiết kế luồng xử lý trên hệ thống
+
+      ### 1. Lập đề nghị có cấu trúc
+
+      Biểu mẫu điện tử bắt buộc các trường quan trọng: loại chi phí, số tiền, phòng ban, dự án hoặc hợp đồng liên quan, ngày cần tiền, hạn hoàn ứng dự kiến. Nhân viên chụp và đính kèm chứng từ ngay trên điện thoại. Với số lượng hóa đơn lớn, có thể dùng [AI xử lý chứng từ](/vi/kien-thuc/ai-xu-ly-chung-tu) để đọc tự động thông tin hóa đơn, giảm nhập tay.
+
+      ### 2. Kiểm tra ngân sách tự động
+
+      Trước khi gửi duyệt, hệ thống đối chiếu số tiền với ngân sách còn lại của phòng ban hoặc dự án. Nếu vượt, đề nghị được gắn cảnh báo hoặc chuyển thêm một cấp duyệt. Cách lập và theo dõi ngân sách được trình bày trong bài [lập và kiểm soát ngân sách](/vi/kien-thuc/lap-va-kiem-soat-ngan-sach).
+
+      ### 3. Phê duyệt theo ma trận hạn mức
+
+      Luồng duyệt phụ thuộc loại chi phí và số tiền, ví dụ:
+
+      - Dưới một hạn mức nhỏ: trưởng bộ phận duyệt.
+      - Trên hạn mức đó: thêm kế toán trưởng kiểm tra chứng từ.
+      - Trên hạn mức cao hơn hoặc ngoài ngân sách: thêm giám đốc tài chính hoặc tổng giám đốc.
+
+      Người duyệt nhận thông báo và duyệt trên điện thoại. Khi vắng mặt, quyền duyệt được ủy quyền tạm thời có thời hạn, và hệ thống ghi lại ai đã duyệt thay.
+
+      ### 4. Chi tiền và ghi nhận
+
+      Kế toán chỉ chi khi đề nghị đã đủ duyệt. Chi qua chuyển khoản vào tài khoản đã đăng ký của nhân viên hoặc nhà cung cấp, hạn chế tiền mặt. Khoản tạm ứng được ghi nhận là công nợ của nhân viên cho đến khi hoàn ứng.
+
+      ### 5. Hoàn ứng và quyết toán chênh lệch
+
+      Nhân viên lập phiếu hoàn ứng, liên kết với khoản tạm ứng gốc và đính kèm chứng từ. Nếu chi ít hơn số tạm ứng, phần dư được thu lại hoặc trừ vào kỳ lương theo chính sách nội bộ đã thông báo; nếu chi nhiều hơn, phần chênh được thanh toán bổ sung sau khi duyệt.
+
+      ### 6. Theo dõi và cảnh báo
+
+      Hệ thống tự nhắc nhân viên trước hạn hoàn ứng, cảnh báo trưởng bộ phận khi có khoản quá hạn, và có thể chặn tạm ứng mới khi nhân viên còn khoản quá hạn chưa quyết toán.
+
+      ## Nguyên tắc kiểm soát nên áp dụng
+
+      - **Phân tách nhiệm vụ:** người lập đề nghị, người duyệt và người chi tiền phải là ba người khác nhau.
+      - **Số dư tạm ứng tối đa** cho mỗi nhân viên hoặc mỗi chức danh.
+      - **Chống chi trùng:** hệ thống cảnh báo khi cùng số hóa đơn, cùng nhà cung cấp đã được đề nghị trước đó.
+      - **Lưu vết đầy đủ:** mọi thay đổi số tiền, người duyệt, thời điểm duyệt đều được ghi lại.
+      - **Chính sách rõ ràng và công khai:** mức chi công tác, tiếp khách, loại chứng từ chấp nhận được, theo quy định hiện hành và quy chế nội bộ.
+
+      Các nguyên tắc này là một phần của khung [kiểm soát nội bộ trên hệ thống](/vi/kien-thuc/kiem-soat-noi-bo-tren-he-thong) rộng hơn.
+
+      ## Triển khai sao cho nhân viên ủng hộ
+
+      Một hệ thống kiểm soát chi tiêu dễ bị nhìn như công cụ "soi" nhân viên. Để tránh điều đó:
+
+      - **Cam kết thời gian xử lý:** ví dụ, đề nghị hợp lệ được duyệt và chi trong một số ngày làm việc nhất định. Nhân viên thấy lợi ích trực tiếp là được hoàn tiền nhanh hơn.
+      - **Bắt đầu với một loại giao dịch:** thường là công tác phí, vì số lượng lớn và quy tắc rõ ràng.
+      - **Hướng dẫn chụp chứng từ đúng ngay từ đầu**, kèm danh sách lỗi hay gặp khiến đề nghị bị trả lại.
+      - **Cho nhân viên tự xem trạng thái** đề nghị của mình, thay vì phải hỏi kế toán.
+
+      ## Báo cáo cho ban giám đốc và kế toán
+
+      - Tổng số dư tạm ứng chưa quyết toán, theo nhân viên và theo tuổi.
+      - Chi phí theo loại, phòng ban, dự án so với ngân sách.
+      - Thời gian xử lý trung bình từ lúc lập đề nghị đến lúc chi tiền, để phát hiện điểm nghẽn.
+      - Danh sách đề nghị bị từ chối và lý do, giúp điều chỉnh chính sách hoặc đào tạo lại.
+
+      Ví dụ, một doanh nghiệp có nhiều công trường hoặc chi nhánh có thể nhìn ngay khoản tạm ứng nào đã quá hạn ở đâu, thay vì chờ kế toán tổng hợp từ từng nơi gửi về.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên cho phép tạm ứng nhiều lần khi chưa hoàn ứng lần trước?
+
+      Nên giới hạn. Cách phổ biến là đặt số dư tạm ứng tối đa và chặn tạm ứng mới khi còn khoản quá hạn, trừ trường hợp được cấp có thẩm quyền phê duyệt ngoại lệ.
+
+      ### Chứng từ điện tử có thay thế được chứng từ giấy không?
+
+      Hóa đơn điện tử và chứng từ điện tử được chấp nhận theo quy định hiện hành, nhưng một số loại chứng từ vẫn cần bản gốc. Hãy thống nhất danh mục với kế toán trưởng và đơn vị tư vấn thuế.
+
+      ### Phần mềm này nên nằm trong ERP hay là công cụ riêng?
+
+      Nếu doanh nghiệp đã có ERP, nên làm trong ERP để liên thông ngân sách, công nợ và hạch toán. Nếu chưa, một công cụ riêng có tích hợp với kế toán cũng là bước khởi đầu hợp lý.
+
+      ## Bước tiếp theo
+
+      Hãy thử đếm số khoản tạm ứng đang chưa quyết toán và tuổi của chúng. Con số đó thường là lý do thuyết phục nhất để bắt đầu. Nếu cần thiết kế luồng tạm ứng và thanh toán gắn với ngân sách, phê duyệt và kế toán, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với đội ngũ [AI và tự động hóa](/vi/giai-phap/ai-automation) của xFlow AI.
+  en:
+    slug: expense-and-advance-management
+    title: "Managing cash advances, expense claims and payment requests"
+    seoTitle: "Managing cash advances, expense claims and payments"
+    seoDescription: "Manage cash advances, expense claims and payment requests in one system: limit-based approvals, budget checks, settlement deadlines and document control."
+    summary: "Unsettled advances, payment requests waiting days for a signature and lost receipts are common. How to digitize the whole flow and control spending without slowing work down."
+    tags: "Cash advances, Expense claims, Payment requests, Spend control, Approvals"
+    figure:
+      type: steps
+      title: "The advance, settlement and payment flow in one system"
+      alt: "Step diagram for managing cash advances, expense claims and payment requests: request, budget check, approval, payment, settlement and reconciliation"
+      caption: "Every outflow follows the same path: budget checked before approval, paid to the right person, and every advance tracked against a settlement deadline."
+      items:
+        - { title: "Raise a request", text: "Staff create an advance or payment request with supporting files" }
+        - { title: "Check the budget", text: "The system compares the amount with remaining department or project budget" }
+        - { title: "Approve", text: "Approval route by expense type and limit, on mobile" }
+        - { title: "Pay", text: "Finance pays by bank transfer and records the advance balance" }
+        - { title: "Settle", text: "Receipts submitted and differences settled before the deadline" }
+        - { title: "Reconcile", text: "Alerts for overdue advances and spend reports by cost object" }
+    body: |
+      Travel advances, supplier payment requests, reimbursement of client entertainment: these are small transactions that happen every day in every company. When they run on paper or chat messages, **managing cash advances, expense claims and payment requests** becomes a source of delay, disputes and leakage. Staff wait for signatures, finance chases receipts, and leadership has no idea how much money is out on unsettled advances.
+
+      This article is for CFOs, chief accountants and administration managers. We look at the usual weaknesses, how to design the flow in a system and the controls you need. General approval workflow design is covered in [approval workflow automation](/en/insights/approval-workflow-automation); here we focus on what is specific to money going out.
+
+      ![Step diagram for managing cash advances, expense claims and payment requests in one system, from request to reconciliation](/images/blog/expense-and-advance-management-en.webp)
+
+      ## Three different transactions
+
+      These terms are often mixed up, which makes processes messy:
+
+      | Type | What it is | Example | Key control |
+      |---|---|---|---|
+      | Cash advance | Money paid to an employee upfront, to be accounted for later | Travel costs, small site purchases | Settlement deadline, maximum outstanding per person |
+      | Advance settlement (expense claim) | Employee submits receipts against the advance | Hotel and transport receipts after a trip | Valid documents, refund or top-up of the difference |
+      | Payment request | Request to pay an obligation already incurred | Paying a supplier under contract, reimbursing an employee | Supporting basis (contract, invoice, acceptance record), budget |
+
+      Separating the three lets you design the right form, approval route and report for each.
+
+      ## Common problems with manual handling
+
+      - **Advances not settled on time:** an employee takes several advances, the balance grows, and it surfaces only when they resign.
+      - **Slow approvals:** the approver is travelling, paperwork sits for days, and staff pay out of pocket.
+      - **No budget check:** spending is approved even though the department is already over budget, and finance only notices at month end.
+      - **Lost or invalid documents:** invoices with wrong details or missing signatures that cannot be treated as deductible expenses under current regulations.
+      - **Duplicate payments:** the same invoice submitted twice through different channels.
+      - **No cost visibility by project or customer**, because spending is not tagged to a cost object.
+
+      ## Designing the flow in a system
+
+      ### 1. Structured requests
+
+      An electronic form requires the key fields: expense type, amount, department, related project or contract, date needed and expected settlement date. Staff photograph and attach documents from their phone. For high invoice volumes, [AI document processing](/en/insights/ai-document-processing) can read invoice details automatically and cut manual entry.
+
+      ### 2. Automatic budget checks
+
+      Before submission, the system compares the amount with the remaining budget for the department or project. If it would exceed the budget, the request is flagged or routed to an extra approver. Budget setup and tracking are covered in [budget planning and control](/en/insights/budget-planning-and-control).
+
+      ### 3. Approval by limit matrix
+
+      The route depends on expense type and amount, for example:
+
+      - Below a small limit: the department head approves.
+      - Above it: the chief accountant also checks documents.
+      - Above a higher limit or outside budget: the CFO or CEO is added.
+
+      Approvers are notified and approve on mobile. When they are away, approval rights are delegated for a fixed period, and the system records who approved on whose behalf.
+
+      ### 4. Payment and recording
+
+      Finance pays only fully approved requests, by bank transfer to the registered account of the employee or supplier, keeping cash to a minimum. Advances are recorded as amounts owed by the employee until settled.
+
+      ### 5. Settlement of differences
+
+      The employee submits a settlement linked to the original advance, with receipts attached. If they spent less, the balance is returned or deducted from pay under a published internal policy; if they spent more, the difference is paid after approval.
+
+      ### 6. Tracking and alerts
+
+      The system reminds employees before the settlement deadline, alerts department heads to overdue items, and can block new advances for anyone with overdue balances.
+
+      ## Controls worth applying
+
+      - **Segregation of duties:** the requester, approver and payer must be three different people.
+      - **Maximum outstanding advance** per employee or job level.
+      - **Duplicate detection:** a warning when the same invoice number and supplier have already been submitted.
+      - **A full audit trail** of changes to amounts, approvers and approval times.
+      - **Clear, published policies** on travel and entertainment limits and acceptable documents, in line with current regulations and internal rules.
+
+      These sit within a broader framework of [internal control in systems](/en/insights/internal-control-in-systems).
+
+      ## Rolling it out so staff support it
+
+      A spend control system can easily feel like a tool for policing employees. To avoid that:
+
+      - **Commit to turnaround times:** for example, valid requests are approved and paid within a set number of working days. Staff see a direct benefit in faster reimbursement.
+      - **Start with one transaction type**, usually travel expenses, because volumes are high and rules are clear.
+      - **Show people how to capture receipts properly** from day one, with a list of the common mistakes that get requests returned.
+      - **Let employees track the status** of their own requests instead of asking finance.
+
+      Once the first flow runs smoothly, extend it to supplier payment requests and other expense types.
+
+      ## Reports for leadership and finance
+
+      - Total unsettled advances by employee and by age.
+      - Spending by type, department and project against budget.
+      - Average time from request to payment, to spot bottlenecks.
+      - Rejected requests and reasons, to refine policy or retrain staff.
+
+      For example, a company with many sites or branches can see at a glance which advances are overdue and where, instead of waiting for finance to compile reports from each location.
+
+      ## Frequently asked questions
+
+      ### Should employees get a new advance before settling the last one?
+
+      It is better to limit this. A common approach is a maximum outstanding balance and a block on new advances while any are overdue, unless an authorized manager approves an exception.
+
+      ### Can electronic documents replace paper?
+
+      E-invoices and electronic documents are accepted under current regulations, but some document types may still require originals. Agree the list with your chief accountant and tax adviser.
+
+      ### Should this live in ERP or a separate tool?
+
+      If you already run ERP, keep it there so budgets, balances and postings stay connected. If not, a standalone tool integrated with accounting is a sensible first step.
+
+      ## Next steps
+
+      Try counting how many advances are currently unsettled and how old they are. That number is often the most convincing reason to start. If you want an advance and payment flow tied to budgets, approvals and accounting, [book a consultation](/en/consultation) with the xFlow AI [AI and automation](/en/solutions/ai-automation) team.
+- type: post
+  postKind: knowledge
+  key: blog-department-kpi-dashboards
+  category: business-management
+  date: "2025-08-26"
+  sort: 207
+  cover: /images/blog/department-kpi-dashboards.webp
+  coverIcon: Gauge
+  vi:
+    slug: dashboard-kpi-cho-truong-phong
+    title: "Thiết kế dashboard KPI cho trưởng phòng: ít chỉ số, đúng việc"
+    seoTitle: "Thiết kế dashboard KPI cho trưởng phòng"
+    seoDescription: "Thiết kế dashboard KPI cho trưởng phòng: ít chỉ số gắn với quyết định hằng tuần, cân bằng chỉ số kết quả và dẫn dắt, đặt ngưỡng cảnh báo và nhịp rà soát."
+    summary: "Trưởng phòng không cần thêm biểu đồ mà cần biết tuần này phải xử lý việc gì. Cách chọn ít chỉ số đúng, bố cục dashboard theo câu hỏi điều hành và gắn nó vào nhịp họp của phòng."
+    tags: "Dashboard KPI, Quản lý phòng ban, Báo cáo quản trị, KPI, Dữ liệu"
+    figure:
+      type: layers
+      title: "Bố cục dashboard KPI cho trưởng phòng theo ba tầng"
+      alt: "Sơ đồ bố cục dashboard KPI cho trưởng phòng gồm ba tầng: chỉ số kết quả, chỉ số dẫn dắt và danh sách việc cần xử lý"
+      caption: "Tầng trên trả lời 'phòng đang ở đâu so với mục tiêu', tầng giữa giải thích 'vì sao', tầng dưới chỉ ra 'tuần này cần xử lý việc gì'."
+      items:
+        - { title: "Chỉ số kết quả", text: "Ba đến năm chỉ số so với mục tiêu tháng, quý, có xu hướng" }
+        - { title: "Chỉ số dẫn dắt", text: "Các hoạt động dự báo kết quả, theo dõi theo tuần hoặc theo ngày" }
+        - { title: "Danh sách cần xử lý", text: "Đơn trễ, hồ sơ quá hạn, khách hàng rủi ro: bấm vào là làm được" }
+    body: |
+      Nhiều doanh nghiệp đầu tư công cụ báo cáo, rồi mỗi phòng nhận một dashboard với hai mươi, ba mươi biểu đồ. Vài tuần sau, không ai mở nữa. Vấn đề không nằm ở công cụ mà ở cách thiết kế. **Dashboard KPI cho trưởng phòng** cần khác dashboard điều hành của ban giám đốc: ít chỉ số hơn, gần với công việc hằng ngày hơn, và quan trọng nhất là dẫn đến hành động cụ thể.
+
+      Bài viết dành cho trưởng phòng kinh doanh, mua hàng, kho vận, nhân sự, chăm sóc khách hàng, cũng như bộ phận phân tích dữ liệu đang xây dashboard cho họ. Nếu bạn đang thiết kế cho cấp tổng giám đốc, hãy xem bài [thiết kế dashboard điều hành cho ban giám đốc](/vi/kien-thuc/thiet-ke-dashboard-dieu-hanh), vì câu hỏi và nhịp xem ở hai cấp rất khác nhau.
+
+      ![Sơ đồ bố cục dashboard KPI cho trưởng phòng theo ba tầng: chỉ số kết quả, chỉ số dẫn dắt và danh sách việc cần xử lý](/images/blog/department-kpi-dashboards-vi.webp)
+
+      ## Dashboard trưởng phòng khác dashboard ban giám đốc thế nào
+
+      | Khía cạnh | Dashboard ban giám đốc | Dashboard trưởng phòng |
+      |---|---|---|
+      | Câu hỏi chính | Doanh nghiệp có đang đi đúng hướng không | Tuần này phòng tôi cần xử lý việc gì |
+      | Nhịp xem | Tuần, tháng | Hằng ngày, hằng tuần |
+      | Mức chi tiết | Tổng hợp theo đơn vị, mảng kinh doanh | Theo nhân viên, khách hàng, đơn hàng, hồ sơ |
+      | Loại chỉ số | Chủ yếu chỉ số kết quả | Kết hợp kết quả và dẫn dắt |
+      | Hành động | Ra quyết định chiến lược, phân bổ nguồn lực | Giao việc, hỗ trợ nhân viên, xử lý ngoại lệ |
+
+      Hiểu được sự khác biệt này giúp tránh lỗi phổ biến nhất: bê nguyên dashboard của ban giám đốc, lọc theo phòng ban, rồi gọi đó là dashboard trưởng phòng.
+
+      ## Nguyên tắc "ít chỉ số, đúng việc"
+
+      ### Bắt đầu từ quyết định, không từ dữ liệu
+
+      Hãy hỏi trưởng phòng: "Mỗi tuần anh chị phải đưa ra những quyết định nào?" Ví dụ, trưởng phòng mua hàng quyết định đơn nào cần thúc nhà cung cấp, nhà cung cấp nào cần cảnh báo. Trưởng phòng nhân sự quyết định vị trí tuyển dụng nào cần tăng nguồn, hồ sơ nào sắp quá hạn. Mỗi chỉ số trên dashboard phải phục vụ ít nhất một quyết định như vậy.
+
+      ### Giới hạn số lượng
+
+      Một dashboard trưởng phòng hiệu quả thường có ba đến năm chỉ số kết quả và vài chỉ số dẫn dắt. Nếu một chỉ số không thay đổi hành động của ai trong ba tháng qua, hãy bỏ nó ra.
+
+      ### Cân bằng chỉ số kết quả và chỉ số dẫn dắt
+
+      - **Chỉ số kết quả** cho biết điều đã xảy ra: doanh số tháng, số đơn giao đúng hạn, số vị trí tuyển được.
+      - **Chỉ số dẫn dắt** dự báo điều sắp xảy ra và còn kịp tác động: số cuộc gặp khách hàng trong tuần, số đơn mua chưa được nhà cung cấp xác nhận, số ứng viên đang ở vòng phỏng vấn.
+
+      Trưởng phòng cần cả hai: kết quả để biết mình đang ở đâu, dẫn dắt để biết phải làm gì.
+
+      ## Gợi ý chỉ số theo phòng ban
+
+      Các ví dụ dưới đây chỉ để tham khảo; mỗi doanh nghiệp cần chọn theo mục tiêu riêng:
+
+      - **Kinh doanh:** doanh số so với mục tiêu, giá trị pipeline theo giai đoạn, số cơ hội không có hoạt động trong nhiều ngày, công nợ quá hạn của khách do mình phụ trách. Cách gắn KPI với hoa hồng có trong bài [KPI và hoa hồng kinh doanh](/vi/kien-thuc/kpi-va-hoa-hong-kinh-doanh).
+      - **Mua hàng:** số đơn mua trễ hẹn, số đề xuất mua chờ xử lý quá hạn, chênh lệch giá mua so với giá tham chiếu.
+      - **Kho vận:** số đơn chưa xuất so với cam kết, tồn kho chậm luân chuyển, sai lệch sau kiểm kê chu kỳ.
+      - **Nhân sự:** vị trí đang tuyển và số ngày mở, nhân viên mới chưa hoàn tất onboarding, hợp đồng sắp hết hạn.
+      - **Chăm sóc khách hàng:** số yêu cầu đang mở theo độ tuổi, yêu cầu vượt thời hạn cam kết, mức độ hài lòng sau xử lý.
+
+      ## Bố cục ba tầng
+
+      Một bố cục dễ dùng cho dashboard trưởng phòng:
+
+      1. **Tầng trên, chỉ số kết quả:** vài ô số lớn so với mục tiêu, kèm xu hướng so với kỳ trước. Màu chỉ dùng khi vượt ngưỡng, không trang trí.
+      2. **Tầng giữa, chỉ số dẫn dắt:** biểu đồ theo tuần hoặc theo ngày, phân theo nhân viên hoặc nhóm để thấy ai cần hỗ trợ.
+      3. **Tầng dưới, danh sách cần xử lý:** đơn trễ, hồ sơ quá hạn, khách hàng rủi ro. Mỗi dòng bấm vào được để mở ngay chứng từ gốc và giao việc.
+
+      Tầng dưới cùng thường bị bỏ quên nhưng lại là phần được dùng nhiều nhất. Dashboard chỉ có biểu đồ khiến trưởng phòng biết "có vấn đề" nhưng phải mở hệ thống khác để tìm "vấn đề ở đâu".
+
+      ## Ví dụ: một buổi sáng thứ Hai của trưởng phòng mua hàng
+
+      Hình dung trưởng phòng mua hàng của một doanh nghiệp sản xuất mở dashboard đầu tuần. Tầng trên cho thấy giá trị mua trong tháng vẫn trong ngân sách, nhưng số đơn giao đúng hạn đang giảm so với tháng trước. Tầng giữa giải thích lý do: số đơn mua chưa được nhà cung cấp xác nhận tăng lên, tập trung ở một nhóm vật tư. Tầng dưới liệt kê từng đơn cụ thể, ngày cần hàng và nhân viên phụ trách.
+
+      Chỉ trong vài phút, trưởng phòng biết cần làm gì: giao cho hai nhân viên gọi xác nhận các đơn gấp nhất, báo kế hoạch sản xuất về rủi ro trễ vật tư, và đưa nhà cung cấp liên quan vào danh sách theo dõi. Đó chính là ý nghĩa của "ít chỉ số, đúng việc": mỗi con số dẫn thẳng đến một hành động.
+
+      ## Ngưỡng cảnh báo và chất lượng dữ liệu
+
+      - **Đặt ngưỡng rõ ràng** cho từng chỉ số: mức bình thường, mức cần chú ý, mức phải hành động. Ngưỡng nên được thống nhất với ban giám đốc.
+      - **Cảnh báo chủ động**: khi chỉ số vượt ngưỡng, hệ thống gửi thông báo thay vì chờ trưởng phòng mở dashboard.
+      - **Định nghĩa chỉ số bằng văn bản**: "đơn trễ" tính từ ngày cam kết hay ngày khách yêu cầu? Không thống nhất định nghĩa là nguồn tranh cãi lớn nhất.
+      - **Dữ liệu từ hệ thống nghiệp vụ**, không từ file nhập tay. Nếu dữ liệu phải nhập riêng cho dashboard, nó sẽ sớm lỗi thời.
+
+      ## Gắn dashboard vào nhịp làm việc của phòng
+
+      Dashboard chỉ có giá trị khi được dùng trong một nhịp cố định:
+
+      - **Hằng ngày:** trưởng phòng xem nhanh danh sách cần xử lý, giao việc.
+      - **Hằng tuần:** họp phòng ngắn quanh chỉ số dẫn dắt, mỗi người nói về phần mình phụ trách.
+      - **Hằng tháng:** rà chỉ số kết quả với cấp trên, điều chỉnh mục tiêu hoặc chỉ số nếu cần.
+      - **Hằng quý:** xem lại bộ chỉ số, bỏ những chỉ số không còn dẫn đến hành động.
+
+      Nếu doanh nghiệp đang triển khai OKR, chỉ số dẫn dắt của phòng có thể gắn trực tiếp với kết quả then chốt, như gợi ý trong bài [triển khai OKR](/vi/kien-thuc/trien-khai-okr).
+
+      ## Câu hỏi thường gặp
+
+      ### Nên có bao nhiêu chỉ số trên dashboard trưởng phòng?
+
+      Không có con số cố định, nhưng nên đủ ít để trưởng phòng nhớ được mà không cần nhìn. Ba đến năm chỉ số kết quả cộng vài chỉ số dẫn dắt là điểm khởi đầu hợp lý.
+
+      ### Nhân viên có nên thấy dashboard của phòng không?
+
+      Thường là nên, ít nhất với phần chỉ số chung của phòng và phần của chính họ. Minh bạch giúp nhân viên tự điều chỉnh, nhưng cần cân nhắc phân quyền với dữ liệu nhạy cảm như lương thưởng.
+
+      ### Có cần công cụ BI riêng không?
+
+      Không bắt buộc. Nhiều hệ thống ERP, CRM, HRM có sẵn dashboard đủ dùng. Công cụ BI riêng hữu ích khi cần kết hợp dữ liệu từ nhiều hệ thống.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một phòng ban, ngồi với trưởng phòng một giờ để liệt kê những quyết định họ đưa ra mỗi tuần, rồi phác thảo dashboard trên giấy trước khi đụng đến công cụ. Nếu cần hỗ trợ kết nối dữ liệu từ các hệ thống nghiệp vụ và xây dashboard theo vai trò, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với đội ngũ [chuyển đổi số](/vi/giai-phap/chuyen-doi-so) của xFlow AI.
+  en:
+    slug: department-kpi-dashboards
+    title: "Department KPI dashboards: fewer metrics, better decisions"
+    seoTitle: "Department KPI dashboards: fewer metrics"
+    seoDescription: "Design department KPI dashboards managers actually use: few metrics tied to weekly decisions, outcome and leading indicators, alerts and a review rhythm."
+    summary: "Department heads do not need more charts; they need to know what to act on this week. How to pick a few metrics, lay out the dashboard around decisions and build it into team routines."
+    tags: "KPI dashboards, Department management, Management reporting, KPIs, Data"
+    figure:
+      type: layers
+      title: "A three-layer layout for department KPI dashboards"
+      alt: "Layered diagram of a department KPI dashboard: outcome metrics on top, leading indicators in the middle and an action list at the bottom"
+      caption: "The top layer shows where the team stands against target, the middle explains why, and the bottom shows what needs handling this week."
+      items:
+        - { title: "Outcome metrics", text: "Three to five metrics against monthly or quarterly targets, with trend" }
+        - { title: "Leading indicators", text: "Activities that predict results, tracked weekly or daily" }
+        - { title: "Action list", text: "Late orders, overdue files, at-risk customers, each one clickable" }
+    body: |
+      Many companies invest in reporting tools and hand each department a dashboard with twenty or thirty charts. A few weeks later, nobody opens it. The problem is design, not tooling. **Department KPI dashboards** need to be different from leadership dashboards: fewer metrics, closer to daily work and, above all, leading to specific action.
+
+      This article is for heads of sales, purchasing, logistics, HR and customer service, and for the analysts building dashboards for them. If you are designing for the CEO level, see [executive dashboard design](/en/insights/executive-dashboard-design), because the questions and viewing rhythm at the two levels are very different.
+
+      ![Three-layer layout of a department KPI dashboard with outcome metrics, leading indicators and an action list](/images/blog/department-kpi-dashboards-en.webp)
+
+      ## How department dashboards differ from leadership dashboards
+
+      | Aspect | Leadership dashboard | Department dashboard |
+      |---|---|---|
+      | Main question | Is the company on track? | What does my team need to handle this week? |
+      | Viewing rhythm | Weekly, monthly | Daily, weekly |
+      | Level of detail | Totals by unit or business line | By employee, customer, order or case |
+      | Metric types | Mostly outcomes | Outcomes plus leading indicators |
+      | Resulting action | Strategic decisions, resource allocation | Assigning tasks, coaching staff, handling exceptions |
+
+      Understanding this avoids the most common mistake: taking the leadership dashboard, filtering it by department and calling it a department dashboard.
+
+      ## Fewer metrics, better decisions
+
+      ### Start from decisions, not data
+
+      Ask the department head: "What decisions do you make every week?" A purchasing manager decides which orders to chase and which suppliers to warn. An HR manager decides which open roles need more sourcing and which files are about to go overdue. Every metric on the dashboard should serve at least one such decision.
+
+      ### Limit the number
+
+      An effective department dashboard usually has three to five outcome metrics and a handful of leading indicators. If a metric has not changed anyone's action in the last three months, remove it.
+
+      ### Balance outcomes and leading indicators
+
+      - **Outcome metrics** tell you what has happened: monthly sales, orders delivered on time, roles filled.
+      - **Leading indicators** predict what is coming while there is still time to act: customer meetings this week, purchase orders not yet confirmed by suppliers, candidates in interview stages.
+
+      Managers need both: outcomes to know where they stand, leading indicators to know what to do.
+
+      ## Example metrics by department
+
+      These are illustrations only; each company should choose based on its own goals:
+
+      - **Sales:** revenue against target, pipeline value by stage, opportunities with no activity for many days, overdue receivables for the rep's customers. Linking KPIs to incentives is covered in [sales KPIs and commission](/en/insights/sales-kpi-and-commission).
+      - **Purchasing:** late purchase orders, purchase requests waiting too long, price paid against reference price.
+      - **Warehouse and logistics:** orders not shipped against promise, slow-moving stock, variances from cycle counts.
+      - **HR:** open roles and days open, new hires with incomplete onboarding, contracts about to expire.
+      - **Customer service:** open tickets by age, tickets past the committed response time, satisfaction after resolution.
+
+      ## A three-layer layout
+
+      A practical layout for department dashboards:
+
+      1. **Top layer, outcomes:** a few large numbers against target, with trend against the previous period. Use color only when a threshold is crossed, never as decoration.
+      2. **Middle layer, leading indicators:** weekly or daily charts, split by person or team to show who needs support.
+      3. **Bottom layer, action list:** late orders, overdue files, at-risk customers. Each row opens the source record so the manager can assign work immediately.
+
+      The bottom layer is often forgotten, yet it is the most used. A dashboard that only has charts tells managers there is a problem but sends them to another system to find where it is.
+
+      ## Example: a Monday morning for a purchasing manager
+
+      Picture the purchasing manager of a manufacturer opening the dashboard at the start of the week. The top layer shows spend for the month is within budget, but on-time delivery is slipping compared with last month. The middle layer explains why: purchase orders not yet confirmed by suppliers have increased, concentrated in one material group. The bottom layer lists each order, the date the material is needed and the buyer responsible.
+
+      Within minutes, the manager knows what to do: ask two buyers to chase the most urgent confirmations, warn production planning about a possible material delay, and add the supplier concerned to a watch list. That is what fewer metrics, better decisions looks like in practice: every number leads straight to an action.
+
+      ## Thresholds and data quality
+
+      - **Set clear thresholds** for each metric: normal, watch and act. Agree them with leadership.
+      - **Push alerts:** when a metric crosses a threshold, the system notifies the manager instead of waiting for them to open the dashboard.
+      - **Write down metric definitions.** Is a late order measured from the promised date or the requested date? Undefined metrics are the biggest source of argument.
+      - **Pull data from operational systems**, not manual spreadsheets. If data must be keyed in just for the dashboard, it will soon be out of date.
+
+      ## Building the dashboard into team routines
+
+      A dashboard only creates value when it is used on a fixed rhythm:
+
+      - **Daily:** the manager scans the action list and assigns work.
+      - **Weekly:** a short team meeting around leading indicators, each person covering their own area.
+      - **Monthly:** outcome review with senior management, adjusting targets or metrics if needed.
+      - **Quarterly:** review the metric set itself and drop anything that no longer drives action.
+
+      If you run OKRs, departmental leading indicators can map directly to key results, as suggested in our [OKR implementation guide](/en/insights/okr-implementation-guide).
+
+      ## Frequently asked questions
+
+      ### How many metrics should a department dashboard have?
+
+      There is no fixed number, but it should be small enough for the manager to remember without looking. Three to five outcome metrics plus a few leading indicators is a sensible start.
+
+      ### Should team members see the department dashboard?
+
+      Usually yes, at least the shared team metrics and their own. Transparency helps people self-correct, but apply permissions carefully to sensitive data such as pay and bonuses.
+
+      ### Do we need a separate BI tool?
+
+      Not necessarily. Many ERP, CRM and HR systems include dashboards that are good enough. A separate BI tool helps when you need to combine data from several systems.
+
+      ## Next steps
+
+      Pick one department, spend an hour with its head listing the decisions they make each week, and sketch the dashboard on paper before touching any tool. If you need help connecting operational data and building role-based dashboards, [book a consultation](/en/consultation) with the xFlow AI [digital transformation](/en/solutions/digital-transformation) team.
+- type: post
+  postKind: knowledge
+  key: blog-internal-task-management
+  category: business-management
+  date: "2025-08-29"
+  sort: 208
+  cover: /images/blog/internal-task-management.webp
+  coverIcon: ListChecks
+  vi:
+    slug: quan-ly-cong-viec-giao-viec-noi-bo
+    title: "Quản lý công việc và giao việc nội bộ: từ cuộc họp đến kết quả"
+    seoTitle: "Quản lý công việc và giao việc nội bộ hiệu quả"
+    seoDescription: "Quản lý công việc và giao việc nội bộ: biến kết luận cuộc họp thành đầu việc có người phụ trách, hạn chót, tiêu chí hoàn thành và theo dõi trên một hệ thống."
+    summary: "Họp xong, ai cũng gật đầu, nhưng một tháng sau không rõ việc nào đã làm. Cách biến kết luận cuộc họp thành đầu việc rõ ràng, theo dõi minh bạch và đóng vòng đến kết quả."
+    tags: "Quản lý công việc, Giao việc, Hiệu quả cuộc họp, Quản trị nội bộ, Năng suất"
+    figure:
+      type: steps
+      title: "Từ cuộc họp đến kết quả: năm bước quản lý công việc"
+      alt: "Sơ đồ năm bước quản lý công việc và giao việc nội bộ: chốt kết luận, tạo đầu việc, giao người phụ trách, theo dõi tiến độ và nghiệm thu kết quả"
+      caption: "Một kết luận chỉ trở thành kết quả khi có người phụ trách, hạn chót, tiêu chí hoàn thành và được rà lại ở cuộc họp sau."
+      items:
+        - { title: "Chốt kết luận", text: "Cuối cuộc họp đọc lại quyết định và việc cần làm" }
+        - { title: "Tạo đầu việc", text: "Mỗi việc một dòng: động từ hành động, kết quả mong đợi" }
+        - { title: "Giao một người", text: "Một người chịu trách nhiệm chính, hạn chót và người phối hợp" }
+        - { title: "Theo dõi tiến độ", text: "Cập nhật trạng thái trên hệ thống, cảnh báo khi sắp trễ" }
+        - { title: "Nghiệm thu và đóng", text: "Đối chiếu tiêu chí hoàn thành, rà lại ở cuộc họp kế tiếp" }
+    body: |
+      Một cuộc họp giao ban kết thúc với hàng loạt kết luận: "Phòng kinh doanh rà lại chính sách chiết khấu", "IT kiểm tra lỗi đồng bộ dữ liệu", "Nhân sự đề xuất phương án tuyển gấp". Một tháng sau, không ai chắc việc nào đã xong, việc nào đang treo, và ai chịu trách nhiệm. **Quản lý công việc và giao việc nội bộ** là kỹ năng quản trị cơ bản, nhưng lại là nơi nhiều doanh nghiệp đang để rơi rớt năng lực thực thi.
+
+      Bài viết dành cho giám đốc điều hành, trưởng phòng và thư ký ban giám đốc ở doanh nghiệp vừa. Nội dung tập trung vào các công việc không lặp lại, phát sinh từ cuộc họp và chỉ đạo, khác với quy trình nghiệp vụ lặp lại vốn nên được chuẩn hóa thành [quy trình SOP trên hệ thống](/vi/kien-thuc/so-hoa-quy-trinh-sop).
+
+      ![Sơ đồ năm bước quản lý công việc và giao việc nội bộ từ chốt kết luận cuộc họp đến nghiệm thu kết quả](/images/blog/internal-task-management-vi.webp)
+
+      ## Vì sao việc được giao lại "rơi"
+
+      Những nguyên nhân thường gặp:
+
+      - **Kết luận mơ hồ:** "xem xét", "nghiên cứu", "phối hợp" không nói rõ phải tạo ra kết quả gì.
+      - **Giao cho tập thể:** "phòng kinh doanh và phòng tài chính phối hợp" nghĩa là không ai thực sự chịu trách nhiệm.
+      - **Không có hạn chót**, hoặc hạn chót "càng sớm càng tốt".
+      - **Việc nằm rải rác:** trong biên bản họp, nhóm chat, email, sổ tay cá nhân.
+      - **Không ai rà lại:** cuộc họp sau bắt đầu với chủ đề mới, việc cũ bị lãng quên.
+      - **Quá nhiều việc cùng lúc:** một trưởng phòng nhận việc từ nhiều cuộc họp, không ai nhìn thấy tổng khối lượng.
+
+      ## Nguyên tắc viết một đầu việc tốt
+
+      Một đầu việc rõ ràng cần đủ năm yếu tố:
+
+      | Yếu tố | Câu hỏi | Ví dụ chưa tốt | Ví dụ tốt hơn |
+      |---|---|---|---|
+      | Hành động | Cụ thể phải làm gì | Xem xét chiết khấu | Đề xuất bảng chiết khấu mới cho nhóm đại lý cấp hai |
+      | Kết quả | Hoàn thành trông như thế nào | (không có) | Bản đề xuất có so sánh lãi gộp trước và sau |
+      | Người phụ trách | Một người duy nhất chịu trách nhiệm | Phòng kinh doanh | Trưởng nhóm kênh đại lý |
+      | Hạn chót | Ngày cụ thể | Sớm nhất có thể | Trước cuộc họp giao ban thứ Hai tuần sau |
+      | Người phối hợp | Ai cần hỗ trợ | (không rõ) | Kế toán quản trị cung cấp dữ liệu lãi gộp |
+
+      Nguyên tắc "một người phụ trách" rất quan trọng. Có thể nhiều người cùng làm, nhưng chỉ một người chịu trách nhiệm báo cáo kết quả.
+
+      ## Từ cuộc họp đến đầu việc
+
+      ### Trong cuộc họp
+
+      - Thư ký hoặc người chủ trì ghi kết luận trực tiếp thành đầu việc trên hệ thống, không đợi đến khi soạn biên bản.
+      - Mười phút cuối dành để **đọc lại danh sách việc**, xác nhận người phụ trách và hạn chót. Ai chưa đồng ý với hạn chót thì nói ngay tại chỗ.
+
+      ### Sau cuộc họp
+
+      - Biên bản và danh sách việc được gửi trong ngày. Công cụ [AI ghi biên bản họp](/vi/kien-thuc/ai-ghi-bien-ban-hop) có thể hỗ trợ tóm tắt và gợi ý đầu việc, nhưng người chủ trì vẫn phải xác nhận.
+      - Mỗi đầu việc được gắn với cuộc họp gốc, để khi mở lại có đủ bối cảnh.
+
+      ### Ở cuộc họp tiếp theo
+
+      - Mục đầu tiên luôn là **rà việc tồn**: việc nào xong, việc nào trễ, lý do và hạn mới.
+      - Việc trễ hai lần liên tiếp cần được thảo luận riêng: thiếu nguồn lực, ưu tiên sai hay việc không còn cần thiết.
+
+      ## Theo dõi trên một hệ thống chung
+
+      Một hệ thống quản lý công việc nội bộ tốt cần có:
+
+      - **Một nơi duy nhất** chứa mọi đầu việc từ họp, chỉ đạo, email; không phân tán qua nhiều nhóm chat.
+      - **Trạng thái rõ ràng:** chưa bắt đầu, đang làm, chờ người khác, hoàn thành, hủy.
+      - **Nhắc việc tự động** trước hạn và khi quá hạn, gửi cho người phụ trách và người giao.
+      - **Bình luận và tệp đính kèm ngay trên đầu việc**, để trao đổi không bị lạc trong tin nhắn.
+      - **Góc nhìn theo người:** mỗi người thấy việc của mình; trưởng phòng thấy khối lượng của cả phòng.
+      - **Góc nhìn theo cuộc họp hoặc dự án:** ban giám đốc thấy tiến độ các chỉ đạo của mình.
+      - **Liên kết với chứng từ nghiệp vụ** khi cần, ví dụ đầu việc gắn với một hợp đồng hay một khách hàng trong ERP hoặc CRM.
+
+      Với doanh nghiệp đang dùng OKR, các đầu việc lớn có thể gắn với kết quả then chốt để thấy rõ đóng góp, như gợi ý trong bài [triển khai OKR](/vi/kien-thuc/trien-khai-okr).
+
+      ## Quản lý khối lượng và ưu tiên
+
+      Giao việc không chỉ là ghi ra; người giao còn phải nhìn thấy người nhận đang gánh bao nhiêu. Một số thực hành:
+
+      - Trước khi giao việc mới cho một trưởng phòng, xem danh sách việc đang mở của họ.
+      - Nếu việc mới quan trọng hơn, nói rõ việc nào được lùi hạn.
+      - Dùng một thang ưu tiên đơn giản (cao, trung bình, thấp) và giới hạn số việc ưu tiên cao mỗi người cùng lúc.
+      - Định kỳ dọn dẹp: đóng hoặc hủy những việc không còn cần thiết thay vì để treo mãi.
+
+      ## Lộ trình áp dụng từng bước
+
+      Thay đổi thói quen giao việc của cả doanh nghiệp không thể làm trong một ngày. Một lộ trình gợi ý:
+
+      1. **Bắt đầu từ cuộc họp của ban giám đốc.** Khi cấp cao nhất áp dụng, các cấp dưới sẽ có lý do để theo.
+      2. **Thống nhất mẫu đầu việc năm yếu tố** và chỉ định một người điều phối, thường là thư ký ban giám đốc, chịu trách nhiệm nhập và nhắc việc.
+      3. **Mở rộng sang họp giao ban của từng phòng** sau khi cách làm ở cấp trên đã ổn định.
+      4. **Đưa các việc phát sinh ngoài cuộc họp** (chỉ đạo qua điện thoại, email) vào cùng hệ thống.
+      5. **Rà soát sau một quý:** việc nào thường trễ, phòng nào quá tải, mẫu đầu việc có cần điều chỉnh không.
+
+      Người điều phối đóng vai trò then chốt trong giai đoạn đầu. Họ không làm thay việc của ai, nhưng giữ cho danh sách luôn sạch, nhắc trước hạn và chuẩn bị phần rà việc tồn cho mỗi cuộc họp.
+
+      ## Đo lường mà không biến thành giám sát
+
+      Một vài chỉ số giúp ban giám đốc biết năng lực thực thi của tổ chức: số việc hoàn thành đúng hạn so với tổng số việc đến hạn, số việc quá hạn theo phòng, thời gian trung bình để đóng một việc. Tuy nhiên, cần dùng các chỉ số này để tìm điểm nghẽn và hỗ trợ, không phải để xếp hạng hay phạt. Nếu mọi người sợ bị đánh giá, họ sẽ né ghi việc lên hệ thống, và dữ liệu mất giá trị. Các chỉ số này có thể đưa vào [dashboard KPI cho trưởng phòng](/vi/kien-thuc/dashboard-kpi-cho-truong-phong) như một phần của tầng danh sách cần xử lý.
+
+      ## Câu hỏi thường gặp
+
+      ### Có cần một phần mềm quản lý công việc riêng không?
+
+      Không nhất thiết. Nhiều hệ thống ERP, HRM hay nền tảng cộng tác đã có chức năng giao việc. Điều quan trọng là toàn doanh nghiệp thống nhất dùng một nơi, và ban giám đốc làm gương.
+
+      ### Làm sao để lãnh đạo cấp cao cũng dùng hệ thống?
+
+      Thư ký hoặc trợ lý có thể nhập việc thay, nhưng lãnh đạo cần mở hệ thống trong cuộc họp để rà việc tồn. Khi lãnh đạo chỉ hỏi tiến độ qua hệ thống, mọi người sẽ cập nhật ở đó.
+
+      ### Việc quá nhỏ có cần ghi lên hệ thống không?
+
+      Việc làm xong trong vài phút thì không cần. Nên ghi những việc có hạn chót, cần người khác phối hợp hoặc phát sinh từ chỉ đạo của cấp trên.
+
+      ## Bước tiếp theo
+
+      Hãy thử áp dụng cho một cuộc họp giao ban trong bốn tuần: mọi kết luận thành đầu việc theo năm yếu tố, và cuộc họp sau luôn bắt đầu bằng rà việc tồn. Nếu doanh nghiệp muốn xây nền tảng giao việc gắn với dữ liệu nghiệp vụ, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với đội ngũ [phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau) của xFlow AI.
+  en:
+    slug: internal-task-management
+    title: "Internal task management: from meetings to finished work"
+    seoTitle: "Internal task management: from meetings to results"
+    seoDescription: "Internal task management: turn meeting decisions into tasks with one owner, a deadline and a definition of done, tracked in one shared system until finished."
+    summary: "Everyone nods at the end of the meeting, yet a month later nobody knows what got done. Turn meeting decisions into clear tasks, track them openly and close the loop on results."
+    tags: "Task management, Delegation, Meeting effectiveness, Internal operations, Productivity"
+    figure:
+      type: steps
+      title: "From meetings to results: five steps of task management"
+      alt: "Five-step diagram of internal task management: confirm decisions, create tasks, assign one owner, track progress and accept the result"
+      caption: "A decision only becomes a result when it has an owner, a deadline, a definition of done and is reviewed at the next meeting."
+      items:
+        - { title: "Confirm decisions", text: "Read back decisions and actions before the meeting ends" }
+        - { title: "Create tasks", text: "One line per task: an action verb and the expected result" }
+        - { title: "Assign one owner", text: "One accountable person, a deadline and named contributors" }
+        - { title: "Track progress", text: "Status updates in the system, alerts before a task slips" }
+        - { title: "Accept and close", text: "Check against the definition of done, review at the next meeting" }
+    body: |
+      A management meeting ends with a list of conclusions: "Sales to review the discount policy", "IT to check the data sync issue", "HR to propose an urgent hiring plan". A month later, nobody is sure what is done, what is stuck or who is responsible. **Internal task management** is a basic management skill, yet it is exactly where many companies lose their ability to execute.
+
+      This article is for managing directors, department heads and executive assistants in mid-sized companies. It focuses on non-recurring work that comes out of meetings and instructions. Recurring operational processes are a different matter and are better standardized as [digital SOPs](/en/insights/digital-sop-management).
+
+      ![Five-step diagram of internal task management from confirming meeting decisions to accepting the result](/images/blog/internal-task-management-en.webp)
+
+      ## Why delegated work gets dropped
+
+      The usual causes:
+
+      - **Vague conclusions:** "look into", "study", "coordinate" do not say what result is expected.
+      - **Assigned to a group:** "Sales and finance to coordinate" means nobody is truly accountable.
+      - **No deadline**, or a deadline of "as soon as possible".
+      - **Tasks scattered** across minutes, chat groups, email and personal notebooks.
+      - **No follow-up:** the next meeting starts with new topics and old tasks fade away.
+      - **Overload:** a department head collects tasks from several meetings and nobody sees the total.
+
+      ## How to write a good task
+
+      A clear task has five elements:
+
+      | Element | Question | Weak example | Better example |
+      |---|---|---|---|
+      | Action | What exactly must be done? | Look into discounts | Propose a new discount table for second-tier dealers |
+      | Result | What does done look like? | (none) | A proposal comparing gross margin before and after |
+      | Owner | Which single person is accountable? | Sales department | Dealer channel team lead |
+      | Deadline | Which date? | As soon as possible | Before next Monday's management meeting |
+      | Contributors | Who needs to help? | (unclear) | Management accounting provides margin data |
+
+      The single-owner rule matters. Several people may work on a task, but only one is accountable for reporting the result.
+
+      ## From meeting to task
+
+      ### During the meeting
+
+      - The assistant or chair records conclusions directly as tasks in the system rather than waiting to write minutes.
+      - Reserve the last ten minutes to **read back the task list** and confirm owners and deadlines. Anyone who disagrees with a deadline says so then and there.
+
+      ### After the meeting
+
+      - Minutes and tasks go out the same day. [AI meeting minutes](/en/insights/ai-meeting-minutes) tools can help summarize and suggest tasks, but the chair still confirms them.
+      - Each task links back to its source meeting so the context is there when someone reopens it.
+
+      ### At the next meeting
+
+      - The first agenda item is always **open tasks**: what is done, what is late, why, and the new date.
+      - A task that slips twice in a row deserves its own discussion: missing resources, wrong priority, or no longer needed?
+
+      ## Tracking in one shared system
+
+      A good internal task system should offer:
+
+      - **One place** for every task from meetings, instructions and email, not spread across chat groups.
+      - **Clear statuses:** not started, in progress, waiting on others, done, cancelled.
+      - **Automatic reminders** before and after the deadline, to both owner and assigner.
+      - **Comments and attachments on the task** so discussion does not get lost in messages.
+      - **A per-person view:** each person sees their own tasks; department heads see the team's workload.
+      - **A per-meeting or per-project view:** leadership sees progress on their own instructions.
+      - **Links to business records** where useful, such as a task tied to a contract or a customer in ERP or CRM.
+
+      If you use OKRs, larger tasks can be linked to key results to make contributions visible, as suggested in our [OKR implementation guide](/en/insights/okr-implementation-guide).
+
+      ## Managing workload and priorities
+
+      Delegating is not just writing things down; the person assigning must also see how much the assignee already carries. Some practices:
+
+      - Before giving a department head a new task, look at their open list.
+      - If the new task is more important, say clearly which existing task can move.
+      - Use a simple priority scale (high, medium, low) and cap the number of high-priority tasks per person at any one time.
+      - Clean up regularly: close or cancel tasks that no longer matter instead of leaving them open forever.
+
+      ## A step-by-step rollout
+
+      Changing how a whole company delegates does not happen overnight. A suggested path:
+
+      1. **Start with the leadership meeting.** When the top team adopts it, everyone else has a reason to follow.
+      2. **Agree the five-element task template** and appoint a coordinator, often the executive assistant, to enter tasks and send reminders.
+      3. **Extend to departmental meetings** once the practice is stable at the top.
+      4. **Bring in tasks that arise outside meetings**, such as instructions by phone or email, into the same system.
+      5. **Review after a quarter:** which tasks tend to slip, which teams are overloaded, and whether the template needs adjusting.
+
+      The coordinator is critical in the early stage. They do not do anyone else's work, but they keep the list clean, remind owners ahead of deadlines and prepare the open-task review for each meeting.
+
+      ## Measuring without turning it into surveillance
+
+      A few indicators show leadership how well the organization executes: tasks completed on time against tasks due, overdue tasks by department, and average time to close a task. Use them to find bottlenecks and offer support, not to rank or punish. If people fear being judged, they stop logging tasks and the data loses its value. These indicators can sit in the action layer of your [department KPI dashboards](/en/insights/department-kpi-dashboards).
+
+      ## Frequently asked questions
+
+      ### Do we need dedicated task management software?
+
+      Not necessarily. Many ERP, HR and collaboration platforms already include task features. What matters is that the whole company agrees on one place and leadership leads by example.
+
+      ### How do we get senior leaders to use the system?
+
+      An assistant can enter tasks on their behalf, but leaders should open the system in meetings to review open items. Once leaders ask for progress only through the system, everyone updates it there.
+
+      ### Should very small tasks go into the system?
+
+      Anything done in a few minutes does not need to. Log tasks that have a deadline, need someone else's help or come from a senior instruction.
+
+      ## Next steps
+
+      Try it with one management meeting for four weeks: every conclusion becomes a five-element task, and the next meeting always starts with open tasks. If you want a task platform connected to your business data, [book a consultation](/en/consultation) with the xFlow AI [custom enterprise software](/en/solutions/custom-enterprise-software) team.
+- type: post
+  postKind: knowledge
+  key: blog-order-to-cash-process
+  category: business-management
+  date: "2025-09-01"
+  sort: 209
+  cover: /images/blog/order-to-cash-process.webp
+  coverIcon: Coins
+  vi:
+    slug: quy-trinh-order-to-cash
+    title: "Quy trình order-to-cash: từ đơn hàng đến tiền về tài khoản"
+    seoTitle: "Quy trình order-to-cash: từ đơn hàng đến tiền về"
+    seoDescription: "Quy trình order-to-cash từ đơn hàng đến tiền về: các bước, điểm bàn giao giữa kinh doanh, kho, kế toán, nơi tiền bị chậm lại và cách rút ngắn chu kỳ thu tiền."
+    summary: "Doanh thu chỉ có ý nghĩa khi tiền về tài khoản. Bài viết đi qua từng bước của quy trình order-to-cash, chỉ ra những điểm bàn giao làm tiền bị chậm và cách theo dõi toàn chuỗi trên hệ thống."
+    tags: "Order-to-cash, Quy trình bán hàng, Công nợ phải thu, Dòng tiền, ERP"
+    figure:
+      type: steps
+      title: "Sáu bước của quy trình order-to-cash"
+      alt: "Sơ đồ sáu bước quy trình order-to-cash: nhận đơn, kiểm tra tín dụng, thực hiện đơn, giao hàng, xuất hóa đơn và thu tiền đối chiếu"
+      caption: "Mỗi bước có một chủ sở hữu và một điểm bàn giao; tiền thường bị chậm không phải ở khâu thu nợ mà ở những điểm bàn giao bị đứt."
+      items:
+        - { title: "Nhận đơn hàng", text: "Đơn từ báo giá đã chốt, đúng giá, đúng điều khoản thanh toán" }
+        - { title: "Kiểm tra tín dụng", text: "Hạn mức, nợ quá hạn, điều kiện đặt cọc trước khi xác nhận" }
+        - { title: "Thực hiện đơn", text: "Giữ hàng, sản xuất hoặc chuẩn bị dịch vụ theo cam kết" }
+        - { title: "Giao hàng", text: "Xuất kho, vận chuyển, biên bản giao nhận có xác nhận" }
+        - { title: "Xuất hóa đơn", text: "Hóa đơn đúng, đủ, kịp thời ngay sau khi đủ điều kiện" }
+        - { title: "Thu tiền, đối chiếu", text: "Nhắc nợ, ghi nhận tiền về, cấn trừ đúng hóa đơn" }
+    body: |
+      Doanh thu trên báo cáo chưa phải là tiền trong tài khoản. Khoảng cách giữa hai con số đó nằm trong **quy trình order-to-cash**: chuỗi các bước từ khi nhận đơn hàng, thực hiện, giao hàng, xuất hóa đơn cho đến khi tiền về và được đối chiếu. Doanh nghiệp tăng trưởng doanh số nhưng thiếu tiền thường có vấn đề ở chuỗi này, không phải ở khả năng bán hàng.
+
+      Bài viết dành cho giám đốc tài chính, giám đốc kinh doanh và giám đốc vận hành. Chúng tôi nhìn order-to-cash như một quy trình xuyên phòng ban, có chủ sở hữu ở từng bước và chỉ số đo chung. Các khía cạnh chi tiết như báo giá hay nhắc nợ đã được bàn trong những bài riêng và sẽ được dẫn link ở phần tương ứng.
+
+      ![Sơ đồ sáu bước của quy trình order-to-cash từ nhận đơn hàng, kiểm tra tín dụng, giao hàng, xuất hóa đơn đến thu tiền](/images/blog/order-to-cash-process-vi.webp)
+
+      ## Order-to-cash là gì và vì sao cần nhìn toàn chuỗi
+
+      Order-to-cash (thường viết tắt O2C) bao gồm mọi hoạt động biến một cam kết của khách hàng thành tiền mặt. Vấn đề là chuỗi này đi qua ít nhất ba đến bốn phòng ban: kinh doanh nhận đơn, kho hoặc sản xuất thực hiện, giao vận đưa hàng đến khách, kế toán xuất hóa đơn và thu tiền. Mỗi phòng tối ưu phần việc của mình, nhưng không ai sở hữu toàn bộ thời gian từ đơn hàng đến tiền về.
+
+      Hệ quả là những khoảng chờ vô hình: đơn đã giao nhưng chưa xuất hóa đơn vì thiếu biên bản giao nhận, hóa đơn đã xuất nhưng sai thông tin nên khách không duyệt thanh toán, tiền đã về nhưng chưa cấn trừ nên khách vẫn bị nhắc nợ. Từng khoảng chờ có vẻ nhỏ, cộng lại thành nhiều ngày tiền bị giữ ở bên ngoài.
+
+      ## Sáu bước và chủ sở hữu từng bước
+
+      | Bước | Chủ sở hữu | Đầu ra | Lỗi thường gặp |
+      |---|---|---|---|
+      | Nhận đơn | Kinh doanh | Đơn hàng xác nhận đúng giá, điều khoản | Giá, điều khoản khác báo giá; thiếu thông tin xuất hóa đơn |
+      | Kiểm tra tín dụng | Tài chính | Đơn được duyệt hoặc yêu cầu đặt cọc | Bỏ qua kiểm tra vì "khách quen" |
+      | Thực hiện đơn | Kho, sản xuất, dịch vụ | Hàng sẵn sàng đúng hạn | Thiếu hàng, không báo lại kinh doanh |
+      | Giao hàng | Giao vận | Biên bản giao nhận có xác nhận | Biên bản thất lạc, giao thiếu không ghi nhận |
+      | Xuất hóa đơn | Kế toán | Hóa đơn đúng, kịp thời | Chờ chứng từ, sai thông tin khách hàng |
+      | Thu tiền, đối chiếu | Kế toán, kinh doanh | Tiền về, cấn trừ đúng hóa đơn | Nhắc nợ muộn, không cấn trừ, tranh chấp kéo dài |
+
+      ### Nhận đơn hàng
+
+      Đơn hàng tốt bắt đầu từ báo giá tốt. Khi đơn được tạo từ báo giá đã duyệt trên hệ thống, giá, chiết khấu và điều khoản thanh toán được giữ nguyên, tránh sai lệch khi xuất hóa đơn. Thông tin xuất hóa đơn của khách (tên pháp lý, mã số thuế, địa chỉ, người nhận hóa đơn) nên được kiểm tra ngay ở bước này. Xem thêm bài [quản lý báo giá B2B](/vi/kien-thuc/quan-ly-bao-gia-b2b).
+
+      ### Kiểm tra tín dụng
+
+      Trước khi xác nhận, hệ thống kiểm tra hạn mức tín dụng và nợ quá hạn của khách. Đơn vượt hạn mức có thể yêu cầu đặt cọc, giảm giá trị hoặc phê duyệt ngoại lệ. Kiểm tra này không nhằm cản bán hàng, mà để kinh doanh và tài chính cùng quyết định có ý thức về rủi ro.
+
+      ### Thực hiện đơn và giao hàng
+
+      Hàng được giữ cho đơn đã xác nhận; nếu thiếu, kinh doanh được báo ngay để thông tin lại cho khách. Khi giao, **biên bản giao nhận có xác nhận của khách** là chứng từ then chốt: không có nó, hóa đơn dễ bị trì hoãn và tranh chấp khó xử lý. Ứng dụng xác nhận giao hàng điện tử giúp chứng từ về văn phòng ngay khi giao xong.
+
+      ### Xuất hóa đơn
+
+      Hóa đơn nên được lập tự động từ đơn hàng và phiếu giao, ngay khi đủ điều kiện theo quy định hiện hành và theo hợp đồng. Mỗi ngày chậm xuất hóa đơn là một ngày thời hạn thanh toán chưa bắt đầu tính.
+
+      ### Thu tiền và đối chiếu
+
+      Nhắc nợ trước hạn, đúng người, đúng kênh; ghi nhận tiền về và cấn trừ vào đúng hóa đơn. Các kỹ thuật nhắc nợ và cảnh báo rủi ro được trình bày trong bài [quản lý công nợ phải thu](/vi/kien-thuc/quan-ly-cong-no-phai-thu).
+
+      ## Những điểm bàn giao làm tiền bị chậm
+
+      Khi lần theo một đơn hàng cụ thể, doanh nghiệp thường thấy tiền ít bị chậm ở chính khâu thu nợ, mà bị giữ lại ở các điểm bàn giao:
+
+      - **Kinh doanh sang tài chính:** đơn không có điều khoản thanh toán rõ ràng, tài chính không biết khi nào được xuất hóa đơn.
+      - **Giao vận sang kế toán:** biên bản giao nhận về muộn hoặc thất lạc.
+      - **Kế toán sang khách hàng:** hóa đơn gửi sai người, sai địa chỉ email, hoặc thiếu chứng từ đi kèm mà phòng mua hàng của khách yêu cầu.
+      - **Ngân hàng sang kế toán:** tiền về nhưng nội dung chuyển khoản không ghi rõ hóa đơn, mất thời gian dò tìm.
+
+      Mỗi điểm bàn giao nên có một quy tắc rõ ràng và được hệ thống hỗ trợ: trạng thái tự chuyển, thông báo cho bước sau, cảnh báo khi một đơn nằm quá lâu ở một trạng thái.
+
+      ## Chỉ số theo dõi toàn chuỗi
+
+      - **Thời gian từ đơn hàng đến tiền về**, tách theo từng chặng: đơn đến giao, giao đến hóa đơn, hóa đơn đến thu tiền.
+      - **Số ngày thu tiền bình quân** và tuổi nợ phải thu.
+      - **Số đơn giao đủ và đúng hạn** so với tổng số đơn.
+      - **Số hóa đơn phải điều chỉnh hoặc hủy**, phản ánh chất lượng dữ liệu đầu chuỗi.
+      - **Số tranh chấp và thời gian giải quyết.**
+
+      Khi theo dõi theo chặng, doanh nghiệp biết nên cải thiện ở đâu. Ví dụ, nếu chặng giao hàng đến hóa đơn kéo dài, vấn đề nằm ở chứng từ giao nhận chứ không phải ở đội thu nợ. Cải thiện order-to-cash cũng là một đòn bẩy trực tiếp cho [quản trị dòng tiền doanh nghiệp](/vi/kien-thuc/quan-tri-dong-tien-doanh-nghiep).
+
+      ## Hệ thống hỗ trợ order-to-cash như thế nào
+
+      Order-to-cash chạy tốt nhất khi CRM, kho, giao vận và kế toán cùng đọc một dữ liệu. Với doanh nghiệp thương mại, phân phối, luồng này là xương sống của [ERP cho doanh nghiệp thương mại, phân phối](/vi/kien-thuc/erp-cho-doanh-nghiep-thuong-mai-phan-phoi). Với doanh nghiệp logistics, các bước nhận đơn, điều phối vận tải, xác nhận giao hàng và công nợ cước có thể được quản lý trên [CrmLogistics](/vi/san-pham/crmlogistics). Dù chọn nền tảng nào, nguyên tắc vẫn là: mỗi bước sinh ra chứng từ cho bước sau, và mọi người nhìn thấy trạng thái của đơn hàng ở bất kỳ thời điểm nào.
+
+      ## Câu hỏi thường gặp
+
+      ### Ai nên là chủ sở hữu toàn bộ quy trình order-to-cash?
+
+      Thường là giám đốc tài chính hoặc giám đốc vận hành, với sự đồng thuận của giám đốc kinh doanh. Điều quan trọng là có một người chịu trách nhiệm chỉ số từ đơn hàng đến tiền về, không chỉ từng chặng.
+
+      ### Có nên gắn KPI thu tiền cho nhân viên kinh doanh không?
+
+      Nhiều doanh nghiệp gắn một phần thưởng của kinh doanh với việc thu được tiền, không chỉ doanh số. Cách này giúp kinh doanh quan tâm đến chất lượng khách hàng và điều khoản thanh toán ngay từ đầu.
+
+      ### Bắt đầu cải thiện từ đâu?
+
+      Hãy đo thời gian từng chặng cho một nhóm đơn hàng gần đây. Chặng dài nhất và biến động nhất thường là nơi nên bắt đầu.
+
+      ## Bước tiếp theo
+
+      Hãy chọn mười đơn hàng gần nhất và lần theo từng đơn từ lúc nhận đến lúc tiền về, ghi lại số ngày ở mỗi chặng. Bức tranh đó thường cho thấy rõ nơi tiền đang bị giữ lại. Nếu cần hỗ trợ thiết kế và số hóa quy trình order-to-cash, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với xFlow AI.
+  en:
+    slug: order-to-cash-process
+    title: "The order-to-cash process: from sales order to cash collected"
+    seoTitle: "The order-to-cash process: from order to cash"
+    seoDescription: "The order-to-cash process from sales order to cash collected: each step, the handoffs between sales, warehouse and finance, and how to speed up collection."
+    summary: "Revenue only matters once the cash arrives. A walk through each step of order-to-cash, the handoffs that slow money down and how to track the whole chain in one system."
+    tags: "Order-to-cash, Sales process, Accounts receivable, Cash flow, ERP"
+    figure:
+      type: steps
+      title: "The six steps of the order-to-cash process"
+      alt: "Six-step order-to-cash diagram: order entry, credit check, fulfilment, delivery, invoicing and collection with reconciliation"
+      caption: "Each step has an owner and a handoff; cash is rarely delayed at collection itself, but at the handoffs that break."
+      items:
+        - { title: "Order entry", text: "Orders from agreed quotes with the right price and payment terms" }
+        - { title: "Credit check", text: "Limits, overdue balances and deposit terms before confirmation" }
+        - { title: "Fulfilment", text: "Reserve stock, produce or prepare the service as promised" }
+        - { title: "Delivery", text: "Shipping, transport and a signed proof of delivery" }
+        - { title: "Invoicing", text: "Correct, complete invoices issued as soon as conditions are met" }
+        - { title: "Collect and match", text: "Reminders, cash recorded and matched to the right invoices" }
+    body: |
+      Revenue on the income statement is not cash in the bank. The gap between the two lives in the **order-to-cash process**: the chain from receiving an order through fulfilment, delivery and invoicing to collecting and matching the payment. Companies that grow sales but run short of cash usually have a problem in this chain, not in their ability to sell.
+
+      This article is for CFOs, sales directors and operations directors. We treat order-to-cash as a cross-functional process with an owner at each step and shared metrics. Detailed topics such as quotations and collections have their own articles, linked where relevant.
+
+      ![Six-step order-to-cash diagram from order entry and credit check to delivery, invoicing and collection](/images/blog/order-to-cash-process-en.webp)
+
+      ## What order-to-cash is and why you need the end-to-end view
+
+      Order-to-cash (O2C) covers everything that turns a customer commitment into cash. The challenge is that it crosses at least three or four departments: sales takes the order, the warehouse or production fulfils it, logistics delivers it, and finance invoices and collects. Each team optimizes its own part, but nobody owns the total time from order to cash.
+
+      The result is invisible waiting: goods delivered but not invoiced because the proof of delivery is missing, invoices issued with wrong details so the customer will not approve payment, cash received but not matched so the customer is still chased. Each gap looks small; together they keep your money outside the business for many days.
+
+      ## Six steps and their owners
+
+      | Step | Owner | Output | Common failure |
+      |---|---|---|---|
+      | Order entry | Sales | Confirmed order with correct price and terms | Price or terms differ from the quote; billing details missing |
+      | Credit check | Finance | Order approved or deposit required | Skipped because the customer is "a regular" |
+      | Fulfilment | Warehouse, production, service | Goods ready on time | Shortages not reported back to sales |
+      | Delivery | Logistics | Signed proof of delivery | Lost paperwork, short deliveries not recorded |
+      | Invoicing | Finance | Correct, timely invoice | Waiting for documents, wrong customer details |
+      | Collection and matching | Finance and sales | Cash received and matched | Late reminders, unmatched receipts, long disputes |
+
+      ### Order entry
+
+      A good order starts with a good quote. When the order is created from an approved quote in the system, price, discount and payment terms carry over unchanged, avoiding mismatches at invoicing. Customer billing details (legal name, tax code, address, invoice recipient) should be checked at this point. See [B2B quotation management](/en/insights/b2b-quotation-management).
+
+      ### Credit check
+
+      Before confirmation, the system checks the customer's credit limit and overdue balance. Orders above the limit may require a deposit, a smaller order or an approved exception. The aim is not to block sales but to let sales and finance take a conscious decision on risk.
+
+      ### Fulfilment and delivery
+
+      Stock is reserved for confirmed orders; if anything is short, sales is told immediately so the customer can be informed. At delivery, **a proof of delivery signed by the customer** is the critical document. Without it, invoices are delayed and disputes are hard to resolve. Electronic proof of delivery gets the document back to the office the moment delivery is done.
+
+      ### Invoicing
+
+      Invoices should be generated automatically from the order and delivery as soon as the conditions under the contract and current regulations are met. Every day of delay in invoicing is a day the payment clock has not started.
+
+      ### Collection and matching
+
+      Send reminders before the due date, to the right person through the right channel, then record incoming cash and match it to the right invoices. Collection techniques and risk alerts are covered in [accounts receivable management](/en/insights/accounts-receivable-management).
+
+      ## The handoffs where cash slows down
+
+      When you trace a single order end to end, you often find that cash is not delayed at collection itself but held up at the handoffs:
+
+      - **Sales to finance:** orders without clear payment terms, so finance does not know when to invoice.
+      - **Logistics to finance:** proofs of delivery that arrive late or go missing.
+      - **Finance to customer:** invoices sent to the wrong person or email address, or without the supporting documents the customer's purchasing team requires.
+      - **Bank to finance:** payments arrive without a clear invoice reference, and time is lost tracing them.
+
+      Each handoff needs a clear rule supported by the system: automatic status changes, notifications to the next step and alerts when an order sits too long in one state.
+
+      ## Metrics for the whole chain
+
+      - **Time from order to cash**, split by stage: order to delivery, delivery to invoice, invoice to cash.
+      - **Days sales outstanding** and receivables ageing.
+      - **Orders delivered in full and on time** against total orders.
+      - **Invoices corrected or cancelled**, a measure of data quality at the start of the chain.
+      - **Number of disputes and time to resolve them.**
+
+      Tracking by stage shows where to improve. If delivery-to-invoice takes too long, the problem is proof of delivery, not the collections team. Improving order-to-cash is also one of the most direct levers for [cash flow management](/en/insights/cash-flow-management-integrated-systems).
+
+      ## How systems support order-to-cash
+
+      Order-to-cash works best when CRM, warehouse, logistics and finance read the same data. For trading and distribution businesses, this flow is the backbone of [ERP for trading companies](/en/insights/erp-for-trading-companies). For logistics providers, order intake, transport dispatch, delivery confirmation and freight receivables can be managed in [CrmLogistics](/en/products/crmlogistics). Whatever the platform, the principle is the same: each step creates the document for the next, and anyone can see an order's status at any time.
+
+      ## Frequently asked questions
+
+      ### Who should own the whole order-to-cash process?
+
+      Usually the CFO or COO, with the sales director's agreement. What matters is that one person is accountable for the order-to-cash metric as a whole, not just individual stages.
+
+      ### Should salespeople have collection targets?
+
+      Many companies link part of sales incentives to cash collected, not just revenue booked. This makes sales care about customer quality and payment terms from the start.
+
+      ### Where should we start improving?
+
+      Measure the time spent at each stage for a group of recent orders. The longest and most variable stage is usually the place to begin.
+
+      ## Next steps
+
+      Pick your ten most recent orders and trace each one from receipt to cash, noting the days spent at every stage. That picture usually shows clearly where your money is being held up. If you need help designing and digitizing your order-to-cash process, [book a consultation](/en/consultation) with xFlow AI.

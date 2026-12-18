@@ -1,0 +1,1180 @@
+- type: post
+  postKind: knowledge
+  key: blog-succession-planning
+  category: hrm
+  date: "2025-10-19"
+  sort: 225
+  cover: /images/blog/succession-planning.webp
+  coverIcon: GitBranch
+  vi:
+    slug: quy-hoach-nhan-su-ke-thua
+    title: "Quy hoạch nhân sự kế thừa cho vị trí then chốt"
+    seoTitle: "Quy hoạch nhân sự kế thừa cho vị trí then chốt"
+    seoDescription: "Quy hoạch nhân sự kế thừa từng bước: xác định vị trí then chốt, đánh giá rủi ro, chọn ứng viên bằng ma trận 9 ô, lập kế hoạch phát triển và rà soát định kỳ."
+    summary: "Khi một vị trí then chốt bỏ trống đột ngột, doanh nghiệp mất nhiều hơn một con người. Bài viết hướng dẫn quy hoạch nhân sự kế thừa thực tế, từ chọn vị trí, đánh giá ứng viên đến kế hoạch phát triển."
+    tags: "Quy hoạch kế thừa, Vị trí then chốt, Phát triển lãnh đạo, Quản trị nhân tài, HRM"
+    figure:
+      type: steps
+      title: "Năm bước quy hoạch nhân sự kế thừa cho vị trí then chốt"
+      alt: "Sơ đồ năm bước quy hoạch nhân sự kế thừa: xác định vị trí then chốt, đánh giá rủi ro, nhận diện ứng viên, kế hoạch phát triển và rà soát định kỳ"
+      caption: "Quy hoạch kế thừa không phải danh sách bí mật cất trong ngăn kéo, mà là một chu trình phát triển người được rà soát đều đặn."
+      items:
+        - { title: "Chọn vị trí then chốt", text: "Vị trí có tác động lớn, khó tuyển, khó thay thế" }
+        - { title: "Đánh giá rủi ro", text: "Khả năng bỏ trống và mức độ ảnh hưởng nếu bỏ trống" }
+        - { title: "Nhận diện ứng viên", text: "Dùng hiệu suất, tiềm năng, khung năng lực để chọn người" }
+        - { title: "Kế hoạch phát triển", text: "Luân chuyển, kèm cặp, đào tạo, giao việc thử thách" }
+        - { title: "Rà soát định kỳ", text: "Cập nhật mức sẵn sàng, bổ sung hoặc thay ứng viên" }
+    body: |
+      Một kế toán trưởng nghỉ việc ngay trước kỳ quyết toán, một giám đốc dự án chuyển sang đối thủ giữa chừng công trình, một trưởng nhà máy nghỉ ốm dài ngày. Trong những tình huống đó, câu hỏi đầu tiên luôn là "ai có thể thay ngay?", và nhiều doanh nghiệp nhận ra mình không có câu trả lời. **Quy hoạch nhân sự kế thừa** là cách chuẩn bị sẵn câu trả lời đó cho những vị trí mà doanh nghiệp không thể để trống.
+
+      Bài viết dành cho chủ doanh nghiệp, ban giám đốc và giám đốc nhân sự ở các công ty vừa, nơi nhiều vị trí quan trọng vẫn phụ thuộc vào một vài người gắn bó lâu năm.
+
+      ![Sơ đồ năm bước quy hoạch nhân sự kế thừa cho vị trí then chốt, từ chọn vị trí, đánh giá rủi ro đến rà soát định kỳ](/images/blog/succession-planning-vi.webp)
+
+      ## Vì sao doanh nghiệp vừa càng cần quy hoạch kế thừa
+
+      Ở doanh nghiệp lớn, mỗi vị trí quản lý thường có cấp phó hoặc người có kinh nghiệm tương đương. Ở doanh nghiệp vừa, cơ cấu gọn hơn nên nhiều vị trí chỉ có một người nắm toàn bộ kiến thức, quan hệ và quyền quyết định. Rủi ro thể hiện ở nhiều dạng:
+
+      - **Gián đoạn vận hành:** công việc dừng lại vì không ai biết quy trình, mật khẩu hay đầu mối.
+      - **Mất khách hàng và đối tác:** quan hệ gắn với cá nhân thay vì gắn với doanh nghiệp.
+      - **Tuyển ngoài vội vàng:** chấp nhận ứng viên chưa phù hợp vì áp lực thời gian.
+      - **Mất người giỏi ở cấp dưới:** nhân viên tiềm năng không thấy lộ trình thăng tiến nên tìm cơ hội ở nơi khác.
+
+      Quy hoạch kế thừa giải quyết đồng thời hai vấn đề: giảm rủi ro khi vị trí bỏ trống và giữ chân người tiềm năng bằng một lộ trình rõ ràng.
+
+      ## Bước 1: Xác định vị trí then chốt
+
+      Không phải vị trí nào cũng cần quy hoạch kế thừa. Hãy tập trung vào những vị trí thỏa mãn một hoặc nhiều tiêu chí:
+
+      - Ảnh hưởng trực tiếp đến doanh thu, an toàn, tuân thủ hoặc uy tín doanh nghiệp.
+      - Đòi hỏi kiến thức đặc thù, khó tuyển từ thị trường.
+      - Giữ quan hệ quan trọng với khách hàng, cơ quan quản lý hoặc đối tác.
+      - Nắm quyền phê duyệt hoặc thông tin nhạy cảm.
+
+      Với doanh nghiệp vừa, danh sách này thường gồm ban giám đốc, trưởng các khối chức năng và một số chuyên gia then chốt như kỹ sư trưởng, trưởng phòng dự toán, người phụ trách hệ thống công nghệ. Bắt đầu với khoảng mười đến hai mươi vị trí là vừa sức.
+
+      ## Bước 2: Đánh giá rủi ro cho từng vị trí
+
+      Với mỗi vị trí then chốt, đánh giá hai yếu tố: khả năng vị trí bị bỏ trống trong thời gian tới (người giữ vị trí sắp nghỉ hưu, có dấu hiệu muốn rời đi, sức khỏe) và mức độ ảnh hưởng nếu bỏ trống. Kết hợp hai yếu tố cho ra mức ưu tiên:
+
+      | Khả năng bỏ trống | Ảnh hưởng thấp | Ảnh hưởng cao |
+      |---|---|---|
+      | Cao | Theo dõi, chuẩn bị tài liệu bàn giao | Ưu tiên cao nhất, cần người kế thừa sẵn sàng ngay |
+      | Thấp | Rà soát hằng năm | Xây dựng người kế thừa trung hạn |
+
+      Thông tin về khả năng rời đi cần được xử lý thận trọng, chỉ một nhóm nhỏ có thẩm quyền được xem.
+
+      ## Bước 3: Nhận diện ứng viên kế thừa
+
+      ### Dùng ma trận hiệu suất và tiềm năng
+
+      Công cụ phổ biến là ma trận 9 ô, đặt hiệu suất hiện tại trên một trục và tiềm năng phát triển trên trục còn lại. Ứng viên kế thừa thường nằm ở nhóm hiệu suất tốt và tiềm năng cao. Hiệu suất lấy từ kết quả [đánh giá hiệu suất định kỳ](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat), còn tiềm năng được đánh giá qua các dấu hiệu như khả năng học nhanh, sẵn sàng nhận trách nhiệm lớn hơn và ảnh hưởng tích cực đến người khác.
+
+      ### Đối chiếu với yêu cầu vị trí
+
+      Mỗi ứng viên được so với hồ sơ năng lực của vị trí đích trong [khung năng lực](/vi/kien-thuc/xay-dung-khung-nang-luc) để biết còn thiếu gì. Sau đó phân loại mức độ sẵn sàng:
+
+      - **Sẵn sàng ngay:** có thể đảm nhận nếu vị trí bỏ trống hôm nay.
+      - **Sẵn sàng trong một đến hai năm:** cần phát triển thêm một số năng lực.
+      - **Sẵn sàng dài hạn:** tiềm năng cao nhưng còn cách xa yêu cầu.
+
+      Mỗi vị trí then chốt nên có ít nhất hai ứng viên ở các mức sẵn sàng khác nhau, và một người không nên là ứng viên chính cho quá nhiều vị trí cùng lúc.
+
+      ## Bước 4: Lập kế hoạch phát triển cá nhân
+
+      Danh sách kế thừa không có ý nghĩa nếu không đi kèm hành động phát triển. Một kế hoạch tốt thường kết hợp:
+
+      1. **Giao việc thử thách:** dẫn dắt một dự án, đảm nhận tạm thời khi người giữ vị trí đi vắng.
+      2. **Luân chuyển:** làm việc ở bộ phận khác để có góc nhìn rộng hơn.
+      3. **Kèm cặp:** người đang giữ vị trí trực tiếp hướng dẫn, chia sẻ quan hệ và kinh nghiệm.
+      4. **Đào tạo chính quy:** các khóa học quản lý, tài chính cho người không chuyên, kỹ năng lãnh đạo, được quản lý qua hệ thống [đào tạo nội bộ](/vi/kien-thuc/quan-ly-dao-tao-noi-bo).
+      5. **Chuẩn hóa tri thức:** người giữ vị trí ghi lại quy trình, đầu mối và quyết định quan trọng thành tài liệu.
+
+      Kế hoạch nên có mốc thời gian và người chịu trách nhiệm theo dõi, thường là quản lý trực tiếp cùng nhân sự.
+
+      ## Bước 5: Rà soát định kỳ và đo lường
+
+      Quy hoạch kế thừa phải được rà soát ít nhất mỗi năm một lần, lý tưởng là gắn với chu kỳ đánh giá. Ban lãnh đạo nên theo dõi một số chỉ số:
+
+      - Số vị trí then chốt có ít nhất một người kế thừa sẵn sàng ngay.
+      - Số vị trí then chốt chưa có người kế thừa nào.
+      - Tiến độ của các kế hoạch phát triển cá nhân.
+      - Khi vị trí then chốt bỏ trống, được lấp bằng người nội bộ hay tuyển ngoài.
+      - Mức độ giữ chân nhóm người được quy hoạch.
+
+      Các chỉ số này nên nằm trong bộ [báo cáo nhân sự cho ban lãnh đạo](/vi/kien-thuc/bao-cao-nhan-su-cho-ban-lanh-dao).
+
+      ## Có nên thông báo cho người được quy hoạch không?
+
+      Đây là câu hỏi khó. Thông báo giúp người được quy hoạch có động lực và chủ động phát triển, nhưng cũng có thể tạo kỳ vọng thăng chức chắc chắn. Cách cân bằng phổ biến là trao đổi về lộ trình phát triển và cơ hội, không hứa hẹn vị trí cụ thể, đồng thời giữ kín danh sách đầy đủ trong phạm vi nhóm quản trị.
+
+      ## Quản lý quy hoạch kế thừa trên hệ thống
+
+      Khi dữ liệu đánh giá, năng lực, đào tạo và hồ sơ nhân sự nằm rời rạc, việc cập nhật danh sách kế thừa sẽ rất tốn công. Một hệ thống nhân sự tích hợp cho phép xem ma trận hiệu suất và tiềm năng theo bộ phận, gắn ứng viên với vị trí then chốt, theo dõi kế hoạch phát triển và phân quyền chặt chẽ người được xem. [HrOnline](/vi/san-pham/hronline) của xFlow AI kết nối các phân hệ đánh giá, KPI, đào tạo và hồ sơ nhân sự trên cùng một dữ liệu để hỗ trợ việc này.
+
+      ## Câu hỏi thường gặp
+
+      ### Quy hoạch kế thừa có chỉ dành cho vị trí lãnh đạo?
+
+      Không. Các vị trí chuyên gia khó thay thế như kỹ sư trưởng, chuyên viên thuế hay người quản trị hệ thống cũng cần người kế thừa, thậm chí còn cấp bách hơn vì thị trường khó tuyển.
+
+      ### Nếu người được quy hoạch nghỉ việc thì sao?
+
+      Đó là lý do mỗi vị trí nên có hơn một ứng viên. Đồng thời hãy xem lại kế hoạch phát triển và chính sách giữ chân, vì người tiềm năng rời đi thường là tín hiệu cần lắng nghe.
+
+      ### Bắt đầu thế nào khi chưa có khung năng lực?
+
+      Có thể bắt đầu với đánh giá của ban lãnh đạo về hiệu suất và tiềm năng, kèm mô tả yêu cầu của từng vị trí then chốt. Khung năng lực có thể được hoàn thiện song song.
+
+      ## Bước tiếp theo
+
+      Hãy viết ra năm vị trí mà nếu bỏ trống ngày mai, doanh nghiệp sẽ gặp khó khăn nhất, rồi ghi cạnh mỗi vị trí tên người có thể thay thế. Ô nào để trống chính là nơi cần bắt đầu. Nếu bạn muốn xây dựng quy hoạch kế thừa trên dữ liệu nhân sự tập trung, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: succession-planning
+    title: "Succession planning for key positions"
+    seoTitle: "Succession planning for key positions: a practical guide"
+    seoDescription: "Succession planning step by step: identify key positions, assess vacancy risk, pick candidates with a nine-box grid, build development plans and review them."
+    summary: "When a key role suddenly becomes vacant, a company loses more than one person. This practical guide covers succession planning from choosing positions and assessing candidates to development plans."
+    tags: "Succession planning, Key positions, Leadership development, Talent management, HRM"
+    figure:
+      type: steps
+      title: "Five steps of succession planning for key positions"
+      alt: "Five-step succession planning process: identify key positions, assess risk, identify candidates, build development plans and review regularly"
+      caption: "Succession planning is not a secret list in a drawer but a development cycle that is reviewed on a regular rhythm."
+      items:
+        - { title: "Pick key positions", text: "High-impact roles that are hard to hire and hard to replace" }
+        - { title: "Assess risk", text: "Likelihood of vacancy and impact if the role is empty" }
+        - { title: "Identify successors", text: "Use performance, potential and competencies to choose" }
+        - { title: "Development plans", text: "Rotation, mentoring, training and stretch assignments" }
+        - { title: "Review regularly", text: "Update readiness, add or replace candidates" }
+    body: |
+      A chief accountant resigns just before year-end closing. A project director leaves for a competitor halfway through a build. A plant manager goes on long-term sick leave. In each case the first question is "who can step in now?", and many companies discover they have no answer. **Succession planning** means having that answer ready for the positions your business cannot afford to leave empty.
+
+      This guide is for owners, leadership teams and HR directors in mid-sized companies, where many important roles still depend on a handful of long-serving people.
+
+      ![Five-step succession planning process for key positions, from choosing positions and assessing risk to regular review](/images/blog/succession-planning-en.webp)
+
+      ## Why mid-sized companies need it even more
+
+      In large organisations, most management roles have a deputy or someone with comparable experience. Mid-sized companies are leaner, so a single person often holds all the knowledge, relationships and decision rights for a role. The risks show up in several ways:
+
+      - **Operational disruption:** work stops because nobody knows the process, the passwords or the contacts.
+      - **Lost customers and partners:** relationships belong to an individual rather than the company.
+      - **Rushed external hiring:** accepting a poor fit because of time pressure.
+      - **Losing strong people further down:** high-potential employees see no path upward and look elsewhere.
+
+      Succession planning tackles two problems at once: it reduces vacancy risk and it retains high-potential people by giving them a visible path.
+
+      ## Step 1: Identify key positions
+
+      Not every role needs a succession plan. Focus on positions that meet one or more of these criteria:
+
+      - Direct impact on revenue, safety, compliance or reputation.
+      - Specialised knowledge that is hard to hire from the market.
+      - Important relationships with customers, regulators or partners.
+      - Approval authority or access to sensitive information.
+
+      In a mid-sized company this usually means the executive team, heads of functions and a few critical specialists such as the chief engineer, the head of cost estimation or whoever runs core IT systems. Starting with ten to twenty positions is manageable.
+
+      ## Step 2: Assess risk for each position
+
+      For each key role, assess two factors: how likely it is to become vacant (planned retirement, signs of wanting to leave, health) and how much damage a vacancy would cause. Together they set the priority:
+
+      | Likelihood of vacancy | Low impact | High impact |
+      |---|---|---|
+      | High | Monitor, prepare handover documents | Top priority: a ready-now successor is needed |
+      | Low | Review annually | Build a medium-term successor |
+
+      Information about flight risk is sensitive and should be visible only to a small authorised group.
+
+      ## Step 3: Identify successors
+
+      ### Use a performance and potential grid
+
+      The common tool is the nine-box grid, with current performance on one axis and growth potential on the other. Successors usually come from the strong-performance, high-potential boxes. Performance comes from your [performance review process](/en/insights/performance-review-process); potential is judged on signals such as learning agility, appetite for bigger responsibility and positive influence on others.
+
+      ### Compare against the role
+
+      Compare each candidate with the target role's profile in your [competency framework](/en/insights/competency-framework) to see what is missing, then classify readiness:
+
+      - **Ready now:** could take the role if it became vacant today.
+      - **Ready in one to two years:** needs to develop a few competencies.
+      - **Long-term:** high potential but still far from the requirements.
+
+      Each key position should have at least two candidates at different readiness levels, and no single person should be the main successor for too many roles at once.
+
+      ## Step 4: Build individual development plans
+
+      A succession list means nothing without development actions. A good plan combines:
+
+      1. **Stretch assignments:** leading a project or acting in the role when the incumbent is away.
+      2. **Rotation:** time in another department for a broader view.
+      3. **Mentoring:** the incumbent coaches the successor and shares relationships and experience.
+      4. **Formal training:** management, finance for non-finance managers and leadership courses, run through your [internal training management](/en/insights/internal-training-management) system.
+      5. **Capturing knowledge:** the incumbent documents processes, contacts and key decisions.
+
+      Each plan needs milestones and an owner, usually the line manager together with HR.
+
+      ## Step 5: Review regularly and measure
+
+      Review the plan at least once a year, ideally alongside the performance cycle. Leadership should track:
+
+      - Key positions with at least one ready-now successor.
+      - Key positions with no successor at all.
+      - Progress on individual development plans.
+      - Whether vacated key roles were filled internally or externally.
+      - Retention of people in the succession pool.
+
+      These measures belong in your [HR reports for leadership](/en/insights/hr-reports-for-leadership).
+
+      ## Should successors be told?
+
+      This is a genuinely hard call. Telling people motivates them and encourages ownership of their development, but it can also create an expectation of guaranteed promotion. A common balance is to discuss development paths and opportunities without promising a specific role, while keeping the full list within a small leadership group.
+
+      ## Running succession planning in a system
+
+      When reviews, competencies, training and employee records are scattered, keeping succession lists current is a lot of work. An integrated HR system lets you view performance and potential grids by department, link candidates to key positions, track development plans and tightly control who can see what. [HrOnline](/en/products/hronline) by xFlow AI connects reviews, KPIs, training and employee records on the same data to support this.
+
+      ## Frequently asked questions
+
+      ### Is succession planning only for leadership roles?
+
+      No. Hard-to-replace specialist roles such as a chief engineer, a tax specialist or a systems administrator need successors too, sometimes more urgently because they are so hard to hire.
+
+      ### What if a named successor leaves?
+
+      That is why each position should have more than one candidate. Also revisit development plans and retention policies: a high-potential person leaving is a signal worth listening to.
+
+      ### Where do we start without a competency framework?
+
+      Start with leadership's assessment of performance and potential, plus a written description of what each key role requires. The framework can be built in parallel.
+
+      ## Next steps
+
+      Write down the five roles that would hurt most if they were empty tomorrow, and next to each one the name of someone who could step in. Every blank is where to start. If you want to build succession planning on centralised HR data, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-overtime-management
+  category: hrm
+  date: "2025-10-22"
+  sort: 226
+  cover: /images/blog/overtime-management.webp
+  coverIcon: Gauge
+  vi:
+    slug: quan-ly-tang-ca
+    title: "Quản lý tăng ca: đăng ký, phê duyệt, giới hạn và tính lương"
+    seoTitle: "Quản lý tăng ca: đăng ký, phê duyệt và tính lương"
+    seoDescription: "Quản lý tăng ca chặt chẽ: đăng ký trước, kiểm tra giới hạn giờ, duyệt theo ngân sách, đối chiếu chấm công và tính lương làm thêm giờ chính xác."
+    summary: "Tăng ca không kiểm soát vừa làm phình chi phí, vừa tạo rủi ro tuân thủ. Bài viết hướng dẫn xây dựng quy trình tăng ca từ đăng ký, kiểm tra giới hạn, phê duyệt đến đối chiếu chấm công và tính lương."
+    tags: "Quản lý tăng ca, Làm thêm giờ, Chấm công, Tính lương, HRM"
+    figure:
+      type: steps
+      title: "Quy trình quản lý tăng ca từ đăng ký đến bảng lương"
+      alt: "Sơ đồ sáu bước quản lý tăng ca: đăng ký, kiểm tra giới hạn, phê duyệt, ghi nhận giờ thực tế, đối chiếu chấm công và tính lương"
+      caption: "Tăng ca chỉ được tính lương khi có đăng ký được duyệt và giờ làm thực tế khớp với dữ liệu chấm công."
+      items:
+        - { title: "Đăng ký tăng ca", text: "Quản lý hoặc nhân viên đăng ký trước, nêu lý do và số giờ" }
+        - { title: "Kiểm tra giới hạn", text: "Hệ thống cảnh báo khi vượt giới hạn giờ hoặc ngân sách" }
+        - { title: "Phê duyệt", text: "Duyệt theo cấp, có thể kèm điều kiện ngân sách bộ phận" }
+        - { title: "Ghi nhận thực tế", text: "Giờ vào, giờ ra từ máy chấm công hoặc ứng dụng di động" }
+        - { title: "Đối chiếu", text: "So giờ đăng ký với giờ thực tế, xử lý chênh lệch" }
+        - { title: "Tính lương, nghỉ bù", text: "Áp dụng hệ số theo loại ngày hoặc ghi nhận nghỉ bù" }
+    body: |
+      Cuối tháng, bảng tổng hợp giờ làm thêm của một nhà máy hay một chuỗi cửa hàng thường là phần khiến kế toán lương đau đầu nhất. Giờ đăng ký một kiểu, giờ chấm công một kiểu, có người tăng ca mà không ai duyệt, có bộ phận vượt ngân sách mà không ai biết cho đến khi nhận bảng lương. **Quản lý tăng ca** bài bản không chỉ là tính đúng tiền làm thêm giờ, mà còn là kiểm soát chi phí nhân công và đảm bảo doanh nghiệp tuân thủ các giới hạn về thời giờ làm việc.
+
+      Bài viết dành cho giám đốc nhân sự, giám đốc tài chính, quản lý sản xuất và quản lý chuỗi cửa hàng, những người cùng chịu trách nhiệm với giờ làm thêm.
+
+      ![Sơ đồ sáu bước quy trình quản lý tăng ca: đăng ký, kiểm tra giới hạn, phê duyệt, ghi nhận giờ thực tế, đối chiếu và tính lương](/images/blog/overtime-management-vi.webp)
+
+      ## Những vấn đề thường gặp khi quản lý tăng ca thủ công
+
+      - **Tăng ca không có kế hoạch:** nhân viên tự ở lại muộn rồi đề nghị tính giờ làm thêm, quản lý ký xác nhận cuối tháng mà không nhớ rõ.
+      - **Chênh lệch giữa đăng ký và thực tế:** đăng ký bốn giờ nhưng chấm công ra về sau một giờ, hoặc ngược lại.
+      - **Vượt giới hạn mà không biết:** pháp luật lao động có quy định giới hạn số giờ làm thêm, nhưng khi theo dõi bằng giấy, không ai cộng dồn kịp thời.
+      - **Áp sai hệ số:** làm thêm ngày thường, ngày nghỉ hằng tuần, ngày lễ và làm việc ban đêm có cách tính khác nhau.
+      - **Chi phí vượt kiểm soát:** ban giám đốc chỉ biết chi phí tăng ca khi đã phải trả.
+
+      ## Bước 1: Xây dựng chính sách tăng ca rõ ràng
+
+      Chính sách tăng ca cần trả lời được các câu hỏi sau trước khi đưa lên hệ thống:
+
+      | Nội dung | Câu hỏi cần thống nhất |
+      |---|---|
+      | Đối tượng | Vị trí nào được tăng ca, vị trí nào làm theo kết quả và không tính giờ làm thêm? |
+      | Hình thức đăng ký | Quản lý đăng ký cho cả nhóm hay nhân viên tự đăng ký? Đăng ký trước bao lâu? |
+      | Cấp phê duyệt | Ai duyệt theo số giờ, theo bộ phận, theo loại ngày? |
+      | Giới hạn | Giới hạn giờ theo ngày, tháng, năm áp dụng thế nào cho từng nhóm? |
+      | Cách tính | Hệ số cho từng loại ngày, làm đêm, quy tắc làm tròn phút |
+      | Nghỉ bù | Trường hợp nào được chọn nghỉ bù thay vì nhận tiền? |
+      | Sự đồng ý | Ghi nhận sự đồng ý của người lao động như thế nào? |
+
+      Các giới hạn về số giờ làm thêm, mức chi trả tối thiểu cho từng loại ngày và điều kiện huy động làm thêm giờ được quy định trong Bộ luật Lao động và văn bản hướng dẫn. Doanh nghiệp không nên tự suy đoán các con số này; hãy xác nhận với bộ phận pháp chế hoặc chuyên gia nhân sự theo quy định hiện hành, rồi cấu hình đúng các giá trị đó vào hệ thống.
+
+      ## Bước 2: Đăng ký và phê duyệt trước khi làm
+
+      Nguyên tắc quan trọng nhất là tăng ca phải được duyệt trước, không phải xác nhận sau. Quy trình gợi ý:
+
+      1. **Quản lý lập kế hoạch tăng ca:** chọn nhân viên, ngày, khung giờ và lý do như đơn hàng gấp, sự cố máy, mùa cao điểm.
+      2. **Hệ thống kiểm tra tự động:** cộng dồn số giờ đã làm thêm của từng người trong tháng và trong năm, cảnh báo khi gần hoặc vượt giới hạn đã cấu hình.
+      3. **Kiểm tra ngân sách:** so với ngân sách tăng ca của bộ phận; vượt ngân sách thì chuyển lên cấp cao hơn.
+      4. **Phê duyệt trên di động:** người duyệt xem đủ thông tin và duyệt trong vài thao tác.
+      5. **Thông báo cho nhân viên:** nhân viên nhận lịch tăng ca và xác nhận đồng ý trên ứng dụng.
+
+      Với tình huống khẩn cấp không thể đăng ký trước, cho phép đăng ký bổ sung trong thời hạn ngắn nhưng gắn cờ để theo dõi tần suất. Nếu một bộ phận thường xuyên "khẩn cấp", đó là vấn đề kế hoạch cần giải quyết.
+
+      ## Bước 3: Ghi nhận giờ thực tế và đối chiếu
+
+      Giờ tăng ca được tính phải dựa trên dữ liệu chấm công thực tế, không chỉ dựa trên đơn đăng ký. Khi hệ thống [chấm công đa chi nhánh](/vi/kien-thuc/cham-cong-da-chi-nhanh) và đơn tăng ca nằm trên cùng một nền tảng, việc đối chiếu được tự động hóa:
+
+      - **Thực tế ít hơn đăng ký:** tính theo giờ thực tế.
+      - **Thực tế nhiều hơn đăng ký:** phần vượt cần quản lý xác nhận bổ sung, nếu không sẽ không được tính.
+      - **Có đăng ký nhưng không chấm công:** đưa vào danh sách ngoại lệ để quản lý giải trình.
+      - **Chấm công muộn nhưng không có đăng ký:** không tự động tính tăng ca, tránh trường hợp ở lại vì lý do cá nhân.
+
+      Với mô hình làm theo ca, cần xác định rõ giờ làm thêm bắt đầu tính từ khi nào so với ca chuẩn. Đây là lý do việc [xếp ca làm việc](/vi/kien-thuc/xep-ca-lam-viec) cần được đưa lên hệ thống trước hoặc cùng lúc với quản lý tăng ca.
+
+      ## Bước 4: Tính lương làm thêm giờ chính xác
+
+      Khi khóa công cuối kỳ, hệ thống tổng hợp giờ tăng ca đã duyệt và đối chiếu, phân loại theo loại ngày và khung giờ, áp dụng hệ số tương ứng và đưa vào bảng lương. Một số điểm cần lưu ý:
+
+      - **Đơn giá giờ làm thêm** được tính từ tiền lương làm căn cứ theo quy định; doanh nghiệp cần xác định rõ những khoản nào nằm trong căn cứ này.
+      - **Làm thêm vào ban đêm** có thể được cộng thêm khoản riêng theo quy định hiện hành.
+      - **Thuế thu nhập cá nhân:** phần tiền làm thêm giờ có cách xử lý thuế riêng theo quy định; hãy cấu hình theo hướng dẫn của kế toán thuế.
+      - **Nghỉ bù:** nếu nhân viên chọn nghỉ bù, số giờ được ghi vào quỹ nghỉ bù và quản lý cùng hệ thống [nghỉ phép](/vi/kien-thuc/quan-ly-nghi-phep).
+
+      Toàn bộ luồng từ bảng công đến phiếu lương được trình bày chi tiết trong bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Báo cáo tăng ca dành cho ban lãnh đạo
+
+      Dữ liệu tăng ca là một chỉ báo quản trị giá trị, không chỉ là con số trên bảng lương:
+
+      - **Chi phí tăng ca theo bộ phận và theo tháng** so với ngân sách.
+      - **Danh sách nhân viên gần chạm giới hạn giờ** để điều phối kịp thời.
+      - **Tỷ lệ tăng ca đăng ký bổ sung sau** như chỉ dấu về chất lượng lập kế hoạch.
+      - **Xu hướng tăng ca kéo dài** ở một bộ phận, gợi ý cần tuyển thêm người hoặc cải tiến quy trình thay vì tiếp tục làm thêm.
+
+      Tăng ca thường xuyên kéo dài ảnh hưởng đến sức khỏe, an toàn lao động và tỷ lệ nghỉ việc. Với nhiều doanh nghiệp, tuyển thêm hoặc điều chỉnh ca có thể hiệu quả hơn về dài hạn.
+
+      ## Số hóa quản lý tăng ca
+
+      Một hệ thống phù hợp nên có: đăng ký và duyệt trên di động, kiểm tra giới hạn và ngân sách tự động, liên thông với chấm công và xếp ca, cấu hình hệ số theo loại ngày, quỹ nghỉ bù, báo cáo theo bộ phận. [HrOnline](/vi/san-pham/hronline) của xFlow AI kết nối chấm công, xếp ca, tăng ca và tính lương trên cùng một dữ liệu, giúp giờ làm thêm được kiểm soát từ lúc đăng ký đến khi trả lương.
+
+      ## Câu hỏi thường gặp
+
+      ### Nhân viên tự ở lại làm muộn có được tính tăng ca không?
+
+      Tùy chính sách nội bộ, nhưng nguyên tắc nên áp dụng là chỉ tính khi có yêu cầu hoặc phê duyệt của quản lý. Chính sách cần được truyền thông rõ để tránh hiểu lầm.
+
+      ### Có nên khóa cứng không cho đăng ký khi vượt giới hạn?
+
+      Với giới hạn theo quy định pháp luật, nên chặn hoặc yêu cầu cấp cao nhất xem xét kèm căn cứ. Với giới hạn ngân sách nội bộ, cảnh báo và chuyển cấp duyệt thường linh hoạt hơn.
+
+      ### Tăng ca của nhân viên làm việc từ xa quản lý thế nào?
+
+      Vẫn áp dụng đăng ký trước và phê duyệt. Giờ thực tế có thể ghi nhận qua ứng dụng chấm công di động hoặc nhật ký công việc, kèm kết quả đầu ra cụ thể.
+
+      ## Bước tiếp theo
+
+      Hãy lấy bảng tăng ca của tháng gần nhất và trả lời ba câu hỏi: bao nhiêu giờ được duyệt trước khi làm, bao nhiêu giờ khớp với chấm công, bộ phận nào vượt ngân sách. Câu trả lời sẽ cho bạn điểm bắt đầu. Nếu bạn muốn số hóa quy trình tăng ca gắn với chấm công và tính lương, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: overtime-management
+    title: "Overtime management: requests, approval, limits and pay"
+    seoTitle: "Overtime management: requests, approval and pay"
+    seoDescription: "Control overtime properly: request in advance, check hour limits, approve against budget, reconcile with attendance and pay correctly for every day type."
+    summary: "Uncontrolled overtime inflates labour cost and creates compliance risk. Learn how to build an overtime process covering requests, limit checks, approval, reconciliation with attendance and payroll."
+    tags: "Overtime management, Overtime pay, Attendance, Payroll, HRM"
+    figure:
+      type: steps
+      title: "Overtime management from request to payroll"
+      alt: "Six-step overtime management process: request, check limits, approve, record actual hours, reconcile with attendance and calculate pay"
+      caption: "Overtime is paid only when an approved request exists and the actual hours match attendance data."
+      items:
+        - { title: "Request overtime", text: "Manager or employee requests in advance with reason and hours" }
+        - { title: "Check limits", text: "System warns when hours or budget limits would be exceeded" }
+        - { title: "Approve", text: "Approval by level, optionally tied to department budget" }
+        - { title: "Record actual hours", text: "Clock-in and clock-out from devices or the mobile app" }
+        - { title: "Reconcile", text: "Compare requested and actual hours, resolve differences" }
+        - { title: "Pay or time off", text: "Apply the rate for each day type or credit time off in lieu" }
+    body: |
+      At month end, the overtime summary for a factory or a retail chain is often the part of payroll that causes the biggest headache. Requested hours say one thing, the time clock says another, some people worked late with no approval, and one department blew its budget without anyone noticing until the payroll run. Good **overtime management** is not just about paying the right amount. It is about controlling labour cost and making sure the company stays within the legal limits on working hours.
+
+      This guide is for HR directors, CFOs, production managers and retail operations managers, who all share responsibility for overtime.
+
+      ![Six-step overtime management process: request, limit check, approval, actual hours, reconciliation with attendance and payroll](/images/blog/overtime-management-en.webp)
+
+      ## Common problems with manual overtime tracking
+
+      - **Unplanned overtime.** People stay late on their own and claim the hours later; the manager signs off at month end without really remembering.
+      - **Requested versus actual.** Four hours requested, but the time clock shows the person left after one, or the other way round.
+      - **Limits breached unnoticed.** Labour law caps overtime hours, but nobody adds up paper records in time.
+      - **Wrong rates.** Overtime on a normal workday, a weekly rest day, a public holiday or at night is paid differently.
+      - **Costs out of control.** Leadership only sees the overtime bill after it has been paid.
+
+      ## Step 1: Write a clear overtime policy
+
+      Answer these questions before configuring anything:
+
+      | Topic | What to agree |
+      |---|---|
+      | Eligibility | Which roles can claim overtime, and which are managed on results instead? |
+      | Requests | Does the manager request for the team or do employees request themselves? How far in advance? |
+      | Approval | Who approves by hours, department and day type? |
+      | Limits | How do daily, monthly and annual limits apply to each group? |
+      | Calculation | Rates by day type, night work, rounding rules |
+      | Time off in lieu | When can people choose time off instead of pay? |
+      | Consent | How is the employee's agreement recorded? |
+
+      The limits on overtime hours, minimum pay rates for each day type and the conditions for asking employees to work overtime are set by the Labour Code and its guiding regulations. Do not guess these figures. Confirm them with legal or an HR specialist under current regulations, then configure exactly those values in the system.
+
+      ## Step 2: Request and approve before the work happens
+
+      The single most important principle is that overtime is approved beforehand, not confirmed afterwards. A suggested flow:
+
+      1. **The manager plans overtime:** employees, date, time window and reason, such as an urgent order, a machine breakdown or peak season.
+      2. **Automatic checks:** the system totals each person's overtime for the month and year and warns when they approach or exceed the configured limits.
+      3. **Budget check:** compare with the department's overtime budget and escalate if it would be exceeded.
+      4. **Mobile approval:** the approver sees everything needed and approves in a few taps.
+      5. **Employee notification:** people receive the schedule and confirm their agreement in the app.
+
+      For genuine emergencies, allow retrospective requests within a short window, but flag them and watch the frequency. If a department is always in an "emergency", the real problem is planning.
+
+      ## Step 3: Record actual hours and reconcile
+
+      Paid overtime must be based on actual attendance data, not only on the request. When [multi-branch timekeeping](/en/insights/multi-branch-timekeeping) and overtime requests share one platform, reconciliation is automatic:
+
+      - **Actual is less than requested:** pay the actual hours.
+      - **Actual exceeds requested:** the extra needs the manager's confirmation, otherwise it is not paid.
+      - **Requested but no attendance record:** goes on an exception list for the manager to explain.
+      - **Late clock-out with no request:** not treated as overtime, which avoids paying for people who stay for personal reasons.
+
+      In shift-based operations, define exactly when overtime starts relative to the standard shift. That is why [shift scheduling](/en/insights/shift-scheduling) should go into the system before, or together with, overtime management.
+
+      ## Step 4: Pay overtime correctly
+
+      At period close, the system totals approved and reconciled overtime, classifies it by day type and time window, applies the right rate and feeds it into payroll. Points to watch:
+
+      - **The hourly base** comes from the salary defined as the calculation base under regulations, so be clear which pay components it includes.
+      - **Night overtime** may carry an additional premium under current regulations.
+      - **Personal income tax:** overtime pay can have its own tax treatment, so configure it following your tax accountant's guidance.
+      - **Time off in lieu:** if employees choose time off, the hours go into a balance managed alongside [leave management](/en/insights/leave-management).
+
+      The full path from timesheet to payslip is covered in our article on [payroll automation](/en/insights/payroll-automation).
+
+      ## Overtime reporting for leadership
+
+      Overtime data is a valuable management signal, not just a payroll line:
+
+      - **Overtime cost by department and month** against budget.
+      - **Employees close to the hour limit,** so work can be redistributed in time.
+      - **Share of retrospective requests,** an indicator of planning quality.
+      - **Persistent overtime** in one department, suggesting it may be time to hire or improve the process rather than keep stretching the same people.
+
+      Long-running overtime affects health, safety and staff turnover. For many companies, hiring or adjusting shifts is cheaper in the long run than paying premium hours indefinitely.
+
+      ## Digitising overtime management
+
+      A suitable system offers mobile requests and approval, automatic limit and budget checks, integration with attendance and shift scheduling, configurable rates by day type, time-off-in-lieu balances and departmental reporting. [HrOnline](/en/products/hronline) by xFlow AI connects attendance, shifts, overtime and payroll on the same data, so overtime is controlled from the request all the way to the payslip.
+
+      ## Frequently asked questions
+
+      ### Should staying late voluntarily count as overtime?
+
+      That is a policy decision, but the sound principle is to pay overtime only when it was requested or approved by a manager. Communicate the rule clearly to avoid misunderstandings.
+
+      ### Should the system hard-block requests above the limit?
+
+      For legal limits, block them or require top-level review with a documented reason. For internal budget limits, a warning plus escalation is usually more practical.
+
+      ### How do we manage overtime for remote staff?
+
+      The same request-and-approve rule applies. Actual hours can be captured through the mobile attendance app or a work log, together with concrete outputs.
+
+      ## Next steps
+
+      Take last month's overtime report and answer three questions: how many hours were approved before they were worked, how many matched attendance data, and which departments went over budget. The answers give you a starting point. If you want to digitise overtime together with attendance and payroll, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-construction-purchase-requests
+  category: construction-technology
+  date: "2025-10-25"
+  sort: 227
+  cover: /images/blog/construction-purchase-requests.webp
+  coverIcon: PackageCheck
+  vi:
+    slug: quan-ly-de-xuat-mua-vat-tu-cong-trinh
+    title: "Quản lý đề xuất mua vật tư công trình: từ hiện trường đến phòng mua hàng"
+    seoTitle: "Quản lý đề xuất mua vật tư công trình từ hiện trường"
+    seoDescription: "Quản lý đề xuất mua vật tư công trình hiệu quả: mẫu đề xuất chuẩn, đối chiếu dự toán và tồn kho, duyệt nhanh, gom đơn mua và theo dõi hàng về tận công trường."
+    summary: "Đề xuất vật tư chậm hoặc thiếu thông tin là nguyên nhân phổ biến khiến công trường chờ hàng. Bài viết hướng dẫn chuẩn hóa luồng đề xuất từ chỉ huy trưởng đến phòng mua hàng và theo dõi đến khi hàng về."
+    tags: "Đề xuất vật tư, Mua hàng xây dựng, Quản lý công trình, Dự toán, ConBase"
+    figure:
+      type: steps
+      title: "Luồng đề xuất mua vật tư từ công trường đến phòng mua hàng"
+      alt: "Sơ đồ năm bước quản lý đề xuất mua vật tư công trình: lập đề xuất, kiểm tra dự toán và tồn kho, phê duyệt, gom đơn mua, theo dõi hàng về"
+      caption: "Mỗi đề xuất được đối chiếu với dự toán ngay khi lập, và công trường luôn biết hàng của mình đang ở bước nào."
+      items:
+        - { title: "Lập đề xuất", text: "Chỉ huy trưởng chọn hạng mục, vật tư, khối lượng, ngày cần" }
+        - { title: "Kiểm tra dự toán, kho", text: "So với khối lượng dự toán còn lại và tồn kho sẵn có" }
+        - { title: "Phê duyệt", text: "Duyệt theo hạn mức, vượt dự toán chuyển cấp cao hơn" }
+        - { title: "Gom và đặt mua", text: "Phòng mua hàng gom theo nhà cung cấp, chọn giá, lập đơn" }
+        - { title: "Theo dõi giao hàng", text: "Cập nhật trạng thái, nhận hàng từng đợt tại công trường" }
+    body: |
+      Ở nhiều nhà thầu, đề xuất mua vật tư vẫn đi qua tin nhắn của chỉ huy trưởng, ảnh chụp tờ giấy viết tay hoặc một file Excel gửi email. Phòng mua hàng nhận được yêu cầu thiếu quy cách, thiếu ngày cần, không biết vật tư thuộc hạng mục nào; trong khi công trường gọi điện hỏi liên tục vì không biết hàng đã được đặt chưa. **Quản lý đề xuất mua vật tư công trình** bài bản giúp rút ngắn thời gian từ lúc phát sinh nhu cầu đến lúc vật tư có mặt tại hiện trường, đồng thời kiểm soát chi phí ngay từ cửa ngõ đầu tiên.
+
+      Bài viết tập trung vào chặng đầu của chuỗi cung ứng công trình: từ khi hiện trường phát sinh nhu cầu đến khi phòng mua hàng nhận đơn và giao về. Phần cấp phát, đối chiếu tiêu hao với định mức đã được trình bày trong bài [quản lý vật tư công trình](/vi/kien-thuc/quan-ly-vat-tu-cong-trinh).
+
+      ![Sơ đồ năm bước quản lý đề xuất mua vật tư công trình từ lập đề xuất tại hiện trường đến theo dõi hàng về](/images/blog/construction-purchase-requests-vi.webp)
+
+      ## Vì sao đề xuất vật tư là điểm nghẽn
+
+      Công trường và phòng mua hàng có hai góc nhìn khác nhau. Công trường cần đúng vật tư, đúng lúc để không dừng thi công. Phòng mua hàng cần thông tin đầy đủ để so sánh giá, gom đơn và kiểm soát chi phí. Khi đề xuất thiếu chuẩn, cả hai bên đều chịu thiệt:
+
+      - **Thiếu thông tin kỹ thuật:** quy cách, mác, xuất xứ không rõ, phòng mua hàng phải gọi lại hỏi, mất thêm thời gian.
+      - **Không gắn với hạng mục và dự toán:** không ai biết đề xuất có vượt khối lượng dự toán hay không cho đến khi quyết toán.
+      - **Đề xuất gấp liên tục:** nhu cầu không được lập kế hoạch trước, buộc mua lẻ với giá cao.
+      - **Trùng lặp:** hai kỹ sư cùng đề xuất một loại vật tư cho cùng hạng mục.
+      - **Mất dấu trạng thái:** đề xuất đã duyệt chưa, đã đặt chưa, bao giờ về đều phải hỏi qua điện thoại.
+
+      Chi phí của những lỗ hổng này hiếm khi hiện ra thành một dòng riêng. Nó nằm trong những ngày tổ đội chờ vật tư, giá mua gấp cao hơn và những tranh luận lúc quyết toán về việc ai đã duyệt cái gì.
+
+      ## Chuẩn hóa mẫu đề xuất mua vật tư
+
+      Một đề xuất đủ thông tin là điều kiện để mọi bước phía sau chạy nhanh. Các trường thông tin tối thiểu:
+
+      | Thông tin | Mục đích |
+      |---|---|
+      | Công trình, hạng mục, mã công việc | Gắn chi phí đúng nơi, đối chiếu dự toán |
+      | Mã vật tư từ danh mục chuẩn | Tránh mỗi người gọi một tên, gom đơn được |
+      | Quy cách, yêu cầu kỹ thuật | Mua đúng chủng loại theo hồ sơ thiết kế |
+      | Khối lượng và đơn vị tính | Kiểm tra với khối lượng dự toán còn lại |
+      | Ngày cần tại công trường | Phòng mua hàng sắp xếp ưu tiên |
+      | Mức độ khẩn và lý do | Phân biệt nhu cầu kế hoạch và phát sinh |
+      | Hình ảnh, bản vẽ đính kèm | Làm rõ yêu cầu với vật tư đặc thù |
+
+      Điều kiện tiên quyết là danh mục vật tư dùng chung. Nếu mỗi công trình tự đặt tên vật tư, sẽ không thể gom đơn hay so sánh giá giữa các dự án. Bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc) giải thích cách xây dựng nền móng này.
+
+      ## Đối chiếu dự toán và tồn kho ngay khi lập đề xuất
+
+      Đây là bước tạo ra khác biệt lớn nhất so với cách làm thủ công. Khi đề xuất được lập trên hệ thống có dữ liệu dự toán và kho, người lập và người duyệt thấy ngay:
+
+      - **Khối lượng dự toán của vật tư cho hạng mục đó**, đã đề xuất bao nhiêu, còn lại bao nhiêu.
+      - **Tồn kho tại công trường và kho tổng**, kể cả vật tư dư ở công trình khác có thể điều chuyển.
+      - **Đơn mua đang trên đường về** để tránh đề xuất trùng.
+      - **Cảnh báo vượt dự toán** kèm yêu cầu giải trình: phát sinh khối lượng, hao hụt hay thay đổi thiết kế.
+
+      Với các trường hợp vượt dự toán do thay đổi thiết kế, đề xuất nên được liên kết với hồ sơ [phát sinh hợp đồng thi công](/vi/kien-thuc/quan-ly-phat-sinh-hop-dong-thi-cong) để chi phí sau này có căn cứ đòi thanh toán từ chủ đầu tư.
+
+      ## Thiết kế luồng phê duyệt vừa đủ
+
+      Luồng duyệt cho đề xuất vật tư cần cân bằng giữa kiểm soát và tốc độ thi công:
+
+      1. **Trong dự toán, giá trị nhỏ:** chỉ huy trưởng hoặc giám đốc dự án duyệt.
+      2. **Trong dự toán, giá trị lớn:** thêm phòng kế hoạch hoặc phòng vật tư xác nhận.
+      3. **Vượt dự toán:** cần giải trình và cấp ban giám đốc phê duyệt.
+      4. **Khẩn cấp:** cho phép duyệt nhanh trên di động, nhưng gắn cờ để rà soát tần suất sau.
+
+      Hạn mức duyệt nên được cấu hình theo từng dự án và từng vai trò. Quy trình duyệt nhiều cấp nói chung được phân tích trong bài [số hóa quy trình mua hàng và phê duyệt](/vi/kien-thuc/quy-trinh-mua-hang-va-phe-duyet).
+
+      ## Từ đề xuất đến đơn mua: vai trò của phòng mua hàng
+
+      Sau khi được duyệt, đề xuất chuyển sang hàng chờ của phòng mua hàng. Một số thực hành tốt:
+
+      - **Gom đề xuất:** gộp nhu cầu cùng loại từ nhiều công trình, nhiều đợt để có giá tốt hơn và giảm chi phí vận chuyển.
+      - **Chọn nhà cung cấp theo khung giá:** ưu tiên nhà cung cấp đã có hợp đồng nguyên tắc hoặc đã được đánh giá tốt.
+      - **Giao thẳng công trường:** đơn mua ghi rõ địa chỉ, người nhận và khung giờ nhận hàng tại công trường.
+      - **Tách đợt giao:** với khối lượng lớn, chia nhiều đợt theo tiến độ thi công để giảm tồn kho và hao hụt tại hiện trường.
+
+      ## Theo dõi trạng thái đến khi hàng về công trường
+
+      Chỉ huy trưởng cần trả lời được câu hỏi "vật tư của tôi đang ở đâu" mà không phải gọi điện. Mỗi đề xuất nên có trạng thái rõ ràng: chờ duyệt, đã duyệt, đã đặt mua, đang giao, đã nhận một phần, đã nhận đủ. Khi hàng về, thủ kho công trường xác nhận số lượng thực nhận trên điện thoại, chụp ảnh biên bản giao nhận, ghi chú hàng lỗi hoặc thiếu. Dữ liệu này đi tiếp vào nhập kho, đối chiếu hóa đơn và thanh toán nhà cung cấp.
+
+      Với giám đốc dự án và ban giám đốc, báo cáo cần có: đề xuất quá hạn chưa xử lý, thời gian trung bình từ đề xuất đến khi hàng về, giá trị đề xuất vượt dự toán theo công trình và số đề xuất khẩn theo tháng.
+
+      ## Số hóa quy trình đề xuất vật tư
+
+      Khi đề xuất, dự toán, kho và mua hàng nằm trên cùng một hệ thống, công trường và văn phòng làm việc trên cùng một bức tranh. [ConBase](/vi/san-pham/conbase) của xFlow AI là hệ thống quản lý dành cho doanh nghiệp xây dựng, kết nối dự toán, đề xuất vật tư, mua hàng, kho công trường và chi phí dự án, có ứng dụng di động cho người ở hiện trường.
+
+      ## Câu hỏi thường gặp
+
+      ### Ai nên được quyền lập đề xuất vật tư?
+
+      Thường là chỉ huy trưởng, kỹ sư phụ trách hạng mục và thủ kho công trường. Quyền lập nên gắn với công trình cụ thể để tránh đề xuất nhầm dự án.
+
+      ### Có nên cho phép đề xuất vật tư ngoài danh mục?
+
+      Có thể, nhưng đề xuất đó cần đi qua bước tạo mã mới do phòng vật tư kiểm soát. Nếu không, danh mục sẽ nhanh chóng lộn xộn.
+
+      ### Làm sao giảm số đề xuất khẩn?
+
+      Lập kế hoạch vật tư theo tiến độ thi công từ hai đến bốn tuần trước, rà soát trong cuộc họp giao ban và đo số đề xuất khẩn theo từng công trình để tìm nguyên nhân.
+
+      ## Bước tiếp theo
+
+      Hãy lấy mười đề xuất vật tư gần nhất của một công trình và kiểm tra: bao nhiêu đề xuất đủ thông tin, bao nhiêu gắn được với hạng mục dự toán, mất bao lâu từ đề xuất đến khi hàng về. Kết quả sẽ cho thấy cần cải thiện ở khâu nào. Nếu bạn muốn số hóa luồng đề xuất và mua vật tư cho công trình, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-purchase-requests
+    title: "Construction purchase requests: from site to procurement"
+    seoTitle: "Construction purchase requests: from site to procurement"
+    seoDescription: "Manage construction purchase requests well: a standard request form, checks against budget and stock, fast approval, consolidated orders and delivery tracking."
+    summary: "Late or incomplete material requests are a common reason sites sit waiting for supplies. Learn how to standardise the flow from site manager to procurement and track every request until materials arrive."
+    tags: "Purchase requests, Construction procurement, Site management, Cost estimation, ConBase"
+    figure:
+      type: steps
+      title: "Material purchase requests from site to procurement"
+      alt: "Five-step construction purchase request flow: create request, check budget and stock, approve, consolidate and order, track delivery to site"
+      caption: "Every request is checked against the estimate when it is raised, and the site always knows where its materials are."
+      items:
+        - { title: "Raise the request", text: "Site manager picks work item, material, quantity, need date" }
+        - { title: "Check budget, stock", text: "Compare with remaining estimate quantity and available stock" }
+        - { title: "Approve", text: "Approval by limit; over-budget requests escalate" }
+        - { title: "Consolidate, order", text: "Procurement groups by supplier, selects price, issues PO" }
+        - { title: "Track delivery", text: "Status updates and partial receipts at the site" }
+    body: |
+      At many contractors, material requests still travel as a site manager's chat message, a photo of a handwritten note or a spreadsheet attached to an email. Procurement receives requests without specifications, without a need date and without the work item they belong to, while the site keeps calling to ask whether anything has been ordered. Well-run **construction purchase requests** shorten the time from a need on site to materials on the ground, and control cost at the very first gate.
+
+      This article focuses on the first leg of the site supply chain: from the moment a need arises on site until procurement places the order and the goods arrive. Issuing materials and reconciling consumption against norms are covered in our article on [construction materials management](/en/insights/construction-materials-management).
+
+      ![Five-step construction purchase request flow from raising a request on site to tracking delivery](/images/blog/construction-purchase-requests-en.webp)
+
+      ## Why material requests become a bottleneck
+
+      Site and procurement see the world differently. The site needs the right material at the right time so work does not stop. Procurement needs complete information to compare prices, consolidate orders and control cost. When requests are not standardised, both lose:
+
+      - **Missing specifications:** grade, size or origin are unclear, so procurement has to call back.
+      - **No link to work items or the estimate:** nobody knows whether a request exceeds the estimated quantity until final accounts.
+      - **Constant rush requests:** needs are not planned, forcing small purchases at higher prices.
+      - **Duplicates:** two engineers request the same material for the same work item.
+      - **Lost status:** whether something is approved, ordered or on its way is only known by phone.
+
+      The cost of these gaps rarely shows up as a single line item. It appears as crews waiting for materials, premium prices for last-minute purchases and arguments at final accounts about who approved what.
+
+      ## Standardise the request form
+
+      A complete request is what lets every later step move quickly. Minimum fields:
+
+      | Field | Purpose |
+      |---|---|
+      | Project, work item, cost code | Allocate cost correctly and check the estimate |
+      | Material code from the shared catalogue | One name per item, so orders can be consolidated |
+      | Specification | Buy exactly what the design calls for |
+      | Quantity and unit | Compare with the remaining estimated quantity |
+      | Date needed on site | Lets procurement prioritise |
+      | Urgency and reason | Separates planned needs from unplanned ones |
+      | Photos or drawings | Clarifies special items |
+
+      A shared material catalogue is a prerequisite. If every project names materials its own way, you cannot consolidate orders or compare prices across projects. Our article on [master data governance](/en/insights/master-data-governance) explains how to build that foundation.
+
+      ## Check the estimate and stock as the request is raised
+
+      This is the biggest difference from the manual approach. When requests are raised in a system that holds estimate and inventory data, the requester and approver see immediately:
+
+      - **The estimated quantity for that material and work item**, how much has already been requested and how much remains.
+      - **Stock on site and in the central warehouse**, including surplus at other projects that could be transferred.
+      - **Open purchase orders still in transit**, to avoid duplicate requests.
+      - **Over-budget warnings** with a required explanation: extra quantity, wastage or a design change.
+
+      Where a request exceeds the estimate because of a design change, link it to the [variation order](/en/insights/construction-variation-orders) record so the cost can later be claimed from the client with proper support.
+
+      ## Keep approval just heavy enough
+
+      Approval for material requests has to balance control with the pace of work:
+
+      1. **Within estimate, low value:** the site manager or project manager approves.
+      2. **Within estimate, high value:** planning or the materials department also confirms.
+      3. **Over estimate:** requires a justification and senior management approval.
+      4. **Urgent:** fast mobile approval, flagged so frequency can be reviewed later.
+
+      Configure approval limits per project and per role. Multi-level approval in general is covered in our article on the [purchase approval workflow](/en/insights/purchase-approval-workflow).
+
+      ## From request to purchase order
+
+      Once approved, the request joins procurement's queue. Good practices:
+
+      - **Consolidate requests** of the same type across sites and dates to get better prices and lower delivery costs.
+      - **Use framework prices** from suppliers with existing agreements or strong evaluations.
+      - **Deliver straight to site** with the address, receiver and delivery window on the order.
+      - **Split deliveries** for large quantities in line with the construction schedule, reducing stock and losses on site.
+
+      ## Track status until materials arrive
+
+      The site manager should be able to answer "where are my materials?" without picking up the phone. Every request needs a clear status: pending approval, approved, ordered, in transit, partially received, fully received. When goods arrive, the site storekeeper confirms the quantity received on a phone, photographs the delivery note and records any damage or shortage. That data then flows into goods receipt, invoice matching and supplier payment.
+
+      Project directors and leadership need reports on overdue requests, average time from request to delivery, over-budget request value by project and the number of urgent requests each month.
+
+      ## Digitising the request process
+
+      When requests, estimates, inventory and purchasing share one system, site and office work from the same picture. [ConBase](/en/products/conbase) by xFlow AI is a management system for construction companies that connects estimates, material requests, purchasing, site inventory and project cost, with a mobile app for people in the field.
+
+      ## Frequently asked questions
+
+      ### Who should be allowed to raise material requests?
+
+      Typically the site manager, the engineer responsible for a work item and the site storekeeper. Permissions should be tied to a specific project to avoid requests landing on the wrong job.
+
+      ### Should requests for items outside the catalogue be allowed?
+
+      Yes, but they should go through a new-item step controlled by the materials department. Otherwise the catalogue quickly becomes a mess.
+
+      ### How do we reduce urgent requests?
+
+      Plan materials two to four weeks ahead based on the construction schedule, review needs in the weekly site meeting and track urgent requests per project to find the root causes.
+
+      ## Next steps
+
+      Take the last ten material requests from one project and check how many were complete, how many could be linked to an estimate item and how long each took from request to delivery. The results show which step to fix first. If you want to digitise material requests and purchasing for your projects, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-construction-variation-orders
+  category: construction-technology
+  date: "2025-10-28"
+  sort: 228
+  cover: /images/blog/construction-variation-orders.webp
+  coverIcon: FileText
+  vi:
+    slug: quan-ly-phat-sinh-hop-dong-thi-cong
+    title: "Quản lý phát sinh và thay đổi trong hợp đồng thi công"
+    seoTitle: "Quản lý phát sinh hợp đồng thi công: quy trình và hồ sơ"
+    seoDescription: "Quản lý phát sinh hợp đồng thi công chặt chẽ: ghi nhận sớm, đánh giá tác động chi phí và tiến độ, lập hồ sơ, thương thảo, cập nhật dự toán và thanh toán đúng."
+    summary: "Phát sinh không được ghi nhận và chốt kịp thời là nguồn thất thoát lớn của nhà thầu. Bài viết hướng dẫn quy trình quản lý phát sinh từ hiện trường đến hợp đồng, dự toán, thầu phụ và thanh toán."
+    tags: "Phát sinh hợp đồng, Hợp đồng thi công, Quản lý chi phí dự án, Xây dựng, ConBase"
+    figure:
+      type: steps
+      title: "Vòng đời một phát sinh trong hợp đồng thi công"
+      alt: "Sơ đồ sáu bước quản lý phát sinh hợp đồng thi công: ghi nhận, đánh giá tác động, lập hồ sơ, thương thảo phê duyệt, cập nhật hợp đồng và thanh toán"
+      caption: "Phát sinh chỉ được bảo vệ quyền lợi khi được ghi nhận sớm, có bằng chứng và được chốt bằng văn bản trước hoặc trong khi thi công."
+      items:
+        - { title: "Ghi nhận", text: "Nhận chỉ thị, phát hiện sai khác, chụp ảnh, mở hồ sơ phát sinh" }
+        - { title: "Đánh giá tác động", text: "Ước tính khối lượng, chi phí, thời gian và rủi ro" }
+        - { title: "Lập hồ sơ", text: "Bản vẽ, biên bản hiện trường, bảng tính, đơn giá đề xuất" }
+        - { title: "Thương thảo, phê duyệt", text: "Thống nhất với chủ đầu tư, tư vấn giám sát, nội bộ" }
+        - { title: "Cập nhật hợp đồng", text: "Phụ lục, dự toán, ngân sách, hợp đồng thầu phụ" }
+        - { title: "Nghiệm thu, thanh toán", text: "Đưa khối lượng phát sinh vào hồ sơ thanh toán" }
+    body: |
+      Hiếm có công trình nào kết thúc đúng như bản vẽ ban đầu. Chủ đầu tư thay đổi vật liệu hoàn thiện, địa chất thực tế khác hồ sơ khảo sát, thiết kế được điều chỉnh giữa chừng, khối lượng thực tế lệch với khối lượng mời thầu. Mỗi thay đổi đó là một phát sinh, và cách nhà thầu xử lý phát sinh quyết định khá lớn đến lợi nhuận cuối cùng của dự án. **Quản lý phát sinh hợp đồng thi công** không tốt thường dẫn đến tình trạng đã làm mà không được thanh toán, hoặc phải thương lượng kéo dài khi quyết toán.
+
+      Bài viết dành cho giám đốc dự án, phòng kế hoạch kỹ thuật, phòng hợp đồng và ban giám đốc nhà thầu. Nội dung tập trung vào quy trình nội bộ và cách quản lý dữ liệu; các vấn đề pháp lý cụ thể cần tham khảo điều khoản hợp đồng và quy định hiện hành về hợp đồng xây dựng.
+
+      ![Sơ đồ sáu bước trong vòng đời một phát sinh hợp đồng thi công, từ ghi nhận tại hiện trường đến nghiệm thu và thanh toán](/images/blog/construction-variation-orders-vi.webp)
+
+      ## Các loại phát sinh thường gặp
+
+      Phân loại đúng giúp xác định ai chịu chi phí và cơ sở để đề nghị điều chỉnh:
+
+      | Loại phát sinh | Ví dụ | Cơ sở thường dùng |
+      |---|---|---|
+      | Thay đổi theo yêu cầu chủ đầu tư | Đổi vật liệu, thêm hạng mục, thay đổi công năng | Chỉ thị bằng văn bản, phụ lục hợp đồng |
+      | Thay đổi thiết kế | Điều chỉnh kết cấu, bổ sung chi tiết | Bản vẽ sửa đổi được phê duyệt |
+      | Điều kiện hiện trường khác dự kiến | Địa chất, công trình ngầm, mặt bằng | Biên bản hiện trường, kết quả khảo sát bổ sung |
+      | Sai khác khối lượng | Khối lượng thực tế khác khối lượng hợp đồng | Biên bản đo đạc, nghiệm thu |
+      | Thay đổi tiến độ | Tạm dừng, đẩy nhanh theo yêu cầu | Văn bản chỉ đạo, nhật ký công trường |
+
+      Lưu ý rằng không phải sai khác nào cũng được điều chỉnh giá. Điều này phụ thuộc vào loại hợp đồng (trọn gói, đơn giá cố định, đơn giá điều chỉnh) và điều khoản cụ thể. Phòng hợp đồng cần nắm rõ để định hướng cho đội dự án ngay từ đầu.
+
+      ## Bước 1: Ghi nhận phát sinh ngay tại hiện trường
+
+      Phát sinh bị mất quyền lợi phổ biến nhất vì không được ghi nhận kịp thời. Nguyên tắc cho đội hiện trường:
+
+      - **Không thi công phát sinh lớn khi chưa có chỉ thị bằng văn bản**, trừ trường hợp khẩn cấp về an toàn, và khi đó phải lập biên bản ngay.
+      - **Mở hồ sơ phát sinh ngay khi phát hiện**, kể cả khi chưa biết giá trị, với mã số riêng để theo dõi.
+      - **Lưu bằng chứng:** ảnh chụp có thời gian và vị trí, ghi chép trong [nhật ký công trường số](/vi/kien-thuc/nhat-ky-cong-truong-so), biên bản có chữ ký tư vấn giám sát.
+      - **Thông báo cho các bên theo đúng thời hạn và hình thức quy định trong hợp đồng.**
+
+      Một ứng dụng di động cho phép chỉ huy trưởng tạo hồ sơ phát sinh, chụp ảnh và gửi về văn phòng ngay trong ngày sẽ giảm đáng kể tình trạng "quên" phát sinh.
+
+      ## Bước 2: Đánh giá tác động chi phí và tiến độ
+
+      Phòng kỹ thuật và phòng dự toán phối hợp đánh giá:
+
+      1. **Khối lượng:** bóc tách từ bản vẽ sửa đổi hoặc đo đạc thực tế.
+      2. **Đơn giá:** áp dụng đơn giá hợp đồng nếu có, hoặc xây dựng đơn giá mới theo nguyên tắc đã thỏa thuận.
+      3. **Chi phí gián tiếp:** máy móc chờ, nhân công ngừng việc, chi phí quản lý kéo dài.
+      4. **Tác động tiến độ:** phát sinh có nằm trên đường găng không, có cần gia hạn không.
+      5. **Ảnh hưởng đến thầu phụ:** phần nào sẽ giao cho thầu phụ và giá giao khoán bao nhiêu.
+
+      Kết quả đánh giá nên được so ngay với [dự toán và ngân sách dự án](/vi/kien-thuc/du-toan-va-kiem-soat-chi-phi-du-an) để ban giám đốc thấy biên lợi nhuận của dự án thay đổi thế nào.
+
+      ## Bước 3: Lập hồ sơ và thương thảo
+
+      Hồ sơ phát sinh thuyết phục thường gồm: mô tả thay đổi và nguyên nhân, căn cứ hợp đồng, bản vẽ hoặc chỉ thị liên quan, biên bản hiện trường, bảng tính khối lượng, phân tích đơn giá và đề xuất điều chỉnh thời gian nếu có. Hồ sơ càng đầy đủ, thời gian thương thảo càng ngắn.
+
+      Trong quá trình thương thảo, mỗi phiên bản giá đề xuất, ý kiến của tư vấn giám sát và chủ đầu tư nên được lưu lại theo thứ tự thời gian. Khi dự án kéo dài nhiều năm và nhân sự thay đổi, lịch sử này là tài sản quan trọng. Nó còn có ích cho các dự án sau: những đơn giá và lập luận đã từng được chấp thuận trở thành điểm tham chiếu khi gặp thay đổi tương tự.
+
+      ## Bước 4: Cập nhật hợp đồng, dự toán và thầu phụ
+
+      Khi phát sinh được chấp thuận, cần cập nhật đồng bộ nhiều nơi:
+
+      - **Phụ lục hợp đồng với chủ đầu tư**, ghi rõ giá trị, khối lượng, thời gian điều chỉnh.
+      - **Dự toán và ngân sách nội bộ**, để kiểm soát chi phí thực hiện phần phát sinh.
+      - **Hợp đồng với thầu phụ, tổ đội**, nếu phần việc được giao lại; xem thêm bài [quản lý thầu phụ](/vi/kien-thuc/quan-ly-thau-phu).
+      - **Kế hoạch vật tư và tiến độ**, vì phát sinh thường kéo theo nhu cầu vật tư mới.
+
+      Một rủi ro phổ biến là phát sinh với chủ đầu tư chưa được duyệt nhưng nhà thầu đã chấp nhận phát sinh với thầu phụ. Hệ thống nên cảnh báo khi phát sinh phía thầu phụ lớn hơn phần đã được chấp thuận phía chủ đầu tư.
+
+      ## Bước 5: Nghiệm thu và thanh toán phần phát sinh
+
+      Khối lượng phát sinh đã được chấp thuận cần được nghiệm thu và đưa vào hồ sơ thanh toán giống như khối lượng hợp đồng, nhưng tách dòng riêng để dễ đối chiếu. Quy trình chi tiết được trình bày trong bài [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong). Với phát sinh còn đang thương thảo, nhà thầu nên theo dõi giá trị tạm tính riêng để không bị bỏ sót khi quyết toán.
+
+      ## Báo cáo phát sinh cho ban giám đốc
+
+      Một sổ đăng ký phát sinh tập trung giúp ban giám đốc trả lời nhanh các câu hỏi:
+
+      - Tổng giá trị phát sinh đã chấp thuận, đang thương thảo và bị từ chối theo từng dự án.
+      - Phát sinh nào đã thi công nhưng chưa có văn bản chấp thuận, đây là rủi ro lớn nhất.
+      - Thời gian trung bình từ khi ghi nhận đến khi được phê duyệt.
+      - Chênh lệch giữa phát sinh với chủ đầu tư và phát sinh với thầu phụ.
+
+      ## Số hóa quản lý phát sinh
+
+      Khi phát sinh được quản lý trong file Excel riêng của từng dự án, ban giám đốc khó có cái nhìn tổng thể và dữ liệu dễ thất lạc khi nhân sự thay đổi. [ConBase](/vi/san-pham/conbase) của xFlow AI kết nối hồ sơ phát sinh với hợp đồng, dự toán, thầu phụ, nhật ký công trường và thanh toán, giúp mỗi thay đổi được theo dõi từ hiện trường đến quyết toán.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên thi công phát sinh khi chưa có phụ lục hợp đồng?
+
+      Trong thực tế đôi khi phải làm để không ảnh hưởng tiến độ, nhưng tối thiểu cần chỉ thị bằng văn bản hoặc biên bản có xác nhận của bên có thẩm quyền. Hãy tham khảo điều khoản hợp đồng và bộ phận pháp chế về rủi ro cụ thể.
+
+      ### Hợp đồng trọn gói có được tính phát sinh không?
+
+      Tùy trường hợp. Thay đổi phạm vi theo yêu cầu chủ đầu tư thường có cơ sở điều chỉnh, còn sai khác khối lượng do nhà thầu tính thiếu thường không. Cần căn cứ điều khoản hợp đồng và quy định hiện hành.
+
+      ### Ai nên quản lý sổ đăng ký phát sinh?
+
+      Thường là phòng hợp đồng hoặc phòng kế hoạch kỹ thuật, với dữ liệu đầu vào từ đội hiện trường và phòng dự toán. Giám đốc dự án chịu trách nhiệm chính về việc ghi nhận đầy đủ.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một dự án đang thi công và lập danh sách mọi thay đổi so với hồ sơ ban đầu, đánh dấu cái nào đã có văn bản, cái nào chưa. Danh sách đó thường cho thấy giá trị đáng kể đang chờ được bảo vệ. Nếu bạn muốn số hóa quản lý phát sinh gắn với hợp đồng và dự toán, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-variation-orders
+    title: "Managing variation orders in construction contracts"
+    seoTitle: "Managing variation orders in construction contracts"
+    seoDescription: "Manage construction variation orders tightly: record changes early, assess cost and time impact, build the claim, negotiate, update budgets and get paid."
+    summary: "Variations that are not recorded and agreed in time are a major source of lost margin for contractors. Learn a process that takes each change from site to contract, budget, subcontracts and payment."
+    tags: "Variation orders, Construction contracts, Project cost control, Construction, ConBase"
+    figure:
+      type: steps
+      title: "The life of a variation in a construction contract"
+      alt: "Six-step construction variation order process: record, assess impact, prepare the claim, negotiate and approve, update contract and get paid"
+      caption: "A variation is only protected when it is recorded early, backed by evidence and agreed in writing before or during the work."
+      items:
+        - { title: "Record", text: "Receive instruction or spot a change, photograph, open a file" }
+        - { title: "Assess impact", text: "Estimate quantity, cost, time and risk" }
+        - { title: "Prepare the claim", text: "Drawings, site records, quantity take-off, proposed rates" }
+        - { title: "Negotiate, approve", text: "Agree with client, supervising consultant and management" }
+        - { title: "Update contract", text: "Contract addendum, budget, estimate and subcontracts" }
+        - { title: "Certify and pay", text: "Include approved variation quantities in payment claims" }
+    body: |
+      Very few projects finish exactly as drawn. The client changes finishes, ground conditions differ from the site investigation, the design is revised midway, or actual quantities depart from the bill of quantities. Each of these is a variation, and how a contractor handles variations has a big influence on the project's final margin. Weak **variation order** management usually means work done but never paid for, or long, painful negotiations at final accounts.
+
+      This guide is for project directors, planning and technical teams, contract managers and contractor leadership. It focuses on internal process and data; specific legal questions should be checked against your contract terms and current regulations on construction contracts in Vietnam.
+
+      ![Six-step lifecycle of a construction variation order from recording on site to certification and payment](/images/blog/construction-variation-orders-en.webp)
+
+      ## Common types of variation
+
+      Classifying correctly tells you who bears the cost and what supports a claim:
+
+      | Type | Example | Typical basis |
+      |---|---|---|
+      | Client-requested change | New finishes, extra scope, change of use | Written instruction, contract addendum |
+      | Design change | Structural revision, added details | Approved revised drawings |
+      | Unforeseen site conditions | Ground conditions, buried services, access | Site records, additional investigation |
+      | Quantity differences | Actual differs from contract quantities | Measurement and inspection records |
+      | Programme change | Suspension or acceleration on instruction | Written direction, site diary |
+
+      Not every difference entitles you to a price change. That depends on the contract type (lump sum, fixed unit price, adjustable unit price) and its specific clauses. The contracts team should brief the project team on this from day one.
+
+      ## Step 1: Record variations on site, immediately
+
+      The most common way contractors lose variations is by failing to record them in time. Rules for the site team:
+
+      - **Do not carry out significant extra work without a written instruction,** except for urgent safety situations, and then document it immediately.
+      - **Open a variation file as soon as a change is spotted,** even before its value is known, with its own reference number.
+      - **Keep evidence:** time-stamped, geo-tagged photos, entries in the [digital site diary](/en/insights/digital-site-diary) and records signed by the supervising consultant.
+      - **Notify the parties** within the time limits and in the form the contract requires.
+
+      A mobile app that lets the site manager open a variation file, attach photos and send it to the office the same day sharply reduces "forgotten" variations.
+
+      ## Step 2: Assess cost and time impact
+
+      Technical and estimating teams work together on:
+
+      1. **Quantity:** take-off from revised drawings or actual measurement.
+      2. **Rates:** contract rates where they exist, or new rates built on the agreed principles.
+      3. **Indirect cost:** idle plant, standing labour, extended site overheads.
+      4. **Time impact:** is the change on the critical path, and is an extension needed?
+      5. **Subcontract impact:** which part goes to subcontractors and at what price.
+
+      Compare the result straight away with the [project estimate and budget](/en/insights/construction-cost-estimation-control) so leadership can see how the project margin moves.
+
+      ## Step 3: Prepare the claim and negotiate
+
+      A persuasive variation file usually includes a description of the change and its cause, the contractual basis, related drawings or instructions, site records, quantity calculations, rate build-ups and any proposed time extension. The more complete the file, the shorter the negotiation.
+
+      Keep every version of the proposed price and every comment from the consultant and client in chronological order. On multi-year projects with changing teams, that history is a valuable asset. It also helps the next project: rates and arguments that were accepted once become a reference point when similar changes come up again.
+
+      ## Step 4: Update the contract, budget and subcontracts
+
+      Once a variation is approved, several records must be updated together:
+
+      - **The contract addendum with the client,** stating value, quantity and time adjustments.
+      - **The internal estimate and budget,** so the cost of delivering the variation is controlled.
+      - **Subcontracts and crew agreements** where the work is passed on; see our article on [subcontractor management](/en/insights/subcontractor-management).
+      - **Material and programme plans,** since variations usually create new material needs.
+
+      A common risk is agreeing a variation with a subcontractor before the client has approved it. The system should warn when subcontract variations exceed what the client has accepted.
+
+      ## Step 5: Certify and get paid
+
+      Approved variation quantities should be certified and included in payment claims just like contract quantities, but on separate lines for easy reconciliation. The detailed process is covered in our article on [progress measurement and payment](/en/insights/construction-progress-payment). For variations still under negotiation, track an interim value separately so nothing is missed at final accounts.
+
+      ## Variation reporting for leadership
+
+      A central variation register lets leadership answer key questions quickly:
+
+      - Total value of approved, pending and rejected variations by project.
+      - Which variations have been built without written approval, the biggest risk of all.
+      - Average time from recording to approval.
+      - The gap between client-side and subcontractor-side variations.
+
+      ## Digitising variation management
+
+      When variations live in separate spreadsheets for each project, leadership cannot see the overall picture and information gets lost when people move on. [ConBase](/en/products/conbase) by xFlow AI links variation files with contracts, estimates, subcontracts, the site diary and payments, so every change is tracked from site to final account.
+
+      ## Frequently asked questions
+
+      ### Should we start variation work before the addendum is signed?
+
+      In practice it sometimes has to happen to protect the programme, but at a minimum you need a written instruction or a record confirmed by an authorised person. Consult your contract terms and legal team on the specific risks.
+
+      ### Can a lump-sum contract include variations?
+
+      It depends. Scope changes requested by the client usually justify an adjustment, while quantity errors in the contractor's own pricing usually do not. Rely on the contract clauses and current regulations.
+
+      ### Who should own the variation register?
+
+      Usually the contracts team or the planning and technical department, with input from the site team and estimators. The project director is accountable for making sure every change is recorded.
+
+      ## Next steps
+
+      Choose one live project and list every change from the original documents, marking which ones are backed by written approval and which are not. That list often reveals significant value waiting to be protected. If you want to digitise variation management alongside contracts and estimates, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-construction-acceptance-records
+  category: construction-technology
+  date: "2025-10-31"
+  sort: 229
+  cover: /images/blog/construction-acceptance-records.webp
+  coverIcon: ClipboardCheck
+  vi:
+    slug: ho-so-nghiem-thu-hoan-cong
+    title: "Quản lý hồ sơ nghiệm thu và hoàn công công trình trên hệ thống"
+    seoTitle: "Quản lý hồ sơ nghiệm thu và hoàn công trên hệ thống"
+    seoDescription: "Quản lý hồ sơ nghiệm thu và hoàn công công trình trên hệ thống: cấu trúc danh mục, lập biên bản tại hiện trường, theo dõi hồ sơ thiếu và bàn giao gọn gàng."
+    summary: "Hồ sơ nghiệm thu, hoàn công thiếu hoặc thất lạc khiến quyết toán và bàn giao kéo dài nhiều tháng. Bài viết hướng dẫn tổ chức hồ sơ chất lượng ngay trong quá trình thi công thay vì dồn vào cuối dự án."
+    tags: "Hồ sơ nghiệm thu, Hoàn công, Quản lý chất lượng, Bàn giao công trình, ConBase"
+    figure:
+      type: steps
+      title: "Hồ sơ nghiệm thu được hình thành theo từng giai đoạn thi công"
+      alt: "Sơ đồ năm bước hình thành hồ sơ nghiệm thu và hoàn công: nghiệm thu vật liệu, công việc, giai đoạn, hoàn thành và bàn giao lưu trữ"
+      caption: "Mỗi biên bản được lập và lưu ngay khi nghiệm thu, để đến cuối dự án hồ sơ hoàn công chỉ cần tổng hợp, không phải làm lại."
+      items:
+        - { title: "Vật liệu đầu vào", text: "Chứng chỉ, kết quả thí nghiệm, biên bản nghiệm thu vật liệu" }
+        - { title: "Công việc xây dựng", text: "Biên bản nghiệm thu từng công việc, ảnh hiện trường" }
+        - { title: "Giai đoạn, bộ phận", text: "Nghiệm thu chuyển giai đoạn, hạng mục, hệ thống kỹ thuật" }
+        - { title: "Hoàn thành, hoàn công", text: "Bản vẽ hoàn công, nghiệm thu hoàn thành đưa vào sử dụng" }
+        - { title: "Bàn giao, lưu trữ", text: "Bộ hồ sơ số hóa, tra cứu được cho chủ đầu tư, bảo hành" }
+    body: |
+      Công trình đã thi công xong từ lâu, nhưng hồ sơ để bàn giao và quyết toán thì vẫn chưa đủ. Đội dự án phải lục lại nhật ký, tìm biên bản thất lạc, xin chữ ký bổ sung của tư vấn giám sát đã chuyển sang dự án khác, vẽ lại bản vẽ hoàn công từ trí nhớ. Đây là kịch bản quen thuộc ở nhiều nhà thầu. **Quản lý hồ sơ nghiệm thu và hoàn công** trên hệ thống giúp hồ sơ được hình thành song song với thi công, để khi công trình hoàn thành, bộ hồ sơ cũng sẵn sàng.
+
+      Bài viết dành cho giám đốc dự án, phòng quản lý chất lượng, kỹ sư QA/QC và bộ phận hồ sơ của nhà thầu. Trọng tâm là hồ sơ quản lý chất lượng và hoàn công; phần nghiệm thu khối lượng để thanh toán được trình bày riêng trong bài [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong).
+
+      ![Sơ đồ năm bước hình thành hồ sơ nghiệm thu và hoàn công theo từng giai đoạn thi công, từ vật liệu đầu vào đến bàn giao lưu trữ](/images/blog/construction-acceptance-records-vi.webp)
+
+      ## Vì sao hồ sơ nghiệm thu thường bị dồn vào cuối dự án
+
+      - **Ưu tiên tiến độ:** đội hiện trường tập trung thi công, việc giấy tờ bị để "làm sau".
+      - **Hồ sơ phân tán:** biên bản giấy ở công trường, file mềm ở máy kỹ sư, chứng chỉ vật liệu trong email phòng mua hàng.
+      - **Không có danh mục chuẩn:** không ai biết chính xác dự án cần bao nhiêu biên bản, đã có bao nhiêu, còn thiếu bao nhiêu.
+      - **Thay đổi nhân sự:** người lập biên bản chuyển dự án, mang theo hiểu biết về hồ sơ.
+      - **Bản vẽ hoàn công không được cập nhật liên tục:** thay đổi tại hiện trường không được ghi lại kịp thời.
+
+      Hậu quả là chậm bàn giao, chậm quyết toán, chậm thu hồi tiền giữ lại bảo hành, và trong trường hợp xấu là không chứng minh được chất lượng khi có tranh chấp.
+
+      ## Cấu trúc bộ hồ sơ nghiệm thu và hoàn công
+
+      Thành phần hồ sơ quản lý chất lượng và hồ sơ hoàn thành công trình được quy định trong các văn bản pháp luật về quản lý chất lượng xây dựng, cùng với yêu cầu riêng trong hợp đồng và của chủ đầu tư. Doanh nghiệp nên căn cứ quy định hiện hành để xây dựng danh mục chuẩn. Về tổ chức, một bộ hồ sơ thường gồm các nhóm:
+
+      | Nhóm hồ sơ | Nội dung điển hình | Thời điểm hình thành |
+      |---|---|---|
+      | Hồ sơ pháp lý, hợp đồng | Hợp đồng, phụ lục, quyết định, giấy phép | Đầu dự án và khi có thay đổi |
+      | Vật liệu, thiết bị | Chứng chỉ xuất xưởng, kết quả thí nghiệm, biên bản nghiệm thu đầu vào | Mỗi lô vật liệu về công trình |
+      | Nghiệm thu công việc | Biên bản nghiệm thu, phiếu yêu cầu nghiệm thu, ảnh hiện trường | Sau mỗi công việc |
+      | Nghiệm thu giai đoạn | Biên bản nghiệm thu bộ phận, hạng mục, hệ thống | Khi chuyển giai đoạn |
+      | Hoàn công | Bản vẽ hoàn công, nhật ký thi công, kết quả chạy thử | Trong và cuối dự án |
+      | Bàn giao | Biên bản bàn giao, hướng dẫn vận hành, bảo hành | Khi hoàn thành |
+
+      Từ danh mục chuẩn, mỗi dự án tạo ra danh sách hồ sơ cụ thể theo hạng mục và công việc trong dự toán. Đây là "khung" để theo dõi hồ sơ nào đã có, hồ sơ nào còn thiếu.
+
+      ## Lập biên bản nghiệm thu ngay tại hiện trường
+
+      Cách hiệu quả nhất để hồ sơ không bị dồn là lập ngay khi nghiệm thu:
+
+      1. **Kỹ sư gửi yêu cầu nghiệm thu trên ứng dụng**, chọn hạng mục, vị trí, công việc; hệ thống thông báo cho tư vấn giám sát và các bên liên quan.
+      2. **Tại buổi nghiệm thu**, kỹ sư dùng mẫu biên bản đã điền sẵn thông tin dự án, hạng mục, tiêu chuẩn áp dụng; chụp ảnh có vị trí và thời gian.
+      3. **Ghi nhận kết quả:** đạt, không đạt kèm yêu cầu sửa chữa và hạn hoàn thành.
+      4. **Ký và lưu:** biên bản được ký theo hình thức các bên thống nhất, bản quét hoặc bản điện tử được gắn ngay vào đúng vị trí trong cây hồ sơ.
+      5. **Liên kết chứng cứ:** biên bản liên kết với nhật ký công trường, kết quả thí nghiệm vật liệu và bản vẽ liên quan.
+
+      Với các lỗi chưa đạt, việc theo dõi xử lý đến khi đóng nên gắn với quy trình [quản lý chất lượng và an toàn công trình](/vi/kien-thuc/quan-ly-chat-luong-an-toan-cong-trinh), để không có hạng mục nào được nghiệm thu khi lỗi cũ chưa khắc phục.
+
+      ## Quản lý bản vẽ hoàn công liên tục
+
+      Bản vẽ hoàn công phản ánh công trình thực tế đã xây dựng, bao gồm mọi thay đổi so với thiết kế. Thực hành tốt:
+
+      - **Đánh dấu thay đổi ngay khi phát sinh:** mỗi thay đổi tại hiện trường được ghi chú lên bản vẽ thi công kèm căn cứ, thường liên kết với hồ sơ [phát sinh hợp đồng thi công](/vi/kien-thuc/quan-ly-phat-sinh-hop-dong-thi-cong).
+      - **Quản lý phiên bản:** mỗi bản vẽ có lịch sử sửa đổi, biết rõ bản nào là bản cuối.
+      - **Cập nhật theo hạng mục:** hạng mục nào nghiệm thu hoàn thành thì cập nhật bản vẽ hoàn công của hạng mục đó luôn.
+      - **Lưu kèm hệ thống ngầm và hệ thống kỹ thuật:** vị trí đường ống, cáp ngầm là thông tin rất quan trọng cho vận hành và bảo trì về sau.
+
+      ## Theo dõi tình trạng hồ sơ trên dashboard
+
+      Khi hồ sơ được quản lý trên hệ thống theo danh mục chuẩn, giám đốc dự án và ban giám đốc có thể theo dõi:
+
+      - Số biên bản đã có so với số cần có theo từng hạng mục.
+      - Biên bản đã lập nhưng chưa đủ chữ ký.
+      - Lô vật liệu đã sử dụng nhưng chưa có chứng chỉ hoặc kết quả thí nghiệm.
+      - Hạng mục đã thi công xong nhưng chưa nghiệm thu.
+      - Lỗi chất lượng chưa đóng.
+
+      Những chỉ số này nên được xem trong giao ban hằng tuần, giống như tiến độ và chi phí. Hồ sơ đầy đủ là điều kiện để thanh toán, quyết toán và thu hồi tiền giữ lại, nên nó ảnh hưởng trực tiếp đến dòng tiền của dự án.
+
+      ## Bàn giao và lưu trữ
+
+      Cuối dự án, bộ hồ sơ được tổng hợp từ cây hồ sơ có sẵn, xuất theo cấu trúc mà chủ đầu tư yêu cầu. Bản số hóa có mục lục, tra cứu được, giúp đơn vị vận hành tòa nhà tìm nhanh thông tin khi cần bảo trì. Doanh nghiệp cũng cần quy định thời hạn lưu trữ hồ sơ theo quy định hiện hành và theo yêu cầu bảo hành.
+
+      [ConBase](/vi/san-pham/conbase) của xFlow AI hỗ trợ quản lý hồ sơ nghiệm thu theo cây hạng mục của dự án, lập biên bản trên di động, liên kết với nhật ký, vật tư và phát sinh, giúp hồ sơ hình thành cùng tiến độ thi công.
+
+      ## Câu hỏi thường gặp
+
+      ### Biên bản điện tử có thay thế được biên bản giấy không?
+
+      Điều này phụ thuộc vào thỏa thuận giữa các bên, yêu cầu của chủ đầu tư và quy định hiện hành về giao dịch điện tử, chữ ký số. Nhiều doanh nghiệp vẫn ký giấy nhưng quét và lưu ngay vào hệ thống để quản lý tập trung.
+
+      ### Ai chịu trách nhiệm chính về hồ sơ nghiệm thu?
+
+      Kỹ sư phụ trách hạng mục lập biên bản, bộ phận QA/QC kiểm soát chất lượng hồ sơ, giám đốc dự án chịu trách nhiệm về tính đầy đủ. Nên có một người phụ trách hồ sơ chuyên trách ở dự án lớn.
+
+      ### Dự án đang thi công dở có nên đưa hồ sơ lên hệ thống không?
+
+      Có. Bắt đầu bằng việc tạo danh mục hồ sơ cho dự án, quét và gắn các biên bản đã có, từ đó lập danh sách còn thiếu. Các nghiệm thu mới sẽ được lập trực tiếp trên hệ thống.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một hạng mục vừa hoàn thành và thử tập hợp đầy đủ hồ sơ của nó trong một buổi làm việc: chứng chỉ vật liệu, biên bản nghiệm thu, bản vẽ hoàn công. Thời gian và khó khăn gặp phải sẽ cho thấy mức độ cấp thiết của việc số hóa. Nếu bạn muốn quản lý hồ sơ nghiệm thu và hoàn công trên hệ thống, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-acceptance-records
+    title: "Managing construction acceptance and as-built records digitally"
+    seoTitle: "Construction acceptance and as-built records, digitally"
+    seoDescription: "Manage construction acceptance and as-built records digitally: a standard record structure, inspection records on site, tracking gaps and a clean handover."
+    summary: "Missing or lost acceptance and as-built records can delay handover and final accounts for months. Learn how to build quality records during construction instead of scrambling at the end of the project."
+    tags: "Acceptance records, As-built drawings, Quality management, Project handover, ConBase"
+    figure:
+      type: steps
+      title: "Acceptance records built up stage by stage during construction"
+      alt: "Five-step build-up of construction acceptance and as-built records: materials, work items, stages, completion and handover archive"
+      caption: "Each record is created and filed at the moment of inspection, so at project end the as-built package only needs compiling, not rebuilding."
+      items:
+        - { title: "Incoming materials", text: "Certificates, test results and material inspection records" }
+        - { title: "Work items", text: "Inspection record for each work item with site photos" }
+        - { title: "Stages and systems", text: "Stage, section and building services acceptance" }
+        - { title: "Completion, as-built", text: "As-built drawings and completion acceptance for use" }
+        - { title: "Handover, archive", text: "Searchable digital package for the client and warranty" }
+    body: |
+      The building was finished months ago, but the records needed for handover and final accounts are still incomplete. The project team digs through diaries, hunts for lost inspection records, chases signatures from a supervising consultant who has moved to another job and redraws as-built drawings from memory. Many contractors know this scenario well. Managing **construction acceptance records** and as-built documentation in a system means the records grow alongside the work, so when the building is finished the paperwork is ready too.
+
+      This guide is for project directors, quality managers, QA/QC engineers and document controllers. It focuses on quality and as-built records; measuring quantities for payment is covered separately in our article on [progress measurement and payment](/en/insights/construction-progress-payment).
+
+      ![Five-step build-up of construction acceptance and as-built records, from incoming materials to handover and archive](/images/blog/construction-acceptance-records-en.webp)
+
+      ## Why acceptance records pile up at the end
+
+      - **Programme comes first.** Site teams focus on building and leave paperwork for later.
+      - **Scattered records.** Paper forms on site, files on engineers' laptops, material certificates in procurement's inbox.
+      - **No standard list.** Nobody knows exactly how many records the project needs, how many exist and how many are missing.
+      - **Staff turnover.** The person who prepared the records moves to another project and takes the knowledge with them.
+      - **As-built drawings not kept current.** Site changes are not marked up as they happen.
+
+      The consequences are late handover, late final accounts, late release of retention money and, in the worst case, no way to prove quality if a dispute arises.
+
+      ## Structure of the acceptance and as-built package
+
+      The required contents of quality management and completion records are set by Vietnamese construction quality regulations, plus the contract and the client's own requirements. Build your standard list on current regulations. In terms of organisation, a package usually contains:
+
+      | Record group | Typical content | When it is created |
+      |---|---|---|
+      | Legal and contract | Contract, addenda, decisions, permits | At the start and on each change |
+      | Materials and equipment | Mill certificates, test results, incoming inspection | Each delivery to site |
+      | Work item acceptance | Inspection requests and records, site photos | After each work item |
+      | Stage acceptance | Section, element and system acceptance | At each stage transition |
+      | As-built | As-built drawings, construction diary, commissioning results | During and at the end |
+      | Handover | Handover record, O&M manuals, warranties | On completion |
+
+      From the standard list, each project generates its own record register by work item and activity in the estimate. That register is the frame for tracking what exists and what is missing.
+
+      ## Create inspection records on site
+
+      The most effective way to avoid a backlog is to create records at the moment of inspection:
+
+      1. **The engineer submits an inspection request in the app,** choosing the work item, location and activity; the system notifies the supervising consultant and other parties.
+      2. **At the inspection,** the engineer uses a form pre-filled with project, work item and applicable standards, and takes time-stamped, geo-tagged photos.
+      3. **Record the outcome:** pass, or fail with required corrections and a due date.
+      4. **Sign and file:** the record is signed in the form the parties agreed, and the scanned or electronic copy is filed straight into the right place in the record tree.
+      5. **Link the evidence:** connect the record to the site diary, material test results and related drawings.
+
+      Failed items should be tracked until closed through your [construction quality and safety](/en/insights/construction-quality-and-safety) process, so no element is accepted while earlier defects remain open.
+
+      ## Keep as-built drawings current
+
+      As-built drawings show what was actually built, including every deviation from the design. Good practice:
+
+      - **Mark up changes as they happen,** each with its supporting reference, often linked to the related [variation order](/en/insights/construction-variation-orders).
+      - **Control versions** so everyone knows which drawing is final.
+      - **Update by work item:** when an element is accepted, update its as-built drawing straight away.
+      - **Capture buried and building services:** pipe and cable routes are vital for operation and maintenance later.
+
+      ## Track record status on a dashboard
+
+      With records managed against a standard register, project directors and leadership can track:
+
+      - Records in place versus records required, by work item.
+      - Records created but still missing signatures.
+      - Material batches already used without certificates or test results.
+      - Work items completed but not yet inspected.
+      - Open quality defects.
+
+      Review these in the weekly site meeting alongside progress and cost. Complete records are a condition for payment, final accounts and release of retention, so they have a direct effect on project cash flow.
+
+      ## Handover and archiving
+
+      At project end, the package is compiled from the existing record tree and exported in the structure the client requires. A digital, indexed and searchable package helps the facility management team find information quickly when maintenance is needed. Also set retention periods for project records in line with current regulations and warranty obligations.
+
+      [ConBase](/en/products/conbase) by xFlow AI manages acceptance records against the project's work breakdown, supports inspection records on mobile and links them to the site diary, materials and variations, so the record package grows at the same pace as construction.
+
+      ## Frequently asked questions
+
+      ### Can electronic records replace paper ones?
+
+      That depends on the agreement between the parties, the client's requirements and current regulations on electronic transactions and digital signatures. Many companies still sign on paper but scan and file immediately so records are managed centrally.
+
+      ### Who is responsible for acceptance records?
+
+      The engineer responsible for each work item prepares the records, QA/QC checks their quality and the project director is accountable for completeness. Large projects benefit from a dedicated document controller.
+
+      ### Should a project already under way move its records into the system?
+
+      Yes. Start by creating the record register for the project, scan and file the records you already have, and produce a list of what is missing. New inspections are then created directly in the system.
+
+      ## Next steps
+
+      Pick a recently completed work item and try to assemble its full record set in one sitting: material certificates, inspection records, as-built drawings. The time and effort it takes will tell you how urgent digitisation is. If you want to manage acceptance and as-built records in one system, [book a consultation with xFlow AI](/en/consultation?product=conbase).

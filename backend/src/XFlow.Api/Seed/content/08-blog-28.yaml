@@ -1,0 +1,1244 @@
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-developer-reporting
+  category: real-estate-technology
+  date: "2025-11-18"
+  sort: 235
+  cover: /images/blog/real-estate-developer-reporting.webp
+  coverIcon: ChartColumn
+  vi:
+    slug: bao-cao-cho-chu-dau-tu-bat-dong-san
+    title: "Báo cáo quản trị cho chủ đầu tư bất động sản: bán hàng, thu tiền, tồn kho"
+    seoTitle: "Báo cáo quản trị cho chủ đầu tư bất động sản"
+    seoDescription: "Báo cáo quản trị cho chủ đầu tư bất động sản: bộ chỉ số bán hàng, thu tiền, tồn kho cần có, cách định nghĩa thống nhất và nhịp báo cáo giúp ra quyết định nhanh."
+    summary: "Ban lãnh đạo chủ đầu tư cần ba góc nhìn luôn khớp nhau: bán hàng, thu tiền và tồn kho. Bài viết đề xuất bộ báo cáo quản trị, định nghĩa chỉ số và nhịp rà soát thực tế."
+    tags: "Báo cáo quản trị, Chủ đầu tư bất động sản, Thu tiền, Tồn kho bất động sản, Dashboard điều hành"
+    figure:
+      type: layers
+      title: "Bộ báo cáo quản trị của chủ đầu tư bất động sản"
+      alt: "Sơ đồ các lớp báo cáo quản trị cho chủ đầu tư bất động sản: tổng quan điều hành, bán hàng, thu tiền, tồn kho và dữ liệu giao dịch gốc"
+      caption: "Ba báo cáo bán hàng, thu tiền, tồn kho phải cùng lấy từ một nguồn dữ liệu giao dịch, nếu không con số sẽ không bao giờ khớp nhau."
+      items:
+        - { title: "Tổng quan điều hành", text: "Một trang: kết quả so với kế hoạch, cảnh báo cần quyết định" }
+        - { title: "Báo cáo bán hàng", text: "Giữ chỗ, đặt cọc, hợp đồng theo dự án, kênh, sản phẩm" }
+        - { title: "Báo cáo thu tiền", text: "Đến hạn, đã thu, quá hạn, dự báo dòng tiền vào" }
+        - { title: "Báo cáo tồn kho", text: "Sản phẩm chưa bán theo loại, khoảng giá, thời gian tồn" }
+        - { title: "Dữ liệu giao dịch gốc", text: "Giỏ hàng, booking, hợp đồng, lịch thanh toán, phiếu thu" }
+    body: |
+      Trong các cuộc họp giao ban của chủ đầu tư, không hiếm cảnh phòng kinh doanh báo một con số đã bán, phòng kế toán báo một con số đã thu, còn bộ phận quản lý giỏ hàng lại có một danh sách tồn khác. Mỗi bên đều đúng theo cách tính của mình, nhưng ban lãnh đạo không biết tin số nào. **Báo cáo quản trị cho chủ đầu tư bất động sản** chỉ có giá trị khi ba góc nhìn bán hàng, thu tiền và tồn kho cùng lấy từ một nguồn dữ liệu và dùng chung định nghĩa.
+
+      Bài viết đề xuất một bộ báo cáo thực tế cho tổng giám đốc, giám đốc tài chính và giám đốc kinh doanh. Nguyên tắc thiết kế màn hình điều hành nói chung có trong bài [thiết kế dashboard điều hành](/vi/kien-thuc/thiet-ke-dashboard-dieu-hanh); ở đây chúng ta đi vào nội dung đặc thù của ngành.
+
+      ![Sơ đồ các lớp báo cáo quản trị cho chủ đầu tư bất động sản gồm tổng quan điều hành, bán hàng, thu tiền, tồn kho và dữ liệu giao dịch gốc](/images/blog/real-estate-developer-reporting-vi.webp)
+
+      ## Thống nhất định nghĩa trước khi làm báo cáo
+
+      Phần lớn mâu thuẫn số liệu đến từ việc mỗi phòng hiểu "đã bán" theo một cách. Trước khi dựng bất kỳ báo cáo nào, hãy viết ra bảng định nghĩa và để ban lãnh đạo phê duyệt:
+
+      | Thuật ngữ | Câu hỏi cần thống nhất |
+      |---|---|
+      | Đã bán | Tính từ lúc giữ chỗ, đặt cọc hay ký hợp đồng mua bán? Có trừ các trường hợp hủy không? |
+      | Doanh số | Giá trị trước hay sau chiết khấu, có gồm thuế, phí bảo trì không? |
+      | Đã thu | Theo ngày tiền về tài khoản hay ngày lập phiếu thu? Có tính khoản vay ngân hàng giải ngân hộ khách không? |
+      | Quá hạn | Tính từ ngày đến hạn hay sau thời gian ân hạn theo hợp đồng? |
+      | Tồn kho | Gồm căn đang giữ chỗ chưa cọc không? Căn chủ đầu tư giữ lại để khai thác có tính không? |
+
+      Khi định nghĩa đã thống nhất, mọi báo cáo phải dùng cùng một cách tính. Nếu cần nhiều góc nhìn, hãy đặt tên khác nhau rõ ràng, ví dụ "doanh số theo hợp đồng" và "doanh số theo đặt cọc".
+
+      ## Báo cáo bán hàng: nhìn cả phễu, không chỉ kết quả
+
+      Báo cáo bán hàng cho ban lãnh đạo nên trả lời ba câu hỏi: đã bán được bao nhiêu so với kế hoạch, bán ở đâu và bán như thế nào. Các thành phần gợi ý:
+
+      - **Kết quả theo kỳ và lũy kế:** số lượng và giá trị giữ chỗ, đặt cọc, hợp đồng so với kế hoạch theo từng dự án, từng giai đoạn mở bán.
+      - **Cơ cấu:** theo loại sản phẩm, khoảng giá, tầng hoặc vị trí, để biết phân khúc nào bán chạy.
+      - **Kênh:** đội kinh doanh nội bộ và từng sàn, đại lý; liên hệ với bài [đo lường nguồn khách bất động sản](/vi/kien-thuc/do-luong-nguon-khach-bat-dong-san) để thấy hiệu quả kênh.
+      - **Chất lượng:** số trường hợp hủy cọc, thanh lý hợp đồng và lý do.
+      - **Giá thực bán:** giá bình quân sau chiết khấu so với bảng giá, để thấy chính sách bán hàng đang "ăn" vào biên lợi nhuận đến đâu.
+
+      ## Báo cáo thu tiền: cầu nối giữa bán hàng và dòng tiền
+
+      Với chủ đầu tư, bán được chưa đủ, phải thu được. Báo cáo thu tiền cần đi từ lịch thanh toán của từng hợp đồng:
+
+      1. **Đến hạn trong kỳ:** tổng số tiền khách phải thanh toán theo hợp đồng và phụ lục.
+      2. **Đã thu:** số thực thu, đối chiếu với từng đợt thanh toán.
+      3. **Quá hạn theo tuổi nợ:** phân nhóm theo số ngày quá hạn, kèm người phụ trách nhắc nợ.
+      4. **Dự báo dòng tiền vào:** số dự kiến thu trong các tháng tới, có điều chỉnh theo lịch sử thanh toán của khách.
+      5. **Khoản thu chờ điều kiện:** các đợt gắn với mốc thi công hoặc bàn giao chưa đạt.
+
+      Báo cáo này đặc biệt quan trọng với giám đốc tài chính trong việc làm việc với ngân hàng và lập kế hoạch thi công. Quy trình nhắc nợ và theo dõi từng đợt có trong bài [quản lý tiến độ thanh toán khách mua](/vi/kien-thuc/quan-ly-tien-do-thanh-toan-khach-mua).
+
+      ## Báo cáo tồn kho: biết cái gì đang khó bán và vì sao
+
+      Tồn kho bất động sản là vốn bị "đóng băng". Báo cáo tồn kho nên giúp ban lãnh đạo ra quyết định về giá, chính sách và kênh:
+
+      - Số lượng và giá trị sản phẩm chưa bán theo dự án, loại sản phẩm, khoảng giá.
+      - Thời gian tồn: sản phẩm đã mở bán bao lâu mà chưa có giao dịch.
+      - Mức độ quan tâm: số lượt giữ chỗ, xem nhà đối với từng nhóm sản phẩm tồn.
+      - Sản phẩm giữ chỗ quá hạn chưa nhả, sản phẩm đang khóa vì lý do nội bộ.
+
+      Khi đặt thời gian tồn cạnh mức độ quan tâm, nhóm sản phẩm "ít người hỏi" cần xem lại giá hoặc cách giới thiệu, còn nhóm "nhiều người hỏi nhưng không chốt" có thể vướng ở chính sách thanh toán.
+
+      ## Trang tổng quan một màn hình cho ban lãnh đạo
+
+      Ban lãnh đạo không cần đọc toàn bộ báo cáo chi tiết. Một trang tổng quan nên có:
+
+      - Ba đến năm chỉ số chính so với kế hoạch: giá trị hợp đồng, tiền đã thu, giá trị tồn kho, nợ quá hạn.
+      - Xu hướng theo tuần hoặc tháng để thấy tốc độ đang tăng hay chậm lại.
+      - Danh sách cảnh báo: dự án chậm so với kế hoạch bán, khoản nợ quá hạn lớn, sản phẩm tồn lâu.
+      - Khả năng đi sâu từ con số tổng xuống dự án, sản phẩm, khách hàng cụ thể.
+
+      ## Nhịp báo cáo và trách nhiệm
+
+      | Nhịp | Nội dung | Người chủ trì |
+      |---|---|---|
+      | Hằng ngày | Giữ chỗ, đặt cọc mới; tình trạng giỏ hàng | Giám đốc kinh doanh |
+      | Hằng tuần | Phễu bán hàng, nợ đến hạn và quá hạn | Kinh doanh và tài chính |
+      | Hằng tháng | Kết quả so với kế hoạch, dự báo dòng tiền, tồn kho | Tổng giám đốc |
+      | Theo đợt mở bán | Đánh giá chính sách, giá, kênh phân phối | Ban lãnh đạo |
+
+      Mỗi báo cáo có một người sở hữu chịu trách nhiệm về độ chính xác. Khi số liệu bị nghi ngờ, người sở hữu phải giải thích được nguồn gốc từ dữ liệu giao dịch.
+
+      ## Những sai lầm thường gặp
+
+      - **Báo cáo theo phòng ban thay vì theo câu hỏi:** mỗi phòng nộp một file theo mẫu của mình, ban lãnh đạo phải tự ghép. Hãy thiết kế từ câu hỏi cần trả lời, rồi mới xác định dữ liệu.
+      - **Chỉ nhìn lũy kế:** con số lũy kế lớn có thể che đi việc tốc độ bán đang chậm lại trong vài tuần gần đây.
+      - **Bỏ qua các khoản hủy:** không trừ giao dịch hủy cọc, thanh lý khiến doanh số "đẹp" nhưng tồn kho thực tế lại tăng.
+      - **Không tách chi phí bán hàng:** chiết khấu, quà tặng, hỗ trợ lãi suất nằm rải rác ở nhiều nơi, khiến giá thực bán bị đánh giá cao hơn thực tế.
+      - **Cập nhật không đều:** báo cáo tuần dựa trên dữ liệu đã cũ vài ngày sẽ dẫn đến quyết định sai thời điểm.
+
+      ## Hạ tầng dữ liệu: đừng tổng hợp bằng tay
+
+      Nếu báo cáo được ghép từ file của nhiều phòng, nó sẽ luôn chậm và luôn có sai lệch. Cách bền vững là để giỏ hàng, booking, hợp đồng, lịch thanh toán và phiếu thu nằm trên cùng một hệ thống. [LandBase](/vi/san-pham/landbase) được xây dựng theo cách này, nên ba báo cáo bán hàng, thu tiền, tồn kho cùng đi ra từ một bộ dữ liệu. Với chủ đầu tư có nhiều công ty dự án, có thể kết nối thêm với hệ thống tài chính theo hướng [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep).
+
+      ## Câu hỏi thường gặp
+
+      ### Nên tính doanh số theo đặt cọc hay theo hợp đồng?
+
+      Nên theo dõi cả hai nhưng đặt tên rõ ràng. Đặt cọc phản ánh tốc độ bán, hợp đồng phản ánh cam kết pháp lý và là căn cứ cho kế hoạch thu tiền.
+
+      ### Báo cáo dự báo thu tiền có đáng tin không?
+
+      Độ tin cậy tăng khi dự báo dựa trên lịch thanh toán thực tế và lịch sử trả đúng hạn của từng nhóm khách, thay vì giả định mọi khách đều trả đúng hạn.
+
+      ### Ai nên được xem báo cáo chi tiết theo khách hàng?
+
+      Chỉ những vai trò cần xử lý công việc như tài chính, chăm sóc khách hàng và trưởng bộ phận kinh doanh, vì báo cáo chứa dữ liệu cá nhân và tài chính của khách.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng bảng định nghĩa: mời kinh doanh, kế toán, quản lý giỏ hàng cùng thống nhất năm thuật ngữ trong bảng trên. Để được tư vấn xây dựng bộ báo cáo quản trị lấy trực tiếp từ dữ liệu giao dịch, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-developer-reporting
+    title: "Management reporting for property developers: sales, collections and stock"
+    seoTitle: "Management reporting for property developers"
+    seoDescription: "Management reporting for property developers: the sales, collections and stock metrics leaders need, shared definitions and a rhythm for faster decisions."
+    summary: "Developer leadership needs three views that always reconcile: sales, collections and unsold stock. This guide sets out a reporting pack, metric definitions and a practical review rhythm."
+    tags: "Management reporting, Property developers, Collections, Real estate inventory, Executive dashboard"
+    figure:
+      type: layers
+      title: "The management reporting pack for property developers"
+      alt: "Layered diagram of management reporting for property developers: executive overview, sales, collections, inventory and underlying transaction data"
+      caption: "Sales, collections and inventory reports must draw on one set of transaction data, or the numbers will never reconcile."
+      items:
+        - { title: "Executive overview", text: "One page: results against plan and alerts that need a decision" }
+        - { title: "Sales report", text: "Holds, deposits and contracts by project, channel and product" }
+        - { title: "Collections report", text: "Due, received, overdue and forecast cash inflows" }
+        - { title: "Inventory report", text: "Unsold units by type, price band and time on market" }
+        - { title: "Transaction data", text: "Inventory, bookings, contracts, schedules and receipts" }
+    body: |
+      In many developer management meetings, sales reports one figure for units sold, accounting reports another for cash collected, and the inventory team has a different list of what is still available. Each is right by its own definition, yet leadership cannot tell which number to trust. **Management reporting for property developers** only works when sales, collections and stock come from one data source and use shared definitions.
+
+      This article proposes a practical reporting pack for the CEO, CFO and sales director. General principles of dashboard design are in [executive dashboard design](/en/insights/executive-dashboard-design); here we focus on what is specific to developers.
+
+      ![Layered diagram of management reporting for property developers: executive overview, sales, collections, inventory and transaction data](/images/blog/real-estate-developer-reporting-en.webp)
+
+      ## Agree definitions before building reports
+
+      Most conflicting numbers come from departments understanding "sold" differently. Before building anything, write down a definitions table and have leadership sign it off:
+
+      | Term | What must be agreed |
+      |---|---|
+      | Sold | Counted at hold, deposit or signed contract? Are cancellations deducted? |
+      | Sales value | Before or after discounts? Including tax and maintenance fees? |
+      | Collected | By the date cash arrives or the date a receipt is issued? Are bank-funded instalments included? |
+      | Overdue | From the due date or after the grace period in the contract? |
+      | Stock | Are units on hold without deposit included? What about units retained by the developer? |
+
+      Once agreed, every report uses the same calculation. If you need several views, name them clearly, for example "sales by contract" and "sales by deposit", so nobody compares one with the other by mistake.
+
+      ## Sales report: the whole funnel, not just results
+
+      The sales report should answer three questions: how much have we sold against plan, where and how. Suggested components:
+
+      - **Period and cumulative results:** number and value of holds, deposits and contracts against plan, by project and launch phase.
+      - **Mix:** by product type, price band, floor or position, showing which segments move.
+      - **Channel:** in-house team and each agency, linked to [real estate marketing attribution](/en/insights/real-estate-marketing-attribution) for channel efficiency.
+      - **Quality:** cancelled deposits and terminated contracts, with reasons.
+      - **Realised price:** average price after discounts against the price list, showing how far sales policies are eating into margin.
+
+      ## Collections report: the bridge between sales and cash
+
+      For a developer, selling is not enough; the money has to come in. The collections report should be built from each contract's payment schedule:
+
+      1. **Due in the period:** total buyers must pay under contracts and amendments.
+      2. **Collected:** actual receipts matched to each instalment.
+      3. **Overdue by age:** grouped by days overdue, with the person responsible for follow-up.
+      4. **Forecast inflows:** expected receipts over coming months, adjusted for each buyer group's payment history.
+      5. **Conditional instalments:** payments tied to construction or handover milestones not yet reached.
+
+      This report is essential for the CFO when dealing with lenders and planning construction spend. Follow-up processes are covered in [property buyer payment schedule](/en/insights/property-buyer-payment-schedule).
+
+      ## Inventory report: what is hard to sell and why
+
+      Unsold stock is frozen capital. The inventory report should support decisions on price, policy and channel:
+
+      - Number and value of unsold units by project, type and price band.
+      - Time on market: how long each unit has been released without a transaction.
+      - Interest level: holds and visits for each group of unsold units.
+      - Expired holds not yet released and units locked for internal reasons.
+
+      Put time on market next to interest level. Units with little interest may need a price or positioning review. Units with plenty of interest but no deals may be stuck on the payment plan.
+
+      ## A one-page overview for leadership
+
+      Leadership does not need every detailed report. A one-page overview should include:
+
+      - Three to five headline metrics against plan: contract value, cash collected, stock value, overdue receivables.
+      - Weekly or monthly trends to show whether momentum is building or fading.
+      - An alert list: projects behind sales plan, large overdue balances, long-unsold units.
+      - Drill-down from totals to project, unit and buyer.
+
+      ## Reporting rhythm and ownership
+
+      | Rhythm | Content | Owner |
+      |---|---|---|
+      | Daily | New holds and deposits, inventory status | Sales director |
+      | Weekly | Sales funnel, amounts due and overdue | Sales and finance |
+      | Monthly | Results against plan, cash forecast, stock | CEO |
+      | Each launch | Review of policy, pricing and channels | Leadership team |
+
+      Every report has an owner accountable for its accuracy. When a number is questioned, the owner must be able to trace it back to transaction data.
+
+      ## Common pitfalls
+
+      - **Reports built by department rather than by question:** each team submits its own file and leadership has to stitch them together. Design from the questions leaders need answered, then decide what data is required.
+      - **Only looking at cumulative totals:** a large cumulative figure can hide the fact that sales have slowed over the past few weeks.
+      - **Ignoring cancellations:** if cancelled deposits and terminated contracts are not deducted, sales look healthy while real stock grows.
+      - **Scattered sales costs:** discounts, gifts and interest support sit in different places, so the realised price looks better than it is.
+      - **Irregular updates:** a weekly report built on data several days old leads to decisions made at the wrong moment.
+
+      ## Data foundations: stop consolidating by hand
+
+      If reports are stitched together from departmental files, they will always be late and slightly wrong. The sustainable approach is to keep inventory, bookings, contracts, payment schedules and receipts on one system. [LandBase](/en/products/landbase) works this way, so sales, collections and stock reports all come from the same data. Developers with several project companies can connect this to group finance through [enterprise ERP](/en/solutions/enterprise-erp).
+
+      ## Frequently asked questions
+
+      ### Should sales be counted at deposit or at contract?
+
+      Track both and name them clearly. Deposits show sales momentum; contracts show legal commitment and drive the collections plan.
+
+      ### Can we trust a collections forecast?
+
+      It becomes more reliable when based on actual payment schedules and each buyer group's track record, rather than assuming everyone pays on time.
+
+      ### Who should see buyer-level detail?
+
+      Only roles that act on it, such as finance, customer care and sales leads, because these reports contain buyers' personal and financial data.
+
+      ## Next steps
+
+      Start with the definitions table: get sales, accounting and inventory staff to agree the five terms above. To discuss building a management reporting pack directly from transaction data, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+- type: post
+  postKind: knowledge
+  key: blog-commercial-leasing-management
+  category: real-estate-technology
+  date: "2025-11-21"
+  sort: 236
+  cover: /images/blog/commercial-leasing-management.webp
+  coverIcon: Key
+  vi:
+    slug: quan-ly-cho-thue-van-phong-mat-bang
+    title: "Quản lý cho thuê văn phòng, mặt bằng thương mại: hợp đồng, hóa đơn, gia hạn"
+    seoTitle: "Quản lý cho thuê văn phòng, mặt bằng thương mại"
+    seoDescription: "Quản lý cho thuê văn phòng, mặt bằng thương mại: quỹ diện tích, điều khoản hợp đồng, hóa đơn định kỳ, thu tiền, đặt cọc và gia hạn trước khi hợp đồng hết hạn."
+    summary: "Cho thuê văn phòng, mặt bằng là doanh thu định kỳ nhưng đầy chi tiết: điều chỉnh giá, miễn tiền thuê, phí dịch vụ, đặt cọc, gia hạn. Bài viết hướng dẫn quản lý trọn vòng đời hợp đồng thuê."
+    tags: "Quản lý cho thuê, Văn phòng cho thuê, Mặt bằng thương mại, Hợp đồng thuê, Hóa đơn định kỳ"
+    figure:
+      type: cycle
+      title: "Vòng đời hợp đồng cho thuê văn phòng, mặt bằng"
+      alt: "Sơ đồ vòng lặp quản lý cho thuê văn phòng, mặt bằng: quỹ diện tích, ký hợp đồng, hóa đơn định kỳ, thu tiền và công nợ, gia hạn hoặc trả mặt bằng"
+      caption: "Mỗi diện tích trả lại phải nhanh chóng quay về quỹ trống để tiếp tục khai thác; mỗi hợp đồng sắp hết hạn cần được xử lý từ nhiều tháng trước."
+      items:
+        - { title: "Quỹ diện tích", text: "Từng đơn vị diện tích, trạng thái trống, đang giữ, đang thuê" }
+        - { title: "Đàm phán và ký", text: "Giá thuê, phí dịch vụ, điều chỉnh giá, miễn thuê, đặt cọc" }
+        - { title: "Hóa đơn định kỳ", text: "Tiền thuê, phí dịch vụ, điện nước, phí khác lập theo lịch" }
+        - { title: "Thu tiền, công nợ", text: "Đối chiếu tiền về, nhắc nợ, xử lý chậm thanh toán" }
+        - { title: "Gia hạn hoặc trả", text: "Cảnh báo sớm, đàm phán gia hạn hoặc nhận lại mặt bằng" }
+    body: |
+      Với chủ sở hữu tòa văn phòng, trung tâm thương mại hay khối đế của dự án nhà ở, cho thuê là nguồn doanh thu định kỳ quan trọng. Nhưng đằng sau sự ổn định đó là rất nhiều chi tiết: giá thuê điều chỉnh theo năm, thời gian miễn tiền thuê để khách hoàn thiện, phí dịch vụ, tiền điện nước theo chỉ số, tiền đặt cọc, điều khoản gia hạn. **Quản lý cho thuê văn phòng, mặt bằng thương mại** bằng bảng tính dễ dẫn đến lập hóa đơn sai, bỏ sót điều chỉnh giá và để hợp đồng hết hạn mà không ai chuẩn bị.
+
+      Bài viết tập trung vào hoạt động cho thuê thương mại từ góc nhìn bên cho thuê. Phần vận hành kỹ thuật, dịch vụ cư dân sau khi bàn giao căn hộ đã có trong bài [vận hành tòa nhà sau bàn giao](/vi/kien-thuc/van-hanh-toa-nha-sau-ban-giao).
+
+      ![Sơ đồ vòng đời quản lý cho thuê văn phòng mặt bằng thương mại gồm quỹ diện tích, đàm phán ký hợp đồng, hóa đơn định kỳ, thu tiền công nợ và gia hạn](/images/blog/commercial-leasing-management-vi.webp)
+
+      ## Quỹ diện tích: biết chính xác mình đang có gì
+
+      Mọi hoạt động cho thuê bắt đầu từ danh mục diện tích. Mỗi đơn vị (văn phòng, ki-ốt, mặt bằng bán lẻ, chỗ đỗ xe, vị trí quảng cáo) cần có:
+
+      - Mã đơn vị, tầng, vị trí, diện tích theo cách đo đã thống nhất với khách thuê.
+      - Trạng thái: trống, đang giữ cho khách đàm phán, đang thuê, đang cải tạo.
+      - Giá chào thuê tham khảo và các điều kiện kèm theo.
+      - Lịch sử: các khách thuê trước, thời gian trống giữa hai hợp đồng.
+
+      Khi diện tích có thể được gộp hoặc tách theo nhu cầu khách, hệ thống cần ghi nhận được quan hệ giữa đơn vị gốc và đơn vị mới, để không bị tính trùng hoặc bỏ sót diện tích. Báo cáo tỷ lệ lấp đầy và thời gian trống trung bình chỉ đáng tin khi danh mục này được giữ chuẩn.
+
+      ## Điều khoản hợp đồng thuê cần được số hóa thành dữ liệu
+
+      Hợp đồng thuê thường dài nhiều trang, nhưng chỉ một nhóm điều khoản quyết định tiền thu hằng tháng và các mốc cần theo dõi. Những điều khoản này nên được nhập thành **dữ liệu có cấu trúc**, không chỉ lưu file scan:
+
+      | Điều khoản | Dữ liệu cần ghi nhận | Ảnh hưởng |
+      |---|---|---|
+      | Thời hạn | Ngày bắt đầu, ngày kết thúc, quyền gia hạn | Cảnh báo gia hạn, kế hoạch lấp đầy |
+      | Giá thuê | Đơn giá, đơn vị tính, đồng tiền | Hóa đơn hằng kỳ |
+      | Điều chỉnh giá | Mốc điều chỉnh, cách tính | Tự động cập nhật giá mới |
+      | Miễn, giảm tiền thuê | Khoảng thời gian, phạm vi áp dụng | Không lập hóa đơn sai trong thời gian ưu đãi |
+      | Phí dịch vụ, tiện ích | Phí cố định, phí theo chỉ số | Hóa đơn phí, đối chiếu chỉ số |
+      | Đặt cọc | Số tiền, điều kiện hoàn trả, khấu trừ | Quản lý tiền cọc, thanh lý |
+      | Chu kỳ thanh toán | Tháng, quý, hạn thanh toán | Lịch thu và nhắc nợ |
+
+      Khi các điều khoản đã thành dữ liệu, hóa đơn, cảnh báo và báo cáo đều được sinh tự động, giảm phụ thuộc vào trí nhớ của nhân viên phụ trách. Quản lý hợp đồng tổng quát được trình bày thêm trong bài [phần mềm quản lý hợp đồng](/vi/kien-thuc/phan-mem-quan-ly-hop-dong).
+
+      ## Lập hóa đơn định kỳ: chính xác và đúng hạn
+
+      Mỗi kỳ, bộ phận kế toán cho thuê thường phải lập nhiều loại phí cho từng khách:
+
+      1. **Tiền thuê** theo đơn giá hiện hành, tính đến các mốc điều chỉnh và thời gian miễn giảm.
+      2. **Phí dịch vụ, quản lý** theo diện tích hoặc mức cố định.
+      3. **Điện, nước, điều hòa ngoài giờ** theo chỉ số đồng hồ, cần quy trình ghi và xác nhận chỉ số.
+      4. **Phí khác:** chỗ đỗ xe, quảng cáo, dịch vụ phát sinh theo yêu cầu.
+
+      Hệ thống nên tự tạo bảng kê dự kiến cho từng kỳ, để kế toán chỉ cần kiểm tra các trường hợp bất thường, sau đó xuất hóa đơn theo quy định hiện hành. Với kỳ thuê lẻ ngày, ví dụ khách bắt đầu thuê giữa tháng, cách tính phải thống nhất với điều khoản hợp đồng.
+
+      ## Thu tiền, công nợ và tiền đặt cọc
+
+      Thu tiền thuê có đặc thù là khách đông, số tiền đều đặn, nên rất phù hợp để tự động hóa:
+
+      - Đối chiếu tiền về tài khoản với hóa đơn theo mã khách, mã hợp đồng.
+      - Nhắc thanh toán trước hạn và khi quá hạn theo các mức độ khác nhau.
+      - Báo cáo tuổi nợ theo khách, theo tòa nhà, theo người phụ trách.
+      - Theo dõi tiền đặt cọc đang giữ, điều kiện hoàn trả và các khoản khấu trừ khi thanh lý.
+
+      Các nguyên tắc quản lý công nợ chung có trong bài [quản lý công nợ phải thu](/vi/kien-thuc/quan-ly-cong-no-phai-thu). Với cho thuê, điểm khác biệt là cần xem xét đồng thời lịch sử thanh toán và thời hạn còn lại của hợp đồng khi quyết định cách xử lý nợ.
+
+      ## Gia hạn: bắt đầu từ nhiều tháng trước
+
+      Mặt bằng trống là doanh thu mất đi, và thời gian tìm khách mới, cải tạo, chờ khách hoàn thiện có thể kéo dài. Vì vậy, quy trình gia hạn cần được kích hoạt sớm:
+
+      - Cảnh báo theo nhiều mốc trước ngày hết hạn, ví dụ khi còn vài tháng và khi đến hạn thông báo theo hợp đồng.
+      - Đánh giá khách thuê: lịch sử thanh toán, mức độ sử dụng, nhu cầu mở rộng hoặc thu hẹp.
+      - Chuẩn bị phương án: giá gia hạn, điều kiện mới, hoặc kế hoạch tìm khách thay thế.
+      - Ghi nhận kết quả đàm phán và cập nhật hợp đồng, phụ lục ngay khi ký.
+
+      Nhìn toàn danh mục, ban lãnh đạo nên theo dõi **lịch hết hạn hợp đồng** theo từng quý, để tránh nhiều hợp đồng lớn cùng hết hạn một lúc mà không có kế hoạch.
+
+      ## Khi khách trả mặt bằng: thanh lý gọn, quay vòng nhanh
+
+      Kết thúc hợp đồng là thời điểm dễ phát sinh tranh chấp nhất, chủ yếu xoay quanh tiền cọc và hiện trạng mặt bằng. Một quy trình thanh lý rõ ràng nên gồm:
+
+      1. Thông báo cho khách lịch kiểm tra hiện trạng và các nghĩa vụ hoàn trả mặt bằng theo hợp đồng.
+      2. Kiểm tra hiện trạng có ảnh chụp, so với biên bản bàn giao ban đầu.
+      3. Chốt chỉ số điện nước, các khoản phí còn lại và chi phí khôi phục nếu có.
+      4. Lập bảng quyết toán tiền cọc: số đã nhận, các khoản khấu trừ có căn cứ, số hoàn trả.
+      5. Cập nhật trạng thái đơn vị về "đang cải tạo" hoặc "trống" để đội cho thuê bắt đầu chào khách mới ngay.
+
+      Khi bước cuối được làm tự động, quỹ diện tích luôn phản ánh đúng thực tế và thời gian trống giữa hai hợp đồng được rút ngắn.
+
+      ## Chỉ số quản trị cho chủ sở hữu
+
+      - Tỷ lệ lấp đầy theo diện tích và theo doanh thu, theo tòa nhà.
+      - Giá thuê bình quân thực tế so với giá chào.
+      - Thời gian trống trung bình giữa hai hợp đồng.
+      - Công nợ quá hạn và tiền cọc đang giữ.
+      - Giá trị hợp đồng sắp hết hạn theo từng quý tới.
+
+      ## Công cụ hỗ trợ
+
+      [LandBase](/vi/san-pham/landbase) quản lý quỹ sản phẩm, khách hàng, hợp đồng và lịch thanh toán, có thể áp dụng cho hoạt động cho thuê với các điều khoản định kỳ. Với chủ sở hữu có quy trình đặc thù như cho thuê theo doanh thu, tích hợp đồng hồ điện nước hoặc cổng thông tin khách thuê, có thể mở rộng theo hướng [phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau).
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên nhập toàn bộ hợp đồng cũ vào hệ thống?
+
+      Nên nhập tất cả hợp đồng đang hiệu lực với các điều khoản ảnh hưởng đến tiền và mốc thời gian. Hợp đồng đã thanh lý có thể chỉ lưu file để tra cứu.
+
+      ### Xử lý thế nào với điều khoản giá thuê theo doanh thu của khách bán lẻ?
+
+      Cần quy trình thu thập số liệu doanh thu từ khách thuê theo kỳ, đối chiếu và tính phần tiền thuê biến đổi theo đúng công thức trong hợp đồng.
+
+      ### Ai nên nhận cảnh báo gia hạn?
+
+      Người phụ trách khách thuê, trưởng bộ phận cho thuê và, với hợp đồng lớn, cả ban lãnh đạo, kèm thông tin lịch sử thanh toán để quyết định nhanh.
+
+      ## Bước tiếp theo
+
+      Hãy lập danh sách các hợp đồng thuê sẽ hết hạn trong năm tới và kiểm tra xem điều khoản điều chỉnh giá của từng hợp đồng có đang được áp dụng đúng không. Để được tư vấn số hóa toàn bộ hoạt động cho thuê, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: commercial-leasing-management
+    title: "Commercial leasing management: leases, billing and renewals"
+    seoTitle: "Commercial leasing management: leases and billing"
+    seoDescription: "Commercial leasing management for landlords: track space, turn lease terms into data, bill accurately every period, control deposits and renew leases early."
+    summary: "Leasing offices and retail space brings recurring revenue but many details: rent reviews, rent-free periods, service charges, deposits and renewals. This guide covers the full lease lifecycle."
+    tags: "Leasing management, Office leasing, Retail space, Lease contracts, Recurring billing"
+    figure:
+      type: cycle
+      title: "The lifecycle of a commercial lease"
+      alt: "Cycle diagram of commercial leasing management: space inventory, negotiate and sign, recurring billing, collections and arrears, renew or vacate"
+      caption: "Every unit returned should go straight back into available space, and every expiring lease should be worked on months in advance."
+      items:
+        - { title: "Space inventory", text: "Each unit with status: vacant, on hold or leased" }
+        - { title: "Negotiate and sign", text: "Rent, service charge, reviews, rent-free period and deposit" }
+        - { title: "Recurring billing", text: "Rent, service charge, utilities and other fees on schedule" }
+        - { title: "Collections", text: "Match receipts, send reminders, handle late payment" }
+        - { title: "Renew or vacate", text: "Early alerts, renewal talks or taking the space back" }
+    body: |
+      For owners of office buildings, shopping centres or the retail podium of a residential project, leasing is an important source of recurring revenue. Behind that stability sit many details: annual rent reviews, rent-free fit-out periods, service charges, metered utilities, deposits and renewal options. **Commercial leasing management** on spreadsheets leads to wrong invoices, missed rent reviews and leases that expire with nobody prepared.
+
+      This article looks at commercial leasing from the landlord's side. Building operations and resident services after apartment handover are covered in [property management after handover](/en/insights/property-management-after-handover).
+
+      ![Cycle diagram of commercial leasing management: space inventory, negotiate and sign, recurring billing, collections and renew or vacate](/images/blog/commercial-leasing-management-en.webp)
+
+      ## Space inventory: know exactly what you have
+
+      Everything starts with a register of space. Each unit, whether an office suite, kiosk, retail unit, parking bay or advertising position, needs:
+
+      - A unit code, floor, location and area measured on the basis agreed with tenants.
+      - A status: vacant, on hold for a prospect, leased or under refurbishment.
+      - An indicative asking rent and any conditions attached.
+      - History: previous tenants and vacancy periods between leases.
+
+      Where units can be combined or split to suit tenants, the system must record the link between original and new units so area is neither double counted nor lost. Occupancy and average vacancy figures are only reliable when this register is kept clean.
+
+      ## Turn lease terms into data
+
+      Leases run to many pages, but a small group of terms determines monthly income and the dates you must track. Capture these as **structured data**, not just a scanned file:
+
+      | Term | Data to capture | What it drives |
+      |---|---|---|
+      | Term | Start date, end date, renewal options | Renewal alerts, occupancy planning |
+      | Rent | Rate, unit of measure, currency | Invoices each period |
+      | Rent review | Review dates and method | Automatic price updates |
+      | Rent-free or discount | Period and scope | No wrong invoices during incentives |
+      | Service charge and utilities | Fixed fees and metered items | Fee invoices, meter reconciliation |
+      | Deposit | Amount, refund conditions, deductions | Deposit tracking, lease exit |
+      | Payment cycle | Monthly or quarterly, due date | Collection schedule and reminders |
+
+      Once terms are data, invoices, alerts and reports can be generated automatically, and the operation no longer depends on one person's memory. For contract management in general, see [contract management system](/en/insights/contract-management-system).
+
+      ## Recurring billing: accurate and on time
+
+      Each period, the leasing accounts team typically bills several charges per tenant:
+
+      1. **Rent** at the current rate, reflecting reviews and any rent-free period.
+      2. **Service or management charges** by area or as a fixed fee.
+      3. **Electricity, water and after-hours air conditioning** from meter readings, with a process for recording and confirming them.
+      4. **Other fees** such as parking, advertising and ad hoc services.
+
+      The system should prepare a draft billing schedule for each period so accounts only review exceptions, then issue invoices under current regulations. For part periods, such as a tenant starting mid-month, the calculation must follow the lease terms consistently.
+
+      ## Collections, arrears and deposits
+
+      Rent collection involves many tenants and regular amounts, which makes it well suited to automation:
+
+      - Match bank receipts to invoices by tenant and lease reference.
+      - Send reminders before the due date and escalating notices when overdue.
+      - Report arrears by tenant, building and account manager.
+      - Track deposits held, refund conditions and deductions at lease exit.
+
+      General principles are in [accounts receivable management](/en/insights/accounts-receivable-management). The leasing twist is that payment history and the remaining lease term should be considered together when deciding how to handle arrears.
+
+      ## Renewals: start months ahead
+
+      Vacant space is lost revenue, and finding a new tenant, refurbishing and waiting for fit-out can take a long time. The renewal process should start early:
+
+      - Alerts at several points before expiry, for example a few months out and at the notice date in the lease.
+      - A tenant review: payment history, how the space is used, plans to expand or downsize.
+      - Options prepared in advance: renewal rent, new conditions, or a plan to find a replacement.
+      - Negotiation outcomes recorded and the lease or amendment updated as soon as it is signed.
+
+      At portfolio level, leadership should watch the **lease expiry profile** by quarter, so that several large leases do not expire together without a plan.
+
+      ## When a tenant leaves: a clean exit and a fast turnaround
+
+      Lease exit is where disputes most often arise, usually over the deposit and the condition of the space. A clear exit process includes:
+
+      1. Notifying the tenant of the inspection date and their reinstatement obligations under the lease.
+      2. Inspecting the space with photos, compared against the original handover record.
+      3. Taking final meter readings and settling remaining charges and any reinstatement costs.
+      4. Preparing a deposit statement: amount held, documented deductions and the refund due.
+      5. Updating the unit to "under refurbishment" or "vacant" so the leasing team can start marketing it immediately.
+
+      When that last step happens automatically, the space register always reflects reality and the gap between leases gets shorter.
+
+      ## Metrics for owners
+
+      - Occupancy by area and by revenue, per building.
+      - Average achieved rent against asking rent.
+      - Average vacancy period between leases.
+      - Overdue arrears and deposits held.
+      - Value of leases expiring in each coming quarter.
+
+      Reviewed monthly, these few numbers tell an owner whether the asset is performing, where pricing is too ambitious and where tenant relationships need attention before renewal talks begin.
+
+      ## Tools that help
+
+      [LandBase](/en/products/landbase) manages units, customers, contracts and payment schedules, and can be applied to leasing with recurring terms. Owners with specialised needs, such as turnover rent, meter integration or a tenant portal, can extend it through [custom enterprise software](/en/solutions/custom-enterprise-software).
+
+      ## Frequently asked questions
+
+      ### Should we load all existing leases into the system?
+
+      Load every active lease with the terms that affect money and key dates. Terminated leases can simply be stored as files for reference.
+
+      ### How do we handle turnover rent for retail tenants?
+
+      Set up a process to collect turnover figures from tenants each period, reconcile them and calculate the variable rent exactly as the lease formula states.
+
+      ### Who should receive renewal alerts?
+
+      The tenant's account manager, the head of leasing and, for large leases, leadership, together with payment history so decisions can be made quickly.
+
+      ## Next steps
+
+      List every lease expiring in the next year and check whether each lease's rent review is being applied correctly. To discuss digitising your leasing operation end to end, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+- type: post
+  postKind: knowledge
+  key: blog-logistics-order-management
+  category: enterprise-technology
+  date: "2025-11-24"
+  sort: 237
+  cover: /images/blog/logistics-order-management.webp
+  coverIcon: PackageCheck
+  vi:
+    slug: quan-ly-don-hang-logistics
+    title: "Quản lý đơn hàng logistics tập trung: từ tiếp nhận đến đối soát"
+    seoTitle: "Quản lý đơn hàng logistics tập trung, đối soát"
+    seoDescription: "Quản lý đơn hàng logistics tập trung: chuẩn hóa tiếp nhận đa kênh, trạng thái đơn thống nhất, xử lý ngoại lệ và đối soát cước với khách hàng, nhà xe nhanh hơn."
+    summary: "Đơn hàng đến từ email, file Excel, điện thoại, cổng khách hàng và mỗi bộ phận giữ một bản. Bài viết hướng dẫn xây dựng luồng quản lý đơn hàng logistics tập trung đến tận khâu đối soát."
+    tags: "Quản lý đơn hàng, Logistics, Đối soát cước, Điều phối vận tải, CRM logistics"
+    figure:
+      type: steps
+      title: "Luồng quản lý đơn hàng logistics tập trung"
+      alt: "Sơ đồ quản lý đơn hàng logistics tập trung: tiếp nhận đa kênh, chuẩn hóa, điều phối, theo dõi ngoại lệ, đối soát và xuất hóa đơn"
+      caption: "Một mã đơn duy nhất đi xuyên suốt từ lúc tiếp nhận đến lúc đối soát giúp mọi bộ phận nói cùng một ngôn ngữ."
+      items:
+        - { title: "Tiếp nhận đa kênh", text: "Email, file, cổng khách hàng, kết nối hệ thống đổ về một nơi" }
+        - { title: "Chuẩn hóa, kiểm tra", text: "Địa chỉ, hàng hóa, dịch vụ, giá được kiểm tra trước khi nhận" }
+        - { title: "Điều phối thực hiện", text: "Giao cho kho, đội xe hoặc nhà xe thuê ngoài theo quy tắc" }
+        - { title: "Theo dõi, ngoại lệ", text: "Trạng thái cập nhật liên tục, sự cố được xử lý có người phụ trách" }
+        - { title: "Đối soát, hóa đơn", text: "Chốt cước, phụ phí với khách và nhà xe, xuất hóa đơn" }
+    body: |
+      Ở nhiều doanh nghiệp logistics, đơn hàng đến từ đủ mọi kênh: email kèm file Excel, tin nhắn, cuộc gọi, cổng thông tin của khách lớn, đôi khi là kết nối trực tiếp từ hệ thống của khách. Bộ phận chăm sóc khách hàng nhập lại một lần, điều độ nhập thêm lần nữa, kế toán lại có một bảng riêng để tính cước. **Quản lý đơn hàng logistics tập trung** là cách đưa tất cả về một luồng duy nhất, với một mã đơn đi xuyên suốt từ lúc tiếp nhận đến khi đối soát và xuất hóa đơn.
+
+      Bài viết dành cho giám đốc điều hành, trưởng bộ phận khách hàng và kế toán của doanh nghiệp vận tải, giao nhận, kho vận. Phần điều phối xe chi tiết đã có trong bài [quản lý vận tải logistics](/vi/kien-thuc/quan-ly-van-tai-logistics), còn bài này tập trung vào vòng đời của đơn hàng.
+
+      ![Sơ đồ luồng quản lý đơn hàng logistics tập trung từ tiếp nhận đa kênh, chuẩn hóa, điều phối, theo dõi ngoại lệ đến đối soát và hóa đơn](/images/blog/logistics-order-management-vi.webp)
+
+      ## Cái giá của việc đơn hàng nằm rải rác
+
+      Khi đơn hàng không được quản lý tập trung, doanh nghiệp thường gặp:
+
+      - **Nhập liệu nhiều lần:** cùng một đơn được gõ lại ở nhiều bộ phận, mỗi lần là một cơ hội sai địa chỉ, sai số lượng.
+      - **Không ai biết trạng thái thật:** khách gọi hỏi, nhân viên phải gọi tiếp cho điều độ, điều độ gọi tài xế.
+      - **Thất thoát phụ phí:** chờ bốc xếp, giao lại, lưu kho phát sinh nhưng không được ghi nhận để thu khách.
+      - **Đối soát kéo dài:** cuối tháng, kế toán và khách hàng tranh luận từng dòng vì hai bên giữ hai danh sách khác nhau.
+
+      Mỗi vấn đề đều bắt nguồn từ một điểm: không có một bản ghi đơn hàng duy nhất mà mọi bộ phận cùng cập nhật.
+
+      ## Tiếp nhận đa kênh nhưng một điểm đến
+
+      Không thể bắt mọi khách hàng thay đổi cách gửi đơn. Việc cần làm là đưa mọi kênh về một nơi:
+
+      | Kênh | Cách đưa vào hệ thống | Lưu ý |
+      |---|---|---|
+      | Cổng khách hàng | Khách tự tạo đơn theo mẫu | Phù hợp khách có tần suất cao |
+      | File Excel | Nhập theo mẫu chuẩn, hệ thống kiểm tra từng dòng | Cần thống nhất mẫu với từng khách |
+      | Kết nối hệ thống | Nhận đơn tự động qua API | Phù hợp khách lớn, đơn nhiều |
+      | Email, điện thoại | Nhân viên tạo đơn ngay trên hệ thống | Hạn chế dần, chuyển khách sang kênh khác |
+
+      Ngoài ra, có thể dùng AI để đọc email và file đính kèm, trích xuất thông tin thành đơn nháp cho nhân viên xác nhận, giảm đáng kể thời gian gõ lại. Cách tiếp cận này được trình bày trong bài [AI xử lý chứng từ](/vi/kien-thuc/ai-xu-ly-chung-tu).
+
+      ## Chuẩn hóa và kiểm tra trước khi nhận đơn
+
+      Đơn sai ở khâu tiếp nhận sẽ gây tốn kém ở mọi khâu sau. Trước khi đơn được xác nhận, hệ thống nên kiểm tra:
+
+      1. **Khách hàng và hợp đồng:** khách còn hiệu lực, còn hạn mức công nợ, dịch vụ yêu cầu có trong hợp đồng.
+      2. **Địa chỉ:** chuẩn hóa theo danh mục địa điểm, gắn tọa độ nếu có, phát hiện địa chỉ thiếu thông tin.
+      3. **Hàng hóa:** loại hàng, trọng lượng, thể tích, yêu cầu đặc biệt như hàng lạnh, hàng dễ vỡ.
+      4. **Dịch vụ và giá:** áp đúng bảng giá theo hợp đồng hoặc báo giá đã duyệt. Quy trình báo giá có trong bài [quản lý báo giá cước vận chuyển](/vi/kien-thuc/quan-ly-bao-gia-cuoc-van-chuyen).
+      5. **Thời gian:** thời gian lấy hàng, giao hàng yêu cầu có khả thi với năng lực hiện có không.
+
+      Đơn không đạt kiểm tra được đưa vào hàng chờ xử lý với lý do cụ thể, thay vì bị bỏ quên trong hộp thư.
+
+      ## Trạng thái đơn hàng thống nhất
+
+      Mọi bộ phận và cả khách hàng nên dùng chung một bộ trạng thái, ví dụ: mới tạo, đã xác nhận, đã điều phối, đã lấy hàng, đang vận chuyển, đã giao, giao không thành công, đã hoàn tất chứng từ, đã đối soát. Mỗi lần chuyển trạng thái ghi lại thời điểm và người thực hiện.
+
+      Với bộ trạng thái chung, doanh nghiệp có thể:
+
+      - Cho khách tự tra cứu thay vì gọi điện.
+      - Đo thời gian ở từng khâu, phát hiện khâu đang nghẽn.
+      - Cảnh báo đơn sắp trễ cam kết trước khi trễ thật.
+
+      Bằng chứng giao hàng như ảnh, chữ ký điện tử là phần quan trọng để chuyển sang trạng thái "đã giao"; chi tiết có trong bài [theo dõi giao hàng và ePOD](/vi/kien-thuc/theo-doi-giao-hang-va-epod).
+
+      ## Quản lý ngoại lệ có người chịu trách nhiệm
+
+      Đơn hàng trơn tru không cần nhiều sự chú ý; đơn có sự cố mới là nơi tốn thời gian và ảnh hưởng uy tín. Các ngoại lệ thường gặp: khách không có mặt, sai địa chỉ, hàng hư hỏng, chờ bốc xếp lâu, xe hỏng giữa đường. Mỗi ngoại lệ nên:
+
+      - Được ghi nhận ngay trên đơn bởi tài xế hoặc điều độ, kèm ảnh nếu có.
+      - Được gán người xử lý và thời hạn phản hồi.
+      - Gắn với phụ phí phát sinh nếu hợp đồng cho phép thu, để không bị bỏ sót khi đối soát.
+      - Được tổng hợp định kỳ theo khách, tuyến, nhà xe để tìm nguyên nhân gốc.
+
+      ## Đối soát: khép vòng đơn hàng
+
+      Đối soát là khâu cuối nhưng quyết định dòng tiền. Khi đơn đã có đầy đủ dữ liệu từ đầu đến cuối, đối soát trở nên đơn giản hơn nhiều:
+
+      - **Với khách hàng:** bảng kê theo kỳ gồm các đơn đã hoàn tất, cước chính, phụ phí có căn cứ. Khách xác nhận trên cổng hoặc qua email, sau đó xuất hóa đơn theo quy định hiện hành.
+      - **Với nhà xe thuê ngoài:** bảng kê chi phí theo chuyến, đối chiếu với đơn đã giao và chứng từ, trước khi thanh toán.
+      - **Lãi gộp theo đơn:** doanh thu trừ chi phí trực tiếp, cho thấy khách, tuyến nào đang thực sự mang lại lợi nhuận.
+
+      ## Chỉ số vận hành nên theo dõi
+
+      Khi mọi đơn hàng đi qua cùng một luồng, ban điều hành có thể theo dõi những chỉ số trước đây gần như không đo được:
+
+      - Thời gian từ lúc nhận yêu cầu đến lúc xác nhận đơn, theo kênh tiếp nhận.
+      - Tỷ lệ đơn giao đúng cam kết, theo khách hàng, tuyến và nhà xe.
+      - Số ngoại lệ trên mỗi nhóm đơn và thời gian xử lý trung bình.
+      - Phụ phí phát sinh đã thu so với phụ phí đã ghi nhận, để phát hiện thất thoát.
+      - Thời gian từ khi giao hàng đến khi đối soát xong và xuất hóa đơn.
+
+      Chỉ số cuối cùng thường bị bỏ qua nhưng lại ảnh hưởng trực tiếp đến vốn lưu động: đối soát càng chậm, tiền về càng muộn.
+
+      ## Công cụ hỗ trợ
+
+      [CrmLogistics](/vi/san-pham/crmlogistics) quản lý khách hàng, cơ hội, báo giá, đơn hàng, vận tải, giao nhận, đội xe, kho và theo dõi đơn trên cùng một nền tảng, giúp một mã đơn đi xuyên suốt từ báo giá đến đối soát. Bạn có thể tham khảo thêm cách tiếp cận cho [ngành logistics](/vi/nganh-nghe/logistics).
+
+      ## Câu hỏi thường gặp
+
+      ### Khách lớn không muốn dùng cổng của chúng tôi thì sao?
+
+      Có thể nhận đơn từ file hoặc kết nối trực tiếp với hệ thống của khách. Điều quan trọng là mọi kênh đều đổ vào cùng một nơi và qua cùng một bước kiểm tra.
+
+      ### Bao lâu nên đối soát với khách hàng một lần?
+
+      Tùy thỏa thuận, nhưng đối soát càng gần thời điểm giao hàng càng ít tranh cãi. Nhiều doanh nghiệp chia nhỏ kỳ đối soát cho khách có sản lượng lớn.
+
+      ### Có cần thay hệ thống kế toán khi triển khai quản lý đơn tập trung?
+
+      Thường không. Hệ thống quản lý đơn hàng có thể kết nối với phần mềm kế toán hiện có để chuyển dữ liệu doanh thu, chi phí sau đối soát.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một khách hàng lớn, vẽ lại đường đi của một đơn từ lúc nhận đến lúc xuất hóa đơn và đếm số lần dữ liệu bị nhập lại. Để được tư vấn xây dựng luồng quản lý đơn hàng tập trung, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=crmlogistics).
+  en:
+    slug: logistics-order-management
+    title: "Centralised logistics order management: from intake to reconciliation"
+    seoTitle: "Centralised logistics order management"
+    seoDescription: "Centralised logistics order management: one intake point for every channel, shared order statuses, exception handling and faster billing reconciliation."
+    summary: "Orders arrive by email, spreadsheet, phone and customer portal, and every team keeps its own copy. This guide shows how to build one logistics order flow from intake to reconciliation."
+    tags: "Order management, Logistics, Freight reconciliation, Dispatch, Logistics CRM"
+    figure:
+      type: steps
+      title: "A centralised logistics order flow"
+      alt: "Step diagram of centralised logistics order management: multichannel intake, validation, dispatch, tracking and exceptions, reconciliation and invoicing"
+      caption: "One order number that runs from intake to reconciliation lets every team speak the same language."
+      items:
+        - { title: "Multichannel intake", text: "Email, files, customer portal and integrations land in one place" }
+        - { title: "Validate", text: "Address, goods, service and price checked before acceptance" }
+        - { title: "Dispatch", text: "Assigned to warehouse, own fleet or carriers by rule" }
+        - { title: "Track and handle issues", text: "Status updated live; every exception has an owner" }
+        - { title: "Reconcile and invoice", text: "Agree charges with customers and carriers, then invoice" }
+    body: |
+      In many logistics businesses, orders arrive through every possible channel: emails with spreadsheets attached, chat messages, phone calls, portals run by large customers and sometimes direct feeds from customer systems. Customer service types the order in once, dispatch types it again, and accounts keep their own sheet to calculate charges. **Centralised logistics order management** brings all of this into a single flow, with one order number from intake through to reconciliation and invoicing.
+
+      This article is for operations directors, customer service leads and finance teams at transport, forwarding and warehousing firms. Detailed vehicle dispatch is covered in [transport management for logistics](/en/insights/transport-management-for-logistics); here we follow the life of the order itself.
+
+      ![Step diagram of centralised logistics order management from multichannel intake and validation to dispatch, tracking and exceptions, reconciliation and invoicing](/images/blog/logistics-order-management-en.webp)
+
+      ## The cost of scattered orders
+
+      When orders are not managed in one place, the same problems keep appearing:
+
+      - **Repeated data entry:** the same order is retyped by several teams, and every retype is a chance to get an address or quantity wrong.
+      - **Nobody knows the real status:** a customer calls, staff call dispatch, dispatch calls the driver.
+      - **Lost surcharges:** waiting time, redelivery and storage happen but are never recorded, so they are never billed.
+      - **Slow reconciliation:** at month end, accounts and the customer argue line by line because each side holds a different list.
+
+      All of these share one root cause: there is no single order record that every team updates.
+
+      ## Many channels, one destination
+
+      You cannot force every customer to change how they send orders. What you can do is route every channel to one place:
+
+      | Channel | How it enters the system | Notes |
+      |---|---|---|
+      | Customer portal | Customers create orders using a form | Best for frequent shippers |
+      | Spreadsheet | Upload in a standard template, checked line by line | Agree the template with each customer |
+      | System integration | Orders received automatically via API | Best for large, high-volume customers |
+      | Email and phone | Staff create the order directly in the system | Reduce over time by moving customers to other channels |
+
+      AI can also read emails and attachments and turn them into draft orders for staff to confirm, cutting retyping significantly. See [AI document processing](/en/insights/ai-document-processing).
+
+      ## Validate before you accept
+
+      An order that is wrong at intake costs money at every later step. Before confirming, the system should check:
+
+      1. **Customer and contract:** the account is active, within its credit limit, and the requested service is covered by the contract.
+      2. **Address:** standardised against a location list, geocoded where possible, with incomplete addresses flagged.
+      3. **Goods:** type, weight, volume and special handling such as chilled or fragile cargo.
+      4. **Service and price:** the correct rate card or approved quote is applied; see [freight quotation management](/en/insights/freight-quotation-management).
+      5. **Timing:** requested pickup and delivery times are achievable with current capacity.
+
+      Orders that fail checks go into a work queue with a specific reason instead of being forgotten in an inbox.
+
+      ## One set of order statuses
+
+      Every team, and the customer, should use the same statuses, for example: created, confirmed, dispatched, picked up, in transit, delivered, delivery failed, documents complete, reconciled. Each change records the time and the person responsible.
+
+      With shared statuses you can:
+
+      - Let customers track orders themselves instead of calling.
+      - Measure time spent at each stage and find bottlenecks.
+      - Warn about orders at risk of missing their commitment before they actually miss it.
+
+      Proof of delivery, such as photos and e-signatures, is what moves an order to "delivered"; see [proof of delivery and tracking](/en/insights/proof-of-delivery-and-tracking).
+
+      ## Exceptions with an owner
+
+      Smooth orders need little attention. Orders with problems are where time and reputation are lost. Typical exceptions include the consignee not being present, wrong addresses, damaged goods, long waits at loading and vehicle breakdowns. Each exception should:
+
+      - Be logged on the order immediately by the driver or dispatcher, with photos where possible.
+      - Be assigned to an owner with a response deadline.
+      - Be linked to any surcharge the contract allows, so it is not missed at reconciliation.
+      - Be reviewed periodically by customer, lane and carrier to find root causes.
+
+      ## Reconciliation: closing the loop
+
+      Reconciliation is the last step but it determines cash flow. With complete data on every order, it becomes much simpler:
+
+      - **With customers:** a statement for each period listing completed orders, base charges and documented surcharges. The customer confirms on the portal or by email, then invoices are issued under current regulations.
+      - **With subcontracted carriers:** a cost statement per trip, checked against delivered orders and documents before payment.
+      - **Gross margin per order:** revenue minus direct cost, showing which customers and lanes actually make money.
+
+      That last view often changes commercial conversations. A customer who looks valuable on revenue may turn out to be marginal once waiting time, redeliveries and carrier costs are counted, while a smaller account with clean, predictable orders may deserve more attention.
+
+      ## Operational metrics worth tracking
+
+      Once every order runs through one flow, leadership can track numbers that were almost impossible to measure before:
+
+      - Time from request to confirmed order, by intake channel.
+      - On-time delivery by customer, lane and carrier.
+      - Exceptions per order group and average resolution time.
+      - Surcharges billed against surcharges recorded, to spot leakage.
+      - Time from delivery to completed reconciliation and invoice.
+
+      The last one is often ignored, yet it hits working capital directly: the slower reconciliation runs, the later cash arrives.
+
+      ## Tools that help
+
+      [CrmLogistics](/en/products/crmlogistics) brings customers, opportunities, quotes, orders, transport, delivery, fleet, warehouse and order tracking onto one platform, so a single order number runs from quote to reconciliation. See also our approach for the [logistics industry](/en/industries/logistics).
+
+      ## Frequently asked questions
+
+      ### What if a large customer will not use our portal?
+
+      Accept orders from their files or connect directly to their system. What matters is that every channel lands in the same place and passes the same checks.
+
+      ### How often should we reconcile with customers?
+
+      That depends on the agreement, but the closer reconciliation is to delivery, the fewer disputes there are. Many firms use shorter cycles for high-volume customers.
+
+      ### Do we need to replace our accounting software?
+
+      Usually not. The order system can feed reconciled revenue and cost data into your existing accounting software.
+
+      ## Next steps
+
+      Pick one large customer, map the path of a single order from receipt to invoice and count how many times the data is retyped. To discuss building a centralised order flow, [book a consultation with xFlow AI](/en/consultation?product=crmlogistics).
+- type: post
+  postKind: knowledge
+  key: blog-delivery-route-planning
+  category: enterprise-technology
+  date: "2025-11-27"
+  sort: 238
+  cover: /images/blog/delivery-route-planning.webp
+  coverIcon: Route
+  vi:
+    slug: lap-lo-trinh-giao-hang
+    title: "Lập lộ trình giao hàng: nguyên tắc, dữ liệu cần có và công cụ hỗ trợ"
+    seoTitle: "Lập lộ trình giao hàng: nguyên tắc, dữ liệu, công cụ"
+    seoDescription: "Lập lộ trình giao hàng hiệu quả: nguyên tắc gom điểm, khung giờ, tải trọng; dữ liệu cần chuẩn bị và cách chọn công cụ tối ưu tuyến phù hợp với doanh nghiệp vừa."
+    summary: "Lộ trình giao hàng tốt giúp giảm số xe, số km và giao đúng hẹn hơn. Bài viết trình bày nguyên tắc lập tuyến, dữ liệu cần có và cách chọn công cụ từ bảng tính đến phần mềm tối ưu."
+    tags: "Lập lộ trình giao hàng, Tối ưu tuyến đường, Logistics, Giao hàng chặng cuối, Điều phối xe"
+    figure:
+      type: steps
+      title: "Quy trình lập và cải tiến lộ trình giao hàng mỗi ngày"
+      alt: "Sơ đồ các bước lập lộ trình giao hàng: chốt đơn, gom điểm theo khu vực, xếp tải và thứ tự, giao tuyến cho tài xế, so kế hoạch với thực tế"
+      caption: "Lộ trình chỉ thật sự tốt khi kế hoạch được so với thực tế mỗi ngày và dữ liệu thực tế được đưa ngược lại để lập tuyến lần sau."
+      items:
+        - { title: "Chốt đơn trong ngày", text: "Đặt giờ chốt đơn rõ ràng, đơn sau giờ chốt chuyển sang đợt sau" }
+        - { title: "Gom điểm theo khu vực", text: "Nhóm các điểm gần nhau, tôn trọng khung giờ nhận hàng" }
+        - { title: "Xếp tải và thứ tự", text: "Kiểm tra tải trọng, thể tích, sắp thứ tự điểm giao hợp lý" }
+        - { title: "Giao tuyến cho tài xế", text: "Tài xế nhận tuyến trên điện thoại, có bản đồ và ghi chú" }
+        - { title: "So kế hoạch, thực tế", text: "Đo giờ đến, thời gian dừng, điểm trễ để điều chỉnh dữ liệu" }
+    body: |
+      Với doanh nghiệp phân phối, bán lẻ hay dịch vụ giao nhận, mỗi buổi sáng điều độ phải trả lời một câu hỏi tưởng đơn giản: xe nào đi những điểm nào, theo thứ tự nào. Khi số điểm giao còn ít, kinh nghiệm của điều độ và tài xế là đủ. Khi số điểm tăng lên, khách có khung giờ nhận hàng riêng và đường phố có giới hạn giờ cho xe tải, **lập lộ trình giao hàng** bằng kinh nghiệm bắt đầu để lại nhiều chi phí ẩn: thêm xe, thêm km, giao trễ và tăng ca tài xế.
+
+      Bài viết này đi vào khâu lập tuyến mỗi ngày. Quản lý vận tải tổng thể đã có trong bài [quản lý vận tải logistics](/vi/kien-thuc/quan-ly-van-tai-logistics), còn theo dõi giao hàng và bằng chứng giao nhận có ở bài [theo dõi giao hàng và ePOD](/vi/kien-thuc/theo-doi-giao-hang-va-epod).
+
+      ![Sơ đồ quy trình lập lộ trình giao hàng mỗi ngày gồm chốt đơn, gom điểm theo khu vực, xếp tải và thứ tự, giao tuyến cho tài xế, so sánh kế hoạch với thực tế](/images/blog/delivery-route-planning-vi.webp)
+
+      ## Một lộ trình tốt cần cân bằng những gì
+
+      Lộ trình ngắn nhất chưa chắc là lộ trình tốt nhất. Điều độ thực chất đang cân bằng nhiều ràng buộc cùng lúc:
+
+      - **Khung giờ nhận hàng:** cửa hàng chỉ nhận trước giờ mở cửa, văn phòng chỉ nhận giờ hành chính, kho khách có lịch hẹn cố định.
+      - **Tải trọng và thể tích:** xe đầy về thể tích trước khi đầy về trọng lượng, hoặc ngược lại tùy loại hàng.
+      - **Hạn chế giao thông:** giờ cấm xe tải trong khu vực nội đô, đường hẹp, cầu giới hạn tải. Điều kiện cụ thể khác nhau theo từng địa phương và cần cập nhật theo quy định hiện hành.
+      - **Thời gian làm việc của tài xế:** giờ bắt đầu, giờ nghỉ, giới hạn thời gian lái.
+      - **Yêu cầu đặc biệt:** hàng lạnh cần giao trước, hàng cồng kềnh cần xe có bửng nâng, điểm cần thu tiền.
+
+      Mục tiêu thường là phục vụ đủ đơn với số xe ít nhất, tổng quãng đường và thời gian hợp lý, trong khi vẫn giữ đúng cam kết với khách.
+
+      ## Nguyên tắc lập tuyến điều độ nào cũng nên biết
+
+      Kể cả khi chưa có phần mềm, một số nguyên tắc giúp lộ trình tốt hơn rõ rệt:
+
+      1. **Gom theo cụm, không theo danh sách đơn:** chia khu vực giao thành các cụm gần nhau, mỗi xe phụ trách một hoặc vài cụm liền kề. Tránh để hai xe cùng chạy vào một khu.
+      2. **Bắt đầu bằng điểm có ràng buộc chặt nhất:** điểm có khung giờ hẹp, điểm xa nhất hoặc hàng cần giao sớm được xếp trước, các điểm linh hoạt lấp vào khoảng trống.
+      3. **Tránh tuyến cắt chéo:** trên bản đồ, tuyến hợp lý thường có dạng vòng hoặc hình giọt nước, ít đoạn đi qua lại cùng một con đường.
+      4. **Xếp hàng ngược thứ tự giao:** điểm giao cuối xếp vào trong cùng, điểm giao đầu ở phía cửa xe, giảm thời gian bốc dỡ.
+      5. **Chừa dư địa:** không lấp kín thời gian của tài xế; dành khoảng đệm cho kẹt xe, chờ nhận hàng.
+
+      ## Dữ liệu cần có để lập tuyến chính xác
+
+      Chất lượng lộ trình phụ thuộc trực tiếp vào chất lượng dữ liệu. Đây cũng là phần doanh nghiệp hay xem nhẹ nhất:
+
+      | Dữ liệu | Vì sao quan trọng | Cách cải thiện |
+      |---|---|---|
+      | Tọa độ điểm giao | Địa chỉ văn bản mơ hồ dẫn đến sai vị trí, sai khoảng cách | Gắn tọa độ cho điểm giao cố định, xác nhận lại sau lần giao đầu |
+      | Khung giờ nhận hàng | Quyết định thứ tự điểm và số xe cần | Lưu trên hồ sơ từng điểm nhận, không chỉ trên từng đơn |
+      | Thời gian phục vụ tại điểm | Thời gian dừng có thể lớn hơn thời gian chạy | Đo từ dữ liệu giao thực tế, theo loại điểm |
+      | Trọng lượng, thể tích đơn | Kiểm tra xe có chở đủ không | Chuẩn hóa thông tin quy cách hàng hóa |
+      | Thông tin xe, tài xế | Tải trọng, loại xe, giờ làm, khu vực quen | Lưu trên danh mục đội xe |
+      | Hạn chế đường, khu vực | Tránh lập tuyến không thực hiện được | Ghi chú trên bản đồ, cập nhật khi có thay đổi |
+
+      Trong đó, **thời gian phục vụ tại điểm** là thông tin hay bị bỏ qua nhất. Một siêu thị có quy trình kiểm hàng kỹ có thể giữ xe lâu hơn nhiều so với một cửa hàng nhỏ, và nếu không tính đến, mọi kế hoạch đều trễ từ giữa ngày.
+
+      ## Các cấp độ công cụ hỗ trợ
+
+      Không phải doanh nghiệp nào cũng cần ngay phần mềm tối ưu phức tạp. Có thể nhìn theo ba cấp độ:
+
+      - **Cấp 1 – Kinh nghiệm và bảng tính:** điều độ chia tuyến thủ công, có bản đồ tham khảo. Phù hợp khi số điểm ít, khu vực ổn định. Rủi ro là phụ thuộc vào một người.
+      - **Cấp 2 – Tuyến cố định có điều chỉnh:** với khách hàng đặt hàng đều đặn, thiết kế sẵn các tuyến chuẩn theo ngày trong tuần, mỗi ngày chỉ điều chỉnh phần phát sinh. Đơn giản, dễ quản lý.
+      - **Cấp 3 – Phần mềm tối ưu tuyến:** tự động gom điểm, xếp thứ tự, kiểm tra tải trọng và khung giờ, đề xuất số xe cần thiết. Phù hợp khi số điểm lớn và thay đổi hằng ngày.
+
+      Dù ở cấp nào, tài xế nên nhận tuyến trên ứng dụng di động kèm bản đồ, ghi chú điểm giao và cập nhật trạng thái tại chỗ, như mô tả trong bài [ứng dụng di động cho nhân viên hiện trường](/vi/kien-thuc/ung-dung-di-dong-cho-nhan-vien-hien-truong).
+
+      ## So sánh kế hoạch với thực tế mỗi ngày
+
+      Lộ trình được cải thiện nhờ vòng phản hồi, không phải nhờ một lần lập kế hoạch hoàn hảo. Cuối mỗi ngày hoặc mỗi tuần, nên xem:
+
+      - Điểm nào thường xuyên trễ so với giờ dự kiến, và trễ do chạy xe hay do chờ tại điểm.
+      - Tuyến nào luôn về muộn, có cần tách tuyến hoặc đổi thứ tự.
+      - Số km thực tế so với kế hoạch, để phát hiện tài xế đi đường khác hoặc dữ liệu khoảng cách chưa đúng.
+      - Tỷ lệ giao không thành công theo khu vực và lý do.
+
+      Những phát hiện này được đưa ngược vào dữ liệu: cập nhật thời gian phục vụ, khung giờ, ghi chú điểm giao. Sau vài vòng, kế hoạch sẽ sát thực tế hơn nhiều.
+
+      ## Những sai lầm thường gặp
+
+      - **Mua phần mềm trước khi làm sạch dữ liệu:** địa chỉ thiếu tọa độ, không có khung giờ và thời gian phục vụ khiến phương án tối ưu trên màn hình không chạy được ngoài đường.
+      - **Chỉ tối ưu số km:** bỏ qua khung giờ và thời gian chờ tại điểm dẫn đến tuyến ngắn nhưng giao trễ.
+      - **Không lắng nghe tài xế:** tài xế biết những điều bản đồ không thể hiện, như cổng nhận hàng ở phía sau, giờ kẹt xe của một tuyến đường. Hãy có kênh để họ góp ý và cập nhật vào ghi chú điểm giao.
+      - **Thay đổi tuyến liên tục:** khách quen với một tài xế, một khung giờ; tối ưu quá mức mỗi ngày có thể làm giảm chất lượng phục vụ.
+
+      ## Công cụ hỗ trợ của xFlow AI
+
+      [CrmLogistics](/vi/san-pham/crmlogistics) quản lý đơn hàng, vận tải, giao nhận, đội xe và theo dõi đơn trên một nền tảng, giúp dữ liệu đơn, điểm giao, xe và kết quả giao hàng nằm cùng chỗ để lập tuyến và đánh giá. Với yêu cầu tối ưu tuyến nâng cao hoặc kết nối với hệ thống định vị xe đang dùng, có thể bổ sung qua [giải pháp AI & Automation](/vi/giai-phap/ai-automation).
+
+      ## Câu hỏi thường gặp
+
+      ### Phần mềm tối ưu tuyến có thay thế được điều độ viên?
+
+      Không hoàn toàn. Phần mềm đề xuất phương án nhanh và nhất quán, còn điều độ viên xử lý ngoại lệ, kiến thức thực địa và các yêu cầu đặc biệt của khách.
+
+      ### Nên chốt đơn lúc nào để kịp lập tuyến?
+
+      Tùy mô hình, nhưng cần một giờ chốt rõ ràng và được thông báo cho khách, đủ thời gian để lập tuyến, xếp hàng trước giờ xe xuất phát.
+
+      ### Có nên để tài xế tự chọn đường?
+
+      Có thể cho tài xế linh hoạt chọn đường giữa hai điểm, nhưng thứ tự điểm giao nên theo kế hoạch để giữ cam kết khung giờ với khách hàng.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc gắn tọa độ và khung giờ nhận hàng cho các điểm giao thường xuyên, rồi đo thời gian phục vụ thực tế trong vài tuần. Để được tư vấn số hóa khâu lập tuyến và theo dõi giao hàng, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=crmlogistics).
+  en:
+    slug: delivery-route-planning
+    title: "Delivery route planning: principles, data and tools"
+    seoTitle: "Delivery route planning: principles, data, tools"
+    seoDescription: "Delivery route planning that works: clustering, time windows and vehicle capacity, the data you need and how to choose route optimisation tools."
+    summary: "Good delivery routes mean fewer vehicles, fewer kilometres and more on-time drops. This guide covers routing principles, the data you need and tools from spreadsheets to optimisation software."
+    tags: "Route planning, Route optimisation, Logistics, Last-mile delivery, Dispatch"
+    figure:
+      type: steps
+      title: "The daily process for planning and improving delivery routes"
+      alt: "Step diagram of delivery route planning: order cut-off, cluster stops by area, load and sequence, send routes to drivers, compare plan with actual"
+      caption: "Routes only get better when the plan is compared with reality every day and actual data feeds back into the next plan."
+      items:
+        - { title: "Order cut-off", text: "A clear daily cut-off; later orders move to the next wave" }
+        - { title: "Cluster stops", text: "Group nearby stops while respecting delivery time windows" }
+        - { title: "Load and sequence", text: "Check weight and volume, put stops in a sensible order" }
+        - { title: "Send to drivers", text: "Drivers get routes on their phones with maps and notes" }
+        - { title: "Plan versus actual", text: "Measure arrival times, dwell time and late stops, then adjust data" }
+    body: |
+      For distributors, retailers and delivery firms, every morning starts with what looks like a simple question: which vehicle goes to which stops, and in what order? With few stops, a dispatcher's and drivers' experience is enough. As stops multiply, customers set their own receiving windows and city streets restrict trucks at certain hours, experience-based **delivery route planning** starts to leave hidden costs: extra vehicles, extra kilometres, late deliveries and driver overtime.
+
+      This article focuses on daily route building. Wider transport management is covered in [transport management for logistics](/en/insights/transport-management-for-logistics), and delivery tracking in [proof of delivery and tracking](/en/insights/proof-of-delivery-and-tracking).
+
+      ![Step diagram of daily delivery route planning: order cut-off, cluster stops, load and sequence, send routes to drivers, compare plan with actual](/images/blog/delivery-route-planning-en.webp)
+
+      ## What a good route has to balance
+
+      The shortest route is not always the best one. A dispatcher is really balancing several constraints at once:
+
+      - **Time windows:** shops that only receive before opening, offices that only receive in working hours, customer warehouses with fixed booking slots.
+      - **Weight and volume:** some loads fill a vehicle's space before its weight limit, others the reverse.
+      - **Traffic restrictions:** truck bans in city centres at certain hours, narrow streets, bridges with weight limits. These vary by locality and should be kept up to date under current regulations.
+      - **Driver hours:** start times, breaks and driving limits.
+      - **Special requirements:** chilled goods delivered first, bulky items needing a tail lift, stops where cash must be collected.
+
+      The aim is usually to serve every order with the fewest vehicles and reasonable total distance and time, while keeping promises to customers.
+
+      ## Routing principles every dispatcher should know
+
+      Even without software, a few principles noticeably improve routes:
+
+      1. **Cluster by area, not by order list:** divide the delivery area into clusters of nearby stops and give each vehicle one or a few adjacent clusters. Avoid two vehicles working the same neighbourhood.
+      2. **Start with the tightest constraints:** stops with narrow windows, the furthest stops and urgent goods go in first; flexible stops fill the gaps.
+      3. **Avoid crossing routes:** on a map, a sensible route tends to form a loop or teardrop with little doubling back.
+      4. **Load in reverse delivery order:** the last drop goes in first, the first drop sits by the door, cutting unloading time.
+      5. **Leave slack:** do not fill a driver's day completely; keep buffers for traffic and waiting at the dock.
+
+      ## The data you need for accurate routes
+
+      Route quality depends directly on data quality, and this is the part businesses most often neglect:
+
+      | Data | Why it matters | How to improve it |
+      |---|---|---|
+      | Stop coordinates | Vague text addresses mean wrong locations and distances | Geocode regular stops and confirm after the first delivery |
+      | Receiving windows | Drives stop order and vehicle count | Store on each delivery point, not only on each order |
+      | Service time at stop | Dwell time can exceed driving time | Measure from actual deliveries, by stop type |
+      | Order weight and volume | Confirms the vehicle can carry the load | Standardise product dimensions |
+      | Vehicle and driver details | Capacity, vehicle type, hours, familiar areas | Keep in the fleet register |
+      | Road and area restrictions | Prevents routes that cannot be driven | Note on the map and update when rules change |
+
+      **Service time at the stop** is the most overlooked item. A supermarket with a thorough receiving check can hold a vehicle far longer than a small shop, and if you ignore that, every plan runs late by midday.
+
+      ## Levels of tool support
+
+      Not every business needs sophisticated optimisation software straight away. Think in three levels:
+
+      - **Level 1, experience and spreadsheets:** the dispatcher builds routes by hand with a map for reference. Fine for few stops in a stable area, but dependent on one person.
+      - **Level 2, fixed routes with adjustments:** for customers who order regularly, design standard routes for each weekday and only adjust for extra orders. Simple and easy to manage.
+      - **Level 3, route optimisation software:** automatically clusters stops, sequences them, checks capacity and time windows and suggests how many vehicles you need. Suits large numbers of stops that change every day.
+
+      At every level, drivers should receive routes on a mobile app with maps, stop notes and on-the-spot status updates, as described in [mobile apps for field staff](/en/insights/mobile-apps-for-field-staff).
+
+      ## Compare plan with reality every day
+
+      Routes improve through a feedback loop, not through one perfect plan. At the end of each day or week, review:
+
+      - Which stops are regularly late against plan, and whether the delay comes from driving or waiting.
+      - Which routes always finish late, and whether they should be split or resequenced.
+      - Actual kilometres against planned, to spot detours or wrong distance data.
+      - Failed deliveries by area and reason.
+
+      Feed what you learn back into the data: update service times, windows and stop notes. After a few cycles, plans become much closer to reality, and the dispatcher's knowledge stops living only in one person's head.
+
+      ## Common mistakes
+
+      - **Buying software before cleaning data:** without coordinates, time windows and service times, an optimised plan on screen will not work on the road.
+      - **Optimising only for distance:** ignoring time windows and dwell time produces short routes that arrive late.
+      - **Not listening to drivers:** drivers know things a map does not, such as a rear receiving gate or a street that jams every afternoon. Give them a way to feed this into stop notes.
+      - **Changing routes constantly:** customers get used to a driver and a time slot; over-optimising every day can lower service quality.
+
+      ## How xFlow AI can help
+
+      [CrmLogistics](/en/products/crmlogistics) manages orders, transport, delivery, fleet and order tracking on one platform, so order, stop, vehicle and delivery outcome data sit together for planning and review. Advanced optimisation or integration with your existing vehicle tracking can be added through [AI and automation solutions](/en/solutions/ai-automation).
+
+      ## Frequently asked questions
+
+      ### Can route optimisation software replace dispatchers?
+
+      Not entirely. Software produces fast, consistent proposals; dispatchers handle exceptions, local knowledge and special customer requests.
+
+      ### When should we cut off orders?
+
+      It depends on your model, but you need a clear cut-off communicated to customers, leaving enough time to plan routes and load before vehicles leave.
+
+      ### Should drivers choose their own roads?
+
+      Drivers can choose the road between two stops, but stop order should follow the plan to protect time-window commitments.
+
+      ## Next steps
+
+      Start by geocoding your regular delivery points and recording their receiving windows, then measure actual service times for a few weeks. To discuss digitising route planning and delivery tracking, [book a consultation with xFlow AI](/en/consultation?product=crmlogistics).
+- type: post
+  postKind: knowledge
+  key: blog-logistics-customer-portal
+  category: enterprise-technology
+  date: "2025-11-30"
+  sort: 239
+  cover: /images/blog/logistics-customer-portal.webp
+  coverIcon: Search
+  vi:
+    slug: cong-tra-cuu-don-hang-cho-khach-logistics
+    title: "Cổng thông tin cho khách hàng logistics: tra cứu đơn, chứng từ và công nợ"
+    seoTitle: "Cổng thông tin khách hàng logistics: đơn, chứng từ"
+    seoDescription: "Cổng thông tin cho khách hàng logistics: khách tự tạo đơn, tra cứu trạng thái, tải chứng từ, xem công nợ và xác nhận đối soát, giảm cuộc gọi và email hỏi đáp."
+    summary: "Khách hàng logistics muốn tự biết đơn của mình đang ở đâu, chứng từ đã có chưa và còn nợ bao nhiêu. Bài viết hướng dẫn xây dựng cổng thông tin khách hàng: chức năng, dữ liệu, bảo mật và triển khai."
+    tags: "Cổng thông tin khách hàng, Logistics, Tra cứu đơn hàng, Chứng từ giao nhận, Công nợ khách hàng"
+    figure:
+      type: layers
+      title: "Kiến trúc cổng thông tin cho khách hàng logistics"
+      alt: "Sơ đồ các lớp cổng thông tin khách hàng logistics: giao diện, chức năng tự phục vụ, phân quyền và bảo mật, dữ liệu đơn hàng, chứng từ, công nợ"
+      caption: "Cổng khách hàng chỉ đáng tin khi nó đọc trực tiếp từ dữ liệu vận hành, không phải từ một bản sao được cập nhật thủ công."
+      items:
+        - { title: "Giao diện khách hàng", text: "Web và di động, theo thương hiệu của doanh nghiệp logistics" }
+        - { title: "Tự phục vụ", text: "Tạo đơn, tra cứu, tải chứng từ, xác nhận đối soát, gửi yêu cầu" }
+        - { title: "Phân quyền, bảo mật", text: "Mỗi khách chỉ thấy dữ liệu của mình, phân quyền theo người dùng" }
+        - { title: "Dữ liệu vận hành", text: "Đơn hàng, trạng thái, chứng từ, hóa đơn, công nợ trên hệ thống lõi" }
+    body: |
+      Một phần lớn thời gian của bộ phận chăm sóc khách hàng ở doanh nghiệp logistics dành cho những câu hỏi lặp lại: "Lô hàng của tôi đến đâu rồi?", "Gửi giúp tôi biên bản giao hàng", "Tháng này chúng tôi còn nợ bao nhiêu?". Mỗi câu hỏi tốn vài phút, nhưng nhân với hàng trăm khách mỗi ngày, đó là cả một đội ngũ chỉ để tra cứu và chuyển tiếp thông tin. **Cổng thông tin cho khách hàng logistics** cho phép khách tự trả lời những câu hỏi đó, đồng thời giúp doanh nghiệp trông chuyên nghiệp hơn trong mắt khách hàng doanh nghiệp.
+
+      Bài viết dành cho giám đốc điều hành, trưởng bộ phận chăm sóc khách hàng và công nghệ của doanh nghiệp vận tải, giao nhận, kho vận. Cổng khách hàng là "mặt tiền" của luồng xử lý đơn hàng phía sau, vì vậy nên đọc cùng bài [quản lý đơn hàng logistics tập trung](/vi/kien-thuc/quan-ly-don-hang-logistics).
+
+      ![Sơ đồ các lớp cổng thông tin cho khách hàng logistics gồm giao diện khách hàng, chức năng tự phục vụ, phân quyền bảo mật và dữ liệu vận hành](/images/blog/logistics-customer-portal-vi.webp)
+
+      ## Khách hàng logistics thực sự cần gì từ cổng thông tin
+
+      Khách hàng doanh nghiệp của bạn, thường là bộ phận mua hàng, kho hoặc kế toán của họ, có những nhu cầu khá rõ ràng:
+
+      - **Biết trạng thái đơn hàng** mà không phải gọi điện, kể cả ngoài giờ làm việc.
+      - **Có chứng từ ngay khi cần:** biên bản giao hàng, ảnh bằng chứng giao, phiếu nhập kho, chứng từ vận chuyển.
+      - **Nắm công nợ:** hóa đơn đã phát hành, đã thanh toán, còn phải trả, đến hạn.
+      - **Gửi yêu cầu nhanh:** tạo đơn mới, yêu cầu báo giá, báo sự cố.
+      - **Có số liệu tổng hợp:** sản lượng theo tháng, tỷ lệ giao đúng hẹn, để báo cáo nội bộ của chính họ.
+
+      Một cổng thông tin tốt không cần quá nhiều chức năng, nhưng phải làm thật tốt những việc trên và luôn có dữ liệu chính xác.
+
+      ## Các nhóm chức năng cốt lõi
+
+      | Nhóm chức năng | Khách hàng làm được gì | Lợi ích cho doanh nghiệp logistics |
+      |---|---|---|
+      | Tạo đơn | Nhập đơn theo mẫu, tải file nhiều đơn | Giảm nhập liệu lại, dữ liệu chuẩn ngay từ đầu |
+      | Tra cứu, theo dõi | Xem trạng thái, lịch sử, vị trí ước tính | Giảm cuộc gọi hỏi tình trạng đơn |
+      | Chứng từ | Tải biên bản, ảnh giao hàng, hóa đơn | Không phải gửi email từng chứng từ |
+      | Đối soát, công nợ | Xem bảng kê, xác nhận, theo dõi hóa đơn | Đối soát nhanh, thu tiền sớm hơn |
+      | Yêu cầu, sự cố | Gửi yêu cầu báo giá, khiếu nại, theo dõi xử lý | Mọi yêu cầu có người phụ trách, có hạn xử lý |
+      | Báo cáo | Xem sản lượng, hiệu suất giao hàng theo kỳ | Tăng giá trị dịch vụ với khách lớn |
+
+      Với doanh nghiệp vừa, nên bắt đầu từ tra cứu, chứng từ và công nợ vì đây là những câu hỏi lặp lại nhiều nhất. Chức năng tạo đơn và báo cáo có thể mở rộng ở giai đoạn sau.
+
+      ## Dữ liệu phía sau quyết định chất lượng cổng
+
+      Sai lầm phổ biến là xây cổng thông tin như một trang web riêng, được cập nhật bằng cách nhân viên nhập lại trạng thái hoặc tải file lên. Cách này nhanh chóng lỗi thời và mất niềm tin của khách. Cổng thông tin nên **đọc trực tiếp từ hệ thống vận hành**:
+
+      - Trạng thái đơn đến từ cập nhật của điều độ và ứng dụng tài xế. Phần bằng chứng giao hàng có trong bài [theo dõi giao hàng và ePOD](/vi/kien-thuc/theo-doi-giao-hang-va-epod).
+      - Chứng từ được gắn tự động vào đơn khi tạo ra.
+      - Hóa đơn và công nợ đến từ hệ thống kế toán hoặc phân hệ tài chính, cập nhật khi có thanh toán.
+
+      Nếu dữ liệu vận hành chưa đầy đủ, ví dụ tài xế chưa cập nhật trạng thái trên di động, hãy giải quyết điều đó trước. Một cổng thông tin hiển thị dữ liệu sai còn gây hại hơn không có cổng.
+
+      ## Phân quyền và bảo mật
+
+      Cổng khách hàng mở hệ thống của bạn ra bên ngoài, nên bảo mật phải được thiết kế ngay từ đầu:
+
+      1. **Cách ly dữ liệu theo khách:** mỗi tài khoản chỉ thấy đơn, chứng từ, công nợ của tổ chức mình.
+      2. **Phân quyền trong nội bộ khách:** người phụ trách kho chỉ cần thấy đơn hàng, kế toán của khách cần thấy công nợ; quản trị viên phía khách tự quản lý người dùng của họ.
+      3. **Xác thực mạnh:** mật khẩu đủ mạnh, xác thực hai lớp cho tài khoản có quyền xác nhận đối soát.
+      4. **Nhật ký truy cập:** ghi lại ai xem, tải, xác nhận gì và khi nào.
+      5. **Kết nối an toàn:** với khách kết nối qua API, cấp khóa riêng, giới hạn phạm vi và có thể thu hồi.
+
+      Các nguyên tắc chung được trình bày trong bài [phân quyền theo vai trò](/vi/kien-thuc/phan-quyen-theo-vai-tro) và [bảo mật dữ liệu doanh nghiệp](/vi/kien-thuc/bao-mat-du-lieu-doanh-nghiep).
+
+      ## Đo lợi ích của cổng thông tin
+
+      Trước khi triển khai, hãy ghi nhận hiện trạng để sau này so sánh, thay vì dựa vào cảm nhận:
+
+      - Số cuộc gọi, email hỏi trạng thái đơn và xin chứng từ mỗi tuần.
+      - Thời gian trung bình từ lúc khách hỏi đến lúc nhận được chứng từ.
+      - Thời gian từ khi gửi bảng kê đến khi khách xác nhận đối soát.
+      - Số ngày trung bình từ khi xuất hóa đơn đến khi nhận tiền.
+
+      Những con số này giúp ban lãnh đạo đánh giá đúng giá trị của cổng và quyết định có nên đầu tư thêm chức năng ở giai đoạn sau hay không.
+
+      ## Triển khai và thu hút khách sử dụng
+
+      Cổng thông tin chỉ tạo giá trị khi khách thực sự dùng. Một lộ trình gợi ý:
+
+      - **Thí điểm với một vài khách thân thiết** có tần suất đơn cao, lắng nghe phản hồi về giao diện và dữ liệu.
+      - **Hướng dẫn ngắn gọn** bằng video hoặc tài liệu một trang, kèm buổi giới thiệu trực tuyến cho người dùng phía khách.
+      - **Chuyển dần kênh hỗ trợ:** khi khách gọi hỏi trạng thái, nhân viên trả lời và gửi kèm đường dẫn tra cứu, để lần sau khách tự làm.
+      - **Đo mức sử dụng:** số khách đăng nhập, số lượt tra cứu, số chứng từ được tải, số cuộc gọi hỏi trạng thái giảm đi.
+
+      ## Những sai lầm thường gặp
+
+      - Làm quá nhiều chức năng ở phiên bản đầu, khiến dự án kéo dài và giao diện rối.
+      - Không có người sở hữu cổng phía doanh nghiệp, nên phản hồi của khách không được xử lý.
+      - Hiển thị trạng thái nội bộ khó hiểu với khách; nên dùng bộ trạng thái được viết bằng ngôn ngữ của khách hàng.
+      - Bỏ qua thiết bị di động, trong khi nhiều người phía khách tra cứu ngay tại kho.
+
+      ## Công cụ hỗ trợ
+
+      [CrmLogistics](/vi/san-pham/crmlogistics) quản lý khách hàng, đơn hàng, vận tải, giao nhận, kho và theo dõi đơn trên một nền tảng, là nền dữ liệu phù hợp để mở cổng tra cứu cho khách. Với doanh nghiệp cần giao diện riêng theo thương hiệu hoặc tích hợp sâu với hệ thống của khách lớn, có thể xây dựng theo hướng [phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau).
+
+      ## Câu hỏi thường gặp
+
+      ### Khách nhỏ có cần tài khoản trên cổng không?
+
+      Không bắt buộc. Có thể gửi đường dẫn tra cứu theo mã đơn cho khách nhỏ, còn tài khoản đầy đủ dành cho khách có sản lượng và nhu cầu chứng từ, đối soát thường xuyên.
+
+      ### Có nên hiển thị vị trí xe theo thời gian thực cho khách?
+
+      Cân nhắc kỹ. Thời gian dự kiến đến thường hữu ích hơn vị trí chính xác, và việc công khai vị trí xe cần tính đến an toàn của tài xế và hàng hóa.
+
+      ### Cổng thông tin có thay thế được bộ phận chăm sóc khách hàng?
+
+      Không. Cổng xử lý câu hỏi lặp lại, giúp nhân viên tập trung vào sự cố, khách hàng lớn và các yêu cầu cần tư vấn.
+
+      ## Bước tiếp theo
+
+      Hãy thống kê trong một tuần các câu hỏi khách hàng gửi đến bộ phận chăm sóc, nhóm theo loại, và chọn ba loại phổ biến nhất làm phạm vi cho phiên bản đầu của cổng. Để được tư vấn xây dựng cổng thông tin khách hàng trên nền dữ liệu vận hành, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=crmlogistics).
+  en:
+    slug: logistics-customer-portal
+    title: "Customer portals for logistics firms: order tracking, documents and statements"
+    seoTitle: "Logistics customer portal: tracking and documents"
+    seoDescription: "A logistics customer portal lets shippers create orders, track status, download documents, view statements and confirm billing, cutting calls and emails."
+    summary: "Logistics customers want to know where their shipment is, whether documents are ready and what they owe. This guide covers building a customer portal: features, data, security and rollout."
+    tags: "Customer portal, Logistics, Order tracking, Shipping documents, Customer statements"
+    figure:
+      type: layers
+      title: "The architecture of a logistics customer portal"
+      alt: "Layered diagram of a logistics customer portal: customer interface, self-service, access control and security, operational data for orders and documents"
+      caption: "A customer portal is only trusted when it reads directly from operational data, not from a copy someone updates by hand."
+      items:
+        - { title: "Customer interface", text: "Web and mobile, branded for the logistics provider" }
+        - { title: "Self-service", text: "Create orders, track, download documents, confirm statements" }
+        - { title: "Access and security", text: "Each customer sees only its own data, with per-user permissions" }
+        - { title: "Operational data", text: "Orders, statuses, documents, invoices and balances in the core system" }
+    body: |
+      A large share of a logistics customer service team's time goes on the same questions: "Where is my shipment?", "Can you send the delivery note?", "How much do we owe this month?". Each takes a few minutes, but multiplied across hundreds of customers a day it adds up to a whole team doing nothing but looking things up and forwarding them. A **logistics customer portal** lets customers answer those questions themselves, and it makes the provider look more professional to its business customers.
+
+      This article is for operations, customer service and IT leaders at transport, forwarding and warehousing firms. The portal is the front door to the order process behind it, so read it alongside [centralised logistics order management](/en/insights/logistics-order-management).
+
+      ![Layered diagram of a logistics customer portal: customer interface, self-service, access control and security, and operational data](/images/blog/logistics-customer-portal-en.webp)
+
+      ## What logistics customers actually need
+
+      Your business customers, usually their purchasing, warehouse or accounts staff, have fairly clear needs:
+
+      - **Order status** without calling, including outside office hours.
+      - **Documents on demand:** delivery notes, proof-of-delivery photos, goods receipts and shipping documents.
+      - **A clear view of what they owe:** invoices issued, paid, outstanding and due.
+      - **Quick requests:** new orders, quote requests and issue reports.
+      - **Summary figures:** monthly volumes and on-time performance for their own internal reporting.
+
+      A good portal does not need many features, but it must do these few things well and always show accurate data.
+
+      ## Core feature groups
+
+      | Feature group | What the customer can do | Benefit for the provider |
+      |---|---|---|
+      | Order creation | Enter orders on a form or upload a batch file | Less retyping, clean data from the start |
+      | Tracking | See status, history and estimated arrival | Fewer status calls |
+      | Documents | Download delivery notes, photos and invoices | No more emailing documents one by one |
+      | Statements | View, confirm and track invoices | Faster reconciliation, earlier payment |
+      | Requests and issues | Request quotes, raise complaints, follow progress | Every request has an owner and a deadline |
+      | Reports | View volumes and delivery performance by period | More value for key accounts |
+
+      For a mid-sized provider, start with tracking, documents and statements, because these generate the most repeat questions. Order creation and reporting can follow in a later phase.
+
+      ## The data behind the portal decides its quality
+
+      A common mistake is building the portal as a separate website that staff update by retyping statuses or uploading files. It quickly goes stale and customers stop trusting it. The portal should **read directly from operational systems**:
+
+      - Order status comes from dispatcher updates and the driver app. See [proof of delivery and tracking](/en/insights/proof-of-delivery-and-tracking).
+      - Documents attach to the order automatically as they are created.
+      - Invoices and balances come from accounting or the finance module and update when payments arrive.
+
+      If operational data is incomplete, for example drivers are not yet updating status on their phones, fix that first. A portal that shows wrong data does more harm than no portal at all.
+
+      ## Access control and security
+
+      A customer portal opens your system to the outside world, so security must be designed in from the start:
+
+      1. **Data isolation by customer:** each account sees only its own organisation's orders, documents and balances.
+      2. **Permissions within the customer:** warehouse staff need orders, the customer's accountant needs statements, and a customer-side administrator manages their own users.
+      3. **Strong authentication:** robust passwords and two-factor authentication for accounts that can confirm statements.
+      4. **Access logs:** who viewed, downloaded or confirmed what, and when.
+      5. **Secure integrations:** customers connecting by API get their own keys, limited in scope and revocable.
+
+      General principles are covered in [role-based access control](/en/insights/role-based-access-control) and [enterprise data security essentials](/en/insights/enterprise-data-security-essentials).
+
+      ## Measuring the benefit
+
+      Before launch, record a baseline so you can compare later rather than relying on impressions:
+
+      - Weekly calls and emails asking for order status or documents.
+      - Average time from a customer request to receiving a document.
+      - Time from sending a statement to the customer confirming it.
+      - Average days from invoice to payment.
+
+      These figures help leadership judge the portal's real value and decide whether to invest in further features in the next phase. They also give the customer service team a concrete goal: fewer repeat questions, so more time for the conversations that actually need a person.
+
+      ## Rolling out and getting customers to use it
+
+      A portal only creates value when customers actually use it. A suggested path:
+
+      - **Pilot with a few friendly, high-volume customers** and listen to feedback on the interface and the data.
+      - **Keep guidance short:** a video or one-page guide plus a brief online session for customer-side users.
+      - **Shift support gradually:** when a customer calls about status, answer and send the tracking link, so next time they help themselves.
+      - **Measure usage:** active customers, lookups, documents downloaded and the drop in status calls.
+
+      ## Common mistakes
+
+      - Building too many features in the first version, so the project drags and the interface becomes cluttered.
+      - No owner for the portal on the provider side, so customer feedback goes nowhere.
+      - Showing internal statuses customers do not understand; use status names written in the customer's language.
+      - Ignoring mobile, even though many customer staff check status from the warehouse floor.
+
+      ## Tools that help
+
+      [CrmLogistics](/en/products/crmlogistics) manages customers, orders, transport, delivery, warehouse and order tracking on one platform, making it a solid data foundation for a customer portal. Providers that need a fully branded interface or deep integration with large customers' systems can build on it through [custom enterprise software](/en/solutions/custom-enterprise-software).
+
+      ## Frequently asked questions
+
+      ### Do small customers need portal accounts?
+
+      Not necessarily. Small customers can receive a tracking link per order, while full accounts go to customers with regular volume and frequent document or reconciliation needs.
+
+      ### Should customers see live vehicle locations?
+
+      Think carefully. An estimated arrival time is usually more useful than an exact position, and publishing vehicle locations has implications for driver and cargo safety.
+
+      ### Can a portal replace customer service?
+
+      No. It handles repeat questions so staff can focus on incidents, key accounts and requests that need real advice.
+
+      ## Next steps
+
+      For one week, log every question customers send to customer service, group them by type and pick the three most common as the scope of your first portal release. To discuss building a customer portal on top of your operational data, [book a consultation with xFlow AI](/en/consultation?product=crmlogistics).

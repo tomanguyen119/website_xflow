@@ -1,0 +1,1262 @@
+- type: post
+  postKind: knowledge
+  key: blog-ai-anomaly-detection-internal-audit
+  category: ai-automation
+  date: "2025-12-18"
+  sort: 245
+  cover: /images/blog/ai-anomaly-detection-internal-audit.webp
+  coverIcon: Search
+  vi:
+    slug: ai-phat-hien-bat-thuong-kiem-soat-noi-bo
+    title: "AI phát hiện bất thường hỗ trợ kiểm soát nội bộ và kiểm toán"
+    seoTitle: "AI phát hiện bất thường cho kiểm soát nội bộ"
+    seoDescription: "AI phát hiện bất thường cho kiểm soát nội bộ và kiểm toán: các tình huống nên áp dụng, kết hợp quy tắc với mô hình, xử lý cảnh báo, tránh báo động giả."
+    summary: "Kiểm tra chọn mẫu chỉ nhìn được một phần nhỏ giao dịch. AI phát hiện bất thường giúp rà soát toàn bộ dữ liệu, nhưng cần thiết kế đúng để cảnh báo có ích chứ không gây nhiễu."
+    tags: "Phát hiện bất thường, Kiểm soát nội bộ, Kiểm toán nội bộ, AI tài chính, Quản trị rủi ro"
+    figure:
+      type: cycle
+      title: "Vòng lặp phát hiện và xử lý bất thường bằng AI"
+      alt: "Sơ đồ vòng lặp AI phát hiện bất thường cho kiểm soát nội bộ: thu thập dữ liệu, quy tắc và mô hình chấm điểm, phân loại cảnh báo, điều tra, phản hồi"
+      caption: "Giá trị nằm ở vòng phản hồi: mỗi cảnh báo được xác minh giúp lần chấm điểm sau chính xác hơn."
+      items:
+        - { title: "Thu thập dữ liệu", text: "Giao dịch, chứng từ, danh mục, nhật ký thao tác từ các hệ thống" }
+        - { title: "Quy tắc và mô hình", text: "Quy tắc đã biết cộng mô hình tìm điểm khác thường" }
+        - { title: "Phân loại cảnh báo", text: "Xếp theo mức rủi ro và giá trị, kèm lý do dễ hiểu" }
+        - { title: "Điều tra, xử lý", text: "Kiểm soát viên xác minh, ghi kết luận và hành động" }
+        - { title: "Phản hồi, cải tiến", text: "Kết luận quay lại điều chỉnh ngưỡng, quy tắc, mô hình" }
+    body: |
+      Bộ phận kiểm soát nội bộ và kiểm toán nội bộ ở doanh nghiệp vừa thường chỉ có vài người, trong khi số giao dịch mua hàng, thanh toán, tạm ứng, điều chỉnh kho mỗi tháng lên tới hàng nghìn. Cách làm quen thuộc là chọn mẫu, nghĩa là phần lớn giao dịch không bao giờ được nhìn tới. **AI phát hiện bất thường** cho phép rà soát toàn bộ dữ liệu, chỉ ra những giao dịch đáng chú ý nhất để con người tập trung kiểm tra.
+
+      Bài viết dành cho giám đốc tài chính, trưởng ban kiểm soát, kiểm toán nội bộ và ban giám đốc. Bài tập trung vào việc dùng AI để phát hiện dấu hiệu bất thường. Các chốt kiểm soát nền tảng như phân quyền, phân tách nhiệm vụ và luồng phê duyệt trên hệ thống đã được trình bày trong bài [kiểm soát nội bộ trên hệ thống](/vi/kien-thuc/kiem-soat-noi-bo-tren-he-thong); AI chỉ phát huy khi những chốt đó đã có.
+
+      ![Sơ đồ vòng lặp AI phát hiện bất thường cho kiểm soát nội bộ gồm thu thập dữ liệu, chấm điểm, phân loại cảnh báo, điều tra và phản hồi](/images/blog/ai-anomaly-detection-internal-audit-vi.webp)
+
+      ## Quy tắc cố định và AI: bổ sung chứ không thay thế
+
+      Nhiều doanh nghiệp đã có một số quy tắc kiểm tra, ví dụ cảnh báo khi thanh toán vượt hạn mức. Quy tắc rất hữu ích cho những rủi ro đã biết, nhưng có hai giới hạn: chỉ bắt được những gì đã được nghĩ tới, và dễ bị lách khi người trong cuộc biết ngưỡng.
+
+      | Tiêu chí | Quy tắc cố định | Mô hình phát hiện bất thường |
+      |---|---|---|
+      | Cách hoạt động | Kiểm tra điều kiện được viết sẵn | Học hình mẫu bình thường, chỉ ra điểm khác biệt |
+      | Điểm mạnh | Rõ ràng, dễ giải thích, dễ kiểm toán | Phát hiện kiểu bất thường chưa từng nghĩ tới |
+      | Hạn chế | Bỏ sót rủi ro mới, dễ bị lách | Cần dữ liệu đủ dài, cần giải thích lý do cảnh báo |
+      | Phù hợp khi | Rủi ro đã biết, có ngưỡng rõ | Dữ liệu lớn, hành vi đa dạng, rủi ro thay đổi |
+
+      Cách làm thực tế là kết hợp: quy tắc bắt các trường hợp rõ ràng, mô hình chấm điểm mức khác thường cho phần còn lại, rồi gộp lại thành một danh sách cảnh báo được xếp hạng.
+
+      ## Những tình huống nên áp dụng trước
+
+      Hãy bắt đầu ở những luồng có nhiều giao dịch, nhiều tiền và dữ liệu đã nằm trên hệ thống:
+
+      - **Mua hàng và thanh toán:** hóa đơn có số, giá trị, ngày gần trùng nhau; đơn mua bị chia nhỏ ngay dưới ngưỡng phê duyệt; nhà cung cấp mới nhận thanh toán lớn ngay sau khi tạo; thay đổi tài khoản ngân hàng của nhà cung cấp trước kỳ thanh toán. Xem thêm bài [quy trình procure-to-pay](/vi/kien-thuc/quy-trinh-procure-to-pay).
+      - **Tạm ứng và chi phí:** đề nghị thanh toán lặp lại cùng nội dung, chi phí phát sinh vào ngày nghỉ, khoản tạm ứng quá hạn lâu không hoàn ứng. Luồng này gắn với bài [quản lý tạm ứng, hoàn ứng, đề nghị thanh toán](/vi/kien-thuc/quan-ly-tam-ung-hoan-ung-de-nghi-thanh-toan).
+      - **Bán hàng và công nợ:** chiết khấu cao bất thường cho một nhóm khách hàng, giảm giá sau khi đã xuất hóa đơn, công nợ được điều chỉnh giảm không rõ lý do.
+      - **Kho:** điều chỉnh tồn kho lớn hoặc lặp lại ở cùng một kho, cùng một người; hàng hủy hoặc hao hụt tăng đột biến.
+      - **Nhân sự và lương:** tài khoản nhận lương trùng nhau giữa nhiều nhân viên, người đã nghỉ việc vẫn có trong bảng lương, tăng ca bất thường.
+      - **Bút toán kế toán:** bút toán điều chỉnh thủ công vào cuối kỳ, ngoài giờ làm việc, bởi người ít khi thực hiện loại bút toán đó.
+
+      ## Dữ liệu cần có
+
+      Chất lượng phát hiện phụ thuộc trực tiếp vào dữ liệu. Ngoài bản thân giao dịch, thường cần thêm:
+
+      - **Danh mục có lịch sử:** nhà cung cấp, khách hàng, nhân viên, mặt hàng, kèm thời điểm tạo, sửa và người thực hiện.
+      - **Vết phê duyệt:** ai đề nghị, ai duyệt, lúc nào, ở cấp nào.
+      - **Nhật ký thao tác:** đăng nhập, sửa, xóa trong các phân hệ tài chính và kho.
+      - **Dữ liệu tham chiếu:** hạn mức phê duyệt, bảng giá, điều khoản hợp đồng, cơ cấu tổ chức, để phân biệt khoản chi lớn nhưng hợp lệ với khoản đáng ngờ.
+
+      Nhiều tín hiệu giá trị nhất đến từ việc ghép nhiều nguồn, ví dụ đối chiếu tài khoản ngân hàng của nhà cung cấp với tài khoản của nhân viên. Điều này chỉ làm được khi dữ liệu đã được kết nối và mã hóa thống nhất.
+
+      ## Thiết kế để cảnh báo có ích, không gây nhiễu
+
+      Rủi ro lớn nhất của hệ thống phát hiện bất thường không phải là bỏ sót, mà là **báo động giả quá nhiều**. Khi mỗi ngày có hàng trăm cảnh báo, kiểm soát viên sẽ bỏ qua tất cả. Một số nguyên tắc:
+
+      1. **Xếp hạng thay vì liệt kê:** kết hợp mức khác thường với giá trị giao dịch và mức độ nhạy cảm để chỉ đưa lên những trường hợp đáng xem nhất.
+      2. **Giải thích lý do:** mỗi cảnh báo cần kèm lý do dễ hiểu, ví dụ "nhà cung cấp tạo trong tuần này, nhận thanh toán lớn hơn nhiều lần mức thông thường của nhóm".
+      3. **Giới hạn số lượng theo năng lực xử lý:** nếu đội chỉ xử lý được một số cảnh báo mỗi tuần, hãy đặt ngưỡng tương ứng.
+      4. **Gom theo đối tượng:** nhiều cảnh báo nhỏ về cùng một nhà cung cấp hay cùng một người nên được gom thành một hồ sơ.
+      5. **Học từ kết luận:** cảnh báo nào được xác minh là bình thường thì dùng để điều chỉnh ngưỡng và quy tắc.
+
+      ## Quy trình xử lý cảnh báo
+
+      Một cảnh báo chỉ có giá trị khi có người xử lý đến cùng. Quy trình tối thiểu:
+
+      - **Tiếp nhận:** cảnh báo được giao cho kiểm soát viên theo lĩnh vực.
+      - **Xác minh:** đối chiếu chứng từ, hỏi bộ phận liên quan, ghi lại bằng chứng.
+      - **Kết luận:** bình thường, sai sót, vi phạm quy trình hoặc dấu hiệu gian lận.
+      - **Hành động:** sửa dữ liệu, bổ sung kiểm soát, báo cáo cấp có thẩm quyền.
+      - **Lưu hồ sơ:** toàn bộ quá trình được lưu để phục vụ kiểm toán và cải tiến.
+
+      Lưu ý rằng cảnh báo của AI chỉ là **dấu hiệu cần kiểm tra**, không phải kết luận. Không nên dùng nó để quy trách nhiệm cho ai trước khi có xác minh.
+
+      ## Quản trị và bảo mật
+
+      - **Độc lập:** cảnh báo nên được gửi tới bộ phận kiểm soát độc lập, không chỉ tới chính người quản lý luồng nghiệp vụ đó.
+      - **Phân quyền xem:** cảnh báo có thể chứa thông tin nhạy cảm về nhân sự, lương, đối tác; chỉ người có thẩm quyền được xem.
+      - **Dữ liệu cá nhân:** việc phân tích dữ liệu nhân viên phải phù hợp với quy định hiện hành về bảo vệ dữ liệu cá nhân và chính sách nội bộ; nên tham vấn chuyên gia pháp lý.
+      - **Truy vết mô hình:** lưu phiên bản quy tắc, ngưỡng và mô hình đã dùng tại từng thời điểm, để giải thích được vì sao một giao dịch bị hoặc không bị cảnh báo.
+
+      ## Bắt đầu từ đâu
+
+      Chọn một luồng, thường là thanh toán cho nhà cung cấp, lấy dữ liệu vài kỳ gần nhất, chạy kết hợp quy tắc và mô hình, rồi để kiểm soát viên xem lại danh sách cảnh báo hằng tuần trong một thời gian. Đánh giá xem cảnh báo có giúp phát hiện điều mới không, có quá nhiều báo động giả không, trước khi mở rộng. Dữ liệu càng tập trung trên một hệ thống như [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep), việc phát hiện càng nhanh và chính xác. Giải pháp [AI & Automation](/vi/giai-phap/ai-automation) của xFlow AI có thể giúp xây lớp phân tích này trên dữ liệu sẵn có.
+
+      ## Câu hỏi thường gặp
+
+      ### AI có thay thế được kiểm toán viên không?
+
+      Không. AI giúp chọn đúng chỗ cần xem, còn việc xác minh, đánh giá bối cảnh và kết luận vẫn là của con người.
+
+      ### Cần bao nhiêu dữ liệu để mô hình học được mức bình thường?
+
+      Cần đủ để thấy các chu kỳ kinh doanh thông thường, ví dụ cuối tháng, cuối quý, mùa cao điểm. Trước khi đủ dữ liệu, hãy dựa nhiều hơn vào quy tắc.
+
+      ### Có nên thông báo cho nhân viên về việc giám sát này không?
+
+      Nên minh bạch về việc doanh nghiệp rà soát giao dịch theo chính sách kiểm soát nội bộ. Điều này vừa phù hợp nguyên tắc quản trị, vừa có tác dụng răn đe.
+
+      ### Doanh nghiệp vừa có cần làm việc này không?
+
+      Có thể có lợi, chính vì đội kiểm soát mỏng nên càng cần tập trung thời gian vào đúng chỗ. Hãy bắt đầu bằng vài quy tắc đơn giản trên một luồng, rồi bổ sung mô hình khi đã đủ dữ liệu.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê ba luồng giao dịch có rủi ro cao nhất và kiểm tra xem dữ liệu của chúng đã đầy đủ trên hệ thống chưa. Nếu bạn muốn trao đổi về cách xây dựng lớp phát hiện bất thường cho kiểm soát nội bộ, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: ai-anomaly-detection-internal-audit
+    title: "AI anomaly detection for internal control and audit"
+    seoTitle: "AI anomaly detection for internal control and audit"
+    seoDescription: "AI anomaly detection for internal control and audit: where to apply it, how to combine rules and models, triage alerts and govern it to avoid false alarms."
+    summary: "Sampling only ever looks at a small slice of transactions. AI anomaly detection can review everything, but it must be designed so that alerts help rather than drown the team."
+    tags: "Anomaly detection, Internal control, Internal audit, AI in finance, Risk management"
+    figure:
+      type: cycle
+      title: "The AI anomaly detection and response loop"
+      alt: "Cycle diagram of AI anomaly detection for internal control: collect data, rules and model scoring, triage alerts, investigate, feed back"
+      caption: "The value lies in the feedback loop: each verified alert makes the next round of scoring more accurate."
+      items:
+        - { title: "Collect data", text: "Transactions, documents, master data and user activity logs" }
+        - { title: "Rules and models", text: "Known rules plus models that flag what looks unusual" }
+        - { title: "Triage alerts", text: "Rank by risk and value, with a clear explanation" }
+        - { title: "Investigate", text: "Controllers verify, record conclusions and actions" }
+        - { title: "Feed back", text: "Findings tune thresholds, rules and models" }
+    body: |
+      Internal control and audit teams in mid-sized companies are often just a few people, while purchases, payments, advances and stock adjustments run into thousands each month. The usual answer is sampling, which means most transactions are never looked at. **AI anomaly detection** makes it possible to scan all of the data and surface the transactions most worth a human look.
+
+      This article is for CFOs, heads of internal control and audit, and leadership teams. It focuses on using AI to spot unusual patterns. Foundational controls such as permissions, segregation of duties and approval flows are covered in [internal control in systems](/en/insights/internal-control-in-systems); AI only adds value once those are in place.
+
+      ![Cycle diagram of AI anomaly detection for internal control covering data collection, scoring, alert triage, investigation and feedback](/images/blog/ai-anomaly-detection-internal-audit-en.webp)
+
+      ## Fixed rules and AI: complements, not substitutes
+
+      Many companies already have some checks, such as alerts on payments above a limit. Rules are excellent for known risks but have two limits: they only catch what someone thought of, and insiders who know the threshold can work around them.
+
+      | Aspect | Fixed rules | Anomaly detection model |
+      |---|---|---|
+      | How it works | Tests predefined conditions | Learns normal patterns and flags deviations |
+      | Strength | Clear, explainable, auditable | Finds unusual patterns nobody anticipated |
+      | Limitation | Misses new risks, easy to game | Needs enough history and clear explanations |
+      | Best for | Known risks with clear thresholds | Large volumes, varied behaviour, shifting risks |
+
+      In practice, combine them: rules catch the obvious cases, a model scores how unusual everything else is, and both feed one ranked alert list.
+
+      ## Where to apply it first
+
+      Start with flows that have high volume, significant money and data already in a system:
+
+      - **Purchasing and payments:** invoices with near-identical numbers, amounts or dates; orders split just below an approval threshold; new suppliers receiving large payments soon after creation; supplier bank details changed just before a payment run. See also the [procure-to-pay process](/en/insights/procure-to-pay-process).
+      - **Advances and expenses:** repeated claims with the same description, expenses on non-working days, advances long overdue for settlement. Related: [expense and advance management](/en/insights/expense-and-advance-management).
+      - **Sales and receivables:** unusually high discounts for a group of customers, price reductions after invoicing, receivables written down without a clear reason.
+      - **Inventory:** large or repeated adjustments in the same warehouse by the same person; sudden jumps in write-offs.
+      - **HR and payroll:** several employees sharing one bank account, leavers still on the payroll, unusual overtime.
+      - **Journal entries:** manual adjustments at period end, outside working hours, by people who rarely post that type of entry.
+
+      ## The data you need
+
+      Anomaly detection is only as good as the data behind it. Beyond the transactions themselves, you will usually need:
+
+      - **Master data with history:** suppliers, customers, employees and items, including when each record was created or changed and by whom.
+      - **Approval trails:** who submitted, who approved, at what time and at which level.
+      - **User activity logs:** logins, edits and deletions in finance and inventory modules.
+      - **Reference data:** approval limits, price lists, contract terms and org structure, so the model can tell a large but authorised payment from a suspicious one.
+
+      Many of the most useful signals come from combining sources, for instance matching supplier bank accounts against employee bank accounts. That is only possible when the data is connected and consistently coded.
+
+      ## Design alerts to help, not to overwhelm
+
+      The biggest risk is not missing something; it is **too many false alarms**. With hundreds of alerts a day, controllers will ignore them all. Principles:
+
+      1. **Rank, do not just list:** combine unusualness with value and sensitivity so only the most relevant cases surface.
+      2. **Explain the reason:** for example, "supplier created this week, paid many times its peer group's usual amount".
+      3. **Match volume to capacity:** if the team can handle a certain number per week, set thresholds accordingly.
+      4. **Group by entity:** many small alerts about one supplier or one person should become one case.
+      5. **Learn from outcomes:** alerts confirmed as normal should tune thresholds and rules.
+
+      ## Handling alerts
+
+      An alert only matters if someone follows it through:
+
+      - **Intake:** assign alerts to controllers by area.
+      - **Verification:** check documents, ask the department involved, record evidence.
+      - **Conclusion:** normal, error, process breach or possible fraud.
+      - **Action:** correct data, add controls, report to the appropriate authority.
+      - **Record:** keep the whole trail for audit and improvement.
+
+      Remember that an AI alert is **a sign to check**, not a finding. Never use it to assign blame before verification.
+
+      ## Governance and security
+
+      - **Independence:** route alerts to an independent control function, not only to the manager of the flow concerned.
+      - **Restricted access:** alerts may reveal sensitive HR, payroll or partner information; only authorised people should see them.
+      - **Personal data:** analysing employee data must follow current personal data protection regulations and internal policy; seek legal advice.
+      - **Traceability:** keep versions of rules, thresholds and models used at each point in time, so you can explain why a transaction was or was not flagged.
+
+      ## Where to start
+
+      Pick one flow, typically supplier payments, take data from recent periods, run rules and a model together, and have controllers review the ranked list weekly for a while. Judge whether alerts reveal anything new and whether false alarms are manageable before expanding. The more your data sits in one system such as [enterprise ERP](/en/solutions/enterprise-erp), the faster and more accurate detection becomes. xFlow AI's [AI & Automation](/en/solutions/ai-automation) solution can help build this analysis layer on top of existing data.
+
+      ## Frequently asked questions
+
+      ### Can AI replace auditors?
+
+      No. AI points to where to look; verification, context and conclusions remain human work.
+
+      ### How much data does a model need to learn what is normal?
+
+      Enough to cover normal business cycles such as month end, quarter end and peak season. Until then, lean more on rules.
+
+      ### Should employees be told about this monitoring?
+
+      Be transparent that transactions are reviewed under the internal control policy. It is good governance and also a deterrent.
+
+      ### Is this only worthwhile for large companies?
+
+      No. Even a mid-sized company with a small finance team can benefit, because the point is to focus scarce reviewer time. Start with simple rules on one flow and add a model once you have enough history.
+
+      ## Next steps
+
+      List your three highest-risk transaction flows and check whether their data is complete in your systems. If you would like to discuss building an anomaly detection layer for internal control, [book a consultation with xFlow AI](/en/consultation).
+
+- type: post
+  postKind: knowledge
+  key: blog-prompt-writing-for-office-staff
+  category: ai-automation
+  date: "2025-12-21"
+  sort: 246
+  cover: /images/blog/prompt-writing-for-office-staff.webp
+  coverIcon: MessageSquare
+  vi:
+    slug: huong-dan-viet-prompt-cho-nhan-vien-van-phong
+    title: "Hướng dẫn viết prompt hiệu quả cho nhân viên văn phòng"
+    seoTitle: "Hướng dẫn viết prompt hiệu quả cho nhân viên văn phòng"
+    seoDescription: "Hướng dẫn viết prompt cho nhân viên văn phòng: cấu trúc năm thành phần, ví dụ trước và sau cho email, tóm tắt, báo cáo, Excel, cách hỏi tiếp, kiểm tra kết quả."
+    summary: "Cùng một công cụ AI, người biết viết prompt nhận được kết quả dùng ngay, người khác nhận về đoạn văn chung chung. Bài viết đưa ra công thức, ví dụ và mẫu prompt cho công việc văn phòng."
+    tags: "Viết prompt, AI văn phòng, Năng suất, Đào tạo nhân viên, AI tạo sinh"
+    figure:
+      type: layers
+      title: "Năm thành phần của một prompt tốt"
+      alt: "Sơ đồ năm lớp của một prompt hiệu quả cho nhân viên văn phòng: vai trò, bối cảnh, nhiệm vụ, định dạng, ràng buộc"
+      caption: "Không phải prompt nào cũng cần đủ năm lớp, nhưng thiếu bối cảnh và định dạng là hai lý do phổ biến nhất khiến kết quả kém."
+      items:
+        - { title: "Vai trò", text: "AI đóng vai ai: trợ lý hành chính, chuyên viên phân tích, biên tập viên" }
+        - { title: "Bối cảnh", text: "Ai đọc, vì sao cần, thông tin nền, tài liệu đính kèm" }
+        - { title: "Nhiệm vụ", text: "Một động từ rõ ràng: tóm tắt, soạn, so sánh, liệt kê, kiểm tra" }
+        - { title: "Định dạng", text: "Độ dài, bảng hay gạch đầu dòng, giọng văn, ngôn ngữ" }
+        - { title: "Ràng buộc", text: "Điều không được làm, nguồn được dùng, khi nào phải hỏi lại" }
+    body: |
+      Nhiều doanh nghiệp đã cho nhân viên dùng công cụ AI, nhưng kết quả rất khác nhau giữa người này và người khác. Người thì nhận được bản nháp email dùng được ngay, người thì nhận về một đoạn văn chung chung rồi kết luận "AI không giúp được gì". Khác biệt phần lớn nằm ở cách đặt yêu cầu. Bài **hướng dẫn viết prompt hiệu quả cho nhân viên văn phòng** này đưa ra một công thức đơn giản, ví dụ trước và sau, và các mẫu dùng ngay cho công việc hằng ngày.
+
+      Bài viết phù hợp để trưởng phòng nhân sự, trưởng bộ phận đào tạo hoặc quản lý các phòng ban dùng làm tài liệu hướng dẫn nội bộ. Trước khi áp dụng, hãy đảm bảo nhân viên đã nắm các nguyên tắc trong bài [hướng dẫn nhân viên dùng AI an toàn](/vi/kien-thuc/huong-dan-nhan-vien-dung-ai-an-toan), đặc biệt là dữ liệu nào không được đưa vào công cụ AI.
+
+      ![Sơ đồ năm lớp của một prompt hiệu quả cho nhân viên văn phòng gồm vai trò, bối cảnh, nhiệm vụ, định dạng và ràng buộc](/images/blog/prompt-writing-for-office-staff-vi.webp)
+
+      ## Vì sao prompt ngắn thường cho kết quả kém
+
+      Hãy hình dung bạn giao việc cho một nhân viên mới rất giỏi chữ nhưng không biết gì về công ty. Nếu chỉ nói "viết email cho khách", họ sẽ phải đoán: khách nào, về việc gì, giọng thế nào, dài bao nhiêu. AI cũng vậy. Nó không biết bối cảnh doanh nghiệp, không biết người đọc là ai, nên sẽ chọn câu trả lời an toàn và chung chung nhất.
+
+      Nguyên tắc cốt lõi: **viết prompt như giao việc cho một đồng nghiệp mới**, đủ rõ để họ không phải đoán.
+
+      ## Công thức năm thành phần
+
+      1. **Vai trò:** "Bạn là trợ lý hành chính của phòng kinh doanh", "Bạn là chuyên viên phân tích tài chính". Vai trò giúp AI chọn giọng văn và mức độ chuyên môn phù hợp.
+      2. **Bối cảnh:** người đọc là ai, mục đích là gì, có thông tin nền nào. Đây là phần hay bị bỏ qua nhất.
+      3. **Nhiệm vụ:** bắt đầu bằng một động từ rõ ràng như tóm tắt, soạn, so sánh, liệt kê, kiểm tra, viết lại.
+      4. **Định dạng:** độ dài, dạng bảng hay gạch đầu dòng, giọng trang trọng hay thân thiện, tiếng Việt hay tiếng Anh.
+      5. **Ràng buộc:** điều không được làm, chỉ dùng thông tin được cung cấp, khi thiếu thông tin thì hỏi lại thay vì tự bịa.
+
+      ## Ví dụ trước và sau
+
+      | Tình huống | Prompt chưa tốt | Prompt tốt hơn |
+      |---|---|---|
+      | Email trả lời khách | Viết email xin lỗi khách vì giao hàng trễ | Bạn là nhân viên chăm sóc khách hàng. Soạn email gửi khách hàng doanh nghiệp đã đặt hàng định kỳ nhiều năm, đơn bị trễ hai ngày do thiếu xe. Giọng chân thành, không đổ lỗi, nêu ngày giao mới và đề xuất hỗ trợ. Dưới 150 chữ. |
+      | Tóm tắt tài liệu | Tóm tắt file này | Tóm tắt quy trình đính kèm cho trưởng phòng mới, gồm: mục đích, các bước chính, ai phê duyệt, các mốc thời gian. Tối đa 10 gạch đầu dòng. Chỉ dùng nội dung trong tài liệu. |
+      | Công thức Excel | Công thức tính ngày | Bảng có cột A là ngày ký hợp đồng, cột B là số ngày được thanh toán. Viết công thức Excel cho cột C tính ngày đến hạn, bỏ qua thứ Bảy, Chủ nhật. Giải thích ngắn cách hoạt động. |
+      | Báo cáo tuần | Viết báo cáo tuần | Từ ghi chú bên dưới, viết báo cáo tuần gửi giám đốc gồm: kết quả chính, vấn đề cần hỗ trợ, kế hoạch tuần tới. Mỗi mục tối đa ba ý, ưu tiên con số có trong ghi chú. |
+
+      Các prompt tốt hơn dài hơn, nhưng thời gian viết thêm vài dòng ít hơn nhiều so với thời gian sửa một bản nháp không dùng được.
+
+      ## Năm kỹ thuật giúp kết quả tốt hơn
+
+      ### Cho ví dụ mẫu
+
+      Nếu muốn AI viết theo một phong cách cụ thể, hãy dán một đoạn mẫu bạn thấy đạt và nói "viết theo phong cách này". Một ví dụ thường hiệu quả hơn nhiều dòng mô tả.
+
+      ### Yêu cầu AI hỏi lại
+
+      Thêm câu "Nếu cần thêm thông tin để làm tốt, hãy hỏi tôi trước khi viết". Cách này đặc biệt hữu ích với văn bản quan trọng.
+
+      ### Chia việc lớn thành bước nhỏ
+
+      Thay vì yêu cầu "viết đề xuất dự án hoàn chỉnh", hãy đi từng bước: lập dàn ý, góp ý dàn ý, viết từng phần, rồi rà soát tổng thể.
+
+      ### Hỏi tiếp thay vì viết lại từ đầu
+
+      Kết quả chưa ưng ý thì nói rõ cần sửa gì: "ngắn lại một nửa", "giọng trang trọng hơn", "bỏ đoạn thứ hai", "thêm bảng so sánh". AI ghi nhớ bối cảnh trong cùng cuộc trò chuyện.
+
+      ### Yêu cầu AI tự kiểm tra
+
+      Sau khi có bản nháp, hỏi tiếp: "Đoạn nào trong câu trả lời trên là suy đoán, không có trong tài liệu tôi cung cấp?". Câu hỏi này giúp phát hiện thông tin bịa.
+
+      ## Luôn kiểm tra trước khi dùng
+
+      AI có thể viết sai số liệu, nhầm tên, hiểu sai điều khoản với giọng văn rất tự tin. Trước khi gửi hay dùng kết quả, hãy tự kiểm tra:
+
+      - Mọi con số, ngày tháng, tên riêng có khớp với nguồn gốc không.
+      - Có câu nào hứa hẹn, cam kết thay mặt công ty vượt quá thẩm quyền của bạn không.
+      - Giọng văn và cách xưng hô có phù hợp với người nhận không.
+      - Có thông tin nội bộ nào không nên xuất hiện trong văn bản gửi ra ngoài không.
+
+      Người gửi vẫn chịu trách nhiệm về nội dung, dù bản nháp do AI viết.
+
+      ## Những điều không được đưa vào prompt
+
+      - Thông tin cá nhân của khách hàng, nhân viên như số giấy tờ tùy thân, số tài khoản, thông tin sức khỏe, lương.
+      - Hợp đồng, báo giá, giá vốn, kế hoạch kinh doanh chưa công bố, trừ khi công cụ đã được doanh nghiệp phê duyệt cho loại dữ liệu đó.
+      - Mật khẩu, mã truy cập, thông tin cấu hình hệ thống.
+
+      Khi cần làm việc với tài liệu nội bộ, hãy dùng công cụ AI mà doanh nghiệp đã cấp phép, hoặc thay thông tin nhạy cảm bằng tên giả trước khi dán.
+
+      ## Xây thư viện prompt cho từng phòng ban
+
+      Cách nhanh nhất để cả công ty dùng AI tốt là chia sẻ những prompt đã được kiểm chứng. Mỗi phòng ban có thể bắt đầu với vài mẫu:
+
+      - **Kinh doanh:** soạn email theo dõi sau cuộc gặp, tóm tắt yêu cầu khách hàng, chuẩn bị câu hỏi trước buổi gặp.
+      - **Nhân sự:** soạn mô tả công việc, câu hỏi phỏng vấn theo năng lực, thông báo nội bộ.
+      - **Kế toán:** giải thích công thức Excel, soạn email nhắc công nợ lịch sự, tóm tắt thay đổi chính sách.
+      - **Hành chính:** viết biên bản từ ghi chú, lập kế hoạch sự kiện, soạn quy định nội bộ.
+
+      Thư viện nên có người phụ trách cập nhật và ghi rõ công cụ AI nào được dùng cho mẫu nào. Với những việc lặp lại nhiều như [ghi biên bản họp bằng AI](/vi/kien-thuc/ai-ghi-bien-ban-hop), doanh nghiệp có thể tiến thêm một bước là tích hợp AI vào quy trình. Giải pháp [AI & Automation](/vi/giai-phap/ai-automation) của xFlow AI hướng tới việc đóng gói các prompt chuẩn thành công cụ nội bộ, để nhân viên không phải tự viết lại mỗi lần.
+
+      ## Câu hỏi thường gặp
+
+      ### Viết prompt bằng tiếng Việt hay tiếng Anh tốt hơn?
+
+      Với hầu hết công việc văn phòng, viết bằng tiếng Việt là đủ. Hãy yêu cầu rõ ngôn ngữ đầu ra và kiểm tra lại cách dùng từ chuyên ngành.
+
+      ### Prompt dài có phải luôn tốt hơn?
+
+      Không. Prompt tốt là prompt đủ thông tin, không thừa. Năm thành phần là danh sách để kiểm tra, không phải bắt buộc viết dài.
+
+      ### Có nên lưu lại những prompt tốt không?
+
+      Nên. Lưu vào thư viện chung của phòng ban, kèm ví dụ kết quả, giúp đồng nghiệp tiết kiệm thời gian.
+
+      ### Nhân viên lớn tuổi, ít dùng công nghệ có học được không?
+
+      Có. Viết prompt về bản chất là kỹ năng giao việc rõ ràng. Một buổi thực hành với tình huống công việc thật thường hiệu quả hơn lý thuyết.
+
+      ## Bước tiếp theo
+
+      Hãy chọn ba việc văn phòng lặp lại nhiều nhất ở phòng ban của bạn, viết prompt theo công thức năm thành phần và thử trong một tuần. Nếu doanh nghiệp muốn xây chương trình đào tạo và công cụ AI nội bộ có kiểm soát, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: prompt-writing-for-office-staff
+    title: "Prompt writing guide for office staff"
+    seoTitle: "Prompt writing guide for office staff"
+    seoDescription: "Prompt writing for office staff: a five-part structure, before and after examples for emails, summaries, reports and Excel, plus follow-ups and checks."
+    summary: "With the same AI tool, one person gets a usable draft and another gets generic filler. This guide gives office teams a simple formula, examples and ready-to-use templates."
+    tags: "Prompt writing, AI at work, Productivity, Staff training, Generative AI"
+    figure:
+      type: layers
+      title: "The five parts of a good prompt"
+      alt: "Layered diagram of an effective prompt for office staff: role, context, task, format and constraints"
+      caption: "Not every prompt needs all five, but missing context and format are the two most common reasons for weak results."
+      items:
+        - { title: "Role", text: "Who the AI should act as: assistant, analyst, editor" }
+        - { title: "Context", text: "Who will read it, why it is needed, background, attachments" }
+        - { title: "Task", text: "One clear verb: summarise, draft, compare, list, check" }
+        - { title: "Format", text: "Length, table or bullets, tone and language" }
+        - { title: "Constraints", text: "What not to do, which sources to use, when to ask back" }
+    body: |
+      Many companies have given staff AI tools, yet results vary enormously between people. One person gets an email draft they can send almost as is; another gets a bland paragraph and concludes that "AI doesn't help". The difference is mostly in how the request is written. This **prompt writing guide for office staff** offers a simple formula, before and after examples, and templates for everyday work.
+
+      HR managers, training leads and department heads can use it as an internal guide. Before rolling it out, make sure staff know the rules in our [safe AI use policy for employees](/en/insights/safe-ai-use-policy-for-employees), especially which data must never go into an AI tool.
+
+      ![Layered diagram of an effective prompt for office staff showing role, context, task, format and constraints](/images/blog/prompt-writing-for-office-staff-en.webp)
+
+      ## Why short prompts give weak results
+
+      Imagine briefing a new hire who writes beautifully but knows nothing about your company. If you just say "write an email to the customer", they have to guess: which customer, about what, in what tone, how long. AI is the same. It does not know your context or your reader, so it plays safe and goes generic.
+
+      The core rule: **write a prompt the way you would brief a new colleague**, clearly enough that they do not have to guess.
+
+      ## A five-part formula
+
+      1. **Role:** "You are an administrative assistant in the sales team", "You are a financial analyst". The role sets tone and expertise.
+      2. **Context:** who the reader is, what the goal is, what background matters. This is the part most often skipped.
+      3. **Task:** start with a clear verb such as summarise, draft, compare, list, check or rewrite.
+      4. **Format:** length, table or bullets, formal or friendly, which language.
+      5. **Constraints:** what to avoid, use only the information provided, ask rather than invent when something is missing.
+
+      ## Before and after
+
+      | Situation | Weak prompt | Better prompt |
+      |---|---|---|
+      | Customer email | Write an apology for a late delivery | You are a customer service officer. Draft an email to a long-standing business customer whose order is two days late because of a vehicle shortage. Sincere, no blame, give the new delivery date and offer help. Under 150 words. |
+      | Summarising | Summarise this file | Summarise the attached procedure for a new department head: purpose, main steps, approvers, deadlines. Ten bullets maximum. Use only the content of the document. |
+      | Excel formula | Formula for dates | Column A holds contract dates, column B the payment term in days. Write an Excel formula for column C that returns the due date, skipping weekends. Briefly explain how it works. |
+      | Weekly report | Write a weekly report | From the notes below, write a weekly report for the director: key results, issues needing support, next week's plan. Up to three points each, using figures from the notes. |
+
+      Better prompts are longer, but writing a few extra lines takes far less time than fixing an unusable draft.
+
+      ## Five techniques for better results
+
+      ### Give an example
+
+      To get a particular style, paste a sample you like and say "write in this style". One example often beats several lines of description.
+
+      ### Ask the AI to ask you
+
+      Add "If you need more information to do this well, ask me before writing". This is especially useful for important documents.
+
+      ### Break big tasks into steps
+
+      Instead of "write a complete project proposal", go step by step: outline, review the outline, draft each section, then review the whole.
+
+      ### Follow up instead of starting over
+
+      If the result is not right, say exactly what to change: "half as long", "more formal", "drop the second paragraph", "add a comparison table". The AI keeps context within the same conversation.
+
+      ### Ask it to check itself
+
+      After the draft, ask: "Which parts of your answer are assumptions not found in the material I gave you?" This helps catch invented details.
+
+      ## Always check before you use it
+
+      AI can get numbers, names and terms wrong while sounding completely confident. Before sending or using the output, check:
+
+      - Every number, date and name against the source.
+      - No sentence promises something on the company's behalf beyond your authority.
+      - Tone and form of address suit the recipient.
+      - No internal information appears in a document going outside.
+
+      The sender remains responsible for the content, even if AI wrote the draft.
+
+      ## What never goes into a prompt
+
+      - Personal data about customers or staff, such as ID numbers, bank details, health information or salaries.
+      - Contracts, quotes, costs or unannounced business plans, unless the tool is company-approved for that kind of data.
+      - Passwords, access codes or system configuration details.
+
+      When working with internal documents, use the AI tool your company has approved, or replace sensitive details with placeholders before pasting.
+
+      ## Build a prompt library for each department
+
+      The fastest way to raise AI skills across the company is to share prompts that have been proven to work. Each department can start with a few:
+
+      - **Sales:** follow-up emails after meetings, summaries of customer requirements, questions to prepare before a visit.
+      - **HR:** job descriptions, competency-based interview questions, internal announcements.
+      - **Accounting:** explaining Excel formulas, polite payment reminders, summaries of policy changes.
+      - **Administration:** minutes from notes, event plans, internal rules.
+
+      Give the library an owner and note which approved tool each template is for. For highly repetitive tasks such as [AI meeting minutes](/en/insights/ai-meeting-minutes), the next step is to build AI into the workflow itself. xFlow AI's [AI & Automation](/en/solutions/ai-automation) solution aims to package proven prompts into internal tools so staff do not have to rewrite them each time.
+
+      ## Frequently asked questions
+
+      ### Should prompts be written in English or Vietnamese?
+
+      For most office tasks, writing in the language you work in is fine. State the output language clearly and double-check specialist terms.
+
+      ### Is a longer prompt always better?
+
+      No. A good prompt has enough information and nothing extra. The five parts are a checklist, not a requirement to write at length.
+
+      ### Should we save good prompts?
+
+      Yes. Keep them in a shared department library with sample outputs so colleagues save time.
+
+      ### Can less tech-savvy staff learn this?
+
+      Yes. Prompt writing is essentially the skill of briefing clearly. A hands-on session with real work situations usually works better than theory.
+
+      ## Next steps
+
+      Pick the three most repetitive office tasks in your department, write prompts using the five-part formula and try them for a week. If your company wants a training programme and controlled internal AI tools, [book a consultation with xFlow AI](/en/consultation).
+
+- type: post
+  postKind: knowledge
+  key: blog-digital-transformation-kpis
+  category: digital-transformation
+  date: "2025-12-24"
+  sort: 247
+  cover: /images/blog/digital-transformation-kpis.webp
+  coverIcon: Gauge
+  vi:
+    slug: do-luong-hieu-qua-chuyen-doi-so
+    title: "Đo lường hiệu quả chuyển đổi số: chỉ số nào nên theo dõi"
+    seoTitle: "Đo lường hiệu quả chuyển đổi số: chỉ số nên theo dõi"
+    seoDescription: "Đo lường hiệu quả chuyển đổi số bằng khung bốn tầng chỉ số: kết quả kinh doanh, hiệu suất quy trình, mức sử dụng và tiến độ dự án, kèm cách lập mốc và báo cáo."
+    summary: "Đếm số phần mềm đã mua hay số quy trình đã số hóa không cho biết chuyển đổi số có hiệu quả. Bài viết đưa ra khung bốn tầng chỉ số và cách theo dõi để ban lãnh đạo ra quyết định."
+    tags: "Chuyển đổi số, KPI, Đo lường hiệu quả, Quản trị doanh nghiệp, Báo cáo quản trị"
+    figure:
+      type: layers
+      title: "Bốn tầng chỉ số đo lường chuyển đổi số"
+      alt: "Sơ đồ bốn tầng chỉ số đo lường hiệu quả chuyển đổi số: kết quả kinh doanh, hiệu suất quy trình, mức độ sử dụng, tiến độ dự án"
+      caption: "Tầng dưới là điều kiện cần cho tầng trên; chỉ báo cáo tầng dưới cùng là dấu hiệu chương trình đang đo sai thứ."
+      items:
+        - { title: "Kết quả kinh doanh", text: "Doanh thu, chi phí, dòng tiền, khách hàng, rủi ro" }
+        - { title: "Hiệu suất quy trình", text: "Thời gian chu trình, sai sót, chi phí xử lý mỗi giao dịch" }
+        - { title: "Mức độ sử dụng", text: "Người dùng thực, giao dịch trên hệ thống, dữ liệu đúng hạn" }
+        - { title: "Tiến độ dự án", text: "Mốc triển khai, ngân sách, phạm vi đã bàn giao" }
+    body: |
+      Sau một hai năm đầu tư phần mềm, câu hỏi ban lãnh đạo hay đặt ra là: chuyển đổi số đã mang lại gì? Câu trả lời thường là danh sách hệ thống đã triển khai, số người dùng được cấp tài khoản, số quy trình đã đưa lên mạng. Những con số này cho biết doanh nghiệp đã làm gì, nhưng không cho biết kết quả ra sao. **Đo lường hiệu quả chuyển đổi số** đúng cách đòi hỏi một bộ chỉ số nối từ hoạt động dự án lên tới kết quả kinh doanh.
+
+      Bài viết dành cho giám đốc điều hành, giám đốc tài chính và người phụ trách chương trình chuyển đổi số. Phạm vi là toàn bộ chương trình chuyển đổi số. Nếu bạn cần đo riêng giá trị của các ứng dụng AI, hãy xem bài [đo lường hiệu quả AI](/vi/kien-thuc/do-luong-hieu-qua-ai).
+
+      ![Sơ đồ bốn tầng chỉ số đo lường hiệu quả chuyển đổi số gồm kết quả kinh doanh, hiệu suất quy trình, mức độ sử dụng và tiến độ dự án](/images/blog/digital-transformation-kpis-vi.webp)
+
+      ## Vì sao nhiều doanh nghiệp đo sai
+
+      Có ba sai lầm phổ biến:
+
+      - **Đo đầu vào thay vì kết quả:** số tiền đã chi, số phần mềm đã mua, số buổi đào tạo. Đây là chi phí, không phải hiệu quả.
+      - **Không có mốc ban đầu:** không ai đo thời gian đóng sổ, thời gian xử lý đơn hàng trước khi triển khai, nên sau đó không chứng minh được cải thiện.
+      - **Quá nhiều chỉ số:** bảng theo dõi có hàng chục chỉ tiêu, không ai đọc hết, không chỉ tiêu nào dẫn tới quyết định.
+
+      Một bộ chỉ số tốt cần ít, rõ, có chủ sở hữu và nối được với mục tiêu kinh doanh mà chương trình chuyển đổi số được lập ra để phục vụ.
+
+      ## Khung bốn tầng chỉ số
+
+      ### Tầng 1: Tiến độ dự án
+
+      Đây là tầng dễ đo nhất: các mốc triển khai có đúng hạn không, ngân sách có vượt không, phạm vi đã bàn giao bao nhiêu. Cần thiết để quản lý dự án, nhưng chỉ là điều kiện cần.
+
+      ### Tầng 2: Mức độ sử dụng
+
+      Hệ thống đã chạy nhưng có được dùng thật không. Các chỉ số gợi ý:
+
+      - Số người dùng thực sự đăng nhập và thao tác trong tuần, so với số người cần dùng.
+      - Tỷ trọng giao dịch được thực hiện trên hệ thống so với ngoài hệ thống, ví dụ đơn mua có đi qua luồng phê duyệt hay vẫn duyệt qua tin nhắn.
+      - Dữ liệu được nhập đúng hạn, ví dụ chấm công, nhật ký công trường, cập nhật cơ hội bán hàng.
+      - Số file Excel song song còn tồn tại cho cùng nghiệp vụ.
+
+      Nếu tầng này thấp, mọi tầng trên đều không thể cải thiện. Khi gặp tình trạng đó, hãy xem lại cách làm [quản trị thay đổi khi triển khai phần mềm](/vi/kien-thuc/quan-tri-thay-doi-khi-trien-khai-phan-mem).
+
+      ### Tầng 3: Hiệu suất quy trình
+
+      Đây là tầng phản ánh trực tiếp giá trị của việc số hóa. Chọn vài quy trình cốt lõi và đo:
+
+      - **Thời gian chu trình:** từ yêu cầu đến hoàn tất, ví dụ từ đặt hàng đến giao hàng, từ đề nghị thanh toán đến chi tiền.
+      - **Sai sót và làm lại:** số chứng từ bị trả lại, số lần điều chỉnh dữ liệu, số khiếu nại do nhầm lẫn.
+      - **Chi phí xử lý:** số giờ công cho mỗi giao dịch hoặc mỗi kỳ báo cáo.
+      - **Thời gian có thông tin:** từ cuối kỳ đến khi ban lãnh đạo có báo cáo quản trị.
+
+      ### Tầng 4: Kết quả kinh doanh
+
+      Tầng cao nhất trả lời câu hỏi của chủ doanh nghiệp: doanh thu, biên lợi nhuận, vòng quay tồn kho, số ngày thu tiền, tỷ lệ giữ chân khách hàng, mức độ tuân thủ. Kết quả ở tầng này chịu ảnh hưởng bởi nhiều yếu tố ngoài chuyển đổi số, nên cần trình bày kèm chuỗi lý lẽ: hệ thống được dùng, quy trình nhanh hơn, dẫn tới kết quả nào.
+
+      ## Gợi ý chỉ số theo lĩnh vực
+
+      | Lĩnh vực | Chỉ số quy trình | Chỉ số kết quả kinh doanh |
+      |---|---|---|
+      | Tài chính kế toán | Số ngày đóng sổ, số bút toán điều chỉnh thủ công | Số ngày thu tiền, độ chính xác dự báo dòng tiền |
+      | Mua hàng, kho | Thời gian từ đề nghị đến đơn mua, chênh lệch kiểm kê | Số ngày tồn kho, giá trị hàng chậm luân chuyển |
+      | Bán hàng, CRM | Thời gian phản hồi báo giá, cơ hội được cập nhật đúng hạn | Tỷ lệ chuyển đổi cơ hội, doanh thu từ khách hàng hiện hữu |
+      | Nhân sự | Thời gian tính lương, số lỗi bảng lương | Thời gian tuyển dụng, tỷ lệ nghỉ việc trong năm đầu |
+      | Dự án, công trình | Thời gian cập nhật chi phí thực tế, số phát sinh chưa duyệt | Chênh lệch chi phí so với dự toán, biên lợi nhuận dự án |
+
+      Các chỉ số trên là gợi ý. Mỗi doanh nghiệp nên chọn ba đến năm chỉ số gắn với mục tiêu chính của mình, thay vì dùng toàn bộ.
+
+      ## Một ví dụ minh họa
+
+      Giả sử một doanh nghiệp phân phối có năm chi nhánh đang triển khai hệ thống mua hàng và kho mới. Mục tiêu kinh doanh là giải phóng vốn nằm trong tồn kho mà không làm giảm khả năng phục vụ khách. Chuỗi chỉ số nhất quán có thể như sau:
+
+      1. **Tiến độ:** phân hệ mua hàng và kho chạy ở cả năm chi nhánh đúng mốc đã thống nhất.
+      2. **Mức sử dụng:** mọi đề nghị mua đi qua luồng phê duyệt trên hệ thống, kiểm kê được ghi nhận trên hệ thống thay vì trên giấy.
+      3. **Quy trình:** thời gian từ đề nghị đến đơn mua rút ngắn, chênh lệch kiểm kê giảm vì người mua thấy được tồn khả dụng thật.
+      4. **Kết quả:** số ngày tồn kho giảm trong khi số lần hết hàng ở các mã chủ lực không tăng.
+
+      Mỗi mắt xích có người chịu trách nhiệm: quản lý dự án cho tiến độ, giám đốc chi nhánh cho mức sử dụng, trưởng phòng mua hàng cho quy trình, giám đốc tài chính cho kết quả. Nếu kết quả không chuyển biến, chuỗi chỉ số cho biết chỗ đứt. Có thể mức sử dụng tốt nhưng người mua vẫn đặt hàng theo thói quen, tức là vấn đề nằm ở chính sách [bổ sung tồn kho](/vi/kien-thuc/du-bao-nhu-cau-va-bo-sung-ton-kho) chứ không ở phần mềm.
+
+      ## Lập mốc ban đầu và đặt mục tiêu
+
+      Trước khi triển khai, hãy dành vài tuần đo hiện trạng cho các chỉ số đã chọn, kể cả bằng cách thủ công như chọn mẫu chứng từ, bấm giờ một quy trình, hỏi người làm. Mốc ban đầu không cần hoàn hảo, nhưng phải được ghi lại và thống nhất.
+
+      Khi đặt mục tiêu:
+
+      - Gắn mỗi chỉ số với một người chịu trách nhiệm ở phòng ban sử dụng, không phải ở đội công nghệ.
+      - Phân biệt chỉ số dẫn dắt, thay đổi sớm như mức sử dụng, với chỉ số kết quả, thay đổi muộn như biên lợi nhuận.
+      - Đặt mốc thời gian thực tế: mức sử dụng có thể cải thiện sau vài tuần, kết quả kinh doanh có thể cần vài quý.
+      - Không gắn thưởng phạt vào chỉ số mức sử dụng quá sớm, vì dễ dẫn tới thao tác hình thức để đạt số.
+
+      ## Báo cáo và nhịp rà soát
+
+      - **Hằng tuần:** đội dự án xem tiến độ và mức sử dụng.
+      - **Hằng tháng:** trưởng các phòng ban xem hiệu suất quy trình và vướng mắc.
+      - **Hằng quý:** ban lãnh đạo xem kết quả kinh doanh, quyết định tiếp tục, điều chỉnh hay dừng từng sáng kiến.
+
+      Lý tưởng nhất là các chỉ số này được lấy tự động từ hệ thống và hiển thị trên một [dashboard điều hành](/vi/kien-thuc/thiet-ke-dashboard-dieu-hanh), thay vì mỗi phòng tự tổng hợp. Chính việc lấy số tự động được cũng là một dấu hiệu chuyển đổi số đang đi đúng hướng.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên theo dõi bao nhiêu chỉ số?
+
+      Ở cấp ban lãnh đạo, khoảng năm đến bảy chỉ số là đủ. Các phòng ban có thể có thêm chỉ số chi tiết cho riêng mình.
+
+      ### Làm sao tách được tác động của chuyển đổi số khỏi các yếu tố khác?
+
+      Khó tách tuyệt đối. Hãy dựa vào chỉ số quy trình gắn trực tiếp với hệ thống, so sánh trước và sau, hoặc so sánh giữa đơn vị đã triển khai và chưa triển khai.
+
+      ### Khi nào nên đánh giá lại bộ chỉ số?
+
+      Mỗi năm một lần, hoặc khi chiến lược kinh doanh thay đổi. Chỉ số đã đạt ổn định có thể chuyển sang theo dõi định kỳ thưa hơn.
+
+      ### Doanh nghiệp chưa có mốc ban đầu thì làm thế nào?
+
+      Hãy đo ngay ở những đơn vị hoặc quy trình chưa triển khai, và dùng làm mốc so sánh cho các đợt tiếp theo.
+
+      ## Bước tiếp theo
+
+      Hãy chọn ba mục tiêu kinh doanh mà chương trình chuyển đổi số phải phục vụ, rồi viết ra một chỉ số quy trình và một chỉ số mức sử dụng cho mỗi mục tiêu. Nếu bạn muốn được hỗ trợ xây dựng lộ trình [chuyển đổi số](/vi/giai-phap/chuyen-doi-so) có chỉ số đo lường rõ ràng, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: digital-transformation-kpis
+    title: "Measuring digital transformation: which indicators to track"
+    seoTitle: "Measuring digital transformation: indicators to track"
+    seoDescription: "Measuring digital transformation with four tiers of indicators: business results, process performance, adoption and delivery, plus baselines and reporting."
+    summary: "Counting software purchased or processes digitised does not show whether transformation works. Here is a four-tier indicator framework and a way to track it that helps leaders decide."
+    tags: "Digital transformation, KPIs, Performance measurement, Business management, Management reporting"
+    figure:
+      type: layers
+      title: "Four tiers of digital transformation indicators"
+      alt: "Layered diagram of indicators for measuring digital transformation: business results, process performance, adoption, project delivery"
+      caption: "Each lower tier is a precondition for the one above; reporting only the bottom tier means you are measuring the wrong thing."
+      items:
+        - { title: "Business results", text: "Revenue, cost, cash, customers and risk" }
+        - { title: "Process performance", text: "Cycle time, errors, handling cost per transaction" }
+        - { title: "Adoption", text: "Active users, transactions in the system, timely data" }
+        - { title: "Project delivery", text: "Milestones, budget and scope delivered" }
+    body: |
+      After a year or two of software investment, leadership asks: what has digital transformation actually delivered? The answer is usually a list of systems deployed, accounts created and processes moved online. Those numbers describe activity, not results. **Measuring digital transformation** properly takes a set of indicators that links project activity all the way to business outcomes.
+
+      This article is for CEOs, CFOs and transformation programme owners. It covers the programme as a whole. If you need to measure the value of AI applications specifically, see [measuring AI ROI](/en/insights/measuring-ai-roi).
+
+      ![Layered diagram of indicators for measuring digital transformation covering business results, process performance, adoption and project delivery](/images/blog/digital-transformation-kpis-en.webp)
+
+      ## Why companies measure the wrong things
+
+      Three mistakes are common:
+
+      - **Measuring inputs instead of outcomes:** money spent, software bought, training sessions held. These are costs, not results.
+      - **No baseline:** nobody measured closing time or order handling time before go-live, so improvement cannot be shown.
+      - **Too many indicators:** a tracker with dozens of metrics that nobody reads and none of which drives a decision.
+
+      A good set is small, clear, owned and tied to the business goals the programme exists to serve.
+
+      ## A four-tier framework
+
+      ### Tier 1: Project delivery
+
+      The easiest tier: are milestones on time, is the budget holding, how much scope has been delivered? Necessary for running projects, but only a precondition.
+
+      ### Tier 2: Adoption
+
+      The system is live, but is it really used? Suggested indicators:
+
+      - Users actually active each week versus those who should be.
+      - Share of transactions done in the system rather than outside it, for example whether purchase requests go through the approval flow or still get approved over chat.
+      - Data entered on time, such as attendance, site diaries or opportunity updates.
+      - Parallel spreadsheets still alive for the same process.
+
+      If this tier is weak, nothing above it can improve. In that case revisit your approach to [change management for software rollout](/en/insights/change-management-for-software-rollout).
+
+      ### Tier 3: Process performance
+
+      This tier shows the direct value of digitising. Pick a few core processes and measure:
+
+      - **Cycle time:** from request to completion, such as order to delivery or payment request to payment.
+      - **Errors and rework:** documents returned, data corrections, complaints caused by mistakes.
+      - **Handling cost:** staff hours per transaction or per reporting period.
+      - **Time to information:** from period end to management having its report.
+
+      ### Tier 4: Business results
+
+      The top tier answers the owner's question: revenue, margin, inventory turns, days sales outstanding, customer retention, compliance. These are influenced by many factors beyond technology, so present them with the chain of reasoning: the system is used, processes are faster, which leads to this result.
+
+      ## Suggested indicators by area
+
+      | Area | Process indicators | Business result indicators |
+      |---|---|---|
+      | Finance | Days to close, manual adjustment entries | Days sales outstanding, cash forecast accuracy |
+      | Purchasing and inventory | Request-to-order time, count variances | Days of inventory, value of slow movers |
+      | Sales and CRM | Quote response time, opportunities updated on time | Opportunity win rate, revenue from existing customers |
+      | HR | Payroll run time, payroll errors | Time to hire, first-year attrition |
+      | Projects and construction | Time to record actual cost, unapproved variations | Cost variance to budget, project margin |
+
+      These are suggestions. Choose three to five that match your main goals rather than adopting them all.
+
+      ## A worked example
+
+      Take a hypothetical distributor with five branches that is rolling out a new purchasing and inventory system. Its business goal is to free up cash tied in stock without hurting service. A coherent indicator chain might look like this:
+
+      1. **Delivery:** purchasing and inventory modules live in all five branches by the agreed date.
+      2. **Adoption:** every purchase request goes through the system's approval flow, and stock counts are recorded in the system rather than on paper.
+      3. **Process:** request-to-order time shortens and count variances shrink, because buyers see real available stock.
+      4. **Result:** days of inventory fall while stockouts on key items do not rise.
+
+      Each link has an owner: the project manager for delivery, branch managers for adoption, the purchasing head for process, the CFO for the result. If the result does not move, the chain shows where it broke. Perhaps adoption is fine but buyers still order by habit, which points to a [replenishment policy](/en/insights/inventory-replenishment-planning) issue rather than a software issue.
+
+      ## Set a baseline and targets
+
+      Before go-live, spend a few weeks measuring the current state of your chosen indicators, even manually by sampling documents, timing a process or asking the people who do the work. The baseline need not be perfect, but it must be recorded and agreed.
+
+      When setting targets:
+
+      - Give each indicator an owner in the using department, not in IT.
+      - Distinguish leading indicators that move early, such as adoption, from lagging ones that move late, such as margin.
+      - Set realistic timeframes: adoption can improve in weeks; business results may take quarters.
+      - Avoid tying rewards or penalties to adoption metrics too early, as it encourages box-ticking.
+
+      ## Reporting rhythm
+
+      - **Weekly:** the project team reviews delivery and adoption.
+      - **Monthly:** department heads review process performance and blockers.
+      - **Quarterly:** leadership reviews business results and decides to continue, adjust or stop each initiative.
+
+      Ideally these indicators are pulled automatically from your systems into an [executive dashboard](/en/insights/executive-dashboard-design) rather than compiled by each department. Being able to do that is itself a sign the transformation is on track.
+
+      ## Frequently asked questions
+
+      ### How many indicators should we track?
+
+      At leadership level, five to seven is plenty. Departments can keep more detailed ones of their own.
+
+      ### How do we separate the effect of transformation from other factors?
+
+      You cannot fully. Rely on process indicators directly tied to the system, compare before and after, or compare units that have gone live with those that have not.
+
+      ### When should we revisit the indicator set?
+
+      Once a year, or whenever strategy changes. Indicators that have stabilised can move to less frequent tracking.
+
+      ### What if we have no baseline?
+
+      Measure now in units or processes not yet rolled out, and use them as the comparison for later waves.
+
+      ## Next steps
+
+      Choose the three business goals your programme must serve, then write down one process indicator and one adoption indicator for each. If you would like help building a [digital transformation](/en/solutions/digital-transformation) roadmap with clear measures, [book a consultation with xFlow AI](/en/consultation).
+
+- type: post
+  postKind: knowledge
+  key: blog-software-rfp-guide
+  category: digital-transformation
+  date: "2025-12-27"
+  sort: 248
+  cover: /images/blog/software-rfp-guide.webp
+  coverIcon: ClipboardCheck
+  vi:
+    slug: ho-so-moi-thau-phan-mem-rfp
+    title: "Lập hồ sơ mời thầu phần mềm (RFP) để chọn đúng nhà cung cấp"
+    seoTitle: "Lập hồ sơ mời thầu phần mềm RFP chọn đúng nhà cung cấp"
+    seoDescription: "Lập hồ sơ mời thầu phần mềm (RFP): cấu trúc hồ sơ, cách mô tả yêu cầu, mẫu báo giá thống nhất, kịch bản demo, bảng chấm điểm để so sánh nhà cung cấp công bằng."
+    summary: "Hồ sơ mời thầu sơ sài khiến các báo giá không thể so sánh và quyết định dựa vào cảm tính. Bài viết hướng dẫn cấu trúc RFP, quy trình và bảng chấm điểm để chọn đúng nhà cung cấp."
+    tags: "RFP, Hồ sơ mời thầu, Chọn nhà cung cấp, Phần mềm doanh nghiệp, Chuyển đổi số"
+    figure:
+      type: steps
+      title: "Quy trình lựa chọn nhà cung cấp phần mềm qua RFP"
+      alt: "Sơ đồ sáu bước lập hồ sơ mời thầu phần mềm RFP: chuẩn bị, phát hành, hỏi đáp, chấm hồ sơ, demo theo kịch bản, đàm phán"
+      caption: "Tiêu chí chấm điểm phải được chốt trước khi mở hồ sơ, để quyết định cuối cùng không bị chi phối bởi ấn tượng."
+      items:
+        - { title: "Chuẩn bị", text: "Mục tiêu, phạm vi, yêu cầu, tiêu chí chấm điểm, ngân sách dự kiến" }
+        - { title: "Phát hành RFP", text: "Gửi danh sách ngắn nhà cung cấp, kèm mẫu trả lời và báo giá" }
+        - { title: "Hỏi đáp", text: "Trả lời câu hỏi bằng văn bản, chia sẻ cho mọi bên dự thầu" }
+        - { title: "Chấm hồ sơ", text: "Chấm độc lập theo bảng tiêu chí, loại hồ sơ không đạt" }
+        - { title: "Demo theo kịch bản", text: "Nhà cung cấp trình diễn trên tình huống nghiệp vụ của bạn" }
+        - { title: "Đàm phán, chốt", text: "Làm rõ phạm vi, giá, cam kết dịch vụ trước khi ký" }
+    body: |
+      Khi doanh nghiệp cần một phần mềm quản trị như ERP, CRM, phần mềm nhân sự hay một hệ thống thiết kế riêng, cách làm phổ biến là mời vài nhà cung cấp đến giới thiệu rồi xin báo giá. Kết quả thường là các báo giá không thể so sánh: bên tính theo người dùng, bên tính theo phân hệ, bên bao gồm chuyển đổi dữ liệu, bên không. Quyết định cuối cùng dựa vào buổi demo nào ấn tượng hơn. **Lập hồ sơ mời thầu phần mềm (RFP)** là cách đưa mọi nhà cung cấp về cùng một mặt bằng để so sánh công bằng và chọn đúng.
+
+      Bài viết dành cho giám đốc điều hành, giám đốc tài chính, trưởng bộ phận công nghệ và người được giao làm đầu mối lựa chọn. Bài tập trung vào hồ sơ và quy trình mời thầu. Cách viết chi tiết từng yêu cầu được trình bày trong bài [cách viết yêu cầu phần mềm](/vi/kien-thuc/cach-viet-yeu-cau-phan-mem); các tiêu chí riêng khi chọn ERP có trong bài [cách chọn nhà cung cấp ERP](/vi/kien-thuc/cach-chon-nha-cung-cap-erp).
+
+      ![Sơ đồ sáu bước lập hồ sơ mời thầu phần mềm RFP gồm chuẩn bị, phát hành, hỏi đáp, chấm hồ sơ, demo theo kịch bản và đàm phán](/images/blog/software-rfp-guide-vi.webp)
+
+      ## Khi nào cần một RFP chính thức
+
+      Không phải mua phần mềm nào cũng cần RFP. Nên làm khi:
+
+      - Giá trị đầu tư lớn hoặc hợp đồng kéo dài nhiều năm.
+      - Phần mềm ảnh hưởng tới nhiều phòng ban hoặc quy trình cốt lõi.
+      - Có từ ba nhà cung cấp tiềm năng trở lên.
+      - Doanh nghiệp cần giải trình quyết định với hội đồng quản trị, công ty mẹ hoặc cổ đông.
+
+      Với doanh nghiệp có vốn nhà nước hoặc dự án dùng nguồn vốn chịu điều chỉnh của pháp luật về đấu thầu, quy trình phải tuân theo quy định hiện hành; hãy tham khảo bộ phận pháp chế trước khi bắt đầu. Bài viết này mô tả thực hành tốt cho doanh nghiệp tư nhân, nơi doanh nghiệp tự quyết định quy trình.
+
+      ## Cấu trúc một hồ sơ RFP phần mềm
+
+      | Phần | Nội dung chính | Mục đích |
+      |---|---|---|
+      | Giới thiệu doanh nghiệp | Ngành nghề, quy mô, số đơn vị, hệ thống hiện có | Giúp nhà cung cấp hiểu bối cảnh |
+      | Mục tiêu và phạm vi | Vấn đề cần giải quyết, phân hệ, đơn vị, số người dùng | Thống nhất phạm vi báo giá |
+      | Yêu cầu nghiệp vụ | Quy trình chính, tình huống đặc thù, báo cáo cần có | Đánh giá mức đáp ứng |
+      | Yêu cầu kỹ thuật | Triển khai đám mây hay tại chỗ, tích hợp, bảo mật, sao lưu | Đánh giá sự phù hợp hạ tầng |
+      | Yêu cầu triển khai | Phương pháp, nhân sự, chuyển đổi dữ liệu, đào tạo, nghiệm thu | So sánh năng lực triển khai |
+      | Hỗ trợ và vận hành | Kênh hỗ trợ, thời gian phản hồi, cập nhật phiên bản | Đánh giá cam kết dài hạn |
+      | Mẫu báo giá | Bảng chi phí chia theo hạng mục cố định | So sánh giá trên cùng cơ sở |
+      | Thông tin hành chính | Lịch trình, đầu mối, cách nộp, điều kiện bảo mật | Quy trình minh bạch |
+
+      ## Mô tả yêu cầu sao cho so sánh được
+
+      Sai lầm phổ biến là liệt kê hàng trăm tính năng dạng "có quản lý kho", để mọi nhà cung cấp đều trả lời "có". Hãy làm khác:
+
+      - **Phân mức ưu tiên:** bắt buộc, quan trọng, nên có. Thiếu yêu cầu bắt buộc là loại.
+      - **Yêu cầu nhà cung cấp chọn một mức đáp ứng:** có sẵn, cấu hình được, cần phát triển thêm, không đáp ứng. Phần "cần phát triển thêm" phải kèm chi phí và thời gian.
+      - **Mô tả tình huống thay vì tính năng:** "một đơn hàng giao từ hai kho, xuất hai hóa đơn, khách thanh toán một lần" cho biết nhiều hơn "hỗ trợ đa kho".
+      - **Đính kèm mẫu thật:** biểu mẫu, báo cáo, sơ đồ quy trình hiện tại, đã che thông tin nhạy cảm.
+
+      Nếu doanh nghiệp chưa tự viết được yêu cầu, có thể tổ chức một [workshop khảo sát yêu cầu](/vi/kien-thuc/workshop-khao-sat-yeu-cau-erp) nội bộ trước khi phát hành RFP.
+
+      ## Mẫu báo giá thống nhất
+
+      Đây là phần quyết định khả năng so sánh. Yêu cầu mọi nhà cung cấp điền cùng một bảng gồm:
+
+      - Bản quyền hoặc thuê bao, tách theo phân hệ và số người dùng, kèm đơn giá.
+      - Chi phí triển khai: khảo sát, cấu hình, chuyển đổi dữ liệu, tích hợp, đào tạo, nghiệm thu.
+      - Chi phí phát triển thêm cho các yêu cầu chưa có sẵn.
+      - Chi phí hạ tầng nếu có.
+      - Chi phí hỗ trợ, bảo trì hằng năm cho ít nhất vài năm đầu.
+      - Các giả định và hạng mục không bao gồm.
+
+      Phần "không bao gồm" thường là nơi phát sinh chi phí sau này. So sánh trên tổng chi phí nhiều năm, như phân tích trong bài [tổng chi phí sở hữu ERP](/vi/kien-thuc/tong-chi-phi-so-huu-erp), thay vì chỉ nhìn giá năm đầu.
+
+      ## Bảng chấm điểm và hội đồng đánh giá
+
+      Chốt tiêu chí và trọng số trước khi mở hồ sơ. Một ví dụ cấu trúc:
+
+      - Mức đáp ứng nghiệp vụ.
+      - Năng lực và phương pháp triển khai, chất lượng đội ngũ dự kiến.
+      - Kỹ thuật, bảo mật, khả năng tích hợp và mở rộng.
+      - Hỗ trợ sau triển khai và lộ trình sản phẩm.
+      - Tổng chi phí nhiều năm.
+
+      Trọng số do doanh nghiệp tự quyết theo ưu tiên của mình. Hội đồng nên gồm đại diện các phòng ban sử dụng chính, công nghệ và tài chính. Mỗi người chấm độc lập trước, sau đó mới họp thống nhất.
+
+      ## Demo theo kịch bản và kiểm chứng
+
+      Đừng để nhà cung cấp tự chọn nội dung demo. Gửi trước kịch bản gồm vài tình huống nghiệp vụ thật của doanh nghiệp và yêu cầu trình diễn đúng các tình huống đó trên phần mềm, không dùng slide. Ngoài ra:
+
+      - Yêu cầu gặp người sẽ trực tiếp làm trưởng dự án, không chỉ đội bán hàng.
+      - Đề nghị được trao đổi với khách hàng tham chiếu có quy mô và ngành tương tự, nếu nhà cung cấp cung cấp được.
+      - Làm rõ bằng văn bản mọi cam kết được nói trong buổi demo.
+
+      ## Từ nhà cung cấp được chọn đến hợp đồng
+
+      Chọn được nhà cung cấp ưu tiên chưa phải là kết thúc. Trước khi ký:
+
+      - **Đưa hồ sơ dự thầu vào phụ lục hợp đồng:** bảng đáp ứng yêu cầu, mức đáp ứng, bảng giá và giả định đều phải thành một phần của hợp đồng, để "có sẵn" hay "cấu hình được" có giá trị ràng buộc.
+      - **Thống nhất tiêu chí nghiệm thu:** mỗi giai đoạn được kiểm thử và ký nhận thế nào, nếu không đạt thì xử lý ra sao.
+      - **Chốt nhân sự chủ chốt:** ghi tên trưởng dự án, chuyên gia chính và cách phê duyệt khi thay người.
+      - **Làm rõ cơ chế thay đổi phạm vi:** đơn giá và quy trình xử lý yêu cầu phát sinh, vì gần như dự án nào cũng có.
+      - **Quy định về dữ liệu và chấm dứt:** dữ liệu thuộc về ai, xuất ra định dạng gì, được hỗ trợ gì nếu chuyển sang nhà cung cấp khác.
+
+      Giữ nhà cung cấp xếp thứ hai trong danh sách dự phòng cho đến khi ký hợp đồng, để việc đàm phán minh bạch và có phương án thay thế nếu không thống nhất được điều khoản.
+
+      ## Những lỗi nên tránh
+
+      - Viết RFP theo sản phẩm của một nhà cung cấp quen thuộc, khiến các bên khác không có cơ hội thật.
+      - Thời gian trả lời quá ngắn, nhà cung cấp phải báo giá phòng thủ với nhiều giả định.
+      - Trả lời câu hỏi riêng cho từng bên, tạo thông tin không đồng đều.
+      - Chọn bên giá thấp nhất mà không xem kỹ phần giả định và hạng mục không bao gồm.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên mời bao nhiêu nhà cung cấp?
+
+      Thường từ ba đến năm bên trong danh sách ngắn là hợp lý. Quá nhiều sẽ khiến hội đồng không đủ thời gian đánh giá kỹ.
+
+      ### RFP nên dài bao nhiêu?
+
+      Đủ để nhà cung cấp báo giá chính xác. Phần yêu cầu nghiệp vụ nên tập trung vào quy trình cốt lõi và tình huống đặc thù, không cần liệt kê mọi tính năng phổ biến.
+
+      ### Có nên công bố ngân sách dự kiến không?
+
+      Có thể chia sẻ một khoảng ngân sách để nhà cung cấp đề xuất phạm vi phù hợp. Nếu không công bố, hãy yêu cầu báo giá tách hạng mục rõ ràng.
+
+      ### Nhà cung cấp phần mềm thiết kế riêng có tham gia RFP được không?
+
+      Được. Hãy yêu cầu họ trả lời cùng mẫu, ghi rõ phần nào dựa trên nền tảng có sẵn và phần nào phát triển mới.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc viết một trang mục tiêu và phạm vi, cùng năm tình huống nghiệp vụ quan trọng nhất làm kịch bản demo. Nếu doanh nghiệp đang cân nhắc giải pháp [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) hoặc phần mềm thiết kế riêng và muốn được trao đổi về yêu cầu, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: software-rfp-guide
+    title: "Writing a software RFP to choose the right vendor"
+    seoTitle: "Writing a software RFP to choose the right vendor"
+    seoDescription: "Writing a software RFP: document structure, comparable requirements, a standard pricing template, scripted demos and a scoring matrix to compare vendors fairly."
+    summary: "A thin RFP produces quotes you cannot compare and decisions made on gut feel. Learn how to structure an RFP, run the process and score vendors to choose the right one."
+    tags: "RFP, Vendor selection, Enterprise software, Procurement, Digital transformation"
+    figure:
+      type: steps
+      title: "A software vendor selection process built on an RFP"
+      alt: "Six-step diagram of writing a software RFP: prepare, issue, Q&A, score proposals, scripted demos, negotiate"
+      caption: "Lock the scoring criteria before opening proposals so the final decision is not driven by impressions."
+      items:
+        - { title: "Prepare", text: "Goals, scope, requirements, scoring criteria, indicative budget" }
+        - { title: "Issue the RFP", text: "Send to a shortlist with response and pricing templates" }
+        - { title: "Questions and answers", text: "Answer in writing and share with every bidder" }
+        - { title: "Score proposals", text: "Score independently, drop non-compliant bids" }
+        - { title: "Scripted demos", text: "Vendors demo your business scenarios, not theirs" }
+        - { title: "Negotiate and sign", text: "Clarify scope, price and service terms first" }
+    body: |
+      When a company needs management software such as ERP, CRM, HR software or a custom system, the usual approach is to invite a few vendors to present and then ask for quotes. The result is quotes that cannot be compared: one prices per user, another per module, one includes data migration, another does not. The decision ends up following whichever demo felt best. **Writing a software RFP** (request for proposal) puts every vendor on the same footing so you can compare fairly and choose well.
+
+      This article is for CEOs, CFOs, IT leads and whoever coordinates the selection. It focuses on the RFP document and process. How to write each requirement is covered in [writing software requirements](/en/insights/writing-software-requirements); ERP-specific criteria are in [how to choose an ERP vendor](/en/insights/how-to-choose-an-erp-vendor).
+
+      ![Six-step diagram of writing a software RFP covering preparation, issue, Q&A, scoring, scripted demos and negotiation](/images/blog/software-rfp-guide-en.webp)
+
+      ## When you need a formal RFP
+
+      Not every software purchase needs one. It is worth it when:
+
+      - The investment is large or the contract runs for several years.
+      - The software affects several departments or core processes.
+      - There are three or more credible vendors.
+      - You must justify the decision to a board, parent company or shareholders.
+
+      State-owned enterprises, or projects funded from sources covered by public procurement law, must follow the procedures required under current regulations; consult legal before starting. This article describes good practice for private companies that set their own process.
+
+      ## Structure of a software RFP
+
+      | Section | Main content | Purpose |
+      |---|---|---|
+      | Company overview | Industry, size, units, current systems | Gives vendors context |
+      | Goals and scope | Problems to solve, modules, units, user numbers | Aligns what is being priced |
+      | Business requirements | Core processes, special scenarios, required reports | Assesses functional fit |
+      | Technical requirements | Cloud or on-premise, integration, security, backup | Assesses infrastructure fit |
+      | Implementation | Method, team, data migration, training, acceptance | Compares delivery capability |
+      | Support and operations | Channels, response times, upgrades | Assesses long-term commitment |
+      | Pricing template | Fixed cost breakdown by line item | Compares price on one basis |
+      | Administration | Timeline, contact, submission, confidentiality | Keeps the process transparent |
+
+      ## Write requirements that can be compared
+
+      A common mistake is listing hundreds of features like "has inventory management", to which every vendor answers "yes". Instead:
+
+      - **Prioritise:** mandatory, important, nice to have. Missing a mandatory item disqualifies.
+      - **Ask vendors to choose a fit level:** standard, configurable, needs development, not supported. "Needs development" must come with cost and time.
+      - **Describe scenarios, not features:** "one order shipped from two warehouses, two invoices, one customer payment" tells you more than "multi-warehouse support".
+      - **Attach real samples:** forms, reports and current process maps, with sensitive data removed.
+
+      If you cannot yet write requirements yourself, run an internal [requirements workshop](/en/insights/erp-requirements-workshop) before issuing the RFP.
+
+      ## A standard pricing template
+
+      This is what makes proposals comparable. Every vendor fills in the same table:
+
+      - Licences or subscriptions, by module and user count, with unit prices.
+      - Implementation: discovery, configuration, data migration, integration, training, acceptance.
+      - Development cost for requirements not supported out of the box.
+      - Infrastructure cost, if any.
+      - Annual support and maintenance for at least the first few years.
+      - Assumptions and exclusions.
+
+      Exclusions are where later costs usually hide. Compare on multi-year total cost, as discussed in [ERP total cost of ownership](/en/insights/erp-total-cost-of-ownership), not just the first-year price.
+
+      ## Scoring matrix and evaluation panel
+
+      Fix criteria and weights before opening proposals. An example structure:
+
+      - Functional fit.
+      - Implementation capability, method and quality of the proposed team.
+      - Technology, security, integration and scalability.
+      - Post-go-live support and product roadmap.
+      - Multi-year total cost.
+
+      You set the weights to match your priorities. The panel should include the main user departments, IT and finance. Each member scores independently first, then the panel meets to agree.
+
+      ## Scripted demos and verification
+
+      Do not let vendors choose what to demo. Send a script in advance with several of your real business scenarios and ask them to perform exactly those in the software, without slides. Also:
+
+      - Meet the person who will actually lead your project, not just the sales team.
+      - Ask to speak with reference customers of similar size and industry, if the vendor can arrange it.
+      - Confirm in writing every commitment made during the demo.
+
+      ## From preferred vendor to contract
+
+      Choosing a preferred vendor is not the end of the process. Before signing:
+
+      - **Turn the proposal into contract annexes.** The requirement responses, fit levels, pricing table and assumptions should all become part of the contract, so "standard" and "configurable" mean something later.
+      - **Agree acceptance criteria.** Define how each phase will be tested and signed off, and what happens if it fails.
+      - **Fix the key people.** Name the project manager and lead consultants, and agree how replacements are approved.
+      - **Clarify change requests.** Set a rate card and a process for changes in scope, because there will be some.
+      - **Cover data and exit.** Confirm who owns the data, in what format it can be exported and what support you get if you leave.
+
+      Keep a second-ranked vendor in reserve until the contract is signed. It keeps negotiations honest and gives you a fallback if terms cannot be agreed.
+
+      ## Mistakes to avoid
+
+      - Writing the RFP around one familiar vendor's product, so others never have a real chance.
+      - Giving too little time, which forces defensive quotes full of assumptions.
+      - Answering questions privately to individual bidders, creating uneven information.
+      - Picking the cheapest bid without reading its assumptions and exclusions.
+
+      ## Frequently asked questions
+
+      ### How many vendors should we invite?
+
+      A shortlist of three to five is usually right. More than that and the panel cannot evaluate properly.
+
+      ### How long should the RFP be?
+
+      Long enough for accurate pricing. Focus business requirements on core processes and special scenarios rather than listing every common feature.
+
+      ### Should we share our budget?
+
+      Sharing a range helps vendors propose a fitting scope. If you do not, insist on a clearly itemised quote.
+
+      ### Can custom software providers respond to the RFP?
+
+      Yes. Ask them to use the same templates and state clearly what is built on an existing platform and what is new development.
+
+      ## Next steps
+
+      Start with a one-page statement of goals and scope plus your five most important business scenarios as a demo script. If you are considering [enterprise ERP](/en/solutions/enterprise-erp) or custom software and would like to talk through your requirements, [book a consultation with xFlow AI](/en/consultation).
+
+- type: post
+  postKind: knowledge
+  key: blog-legacy-system-modernization
+  category: digital-transformation
+  date: "2025-12-30"
+  sort: 249
+  cover: /images/blog/legacy-system-modernization.webp
+  coverIcon: Layers
+  vi:
+    slug: hien-dai-hoa-he-thong-cu
+    title: "Hiện đại hóa hệ thống phần mềm cũ: thay mới, nâng cấp hay tích hợp"
+    seoTitle: "Hiện đại hóa hệ thống cũ: thay mới, nâng cấp hay tích hợp"
+    seoDescription: "Hiện đại hóa hệ thống phần mềm cũ: cách đánh giá giá trị và sức khỏe kỹ thuật, so sánh các hướng giữ, tích hợp, nâng cấp, thay mới, lập lộ trình an toàn."
+    summary: "Phần mềm cũ vẫn chạy nhưng ngày càng khó sửa, khó kết nối và phụ thuộc vào vài người. Bài viết giúp đánh giá từng hệ thống và chọn hướng hiện đại hóa phù hợp, ít rủi ro."
+    tags: "Hệ thống cũ, Hiện đại hóa phần mềm, Tích hợp hệ thống, Chuyển đổi số, Kiến trúc CNTT"
+    figure:
+      type: steps
+      title: "Năm bước hiện đại hóa hệ thống phần mềm cũ"
+      alt: "Sơ đồ năm bước hiện đại hóa hệ thống phần mềm cũ: kiểm kê, đánh giá giá trị và sức khỏe, chọn hướng, lộ trình từng phần, chuyển đổi và tắt hệ thống cũ"
+      caption: "Hiện đại hóa hiệu quả thường đi từng phần, mỗi bước đều mang lại giá trị và có đường lui."
+      items:
+        - { title: "Kiểm kê hệ thống", text: "Chức năng, người dùng, dữ liệu, kết nối, người hiểu hệ thống" }
+        - { title: "Đánh giá hai trục", text: "Giá trị nghiệp vụ và sức khỏe kỹ thuật của từng hệ thống" }
+        - { title: "Chọn hướng xử lý", text: "Giữ, tích hợp, nâng cấp, thay mới hoặc loại bỏ" }
+        - { title: "Lộ trình từng phần", text: "Tách theo chức năng, ưu tiên phần rủi ro cao, giá trị lớn" }
+        - { title: "Chuyển đổi, tắt cũ", text: "Chuyển dữ liệu, chạy song song có kiểm soát, tắt hệ thống cũ" }
+    body: |
+      Nhiều doanh nghiệp đang vận hành những phần mềm được viết từ mười, mười lăm năm trước: hệ thống bán hàng tự phát triển, phần mềm kế toán cài trên máy chủ trong văn phòng, ứng dụng quản lý kho chỉ còn một người hiểu mã nguồn. Chúng vẫn chạy, nhưng mỗi yêu cầu thay đổi nhỏ đều mất nhiều tuần, không kết nối được với hệ thống mới, và rủi ro tăng dần. **Hiện đại hóa hệ thống phần mềm cũ** là bài toán ban lãnh đạo không thể né mãi, nhưng cũng không nên giải bằng một quyết định "đập đi làm lại" vội vàng.
+
+      Bài viết dành cho giám đốc điều hành, giám đốc tài chính và trưởng bộ phận công nghệ. Nội dung giúp đánh giá từng hệ thống, so sánh các hướng xử lý và lập lộ trình ít rủi ro. Nếu câu hỏi chính của bạn là mua phần mềm đóng gói hay tự xây, hãy xem thêm bài [mua SaaS hay xây dựng riêng](/vi/kien-thuc/mua-saas-hay-xay-dung-rieng).
+
+      ![Sơ đồ năm bước hiện đại hóa hệ thống phần mềm cũ gồm kiểm kê, đánh giá hai trục, chọn hướng, lộ trình từng phần và chuyển đổi](/images/blog/legacy-system-modernization-vi.webp)
+
+      ## Dấu hiệu hệ thống cũ đang trở thành rủi ro
+
+      Một hệ thống "cũ" không nhất thiết là hệ thống xấu. Cần hành động khi xuất hiện các dấu hiệu:
+
+      - **Phụ thuộc vào một vài người:** chỉ một lập trình viên hoặc một nhà cung cấp nhỏ hiểu hệ thống; nếu họ nghỉ, doanh nghiệp không có ai sửa được.
+      - **Công nghệ hết hỗ trợ:** hệ điều hành, cơ sở dữ liệu hoặc ngôn ngữ lập trình không còn bản vá bảo mật.
+      - **Không kết nối được:** muốn đưa dữ liệu sang hệ thống mới, ứng dụng di động hay báo cáo quản trị đều phải xuất file thủ công.
+      - **Thay đổi chậm và đắt:** mỗi yêu cầu nhỏ cần nhiều tuần, sửa chỗ này hỏng chỗ khác.
+      - **Người dùng tự làm đường vòng:** hàng loạt file Excel bên ngoài để bù cho những gì hệ thống không làm được.
+      - **Rủi ro bảo mật và sao lưu:** không phân quyền chi tiết, không có nhật ký, việc sao lưu không được kiểm tra khôi phục.
+
+      ## Bước 1: Kiểm kê toàn bộ hệ thống
+
+      Trước khi quyết định, cần biết rõ mình đang có gì. Với mỗi hệ thống, ghi lại: chức năng chính, ai đang dùng và dùng bao nhiêu, dữ liệu gì được lưu, kết nối với hệ thống nào, chạy trên hạ tầng nào, ai hiểu và duy trì nó, chi phí duy trì hằng năm kể cả chi phí ẩn như giờ công xử lý thủ công. Rất nhiều doanh nghiệp phát hiện ra có những hệ thống không còn ai dùng thật, hoặc những kết nối quan trọng không ai ghi lại.
+
+      ## Bước 2: Đánh giá theo hai trục
+
+      Đặt mỗi hệ thống lên hai trục: **giá trị nghiệp vụ** (mức quan trọng với hoạt động, mức độ đặc thù, tần suất dùng) và **sức khỏe kỹ thuật** (công nghệ còn hỗ trợ, khả năng thay đổi, bảo mật, khả năng kết nối).
+
+      | Giá trị nghiệp vụ | Sức khỏe kỹ thuật | Hướng xử lý gợi ý |
+      |---|---|---|
+      | Cao | Tốt | Giữ lại, mở kết nối để tích hợp với hệ thống khác |
+      | Cao | Kém | Ưu tiên hiện đại hóa: nâng cấp, viết lại từng phần hoặc thay mới |
+      | Thấp | Tốt | Giữ nguyên, hạn chế đầu tư thêm |
+      | Thấp | Kém | Loại bỏ hoặc gộp chức năng vào hệ thống khác |
+
+      Nhóm "giá trị cao, sức khỏe kém" là nơi cần tập trung nguồn lực và cũng là nơi rủi ro lớn nhất nếu làm vội.
+
+      ## Bước 3: So sánh các hướng xử lý
+
+      | Hướng | Mô tả | Phù hợp khi | Lưu ý |
+      |---|---|---|---|
+      | Tích hợp | Giữ hệ thống, bọc bằng lớp kết nối để trao đổi dữ liệu | Chức năng vẫn tốt, chỉ thiếu kết nối | Không giải quyết rủi ro công nghệ hết hỗ trợ |
+      | Chuyển hạ tầng | Đưa lên máy chủ mới hoặc lên đám mây, ít sửa mã | Rủi ro chủ yếu ở phần cứng, hạ tầng | Vấn đề trong phần mềm vẫn còn nguyên |
+      | Nâng cấp, tái cấu trúc | Nâng phiên bản công nghệ, viết lại các phần yếu | Logic nghiệp vụ có giá trị, đội ngũ hiểu hệ thống | Cần người hiểu mã cũ, dễ kéo dài |
+      | Thay bằng phần mềm có sẵn | Chuyển sang ERP, CRM hoặc SaaS phù hợp | Nghiệp vụ phổ biến, có sản phẩm đáp ứng tốt | Phải thay đổi quy trình, chuyển đổi dữ liệu |
+      | Xây mới theo yêu cầu | Thiết kế lại trên nền tảng hiện đại | Nghiệp vụ đặc thù, tạo lợi thế cạnh tranh | Cần yêu cầu rõ và quản lý dự án chặt |
+
+      Trong thực tế, một doanh nghiệp thường kết hợp nhiều hướng: thay phần kế toán bằng hệ thống chuẩn, giữ và tích hợp phần đặc thù, xây mới một phân hệ quan trọng. Phần kết nối có thể tham khảo bài [tích hợp hệ thống qua API](/vi/kien-thuc/tich-hop-he-thong-qua-api).
+
+      ## Lập phương án kinh doanh một cách trung thực
+
+      Hiện đại hóa phải cạnh tranh ngân sách với các khoản đầu tư khác, nên ban lãnh đạo sẽ hỏi lợi ích là gì. Một phương án thuyết phục so sánh hai kịch bản, không chỉ nêu chi phí dự án:
+
+      - **Chi phí của việc đứng yên:** chi phí duy trì hằng năm, giờ công cho các thao tác thủ công và xuất file, thiệt hại nếu hệ thống ngừng hoặc mất dữ liệu, các sáng kiến bị chặn vì hệ thống cũ không kết nối được.
+      - **Chi phí thay đổi:** bản quyền hoặc phát triển, triển khai, chuyển đổi dữ liệu, đào tạo và giai đoạn năng suất giảm tạm thời khi người dùng làm quen.
+      - **Những gì trở nên khả thi:** báo cáo tích hợp, truy cập trên di động, tự động hóa và AI dựa trên dữ liệu sạch, liên thông.
+
+      Hãy nêu rõ những rủi ro khó định giá như phụ thuộc vào một người. Khi đó ban lãnh đạo cân nhắc chúng một cách có ý thức, thay vì chỉ phát hiện khi đã xảy ra sự cố.
+
+      ## Bước 4: Lộ trình từng phần thay vì thay toàn bộ một lần
+
+      Thay toàn bộ hệ thống cốt lõi trong một lần là phương án rủi ro cao nhất. Cách an toàn hơn là thay dần:
+
+      1. Dựng lớp kết nối quanh hệ thống cũ để các hệ thống khác không phụ thuộc trực tiếp vào nó.
+      2. Chọn một chức năng tách được, có giá trị rõ, chuyển sang hệ thống mới.
+      3. Chuyển người dùng và dữ liệu của chức năng đó, tắt phần tương ứng ở hệ thống cũ.
+      4. Lặp lại cho các chức năng tiếp theo cho đến khi hệ thống cũ không còn vai trò.
+
+      Mỗi bước đều mang lại giá trị riêng và có đường lui nếu gặp vấn đề. Cách này cũng giúp đội ngũ học dần, thay vì phải thay đổi mọi thứ cùng lúc.
+
+      ## Bước 5: Chuyển đổi dữ liệu và tắt hệ thống cũ
+
+      Dữ liệu là phần khó nhất của mọi dự án hiện đại hóa. Cần quyết định dữ liệu nào chuyển toàn bộ, dữ liệu nào chỉ chuyển số dư, dữ liệu nào lưu trữ để tra cứu. Các nguyên tắc trong bài [chuyển đổi dữ liệu khi triển khai ERP](/vi/kien-thuc/chuyen-doi-du-lieu-khi-trien-khai-erp) áp dụng tương tự. Thời gian chạy song song nên ngắn và có tiêu chí kết thúc rõ, vì chạy song song kéo dài làm người dùng mệt và dữ liệu dễ lệch. Cuối cùng, hãy thực sự tắt hệ thống cũ; một hệ thống "để đó cho chắc" sẽ tiếp tục tốn chi phí và tạo rủi ro bảo mật.
+
+      ## Câu hỏi thường gặp
+
+      ### Hệ thống cũ vẫn chạy tốt có cần thay không?
+
+      Không nhất thiết. Nếu giá trị nghiệp vụ cao, công nghệ còn được hỗ trợ và chỉ thiếu kết nối, tích hợp thường là lựa chọn kinh tế nhất.
+
+      ### Mất mã nguồn hoặc không còn nhà cung cấp thì làm thế nào?
+
+      Đây là rủi ro cao. Hãy ưu tiên đánh giá, sao lưu dữ liệu đầy đủ và lập kế hoạch thay thế sớm, trước khi có sự cố.
+
+      ### Nên tự làm hay thuê đơn vị bên ngoài?
+
+      Đội nội bộ nắm nghiệp vụ và hệ thống cũ; đơn vị bên ngoài mang kinh nghiệm và nguồn lực. Cách phổ biến là kết hợp, với người nội bộ làm chủ sở hữu yêu cầu.
+
+      ### Làm sao chọn được đơn vị thực hiện?
+
+      Mô tả rõ hiện trạng, mục tiêu và ràng buộc trong một [hồ sơ mời thầu phần mềm](/vi/kien-thuc/ho-so-moi-thau-phan-mem-rfp) để so sánh các đề xuất trên cùng một cơ sở.
+
+      ## Bước tiếp theo
+
+      Hãy lập danh sách toàn bộ hệ thống phần mềm đang dùng và đặt chúng lên ma trận hai trục ở trên. Nếu doanh nghiệp cần đánh giá phương án và lộ trình, giải pháp [thiết kế phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau) và [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI có thể là điểm khởi đầu; hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: legacy-system-modernization
+    title: "Modernising legacy systems: replace, upgrade or integrate"
+    seoTitle: "Modernising legacy systems: replace, upgrade or integrate"
+    seoDescription: "Modernising legacy systems: assess business value and technical health, compare keep, integrate, upgrade and replace options, and plan a low-risk transition."
+    summary: "Old software still runs but grows harder to change, connect and support. This guide helps you assess each system and choose a modernisation path with the least risk."
+    tags: "Legacy systems, Software modernisation, System integration, Digital transformation, IT architecture"
+    figure:
+      type: steps
+      title: "Five steps to modernise legacy software"
+      alt: "Five-step diagram of modernising legacy systems: inventory, assess value and health, choose a path, phased roadmap, migrate and retire"
+      caption: "Effective modernisation usually happens piece by piece, with each step delivering value and leaving a way back."
+      items:
+        - { title: "Inventory systems", text: "Functions, users, data, connections, who understands it" }
+        - { title: "Assess on two axes", text: "Business value and technical health of each system" }
+        - { title: "Choose a path", text: "Keep, integrate, upgrade, replace or retire" }
+        - { title: "Phased roadmap", text: "Split by function, start where risk and value are high" }
+        - { title: "Migrate and retire", text: "Move data, run in parallel briefly, switch the old off" }
+    body: |
+      Many companies still run software written ten or fifteen years ago: a home-grown sales system, accounting software on a server in the office, a warehouse app that only one person understands. It still works, but every small change takes weeks, it cannot talk to newer systems, and risk keeps growing. **Modernising legacy systems** is a problem leadership cannot avoid forever, yet it should not be solved by a hasty "tear it all down" decision.
+
+      This article is for CEOs, CFOs and IT leads. It helps you assess each system, compare options and plan a low-risk path. If your main question is whether to buy packaged software or build your own, see also [SaaS vs custom software](/en/insights/saas-vs-custom-software).
+
+      ![Five-step diagram of modernising legacy systems covering inventory, two-axis assessment, path selection, phased roadmap and migration](/images/blog/legacy-system-modernization-en.webp)
+
+      ## Signs a legacy system is becoming a risk
+
+      Old does not automatically mean bad. Act when you see:
+
+      - **Key-person dependency:** only one developer or a small vendor understands it; if they leave, nobody can fix it.
+      - **Unsupported technology:** the operating system, database or language no longer gets security patches.
+      - **No connectivity:** feeding new systems, mobile apps or management reports means manual exports.
+      - **Slow, expensive change:** every small request takes weeks, and fixing one thing breaks another.
+      - **Workarounds everywhere:** spreadsheets outside the system to cover what it cannot do.
+      - **Security and backup gaps:** coarse permissions, no audit logs, backups never tested by restoring.
+
+      ## Step 1: Inventory every system
+
+      Before deciding, know what you have. For each system record: main functions, who uses it and how much, what data it holds, what it connects to, what infrastructure it runs on, who understands and maintains it, and its yearly cost, including hidden costs such as manual workarounds. Many companies discover systems nobody really uses, or critical connections nobody documented.
+
+      ## Step 2: Assess on two axes
+
+      Place each system on **business value** (importance to operations, uniqueness, frequency of use) and **technical health** (supported technology, changeability, security, connectivity).
+
+      | Business value | Technical health | Suggested direction |
+      |---|---|---|
+      | High | Good | Keep, and open it up for integration |
+      | High | Poor | Prioritise modernisation: upgrade, rebuild in parts or replace |
+      | Low | Good | Leave as is, limit further investment |
+      | Low | Poor | Retire it or fold its functions into another system |
+
+      The high-value, poor-health group deserves the most attention and carries the most risk if rushed.
+
+      ## Step 3: Compare the options
+
+      | Option | What it means | Fits when | Watch out |
+      |---|---|---|---|
+      | Integrate | Keep the system and wrap it with a connection layer | Functions are fine, only connectivity is missing | Does not fix unsupported technology |
+      | Rehost | Move to new servers or the cloud with little code change | Risk is mainly hardware or infrastructure | Software problems remain |
+      | Upgrade or refactor | Update the technology stack, rewrite weak parts | Business logic is valuable and the team knows it | Needs people who understand old code, can drag on |
+      | Replace with a package | Move to a suitable ERP, CRM or SaaS product | Processes are common and well served by products | Requires process change and data migration |
+      | Rebuild as custom | Redesign on a modern platform | Processes are unique and a competitive edge | Needs clear requirements and tight project control |
+
+      In practice most companies combine options: replace accounting with a standard system, keep and integrate a unique module, rebuild one critical component. For the connection side, see [system integration with APIs](/en/insights/system-integration-with-apis).
+
+      ## Build the business case honestly
+
+      Modernisation competes with other investments, so leadership will ask what it returns. A credible case compares two futures, not just a project cost:
+
+      - **Cost of standing still:** yearly maintenance, staff hours spent on workarounds and manual exports, the price of an outage or data loss, and initiatives blocked because the old system cannot connect.
+      - **Cost of change:** licences or development, implementation, data migration, training and a temporary dip in productivity while people adjust.
+      - **What becomes possible:** integrated reporting, mobile access, automation and AI built on clean, connected data.
+
+      Be explicit about risks that are hard to price, such as dependence on one person. Leadership can then weigh them consciously instead of discovering them during an incident.
+
+      ## Step 4: Replace piece by piece, not all at once
+
+      Replacing a core system in one go is the riskiest option. A safer pattern:
+
+      1. Put a connection layer around the old system so other systems stop depending on it directly.
+      2. Pick one separable function with clear value and move it to the new system.
+      3. Move that function's users and data, and switch off the matching part of the old system.
+      4. Repeat until the old system has no role left.
+
+      Each step delivers value on its own and leaves a way back if problems appear. The team also learns gradually instead of changing everything at once.
+
+      ## Step 5: Migrate data and retire the old system
+
+      Data is the hardest part of any modernisation. Decide which data moves in full, which moves as opening balances only, and which is archived for lookup. The principles in the [ERP data migration guide](/en/insights/erp-data-migration-guide) apply equally here. Keep parallel running short with clear exit criteria, because long parallel runs exhaust users and let data drift apart. Finally, actually switch the old system off; one kept "just in case" keeps costing money and creating security exposure.
+
+      ## Frequently asked questions
+
+      ### Should we replace a legacy system that still works well?
+
+      Not necessarily. If business value is high, the technology is still supported and only connectivity is missing, integration is usually the most economical choice.
+
+      ### What if we have lost the source code or the vendor has gone?
+
+      That is high risk. Prioritise assessment, take complete data backups and plan a replacement early, before an incident forces your hand.
+
+      ### Should we do it in-house or hire outside help?
+
+      Your team knows the business and the old system; an outside firm brings experience and capacity. A mix is common, with an internal owner for requirements.
+
+      ### How do we choose a delivery partner?
+
+      Describe the current state, goals and constraints in a [software RFP](/en/insights/software-rfp-guide) so proposals can be compared on the same basis.
+
+      ## Next steps
+
+      List every software system you run and place each on the two-axis matrix above. If you need help assessing options and building a roadmap, xFlow AI's [custom enterprise software](/en/solutions/custom-enterprise-software) and [enterprise ERP](/en/solutions/enterprise-erp) solutions can be a starting point; [book a consultation with xFlow AI](/en/consultation).

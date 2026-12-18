@@ -1,0 +1,1258 @@
+- type: post
+  postKind: knowledge
+  key: blog-key-account-management
+  category: crm
+  date: "2025-09-19"
+  sort: 215
+  cover: /images/blog/key-account-management.webp
+  coverIcon: Target
+  vi:
+    slug: quan-ly-khach-hang-lon-kam
+    title: "Quản lý khách hàng lớn (Key Account Management) cho doanh nghiệp B2B: cách triển khai"
+    seoTitle: "Quản lý khách hàng lớn (KAM) cho doanh nghiệp B2B"
+    seoDescription: "Quản lý khách hàng lớn (Key Account Management): chọn khách hàng chiến lược, bản đồ quan hệ, kế hoạch khách hàng, điều phối liên phòng ban và đánh giá định kỳ."
+    summary: "Vài khách hàng lớn thường chiếm phần đáng kể doanh thu B2B nhưng lại được quản lý như mọi khách khác. Bài viết hướng dẫn xây dựng mô hình KAM từ chọn khách đến kế hoạch và đánh giá."
+    tags: "Key Account Management, KAM, Khách hàng lớn, B2B, CRM"
+    figure:
+      type: steps
+      title: "Năm bước triển khai quản lý khách hàng lớn"
+      alt: "Sơ đồ năm bước quản lý khách hàng lớn KAM: chọn khách hàng chiến lược, lập bản đồ quan hệ, kế hoạch khách hàng, điều phối liên phòng ban, đánh giá định kỳ"
+      caption: "KAM là một quy trình lặp lại hằng năm, không phải một danh hiệu gán cho nhân viên kinh doanh phụ trách khách lớn."
+      items:
+        - { title: "Chọn khách chiến lược", text: "Tiêu chí rõ: giá trị hiện tại, tiềm năng, mức độ phù hợp" }
+        - { title: "Bản đồ quan hệ", text: "Người ra quyết định, người ảnh hưởng, mức độ quan hệ" }
+        - { title: "Kế hoạch khách hàng", text: "Mục tiêu, cơ hội mở rộng, rủi ro và hành động theo quý" }
+        - { title: "Điều phối liên phòng", text: "Kinh doanh, dịch vụ, kỹ thuật, tài chính cùng phục vụ" }
+        - { title: "Đánh giá định kỳ", text: "Rà soát kết quả, sức khỏe quan hệ, cập nhật kế hoạch" }
+    body: |
+      Trong hầu hết doanh nghiệp B2B, một nhóm nhỏ khách hàng đóng góp phần lớn doanh thu và lợi nhuận. Thế nhưng những khách hàng này thường được phục vụ theo cùng quy trình với mọi khách khác: một nhân viên kinh doanh phụ trách, báo giá khi khách hỏi, giải quyết vấn đề khi khách phàn nàn. **Quản lý khách hàng lớn (Key Account Management, KAM)** là cách tiếp cận khác: coi mỗi khách hàng chiến lược như một "thị trường" riêng, có kế hoạch, có đội ngũ và có mục tiêu dài hạn.
+
+      Bài viết dành cho giám đốc kinh doanh, giám đốc điều hành và trưởng bộ phận chăm sóc khách hàng của doanh nghiệp B2B. Nếu bạn chưa phân nhóm khách hàng, hãy bắt đầu từ bài [phân khúc khách hàng](/vi/kien-thuc/phan-khuc-khach-hang). Phần cảnh báo sớm nguy cơ mất khách có trong bài [giữ chân khách hàng B2B](/vi/kien-thuc/giu-chan-khach-hang-b2b). Ở đây, chúng ta tập trung vào mô hình vận hành KAM.
+
+      ![Sơ đồ năm bước quản lý khách hàng lớn KAM từ chọn khách hàng chiến lược, bản đồ quan hệ, kế hoạch khách hàng đến điều phối và đánh giá](/images/blog/key-account-management-vi.webp)
+
+      ## KAM khác gì bán hàng thông thường
+
+      | Khía cạnh | Bán hàng thông thường | Quản lý khách hàng lớn |
+      |---|---|---|
+      | Mục tiêu | Chốt từng đơn hàng, đạt chỉ tiêu kỳ này | Tăng giá trị quan hệ trong nhiều năm |
+      | Đầu mối | Một nhân viên kinh doanh | Một người quản lý khách hàng và đội hỗ trợ liên phòng ban |
+      | Quan hệ | Chủ yếu với người mua hàng | Nhiều cấp: lãnh đạo, kỹ thuật, tài chính, vận hành |
+      | Kế hoạch | Theo cơ hội phát sinh | Kế hoạch khách hàng hằng năm, rà soát theo quý |
+      | Đo lường | Doanh số | Doanh số, biên lợi nhuận, độ sâu quan hệ, mức độ hài lòng |
+
+      Người quản lý khách hàng lớn không chỉ là người bán giỏi. Họ cần hiểu hoạt động kinh doanh của khách, điều phối được nguồn lực nội bộ và đủ uy tín để trao đổi với lãnh đạo hai bên.
+
+      ## Bước 1: Chọn đúng khách hàng chiến lược
+
+      Không thể và không nên áp dụng KAM cho quá nhiều khách. Nguồn lực có hạn, nên danh sách cần được chọn bằng tiêu chí rõ ràng, ví dụ:
+
+      - **Giá trị hiện tại:** doanh thu và lợi nhuận mang lại.
+      - **Tiềm năng tăng trưởng:** quy mô nhu cầu của khách mà doanh nghiệp chưa phục vụ.
+      - **Mức độ phù hợp chiến lược:** khách thuộc ngành mục tiêu, có thể là điển hình để mở rộng thị trường.
+      - **Mức độ sẵn sàng hợp tác:** khách có muốn quan hệ đối tác lâu dài hay chỉ mua theo giá.
+
+      Chấm điểm từng khách theo các tiêu chí này, kết hợp với dữ liệu lịch sử trên CRM, để có danh sách ứng viên. Ban lãnh đạo duyệt danh sách cuối cùng và xem xét lại hằng năm. Một khách có doanh thu lớn nhưng chỉ mua theo giá thấp nhất và không muốn hợp tác sâu có thể không phải là ứng viên KAM tốt.
+
+      ## Bước 2: Lập bản đồ quan hệ
+
+      Với khách hàng doanh nghiệp, quyết định mua hiếm khi do một người. Bản đồ quan hệ ghi nhận:
+
+      - Ai là người ra quyết định cuối cùng, ai ảnh hưởng, ai sử dụng, ai có thể phản đối.
+      - Mức độ quan hệ hiện tại với từng người: chưa có, biết nhau, tin cậy, ủng hộ.
+      - Người nào từ phía doanh nghiệp đang giữ quan hệ với họ.
+      - Những ưu tiên và mối quan tâm của từng người.
+
+      Bản đồ này nên lưu trên CRM, gắn với hồ sơ khách hàng, để không mất khi người quản lý khách hàng thay đổi. Một quan hệ chỉ dựa vào một đầu mối là rủi ro lớn nhất trong KAM.
+
+      ## Bước 3: Xây dựng kế hoạch khách hàng
+
+      Kế hoạch khách hàng là tài liệu trung tâm của KAM, thường lập hằng năm và rà soát theo quý. Nội dung gợi ý:
+
+      1. **Hiểu khách hàng:** mục tiêu kinh doanh của khách trong năm, thách thức, thay đổi sắp tới.
+      2. **Hiện trạng quan hệ:** sản phẩm, dịch vụ đang cung cấp, doanh thu, lợi nhuận, vấn đề tồn đọng.
+      3. **Cơ hội:** mở rộng sang sản phẩm khác, bộ phận khác, chi nhánh khác của khách.
+      4. **Rủi ro:** đối thủ, thay đổi nhân sự phía khách, vấn đề chất lượng.
+      5. **Mục tiêu và hành động:** chỉ tiêu cụ thể, việc cần làm, người phụ trách, thời hạn.
+
+      Tốt nhất là chia sẻ một phần kế hoạch với chính khách hàng, ví dụ trong buổi đánh giá hợp tác định kỳ. Điều này biến kế hoạch từ tài liệu nội bộ thành cam kết chung.
+
+      ## Bước 4: Điều phối liên phòng ban
+
+      Khách hàng lớn chạm vào nhiều bộ phận: kinh doanh, kỹ thuật, giao hàng, chăm sóc khách hàng, kế toán công nợ. Người quản lý khách hàng cần quyền và công cụ để điều phối:
+
+      - Một đội phục vụ khách hàng được chỉ định rõ, mỗi bộ phận có một đầu mối.
+      - Mọi yêu cầu, khiếu nại, cơ hội của khách được ghi trên CRM để cả đội cùng thấy.
+      - Mức phục vụ ưu tiên được thống nhất trước, ví dụ thời gian phản hồi, quy trình xử lý sự cố.
+      - Một lãnh đạo cấp cao làm người bảo trợ cho mỗi khách hàng chiến lược, gặp lãnh đạo phía khách định kỳ.
+
+      Khi đội phục vụ có thể xem hồ sơ, lịch sử giao dịch và trạng thái yêu cầu trên cùng một hệ thống, khách hàng sẽ cảm nhận được một doanh nghiệp thống nhất thay vì nhiều phòng ban rời rạc. Bài [hồ sơ khách hàng 360](/vi/kien-thuc/ho-so-khach-hang-360) mô tả cách gom dữ liệu cần thiết.
+
+      ## Bước 5: Đánh giá định kỳ
+
+      Rà soát hằng quý với từng khách hàng chiến lược, dựa trên các chỉ số:
+
+      - Doanh thu và biên lợi nhuận so với kế hoạch.
+      - Tiến độ các cơ hội mở rộng.
+      - Độ sâu quan hệ: số người phía khách có quan hệ tốt, cấp bậc của họ.
+      - Chất lượng phục vụ: khiếu nại, thời gian xử lý, đánh giá của khách.
+
+      Lưu ý theo dõi cả lợi nhuận, không chỉ doanh thu. Khách hàng lớn thường đòi chiết khấu và dịch vụ đi kèm nhiều hơn; nếu không tính đủ chi phí phục vụ, doanh nghiệp có thể đang tăng doanh thu mà giảm lãi.
+
+      ## Những sai lầm thường gặp khi triển khai KAM
+
+      - **Danh sách quá dài:** gắn nhãn khách hàng chiến lược cho quá nhiều khách khiến không khách nào được phục vụ khác biệt.
+      - **Chỉ đổi chức danh:** gọi nhân viên kinh doanh là người quản lý khách hàng lớn nhưng không cho họ quyền điều phối hay thời gian lập kế hoạch.
+      - **Kế hoạch viết xong để đó:** kế hoạch khách hàng chỉ có giá trị khi được rà soát và cập nhật đều đặn.
+      - **Không có người bảo trợ cấp cao:** khi có vấn đề lớn, người quản lý khách hàng không đủ thẩm quyền để huy động các phòng ban.
+      - **Không đo chi phí phục vụ:** dịch vụ ưu tiên, chiết khấu và yêu cầu đặc biệt tăng dần mà không ai tính vào lợi nhuận khách hàng.
+
+      Một phép thử đơn giản: đề nghị mỗi người quản lý khách hàng trình bày trong vài phút khách hàng muốn đạt được điều gì trong năm nay và doanh nghiệp sẽ giúp họ thế nào. Nếu không trả lời được, chương trình KAM mới chỉ tồn tại trên giấy.
+
+      ## Công cụ hỗ trợ KAM trên CRM
+
+      Một CRM phù hợp cho KAM cần có: hồ sơ khách hàng nhiều cấp (tập đoàn, công ty con, chi nhánh), bản đồ người liên hệ, kế hoạch khách hàng với mục tiêu và việc cần làm, bảng theo dõi cơ hội, và báo cáo lợi nhuận theo khách hàng. Với doanh nghiệp logistics, [CrmLogistics](/vi/san-pham/crmlogistics) kết nối quản lý khách hàng với đơn hàng và vận chuyển; với nhu cầu đặc thù, có thể xây dựng [phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau).
+
+      ## Câu hỏi thường gặp
+
+      ### Một người quản lý khách hàng nên phụ trách bao nhiêu khách?
+
+      Tùy độ phức tạp của khách. Khách càng lớn và càng nhiều điểm chạm thì số khách mỗi người phụ trách càng ít. Hãy ước lượng thời gian cần cho kế hoạch, họp định kỳ và điều phối để quyết định.
+
+      ### Doanh nghiệp vừa có cần chức danh KAM riêng không?
+
+      Không bắt buộc. Có thể bắt đầu bằng việc giao một nhân viên kinh doanh giàu kinh nghiệm phụ trách vài khách chiến lược, kèm kế hoạch khách hàng và người bảo trợ từ ban lãnh đạo.
+
+      ### Thưởng cho người quản lý khách hàng lớn nên tính thế nào?
+
+      Nên kết hợp doanh thu, lợi nhuận và các mục tiêu quan hệ dài hạn, tránh chỉ tính theo doanh số kỳ này vì dễ dẫn đến chiết khấu quá mức.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê những khách hàng mang lại nhiều doanh thu nhất, chấm điểm theo bốn tiêu chí ở trên và chọn vài khách để thí điểm kế hoạch khách hàng trong quý tới. Nếu cần một CRM hỗ trợ hồ sơ nhiều cấp, bản đồ quan hệ và kế hoạch khách hàng, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: key-account-management
+    title: "Key account management for B2B companies: a practical operating model"
+    seoTitle: "Key account management for B2B companies"
+    seoDescription: "Key account management for B2B: select strategic accounts, map relationships, write account plans, coordinate teams and review progress quarterly."
+    summary: "A handful of large customers often drive a big part of B2B revenue yet are managed like everyone else. Learn how to set up key account management from selection to planning and review."
+    tags: "Key account management, KAM, Strategic accounts, B2B, CRM"
+    figure:
+      type: steps
+      title: "Five steps to key account management"
+      alt: "Diagram of five key account management steps: select strategic accounts, map relationships, build account plans, coordinate teams, review regularly"
+      caption: "Key account management is a yearly, repeating process, not a title given to whoever handles the biggest customers."
+      items:
+        - { title: "Select accounts", text: "Clear criteria: current value, potential and strategic fit" }
+        - { title: "Map relationships", text: "Decision makers, influencers and relationship strength" }
+        - { title: "Account plan", text: "Goals, growth opportunities, risks and quarterly actions" }
+        - { title: "Coordinate teams", text: "Sales, service, technical and finance serve as one team" }
+        - { title: "Review regularly", text: "Check results and relationship health, update the plan" }
+    body: |
+      In most B2B companies a small group of customers delivers a large share of revenue and profit. Yet these customers are often served by the same process as everyone else: one salesperson, quotes on request, problems fixed when the customer complains. **Key account management (KAM)** takes a different view: each strategic customer is treated as a market of its own, with a plan, a team and long-term goals.
+
+      This article is for sales directors, CEOs and customer service heads in B2B companies. If you have not yet segmented your customers, start with [customer segmentation](/en/insights/customer-segmentation). Early warning of customer loss is covered in [B2B customer retention](/en/insights/b2b-customer-retention). Here we focus on how to run KAM.
+
+      ![Diagram of five key account management steps from selecting strategic accounts and mapping relationships to account planning, coordination and review](/images/blog/key-account-management-en.webp)
+
+      ## How KAM differs from regular selling
+
+      | Aspect | Regular selling | Key account management |
+      |---|---|---|
+      | Goal | Close individual orders, hit this period's target | Grow the value of the relationship over years |
+      | Contact | One salesperson | An account manager backed by a cross-functional team |
+      | Relationships | Mainly with the buyer | At several levels: executives, technical, finance, operations |
+      | Planning | Opportunity by opportunity | Annual account plan, reviewed quarterly |
+      | Measures | Revenue | Revenue, margin, relationship depth, satisfaction |
+
+      A key account manager is more than a strong seller. They must understand the customer's business, coordinate internal resources and have the credibility to engage leaders on both sides.
+
+      ## Step 1: Select the right strategic accounts
+
+      You cannot and should not run KAM for too many customers. Choose with clear criteria:
+
+      - **Current value:** revenue and profit today.
+      - **Growth potential:** customer demand you do not yet serve.
+      - **Strategic fit:** a target industry, a reference that can open the market.
+      - **Willingness to partner:** do they want a long-term relationship, or only the lowest price?
+
+      Score each candidate on these criteria, using CRM history, and let leadership approve the final list and revisit it yearly. A large customer that only buys on price and has no interest in deeper collaboration may not be a good KAM candidate.
+
+      ## Step 2: Map the relationships
+
+      Business purchases are rarely decided by one person. A relationship map records:
+
+      - Who makes the final decision, who influences, who uses the product, who might oppose.
+      - The current relationship with each person: none, acquainted, trusted, supportive.
+      - Who on your side holds each relationship.
+      - Each person's priorities and concerns.
+
+      Keep this map in the CRM, attached to the account, so it survives a change of account manager. A relationship that depends on a single contact is the biggest risk in KAM.
+
+      ## Step 3: Build an account plan
+
+      The account plan is the core KAM document, usually written yearly and reviewed quarterly:
+
+      1. **Understanding the customer:** their business goals for the year, challenges, upcoming changes.
+      2. **Current state:** products and services supplied, revenue, margin, open issues.
+      3. **Opportunities:** other products, departments or sites within the customer.
+      4. **Risks:** competitors, personnel changes on their side, quality issues.
+      5. **Goals and actions:** specific targets, tasks, owners and deadlines.
+
+      Share part of the plan with the customer in a periodic business review. That turns an internal document into a joint commitment.
+
+      ## Step 4: Coordinate across departments
+
+      Large customers touch sales, technical support, delivery, customer service and receivables. The account manager needs the authority and tools to coordinate:
+
+      - A named account team, with one contact per department.
+      - Every request, complaint and opportunity logged in the CRM for the whole team to see.
+      - Agreed priority service levels, such as response times and incident handling.
+      - An executive sponsor for each strategic account who meets the customer's leaders regularly.
+
+      When the team sees the profile, transaction history and request status in one system, the customer experiences one company instead of separate departments. See [customer 360 profile](/en/insights/customer-360-profile) for the data you need.
+
+      ## Step 5: Review regularly
+
+      Review each strategic account quarterly, using:
+
+      - Revenue and margin against plan.
+      - Progress on growth opportunities.
+      - Relationship depth: how many people on the customer side you know well, and at what level.
+      - Service quality: complaints, resolution time, customer feedback.
+
+      Track margin, not just revenue. Large customers often demand bigger discounts and more service; without counting the full cost to serve, you may be growing revenue while shrinking profit.
+
+      ## Common mistakes when introducing KAM
+
+      - **Too many key accounts:** when every large customer is labelled strategic, none of them gets a genuinely different level of service.
+      - **A new title and nothing else:** a salesperson is renamed key account manager but given no authority to coordinate and no time to plan.
+      - **Plans written once and filed:** an account plan only creates value when it is reviewed and updated on a regular rhythm.
+      - **No executive sponsor:** when a serious issue arises, the account manager lacks the authority to mobilise other departments.
+      - **Cost to serve ignored:** priority service, discounts and special requests grow over time while nobody charges them against account profitability.
+
+      A simple test helps: ask each account manager to explain, in a few minutes, what the customer wants to achieve this year and how your company will help. If they cannot, the KAM programme exists on paper only.
+
+      ## CRM support for KAM
+
+      A CRM suited to KAM needs multi-level account hierarchies (group, subsidiary, site), contact maps, account plans with goals and tasks, opportunity tracking and profitability by customer. For logistics companies, [CrmLogistics](/en/products/crmlogistics) links customer management with orders and transport; for specific needs, consider [custom enterprise software](/en/solutions/custom-enterprise-software).
+
+      ## Frequently asked questions
+
+      ### How many accounts should one key account manager handle?
+
+      It depends on complexity. The larger the account and the more touchpoints, the fewer accounts per person. Estimate the time needed for planning, reviews and coordination before deciding.
+
+      ### Does a mid-sized company need a dedicated KAM role?
+
+      Not necessarily. Start by assigning an experienced salesperson to a few strategic accounts, with an account plan and an executive sponsor.
+
+      ### How should key account managers be rewarded?
+
+      Combine revenue, margin and long-term relationship goals. Paying only on this period's sales tends to encourage excessive discounting.
+
+      ## Next steps
+
+      List your highest-revenue customers, score them on the four criteria above and pick a few to pilot account plans next quarter. If you need a CRM that supports account hierarchies, relationship maps and account plans, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-crm-data-quality
+  category: crm
+  date: "2025-09-22"
+  sort: 216
+  cover: /images/blog/crm-data-quality.webp
+  coverIcon: Database
+  vi:
+    slug: lam-sach-du-lieu-khach-hang-crm
+    title: "Làm sạch và giữ chất lượng dữ liệu khách hàng trong CRM: quy trình và quy tắc thực tế"
+    seoTitle: "Làm sạch dữ liệu khách hàng CRM và giữ chất lượng lâu dài"
+    seoDescription: "Làm sạch dữ liệu khách hàng trong CRM: đo chất lượng, gộp bản ghi trùng, chuẩn hóa trường thông tin, chặn lỗi ngay khi nhập và phân công người chịu trách nhiệm."
+    summary: "CRM đầy bản ghi trùng, số điện thoại sai và công ty không rõ người phụ trách sẽ khiến mọi báo cáo mất giá trị. Bài viết hướng dẫn làm sạch một lần và giữ sạch lâu dài."
+    tags: "Dữ liệu khách hàng, CRM, Chất lượng dữ liệu, Gộp trùng, Quản trị dữ liệu"
+    figure:
+      type: cycle
+      title: "Vòng duy trì chất lượng dữ liệu khách hàng trong CRM"
+      alt: "Sơ đồ vòng lặp chất lượng dữ liệu CRM: đo lường chất lượng, làm sạch và gộp trùng, chuẩn hóa nhập liệu, giao người chịu trách nhiệm, giám sát định kỳ"
+      caption: "Làm sạch một lần chỉ là điểm bắt đầu; dữ liệu chỉ giữ được chất lượng khi có quy tắc nhập liệu, người chịu trách nhiệm và giám sát đều đặn."
+      items:
+        - { title: "Đo chất lượng", text: "Đếm bản ghi trùng, thiếu trường, sai định dạng, quá cũ" }
+        - { title: "Làm sạch, gộp trùng", text: "Gộp bản ghi trùng, sửa lỗi, lưu trữ bản ghi không dùng" }
+        - { title: "Chuẩn hóa nhập liệu", text: "Danh mục chọn sẵn, kiểm tra định dạng, cảnh báo trùng" }
+        - { title: "Người chịu trách nhiệm", text: "Mỗi khách hàng có người sở hữu, mỗi trường có chuẩn" }
+        - { title: "Giám sát định kỳ", text: "Báo cáo chất lượng hằng tháng theo nhóm và cá nhân" }
+    body: |
+      Một CRM chỉ hữu ích khi dữ liệu trong đó đáng tin. Khi cùng một khách hàng xuất hiện ba lần với ba cách viết tên khác nhau, khi số điện thoại sai, người liên hệ đã nghỉ việc từ lâu và không ai biết công ty nào đang do ai phụ trách, thì báo cáo pipeline, phân khúc khách hàng hay chiến dịch chăm sóc đều trở nên sai lệch. **Làm sạch dữ liệu khách hàng trong CRM** vì vậy không phải là việc dọn dẹp một lần, mà là một quy trình cần được thiết kế để dữ liệu giữ được chất lượng theo thời gian.
+
+      Bài viết dành cho giám đốc kinh doanh, trưởng bộ phận vận hành bán hàng và người phụ trách hệ thống CRM. Nguyên tắc quản trị dữ liệu danh mục nói chung đã có trong bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc); ở đây chúng ta đi vào các vấn đề cụ thể của dữ liệu khách hàng và người liên hệ.
+
+      ![Sơ đồ vòng duy trì chất lượng dữ liệu khách hàng trong CRM gồm đo lường, làm sạch và gộp trùng, chuẩn hóa nhập liệu, người chịu trách nhiệm và giám sát](/images/blog/crm-data-quality-vi.webp)
+
+      ## Dữ liệu CRM "bẩn" trông như thế nào
+
+      Các vấn đề thường gặp có thể chia thành năm nhóm:
+
+      | Vấn đề | Ví dụ | Hậu quả |
+      |---|---|---|
+      | Trùng lặp | Một công ty có nhiều bản ghi do nhiều người tạo | Hai nhân viên cùng chăm một khách, báo cáo doanh thu bị chia nhỏ |
+      | Thiếu thông tin | Không có ngành, quy mô, tỉnh thành, người phụ trách | Không phân khúc được, không giao việc được |
+      | Sai định dạng | Số điện thoại thiếu số, email gõ sai, mã số thuế lẫn ký tự | Liên hệ thất bại, khó đối chiếu với hệ thống kế toán |
+      | Lỗi thời | Người liên hệ đã nghỉ, địa chỉ cũ, công ty đã giải thể | Chiến dịch gửi sai người, lãng phí công sức |
+      | Không nhất quán | Cùng một ngành được ghi theo nhiều cách khác nhau | Báo cáo theo ngành không cộng được |
+
+      Hầu hết các vấn đề này không do một người cẩu thả mà do hệ thống cho phép nhập tự do, nhiều nguồn dữ liệu đổ về mà không kiểm tra, và không có ai chịu trách nhiệm.
+
+      ## Bước 1: Đo chất lượng dữ liệu hiện tại
+
+      Trước khi làm sạch, hãy đo để biết vấn đề nằm ở đâu và để có mốc so sánh sau này. Một vài phép đo đơn giản:
+
+      - Số bản ghi công ty có khả năng trùng, dựa trên tên chuẩn hóa, mã số thuế, số điện thoại hoặc tên miền email.
+      - Số bản ghi thiếu các trường quan trọng như người phụ trách, ngành, khu vực.
+      - Số người liên hệ không có email hoặc số điện thoại hợp lệ.
+      - Số khách hàng không có hoạt động nào trong một khoảng thời gian dài.
+
+      Chia kết quả theo nguồn dữ liệu (nhập tay, form website, nhập từ file, đồng bộ từ hệ thống khác) và theo nhóm kinh doanh. Thường bạn sẽ thấy phần lớn vấn đề đến từ một vài nguồn cụ thể.
+
+      ## Bước 2: Làm sạch và gộp bản ghi trùng
+
+      Gộp trùng là phần tốn công nhất và cần cẩn trọng vì gộp sai rất khó gỡ. Một số nguyên tắc:
+
+      1. **Chọn khóa nhận diện theo thứ tự tin cậy:** mã số thuế cho doanh nghiệp, sau đó là tên chuẩn hóa kết hợp tỉnh thành, rồi tới số điện thoại hoặc tên miền email.
+      2. **Chọn bản ghi gốc:** thường là bản ghi có nhiều giao dịch và hoạt động nhất, hoặc bản ghi đã liên kết với hệ thống kế toán.
+      3. **Quy tắc giữ giá trị:** với mỗi trường, quy định giữ giá trị mới nhất, giá trị từ nguồn tin cậy hơn hay giá trị do người phụ trách xác nhận.
+      4. **Chuyển toàn bộ lịch sử:** cơ hội, hoạt động, ghi chú, người liên hệ của bản ghi phụ phải chuyển về bản ghi gốc.
+      5. **Lưu vết:** ghi nhận đã gộp những gì để có thể kiểm tra lại.
+
+      Với các trường hợp chắc chắn, có thể gộp hàng loạt bằng công cụ. Với các trường hợp chưa chắc, hãy đưa vào danh sách để người phụ trách khách hàng xác nhận. Đừng xóa bản ghi không còn dùng; hãy chuyển sang trạng thái lưu trữ để giữ lịch sử.
+
+      ## Bước 3: Chặn dữ liệu bẩn ngay từ khi nhập
+
+      Làm sạch mà không thay đổi cách nhập thì vài tháng sau dữ liệu lại bẩn như cũ. Các biện pháp ngăn chặn hiệu quả:
+
+      - **Danh mục chọn sẵn** cho ngành, khu vực, nguồn khách hàng thay vì gõ tự do.
+      - **Kiểm tra định dạng** số điện thoại, email, mã số thuế ngay khi lưu.
+      - **Cảnh báo trùng** khi tạo mới: hiển thị các bản ghi tương tự để người dùng chọn thay vì tạo thêm.
+      - **Trường bắt buộc có chọn lọc:** chỉ bắt buộc những trường thực sự cần cho công việc tiếp theo.
+      - **Kiểm soát dữ liệu nhập từ file** và từ các form, kênh tự động, đi qua cùng bộ quy tắc như nhập tay.
+
+      Khi dữ liệu khách hàng đến từ nhiều kênh như website, mạng xã hội, tổng đài, việc hợp nhất cần có quy tắc chung. Bài [hợp nhất dữ liệu khách hàng đa kênh](/vi/kien-thuc/hop-nhat-du-lieu-khach-hang-da-kenh) trình bày chi tiết hơn.
+
+      ## Bước 4: Giao người chịu trách nhiệm
+
+      Dữ liệu không có chủ sẽ xuống cấp. Hãy phân rõ:
+
+      - **Người phụ trách khách hàng** chịu trách nhiệm thông tin của các khách hàng được giao: người liên hệ, trạng thái, ghi chú.
+      - **Người quản trị dữ liệu CRM** (có thể là bộ phận vận hành bán hàng) đặt chuẩn, quản lý danh mục, xử lý gộp trùng và báo cáo chất lượng.
+      - **Trưởng nhóm kinh doanh** đưa chất lượng dữ liệu vào nội dung rà soát định kỳ với nhân viên.
+
+      Khi nhân viên nghỉ việc, danh sách khách hàng của họ phải được chuyển giao ngay cho người khác, kèm việc rà soát thông tin người liên hệ.
+
+      ## Đồng bộ với kế toán và các hệ thống khác
+
+      Dữ liệu khách hàng hiếm khi chỉ nằm trong CRM. Phần mềm kế toán, ERP, hệ thống giao hàng đều có danh sách khách hàng riêng, và nếu mỗi nơi tự tạo bản ghi, sự lệch nhau là điều chắc chắn. Hãy thống nhất:
+
+      - **Hệ thống nào là nguồn gốc** cho từng loại thông tin: ví dụ CRM cho người liên hệ và trạng thái kinh doanh, kế toán cho thông tin xuất hóa đơn và công nợ.
+      - **Một mã khách hàng chung** được dùng xuyên suốt, để mọi hệ thống nhận ra cùng một khách.
+      - **Chiều đồng bộ và tần suất**, cùng cách xử lý khi hai bên có giá trị khác nhau.
+
+      Kết nối các hệ thống qua [tích hợp API](/vi/kien-thuc/tich-hop-he-thong-qua-api) giúp loại bỏ việc nhập lại thủ công, vốn là một nguồn lỗi lớn.
+
+      ## Bước 5: Giám sát và cải tiến liên tục
+
+      Lặp lại các phép đo ở bước 1 hằng tháng, hiển thị trên một dashboard đơn giản theo nhóm và cá nhân. Một vài thực hành hữu ích:
+
+      - Danh sách việc cần làm hằng tuần cho từng người: bản ghi thiếu thông tin, nghi trùng, lâu không cập nhật.
+      - Rà soát người liên hệ định kỳ với khách hàng lớn, ví dụ trong mỗi buổi gặp gỡ định kỳ.
+      - Công nhận các nhóm có dữ liệu tốt, thay vì chỉ nhắc nhở nhóm có dữ liệu kém.
+
+      Các công cụ [AI và tự động hóa](/vi/giai-phap/ai-automation) có thể hỗ trợ phát hiện trùng lặp theo tên viết khác nhau, chuẩn hóa địa chỉ hoặc gợi ý cập nhật thông tin, nhưng quyết định gộp hoặc sửa với khách hàng quan trọng vẫn nên có người xác nhận.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên làm sạch dữ liệu trước hay sau khi chuyển sang CRM mới?
+
+      Trước. Chuyển dữ liệu bẩn sang hệ thống mới chỉ chuyển vấn đề đi chỗ khác và làm người dùng mất niềm tin vào hệ thống ngay từ đầu.
+
+      ### Có nên xóa khách hàng không còn hoạt động?
+
+      Không nên xóa. Hãy chuyển sang trạng thái lưu trữ hoặc ngừng hoạt động để giữ lịch sử giao dịch và tránh tạo lại bản ghi trùng sau này.
+
+      ### Làm sao để nhân viên kinh doanh chịu cập nhật dữ liệu?
+
+      Giảm thao tác nhập, chỉ bắt buộc những trường thật sự cần, và cho họ thấy dữ liệu tốt giúp chính họ, ví dụ danh sách khách cần chăm sóc được tạo tự động.
+
+      ## Bước tiếp theo
+
+      Hãy chạy thử các phép đo ở bước 1 trên dữ liệu hiện tại và chọn một nhóm vấn đề có ảnh hưởng lớn nhất để xử lý trước, thường là bản ghi trùng của khách hàng đang giao dịch. Nếu bạn đang cân nhắc một CRM có sẵn quy tắc kiểm tra trùng và chuẩn hóa dữ liệu, ví dụ [CrmLogistics](/vi/san-pham/crmlogistics) cho doanh nghiệp logistics, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: crm-data-quality
+    title: "Keeping CRM customer data clean and reliable: a practical process"
+    seoTitle: "CRM data quality: clean customer data and keep it clean"
+    seoDescription: "Improve CRM data quality: measure the problem, merge duplicates, standardise fields, block bad data at entry and give every record and field a clear owner."
+    summary: "Duplicates, wrong phone numbers and accounts with no owner make every CRM report unreliable. Learn how to clean customer data once and keep it clean for the long term."
+    tags: "CRM data quality, Customer data, Deduplication, Data governance, CRM"
+    figure:
+      type: cycle
+      title: "The CRM customer data quality loop"
+      alt: "Cycle diagram of CRM data quality: measure quality, clean and merge duplicates, standardise data entry, assign owners and monitor every month"
+      caption: "A one-off clean-up is only the start; data stays reliable when entry rules, clear owners and regular monitoring are in place."
+      items:
+        - { title: "Measure quality", text: "Count duplicates, missing fields, bad formats, stale records" }
+        - { title: "Clean and merge", text: "Merge duplicates, fix errors, archive unused records" }
+        - { title: "Standardise entry", text: "Picklists, format checks and duplicate warnings" }
+        - { title: "Assign owners", text: "Every account has an owner, every field a standard" }
+        - { title: "Monitor regularly", text: "Monthly quality reports by team and by person" }
+    body: |
+      A CRM is only as useful as the data inside it. When the same customer appears three times under three spellings, phone numbers are wrong, contacts left the company long ago and nobody knows who owns which account, pipeline reports, segmentation and campaigns all become unreliable. **Keeping CRM customer data clean** is therefore not a one-time tidy-up but a process designed to keep quality high over time.
+
+      This article is for sales directors, sales operations managers and CRM administrators. General principles of master data are covered in [master data governance](/en/insights/master-data-governance); here we deal with the specific problems of customer and contact data.
+
+      ![Cycle diagram of CRM customer data quality covering measurement, cleaning and merging duplicates, standardised entry, ownership and monitoring](/images/blog/crm-data-quality-en.webp)
+
+      ## What dirty CRM data looks like
+
+      Typical problems fall into five groups:
+
+      | Problem | Example | Consequence |
+      |---|---|---|
+      | Duplicates | One company has several records created by different people | Two reps chase the same customer; revenue is split across records |
+      | Missing data | No industry, size, region or owner | No segmentation, no task assignment |
+      | Bad formats | Phone numbers missing digits, mistyped emails, tax IDs with stray characters | Failed contact, hard to match with accounting |
+      | Stale data | Contacts who left, old addresses, closed companies | Campaigns reach the wrong people |
+      | Inconsistency | The same industry recorded in several ways | Reports by industry do not add up |
+
+      Most of these problems are not caused by careless individuals. They come from free-text entry, multiple data sources flowing in without checks, and the absence of anyone accountable.
+
+      ## Step 1: Measure current data quality
+
+      Measure before cleaning, so you know where the problems are and have a baseline. Simple measures:
+
+      - Company records that are likely duplicates, based on normalised name, tax ID, phone or email domain.
+      - Records missing key fields such as owner, industry or region.
+      - Contacts without a valid email or phone number.
+      - Customers with no activity for a long period.
+
+      Break the results down by source (manual entry, web forms, file imports, integrations) and by sales team. Usually most issues come from a few specific sources.
+
+      ## Step 2: Clean and merge duplicates
+
+      Merging takes the most effort and demands care, because a wrong merge is hard to undo. Some rules:
+
+      1. **Rank matching keys by reliability:** tax ID for companies first, then normalised name plus province, then phone or email domain.
+      2. **Choose a surviving record:** usually the one with most transactions and activity, or the one already linked to accounting.
+      3. **Define field rules:** for each field, keep the most recent value, the value from the more trusted source, or the value confirmed by the owner.
+      4. **Move all history:** opportunities, activities, notes and contacts move to the surviving record.
+      5. **Keep an audit trail** of what was merged.
+
+      Clear-cut cases can be merged in bulk. Uncertain ones go to a review list for the account owner to confirm. Do not delete unused records; archive them to keep history.
+
+      ## Step 3: Stop bad data at the point of entry
+
+      Cleaning without changing how data is entered means the mess returns within months. Effective preventive measures:
+
+      - **Picklists** for industry, region and lead source instead of free text.
+      - **Format validation** for phone numbers, emails and tax IDs on save.
+      - **Duplicate warnings** when creating records, showing similar records so users pick one instead of adding another.
+      - **Selective required fields:** require only what the next step genuinely needs.
+      - **The same rules for imports**, web forms and automated channels as for manual entry.
+
+      When customer data comes from many channels such as the website, social media and the call centre, merging needs shared rules. See [omnichannel customer data](/en/insights/omnichannel-customer-data) for more.
+
+      ## Step 4: Assign ownership
+
+      Data without an owner decays. Make responsibilities explicit:
+
+      - **Account owners** maintain their accounts' contacts, status and notes.
+      - **A CRM data steward**, often in sales operations, sets standards, manages picklists, handles merges and reports on quality.
+      - **Sales team leads** include data quality in regular reviews with their reps.
+
+      When someone leaves, their accounts must be reassigned immediately, together with a review of contact details.
+
+      ## Keeping CRM aligned with accounting and other systems
+
+      Customer data rarely lives only in the CRM. Accounting, ERP and delivery systems all keep their own customer lists, and if each creates its own records, mismatches are guaranteed. Agree on:
+
+      - **The system of record** for each type of information: for example, the CRM for contacts and sales status, accounting for billing details and balances.
+      - **One shared customer ID** used across systems, so every system recognises the same customer.
+      - **Sync direction and frequency**, and what happens when two systems hold different values.
+
+      Connecting systems through [API integration](/en/insights/system-integration-with-apis) removes manual re-keying, which is itself a major source of errors. It also means that a correction made once, in the system of record, flows everywhere else instead of being fixed in one place and left wrong in three others.
+
+      ## Step 5: Monitor and improve continuously
+
+      Repeat the step 1 measures monthly and show them on a simple dashboard by team and by person. Useful habits:
+
+      - A weekly to-do list per rep: incomplete records, suspected duplicates, records not updated for a long time.
+      - Periodic contact reviews with major customers, for example during each business review.
+      - Recognition for teams with good data, not just reminders for teams with poor data.
+
+      [AI and automation](/en/solutions/ai-automation) can help detect duplicates with different spellings, standardise addresses or suggest updates, but merges and corrections for important customers should still be confirmed by a person.
+
+      ## Frequently asked questions
+
+      ### Should we clean data before or after moving to a new CRM?
+
+      Before. Migrating dirty data just moves the problem and destroys user trust in the new system from day one.
+
+      ### Should inactive customers be deleted?
+
+      No. Archive or deactivate them to keep transaction history and avoid creating duplicates later.
+
+      ### How do we get salespeople to keep data updated?
+
+      Reduce data entry, require only what is truly needed and show them how good data helps them, for example through automatically generated follow-up lists.
+
+      ## Next steps
+
+      Run the step 1 measures on your current data and pick the problem with the biggest impact to fix first, usually duplicates among active customers. If you are considering a CRM with built-in duplicate checks and data standardisation, such as [CrmLogistics](/en/products/crmlogistics) for logistics companies, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-complaint-and-ticket-management
+  category: crm
+  date: "2025-09-25"
+  sort: 217
+  cover: /images/blog/complaint-and-ticket-management.webp
+  coverIcon: Headset
+  vi:
+    slug: quan-ly-khieu-nai-va-yeu-cau-khach-hang
+    title: "Quản lý khiếu nại và yêu cầu hỗ trợ khách hàng bằng ticket: quy trình, SLA và phân tích"
+    seoTitle: "Quản lý khiếu nại khách hàng bằng ticket và SLA"
+    seoDescription: "Quản lý khiếu nại và yêu cầu khách hàng bằng ticket: tiếp nhận đa kênh, phân loại, mức ưu tiên, SLA, chuyển cấp, đóng ticket và phân tích nguyên nhân gốc."
+    summary: "Khiếu nại qua điện thoại, tin nhắn, email rồi rơi mất là chuyện thường gặp. Bài viết hướng dẫn xây dựng hệ thống ticket từ tiếp nhận, phân loại, SLA đến phân tích nguyên nhân gốc."
+    tags: "Quản lý khiếu nại, Ticket, SLA, Chăm sóc khách hàng, CRM"
+    figure:
+      type: steps
+      title: "Vòng đời một ticket khiếu nại khách hàng"
+      alt: "Sơ đồ sáu bước quản lý khiếu nại bằng ticket: tiếp nhận đa kênh, phân loại và ưu tiên, phân công theo SLA, xử lý và phản hồi, đóng ticket, phân tích nguyên nhân"
+      caption: "Mỗi yêu cầu, dù đến từ kênh nào, đều trở thành một ticket có người phụ trách, thời hạn và kết quả được ghi nhận."
+      items:
+        - { title: "Tiếp nhận đa kênh", text: "Điện thoại, email, chat, form web đổ về một hàng đợi" }
+        - { title: "Phân loại, ưu tiên", text: "Loại yêu cầu, sản phẩm, mức độ ảnh hưởng, khách hàng" }
+        - { title: "Phân công theo SLA", text: "Giao đúng nhóm, đặt hạn phản hồi và hạn giải quyết" }
+        - { title: "Xử lý và phản hồi", text: "Cập nhật tiến độ cho khách, chuyển cấp khi cần" }
+        - { title: "Đóng ticket", text: "Khách xác nhận, ghi kết quả, xin đánh giá nhanh" }
+        - { title: "Phân tích nguyên nhân", text: "Tìm lỗi lặp lại, chuyển cho bộ phận liên quan sửa gốc" }
+    body: |
+      Khách hàng gọi điện báo hàng giao thiếu, nhân viên hứa sẽ kiểm tra rồi quên. Một khách khác nhắn tin qua ứng dụng chat cho nhân viên kinh doanh, nhưng người này đang nghỉ phép. Một email khiếu nại gửi tới hộp thư chung, ba người cùng đọc và ai cũng nghĩ người khác sẽ trả lời. Đây là những tình huống phổ biến khi doanh nghiệp chưa có hệ thống **quản lý khiếu nại và yêu cầu hỗ trợ khách hàng bằng ticket**. Ticket không phải là thủ tục rườm rà; nó là cách đảm bảo mỗi yêu cầu có người chịu trách nhiệm, có thời hạn và không bị rơi.
+
+      Bài viết dành cho trưởng bộ phận chăm sóc khách hàng, giám đốc vận hành và chủ doanh nghiệp có nhiều yêu cầu từ khách. Phần chăm sóc chủ động sau bán đã có trong bài [chăm sóc khách hàng sau bán](/vi/kien-thuc/cham-soc-khach-hang-sau-ban); bài này tập trung vào yêu cầu và khiếu nại do khách gửi đến.
+
+      ![Sơ đồ vòng đời ticket khiếu nại khách hàng từ tiếp nhận đa kênh, phân loại, phân công theo SLA, xử lý, đóng ticket đến phân tích nguyên nhân](/images/blog/complaint-and-ticket-management-vi.webp)
+
+      ## Ticket là gì và vì sao cần
+
+      Ticket là một bản ghi cho mỗi yêu cầu của khách, chứa: ai gửi, gửi qua kênh nào, nội dung là gì, thuộc loại nào, ai đang xử lý, hạn xử lý, các trao đổi đã diễn ra và kết quả cuối cùng. Lợi ích rõ nhất:
+
+      - **Không mất yêu cầu:** mọi kênh đổ về một nơi, có trạng thái rõ ràng.
+      - **Rõ trách nhiệm:** mỗi ticket có một người phụ trách tại mỗi thời điểm.
+      - **Khách hàng được cập nhật:** nhận thông báo khi ticket được tiếp nhận, chuyển trạng thái, hoàn tất.
+      - **Có dữ liệu để cải tiến:** biết loại vấn đề nào lặp lại, sản phẩm nào gây nhiều khiếu nại, khâu nào xử lý chậm.
+
+      ## Tiếp nhận đa kênh về một hàng đợi
+
+      Khách hàng sẽ liên hệ qua kênh thuận tiện cho họ, không phải kênh doanh nghiệp mong muốn. Vì vậy hệ thống cần gom về một hàng đợi chung:
+
+      - **Email** gửi tới địa chỉ hỗ trợ tự động tạo ticket.
+      - **Tổng đài** cho phép nhân viên tạo ticket ngay trong cuộc gọi, gắn với hồ sơ khách.
+      - **Chat và mạng xã hội** được kết nối hoặc ít nhất có quy trình tạo ticket thủ công.
+      - **Form trên website hoặc cổng khách hàng** cho phép khách tự gửi yêu cầu và theo dõi trạng thái.
+      - **Nhân viên kinh doanh, giao hàng** nhận phản ánh trực tiếp cũng tạo ticket thay vì xử lý ngầm.
+
+      Quy tắc quan trọng: nếu một yêu cầu không có ticket, nó coi như chưa được tiếp nhận. Quy tắc này phải được áp dụng cho cả những người ngoài bộ phận chăm sóc khách hàng.
+
+      ## Phân loại, mức ưu tiên và SLA
+
+      Phân loại tốt giúp giao đúng người và đo đúng vấn đề. Một bộ phân loại tối thiểu gồm: loại yêu cầu (khiếu nại, hỏi thông tin, yêu cầu thay đổi, sự cố kỹ thuật), sản phẩm hoặc dịch vụ liên quan và mức độ ảnh hưởng.
+
+      Mức ưu tiên nên kết hợp mức độ ảnh hưởng và nhóm khách hàng:
+
+      | Mức ưu tiên | Ví dụ tình huống | Hạn phản hồi đầu tiên | Hạn giải quyết |
+      |---|---|---|---|
+      | Khẩn cấp | Hoạt động của khách bị gián đoạn, nhiều khách cùng ảnh hưởng | Rất ngắn, trong giờ | Theo giờ |
+      | Cao | Giao hàng sai, lỗi ảnh hưởng một khách quan trọng | Ngắn | Trong vài ngày làm việc |
+      | Trung bình | Lỗi nhỏ có cách xử lý tạm, yêu cầu thay đổi | Trong ngày làm việc | Theo kế hoạch |
+      | Thấp | Hỏi thông tin, góp ý | Trong ngày làm việc | Linh hoạt |
+
+      Con số cụ thể của SLA do doanh nghiệp tự đặt dựa trên năng lực và cam kết với khách. Điều quan trọng là SLA được cấu hình trên hệ thống, đồng hồ chạy tự động, có cảnh báo trước khi quá hạn và báo cáo tỷ lệ đạt SLA theo nhóm.
+
+      ## Phân công, chuyển cấp và phối hợp liên phòng ban
+
+      Nhiều khiếu nại không thể giải quyết trong bộ phận chăm sóc khách hàng: hàng lỗi cần kỹ thuật, giao sai cần kho và vận chuyển, sai hóa đơn cần kế toán. Hệ thống ticket nên hỗ trợ:
+
+      - **Phân công tự động** theo loại yêu cầu, sản phẩm, khu vực hoặc theo luân phiên.
+      - **Chuyển cấp** khi sắp quá hạn hoặc khi cần quyền quyết định cao hơn, ví dụ đổi trả ngoài chính sách.
+      - **Ticket con hoặc việc liên kết** giao cho các phòng ban khác, nhưng người phụ trách chính vẫn giữ liên lạc với khách.
+      - **Ghi chú nội bộ** tách biệt với nội dung trả lời khách.
+
+      Nguyên tắc "một đầu mối với khách" rất quan trọng: khách không phải giải thích lại vấn đề cho nhiều người khác nhau.
+
+      ## Đóng ticket và lắng nghe phản hồi
+
+      Ticket chỉ nên đóng khi vấn đề đã được giải quyết và khách được thông báo. Với khiếu nại, nên có bước khách xác nhận hoặc tự động đóng sau một thời gian nếu khách không phản hồi. Khi đóng, ghi lại nguyên nhân và cách xử lý bằng danh mục chọn sẵn, không chỉ bằng văn bản tự do, để có thể phân tích sau này.
+
+      Một câu hỏi đánh giá ngắn sau khi đóng ticket giúp đo mức độ hài lòng với từng lần xử lý. Đừng gửi bảng hỏi dài; một câu chấm điểm và một ô góp ý là đủ.
+
+      ## Chỉ số đo hiệu quả xử lý yêu cầu
+
+      Một bảng theo dõi gọn cho trưởng bộ phận nên có:
+
+      - **Số ticket mới, đã đóng và tồn đọng** theo tuần, để thấy khối lượng có vượt năng lực hay không.
+      - **Tỷ lệ đạt SLA** phản hồi và giải quyết, theo nhóm và theo mức ưu tiên.
+      - **Tỷ lệ giải quyết ngay lần đầu**, không cần chuyển tiếp hay mở lại.
+      - **Thời gian xử lý trung bình** theo loại yêu cầu.
+      - **Điểm hài lòng** sau khi đóng ticket.
+
+      Đừng chỉ đo tốc độ. Nếu nhân viên bị đánh giá chủ yếu bằng thời gian đóng ticket, họ có xu hướng đóng vội rồi để khách mở lại. Hãy cân bằng tốc độ với chất lượng và mức độ hài lòng.
+
+      ## Phân tích nguyên nhân gốc để giảm khiếu nại
+
+      Mục tiêu cuối cùng không phải là xử lý khiếu nại nhanh hơn mà là có ít khiếu nại hơn. Hằng tháng, hãy xem:
+
+      - Những loại vấn đề nào lặp lại nhiều nhất, liên quan đến sản phẩm, khu vực hay nhà cung cấp nào.
+      - Ticket nào bị mở lại, cho thấy lần xử lý đầu chưa triệt để.
+      - Khâu nào làm chậm thời gian giải quyết.
+
+      Đưa các vấn đề lặp lại cho bộ phận chịu trách nhiệm kèm dữ liệu cụ thể, và theo dõi đến khi nguyên nhân được khắc phục. Dữ liệu ticket cũng là đầu vào quan trọng cho [giữ chân khách hàng B2B](/vi/kien-thuc/giu-chan-khach-hang-b2b), vì khiếu nại tăng thường là tín hiệu sớm của nguy cơ mất khách. Các công cụ [AI trong chăm sóc khách hàng](/vi/kien-thuc/ai-trong-cham-soc-khach-hang) có thể hỗ trợ phân loại ticket tự động, gợi ý câu trả lời và tóm tắt các chủ đề khiếu nại nổi bật.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhỏ có cần hệ thống ticket không?
+
+      Nếu yêu cầu đến từ nhiều kênh và nhiều người cùng xử lý, có. Có thể bắt đầu đơn giản với một hộp thư chung tạo ticket và vài loại phân loại cơ bản.
+
+      ### Ticket nên nằm trong CRM hay một phần mềm riêng?
+
+      Nên gắn với hồ sơ khách hàng trên CRM để nhân viên kinh doanh thấy được vấn đề của khách. Nếu dùng phần mềm riêng, cần tích hợp để hai bên chia sẻ dữ liệu.
+
+      ### Xử lý thế nào với khiếu nại gửi trực tiếp cho lãnh đạo?
+
+      Lãnh đạo chuyển cho bộ phận chăm sóc khách hàng tạo ticket và theo dõi như mọi yêu cầu khác, có thể đặt mức ưu tiên cao. Như vậy mọi khiếu nại đều được ghi nhận và phân tích.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê tất cả các kênh khách hàng đang dùng để gửi yêu cầu và xem có bao nhiêu kênh chưa được ghi nhận vào một nơi chung. Đó là điểm bắt đầu. Với doanh nghiệp logistics, [CrmLogistics](/vi/san-pham/crmlogistics) gắn yêu cầu của khách với đơn hàng và vận chuyển; để thiết kế quy trình ticket phù hợp với doanh nghiệp của bạn, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: complaint-and-ticket-management
+    title: "Managing customer complaints and support requests with tickets: process, SLAs and analysis"
+    seoTitle: "Customer complaint management with tickets and SLAs"
+    seoDescription: "Manage customer complaints and support requests with tickets: one queue for all channels, priorities, SLAs, escalation, closure and root-cause analysis."
+    summary: "Complaints arriving by phone, chat and email and then getting lost is all too common. Learn how to build a ticketing process from intake and triage to SLAs and root-cause analysis."
+    tags: "Complaint management, Ticketing, SLA, Customer service, CRM"
+    figure:
+      type: steps
+      title: "The life cycle of a customer complaint ticket"
+      alt: "Diagram of six ticket management steps: multichannel intake, categorise and prioritise, assign with SLA, resolve and update, close, analyse root causes"
+      caption: "Every request, whatever the channel, becomes a ticket with an owner, a deadline and a recorded outcome."
+      items:
+        - { title: "Multichannel intake", text: "Phone, email, chat and web forms feed one queue" }
+        - { title: "Categorise, prioritise", text: "Request type, product, impact and customer tier" }
+        - { title: "Assign with SLA", text: "Route to the right team with response and resolution targets" }
+        - { title: "Resolve and update", text: "Keep the customer informed, escalate when needed" }
+        - { title: "Close the ticket", text: "Customer confirms, outcome recorded, quick feedback asked" }
+        - { title: "Root-cause analysis", text: "Spot recurring issues and hand them to owners to fix" }
+    body: |
+      A customer calls to report a short delivery; the agent promises to check and forgets. Another messages their salesperson on a chat app while that salesperson is on leave. A complaint lands in a shared inbox, three people read it and each assumes someone else will reply. These are typical symptoms of a company without **customer complaint and support request management with tickets**. A ticket is not bureaucracy; it is how you make sure every request has an owner, a deadline and never gets lost.
+
+      This article is for customer service managers, operations directors and owners of companies handling many customer requests. Proactive after-sales care is covered in [after-sales customer care](/en/insights/after-sales-customer-care); here we focus on requests and complaints that customers send to you.
+
+      ![Diagram of a customer complaint ticket life cycle from multichannel intake, triage and SLA-based assignment to resolution, closure and root-cause analysis](/images/blog/complaint-and-ticket-management-en.webp)
+
+      ## What a ticket is and why you need one
+
+      A ticket is a record for each customer request: who sent it, through which channel, what it says, its category, who is handling it, the deadline, the conversation so far and the final outcome. The main benefits:
+
+      - **Nothing gets lost:** every channel feeds one place with a clear status.
+      - **Clear accountability:** each ticket has one owner at any moment.
+      - **Customers stay informed:** they are notified when the ticket is received, updated and resolved.
+      - **Data for improvement:** you see which issues recur, which products cause complaints and where handling is slow.
+
+      ## One queue for every channel
+
+      Customers contact you through whatever is convenient for them, not the channel you prefer. So the system must pull everything into one queue:
+
+      - **Email** to the support address creates tickets automatically.
+      - **Phone** agents create tickets during the call, linked to the customer record.
+      - **Chat and social media** are connected, or at least have a manual ticket procedure.
+      - **Web forms or a customer portal** let customers submit and track requests themselves.
+      - **Sales and delivery staff** who hear complaints directly create a ticket instead of handling it quietly.
+
+      The key rule: if a request has no ticket, it has not been received. That rule must apply to people outside customer service too. Make ticket creation quick from a phone, so a driver or salesperson in the field can log a complaint in under a minute instead of promising to pass it on later.
+
+      ## Categories, priorities and SLAs
+
+      Good categories route tickets to the right people and measure the right problems. A minimum set covers request type (complaint, enquiry, change request, technical incident), the product or service involved and the level of impact.
+
+      Priority should combine impact and customer tier:
+
+      | Priority | Example | First response target | Resolution target |
+      |---|---|---|---|
+      | Critical | Customer operations stopped, many customers affected | Very short, within hours | Hours |
+      | High | Wrong delivery, defect affecting an important customer | Short | Within a few working days |
+      | Medium | Minor issue with a workaround, change request | Same working day | Planned |
+      | Low | Information request, suggestion | Same working day | Flexible |
+
+      The actual SLA values are yours to set based on capacity and customer commitments. What matters is that SLAs are configured in the system, clocks run automatically, alerts fire before breaches and SLA attainment is reported by team.
+
+      ## Assignment, escalation and cross-team work
+
+      Many complaints cannot be solved inside customer service: defects need technical staff, wrong deliveries need the warehouse and transport, billing errors need accounting. The ticketing system should support:
+
+      - **Automatic assignment** by request type, product, region or round-robin.
+      - **Escalation** when a deadline approaches or a higher authority is needed, such as a return outside policy.
+      - **Child tickets or linked tasks** for other departments, while the main owner keeps talking to the customer.
+      - **Internal notes** kept separate from customer-facing replies.
+
+      "One point of contact" matters: customers should never have to explain their problem again to several people.
+
+      ## Closing tickets and listening to feedback
+
+      Close a ticket only when the issue is resolved and the customer has been told. For complaints, ask the customer to confirm, or close automatically after a period without response. When closing, record cause and resolution from picklists, not just free text, so they can be analysed later.
+
+      A one-question rating after closure measures satisfaction with each case. Keep it short: one score and an optional comment box.
+
+      ## Indicators for request handling
+
+      A compact dashboard for the service manager should show:
+
+      - **New, closed and backlog tickets** each week, to see whether volume exceeds capacity.
+      - **SLA attainment** for response and resolution, by team and priority.
+      - **First-contact resolution**: tickets solved without transfer or reopening.
+      - **Average handling time** by request type.
+      - **Satisfaction score** after closure.
+
+      Do not measure speed alone. If agents are judged mainly on time to close, they tend to close too early and customers reopen. Balance speed with quality and satisfaction.
+
+      ## Root-cause analysis to reduce complaints
+
+      The real goal is not faster complaint handling but fewer complaints. Each month, look at:
+
+      - Which issue types recur most, and which products, regions or suppliers they involve.
+      - Which tickets were reopened, showing the first fix was incomplete.
+      - Which steps slow down resolution.
+
+      Hand recurring issues to the responsible department with concrete data and follow up until the cause is fixed. Ticket data also feeds [B2B customer retention](/en/insights/b2b-customer-retention), because rising complaints are often an early sign of churn. [AI in customer service](/en/insights/ai-in-customer-service) can help categorise tickets automatically, suggest replies and summarise trending complaint topics.
+
+      ## Frequently asked questions
+
+      ### Does a small company need a ticketing system?
+
+      If requests arrive through several channels and several people handle them, yes. Start simply with a shared inbox that creates tickets and a few basic categories.
+
+      ### Should tickets live in the CRM or in separate software?
+
+      Link them to the customer record in the CRM so salespeople can see customer issues. If you use separate software, integrate it so both sides share data.
+
+      ### What about complaints sent directly to senior management?
+
+      Leaders forward them to customer service to log as tickets and track like any other request, possibly at high priority. That way every complaint is recorded and analysed.
+
+      ## Next steps
+
+      List every channel customers use to reach you and check how many are not captured in one shared place. That is your starting point. For logistics companies, [CrmLogistics](/en/products/crmlogistics) links customer requests to orders and shipments; to design a ticketing process that fits your business, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-payroll-insurance-and-tax
+  category: hrm
+  date: "2025-09-28"
+  sort: 218
+  cover: /images/blog/payroll-insurance-and-tax.webp
+  coverIcon: Calculator
+  vi:
+    slug: quan-ly-bao-hiem-va-thue-tncn-trong-tinh-luong
+    title: "Quản lý bảo hiểm xã hội và thuế TNCN trong hệ thống tính lương: dữ liệu và đối chiếu"
+    seoTitle: "Bảo hiểm xã hội và thuế TNCN trong hệ thống tính lương"
+    seoDescription: "Quản lý bảo hiểm xã hội và thuế TNCN trong hệ thống tính lương: dữ liệu đầu vào, tham số theo ngày hiệu lực, biến động lao động, đối chiếu và quyết toán."
+    summary: "Sai sót về bảo hiểm và thuế TNCN thường lộ ra khi quyết toán, lúc sửa đã tốn kém. Bài viết hướng dẫn tổ chức dữ liệu, tham số, quy trình đối chiếu để hệ thống tính lương xử lý đúng."
+    tags: "Bảo hiểm xã hội, Thuế TNCN, Tính lương, HRM, Tuân thủ"
+    figure:
+      type: layers
+      title: "Năm lớp xử lý bảo hiểm và thuế TNCN trong hệ thống lương"
+      alt: "Sơ đồ năm lớp xử lý bảo hiểm xã hội và thuế TNCN trong hệ thống tính lương: dữ liệu nhân sự, tham số quy định, tính toán, đối chiếu và quyết toán năm"
+      caption: "Dữ liệu nhân sự đúng và tham số tách khỏi công thức là nền móng; đối chiếu hằng tháng giúp quyết toán cuối năm không còn bất ngờ."
+      items:
+        - { title: "Dữ liệu nhân sự", text: "Hợp đồng, mức lương đóng bảo hiểm, người phụ thuộc, cư trú" }
+        - { title: "Tham số theo quy định", text: "Tỷ lệ, mức trần, mức sàn, giảm trừ, biểu thuế có hiệu lực" }
+        - { title: "Tính toán hằng tháng", text: "Khấu trừ bảo hiểm, thu nhập chịu thuế, thuế tạm khấu trừ" }
+        - { title: "Đối chiếu và báo cáo", text: "Khớp với cơ quan bảo hiểm, kế toán, tờ khai thuế" }
+        - { title: "Quyết toán năm", text: "Tổng hợp thu nhập, quyết toán thay, cấp chứng từ khấu trừ" }
+    body: |
+      Trong mỗi kỳ lương, phần khiến bộ phận nhân sự và kế toán lo lắng nhất thường không phải là lương cơ bản hay phụ cấp, mà là các khoản bảo hiểm bắt buộc và thuế thu nhập cá nhân. Đây là phần gắn với nghĩa vụ pháp lý, thay đổi theo quy định và nếu sai thì thường chỉ lộ ra khi quyết toán hoặc khi có kiểm tra, lúc việc điều chỉnh đã tốn kém. **Quản lý bảo hiểm xã hội và thuế TNCN trong hệ thống tính lương** vì vậy cần được thiết kế cẩn thận từ dữ liệu đầu vào, tham số đến quy trình đối chiếu.
+
+      Bài viết dành cho kế toán trưởng, trưởng phòng nhân sự và người phụ trách C&B. Quy trình tự động hóa tính lương tổng thể đã được trình bày trong bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong); ở đây, chúng ta đi sâu vào riêng phần bảo hiểm và thuế. Lưu ý quan trọng: bài viết không nêu tỷ lệ, mức trần hay ngưỡng cụ thể vì các con số này do pháp luật quy định và có thể thay đổi. Doanh nghiệp cần áp dụng theo quy định hiện hành và kiểm tra với chuyên gia thuế, bảo hiểm hoặc cơ quan quản lý khi có thay đổi.
+
+      ![Sơ đồ năm lớp xử lý bảo hiểm xã hội và thuế TNCN trong hệ thống tính lương từ dữ liệu nhân sự, tham số, tính toán, đối chiếu đến quyết toán năm](/images/blog/payroll-insurance-and-tax-vi.webp)
+
+      ## Những sai sót thường gặp
+
+      Trước khi thiết kế hệ thống, hãy nhìn vào các lỗi hay xảy ra khi tính bằng bảng tính:
+
+      - Mức lương đóng bảo hiểm không được cập nhật khi nhân viên tăng lương hoặc thay đổi phụ cấp.
+      - Báo tăng, báo giảm lao động với cơ quan bảo hiểm chậm so với ngày vào làm, nghỉ việc thực tế.
+      - Áp dụng sai cách tính thuế cho nhân viên thử việc, cộng tác viên hoặc hợp đồng ngắn hạn.
+      - Không cập nhật người phụ thuộc mới đăng ký hoặc đã hết điều kiện giảm trừ.
+      - Gộp nhầm các khoản phụ cấp được miễn thuế với khoản chịu thuế, hoặc ngược lại.
+      - Thu nhập từ thưởng, truy lĩnh được ghi nhận sai kỳ.
+
+      Điểm chung của các lỗi này: chúng đến từ dữ liệu đầu vào và quy tắc phân loại, không phải từ phép tính. Vì vậy hệ thống tốt bắt đầu từ dữ liệu.
+
+      ## Lớp 1: Dữ liệu nhân sự làm nền
+
+      Hệ thống tính lương cần đọc được các thông tin sau cho mỗi nhân viên, có hiệu lực theo thời gian:
+
+      | Nhóm dữ liệu | Nội dung chính | Ảnh hưởng tới |
+      |---|---|---|
+      | Hợp đồng lao động | Loại hợp đồng, thời hạn, ngày hiệu lực | Đối tượng tham gia bảo hiểm, cách khấu trừ thuế |
+      | Lương và phụ cấp | Mức lương, các khoản phụ cấp, tính chất từng khoản | Mức lương đóng bảo hiểm, thu nhập chịu thuế |
+      | Bảo hiểm | Mã số bảo hiểm, nơi đăng ký khám chữa bệnh, lịch sử tham gia | Báo cáo với cơ quan bảo hiểm |
+      | Thuế | Mã số thuế cá nhân, tình trạng cư trú, cam kết nếu có | Cách tính thuế, chứng từ khấu trừ |
+      | Người phụ thuộc | Danh sách, thời gian bắt đầu và kết thúc giảm trừ | Giảm trừ gia cảnh |
+
+      Mọi thay đổi phải có ngày hiệu lực, không ghi đè giá trị cũ. Khi cần tính lại hoặc truy lĩnh cho kỳ trước, hệ thống dùng đúng dữ liệu của kỳ đó. Nếu doanh nghiệp đang bắt đầu số hóa hồ sơ, bài [số hóa hồ sơ nhân sự](/vi/kien-thuc/so-hoa-ho-so-nhan-su) hướng dẫn cách tổ chức dữ liệu này.
+
+      ## Lớp 2: Tham số theo quy định, tách khỏi công thức
+
+      Sai lầm phổ biến là "đóng cứng" tỷ lệ hay mức trần vào công thức Excel hoặc mã nguồn. Khi quy định thay đổi, phải sửa ở nhiều nơi và dễ sót. Cách đúng là quản lý tham số thành bảng riêng, mỗi giá trị có ngày hiệu lực:
+
+      - Tỷ lệ đóng các loại bảo hiểm bắt buộc của người lao động và người sử dụng lao động.
+      - Mức sàn và mức trần của tiền lương làm căn cứ đóng bảo hiểm.
+      - Mức giảm trừ gia cảnh cho bản thân và cho mỗi người phụ thuộc.
+      - Biểu thuế lũy tiến từng phần và tỷ lệ khấu trừ cố định cho các trường hợp áp dụng.
+      - Danh mục khoản thu nhập được miễn thuế hoặc không tính vào thu nhập chịu thuế, kèm giới hạn nếu có.
+
+      Khi quy định mới có hiệu lực, người phụ trách chỉ cần thêm một dòng tham số với ngày hiệu lực mới, sau khi đã được kế toán trưởng hoặc chuyên gia xác nhận. Kỳ lương trước vẫn dùng tham số cũ, kỳ sau tự động dùng tham số mới.
+
+      ## Lớp 3: Tính toán hằng tháng
+
+      Trình tự tính thường như sau:
+
+      1. Xác định mức lương làm căn cứ đóng bảo hiểm từ các khoản thuộc diện đóng, áp mức sàn, mức trần.
+      2. Tính phần bảo hiểm người lao động đóng (khấu trừ vào lương) và phần doanh nghiệp đóng (ghi nhận chi phí).
+      3. Tổng hợp thu nhập chịu thuế: lương, thưởng, phụ cấp chịu thuế, các khoản lợi ích khác; loại trừ các khoản miễn thuế.
+      4. Trừ các khoản giảm trừ: bảo hiểm bắt buộc, giảm trừ gia cảnh và các khoản khác theo quy định.
+      5. Áp biểu thuế hoặc tỷ lệ khấu trừ phù hợp với từng đối tượng để tính thuế tạm khấu trừ.
+
+      Hệ thống nên hiển thị chi tiết từng bước trên phiếu lương hoặc màn hình tra cứu, để nhân viên và kế toán kiểm tra được. Một con số cuối cùng không giải thích được là nơi khiếu nại bắt đầu. Hệ thống cũng nên tự động đánh dấu các ngoại lệ trước khi duyệt: nhân viên có mức lương đóng bảo hiểm thay đổi mà không có thay đổi hợp đồng, nhân viên mới chưa có mã số thuế, hoặc số thuế khấu trừ chênh lệch lớn so với tháng trước.
+
+      ## Lớp 4: Biến động lao động và đối chiếu
+
+      Bảo hiểm không chỉ là phép tính mà còn là hồ sơ với cơ quan bảo hiểm. Các biến động cần được theo dõi chặt:
+
+      - **Tăng lao động:** nhân viên mới đủ điều kiện tham gia, báo tăng kịp thời.
+      - **Giảm lao động:** nghỉ việc, nghỉ không lương dài ngày, nghỉ thai sản, báo giảm đúng kỳ.
+      - **Điều chỉnh mức đóng:** khi thay đổi lương hoặc phụ cấp thuộc diện đóng.
+      - **Chốt quá trình tham gia** khi nhân viên nghỉ việc.
+
+      Hằng tháng, hãy đối chiếu ba nguồn: số liệu bảo hiểm trên hệ thống lương, thông báo kết quả đóng từ cơ quan bảo hiểm và số liệu hạch toán của kế toán. Với thuế, đối chiếu số thuế đã khấu trừ trên bảng lương với tờ khai thuế khấu trừ của kỳ. Mọi chênh lệch được ghi lý do và xử lý ngay trong kỳ, không dồn đến cuối năm.
+
+      ## Lớp 5: Quyết toán năm
+
+      Nếu đối chiếu hằng tháng được làm đều đặn, quyết toán năm chủ yếu là tổng hợp. Hệ thống nên hỗ trợ:
+
+      - Tổng hợp thu nhập, giảm trừ và thuế đã khấu trừ của từng nhân viên trong năm.
+      - Xác định nhân viên đủ điều kiện ủy quyền quyết toán thay theo quy định hiện hành.
+      - Xuất dữ liệu phục vụ lập tờ khai quyết toán.
+      - Phát hành chứng từ khấu trừ thuế cho nhân viên, ưu tiên dạng điện tử.
+
+      Nhân viên cũng nên tự tra cứu được thu nhập và thuế của mình qua [cổng nhân viên tự phục vụ](/vi/kien-thuc/cong-nhan-vien-tu-phuc-vu), giúp giảm câu hỏi gửi tới bộ phận nhân sự trong mùa quyết toán.
+
+      ## Phân vai trò và kiểm soát
+
+      - **Nhân sự** chịu trách nhiệm dữ liệu hợp đồng, lương, người phụ thuộc và biến động lao động.
+      - **C&B hoặc kế toán lương** chạy bảng lương, kiểm tra ngoại lệ.
+      - **Kế toán trưởng** duyệt thay đổi tham số, đối chiếu với sổ sách và tờ khai.
+      - **Chuyên gia bên ngoài** tư vấn khi quy định thay đổi hoặc có tình huống đặc biệt.
+
+      Phân hệ tính lương của [HrOnline](/vi/san-pham/hronline) quản lý tham số bảo hiểm, thuế theo ngày hiệu lực và kết nối trực tiếp với hồ sơ, chấm công, giúp giảm nhập liệu lặp lại giữa các bước.
+
+      ## Câu hỏi thường gặp
+
+      ### Khi quy định thay đổi giữa năm thì xử lý thế nào?
+
+      Thêm tham số mới với ngày hiệu lực đúng theo văn bản, chạy thử trên một nhóm nhân viên, đối chiếu với tính tay trước khi áp dụng cho toàn bộ. Không sửa tham số cũ.
+
+      ### Nhân viên làm việc cho nhiều công ty con trong tập đoàn thì sao?
+
+      Mỗi pháp nhân có nghĩa vụ khai báo riêng, nên hệ thống cần tính theo từng pháp nhân, đồng thời theo dõi tổng thu nhập của nhân viên để hỗ trợ quyết toán đúng.
+
+      ### Có nên để nhân viên tự cập nhật người phụ thuộc trên hệ thống?
+
+      Có thể cho nhân viên đề xuất qua cổng tự phục vụ kèm giấy tờ, nhưng nhân sự phải kiểm tra và duyệt trước khi thông tin được dùng để tính thuế.
+
+      ## Bước tiếp theo
+
+      Hãy kiểm tra xem bảng lương hiện tại có đang đóng cứng tỷ lệ, mức trần hay mức giảm trừ trong công thức không, và lần đối chiếu bảo hiểm gần nhất phát hiện bao nhiêu chênh lệch. Đó là hai điểm cần cải thiện trước. Để xây dựng quy trình lương, bảo hiểm và thuế trên một hệ thống thống nhất, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: payroll-insurance-and-tax
+    title: "Handling social insurance and personal income tax in payroll systems"
+    seoTitle: "Social insurance and income tax in payroll systems"
+    seoDescription: "Handle social insurance and personal income tax in payroll: employee data, effective-dated parameters, workforce changes, monthly reconciliation and year-end."
+    summary: "Insurance and income tax errors usually surface at year-end, when fixing them is expensive. Learn how to organise data, parameters and reconciliation so your payroll system gets them right."
+    tags: "Social insurance, Personal income tax, Payroll, HRM, Compliance"
+    figure:
+      type: layers
+      title: "Five layers of insurance and income tax in payroll"
+      alt: "Layered diagram of social insurance and personal income tax in a payroll system: employee data, regulatory parameters, calculation, reconciliation, year-end"
+      caption: "Correct employee data and parameters kept apart from formulas form the foundation; monthly reconciliation removes year-end surprises."
+      items:
+        - { title: "Employee data", text: "Contracts, insurable salary, dependants, tax residency" }
+        - { title: "Regulatory parameters", text: "Rates, caps, floors, deductions and tax brackets by date" }
+        - { title: "Monthly calculation", text: "Insurance deductions, taxable income, tax withheld" }
+        - { title: "Reconcile and report", text: "Match insurance agency, accounting and tax returns" }
+        - { title: "Year-end finalisation", text: "Annual totals, finalisation on behalf, tax certificates" }
+    body: |
+      In every payroll run, what worries HR and finance most is rarely base salary or allowances. It is compulsory insurance and personal income tax. These carry legal obligations, change with regulations, and errors tend to surface only at year-end or during an inspection, when correcting them is costly. **Handling social insurance and personal income tax in payroll systems** therefore needs careful design, from input data and parameters to reconciliation.
+
+      This article is for chief accountants, HR managers and compensation and benefits specialists in Vietnam. The overall payroll automation flow is covered in [payroll automation](/en/insights/payroll-automation); here we go deeper into insurance and tax. Important: this article deliberately gives no rates, caps or thresholds, because these are set by law and change over time. Apply them under current regulations and confirm with tax or insurance specialists, or the authorities, whenever rules change.
+
+      ![Layered diagram of social insurance and personal income tax handling in payroll, from employee data and parameters to calculation, reconciliation and year-end](/images/blog/payroll-insurance-and-tax-en.webp)
+
+      ## Common errors
+
+      Before designing a system, look at what typically goes wrong in spreadsheets:
+
+      - The insurable salary is not updated when pay or allowances change.
+      - New hires and leavers are reported to the social insurance agency late.
+      - The wrong tax method is applied to probationers, freelancers or short-term contracts.
+      - New dependants are not added, or dependants who no longer qualify are not removed.
+      - Tax-exempt allowances are mixed up with taxable ones.
+      - Bonuses and back pay are recorded in the wrong period.
+
+      What these share: they come from input data and classification rules, not from arithmetic. A good system starts with data.
+
+      ## Layer 1: Employee data as the foundation
+
+      For each employee the payroll system needs the following, effective-dated:
+
+      | Data group | Main content | Affects |
+      |---|---|---|
+      | Labour contract | Type, term, effective dates | Insurance eligibility, tax withholding method |
+      | Pay and allowances | Salary, allowances, nature of each item | Insurable salary, taxable income |
+      | Insurance | Insurance number, registered clinic, history | Reporting to the insurance agency |
+      | Tax | Personal tax ID, residency status, commitments if any | Tax method, withholding certificates |
+      | Dependants | List, start and end of deduction | Family deductions |
+
+      Every change needs an effective date and must never overwrite the old value. When you recalculate or pay arrears for an earlier period, the system uses that period's data. If you are just digitising employee files, see [digitising employee records](/en/insights/digital-employee-records).
+
+      ## Layer 2: Regulatory parameters, separate from formulas
+
+      A common mistake is hard-coding rates or caps into spreadsheet formulas or source code. When rules change, they must be edited in many places and something gets missed. Keep parameters in a separate table, each value with an effective date:
+
+      - Contribution rates for each compulsory insurance, for employee and employer.
+      - The floor and cap on salary used for insurance contributions.
+      - Family deductions for the taxpayer and for each dependant.
+      - Progressive tax brackets and flat withholding rates where they apply.
+      - The list of exempt or non-taxable income items, with limits where relevant.
+
+      When a new rule takes effect, the owner adds a parameter row with the new effective date after the chief accountant or a specialist confirms it. Earlier periods keep the old values; later periods pick up the new ones automatically.
+
+      ## Layer 3: Monthly calculation
+
+      The usual sequence:
+
+      1. Determine the insurable salary from eligible items, applying floor and cap.
+      2. Calculate the employee share (deducted from pay) and the employer share (booked as cost).
+      3. Total taxable income: salary, bonuses, taxable allowances and other benefits, excluding exempt items.
+      4. Subtract deductions: compulsory insurance, family deductions and others allowed by regulation.
+      5. Apply the bracket table or flat rate appropriate to each employee to calculate tax withheld.
+
+      Show each step on the payslip or an inquiry screen so employees and accountants can check it. A final number nobody can explain is where complaints start. Also flag exceptions automatically before approval: an employee whose insurable salary changed without a contract change, a new hire with no tax ID, or tax withheld that differs sharply from the previous month.
+
+      ## Layer 4: Workforce changes and reconciliation
+
+      Insurance is not just a calculation but a filing relationship with the agency. Track changes closely:
+
+      - **Additions:** new eligible employees reported promptly.
+      - **Reductions:** resignations, long unpaid leave, maternity leave, reported in the right period.
+      - **Contribution changes:** when pay or insurable allowances change.
+      - **Closing the record** when an employee leaves.
+
+      Each month, reconcile three sources: insurance figures in payroll, the agency's contribution statement and accounting entries. For tax, reconcile tax withheld in payroll with the period's withholding return. Explain and fix every difference within the period rather than leaving it for year-end.
+
+      ## Layer 5: Year-end finalisation
+
+      If monthly reconciliation is consistent, year-end is mostly aggregation. The system should:
+
+      - Total each employee's income, deductions and tax withheld for the year.
+      - Identify employees eligible for the employer to finalise on their behalf under current regulations.
+      - Export data for the finalisation return.
+      - Issue withholding certificates to employees, preferably electronically.
+
+      Letting employees view their own income and tax in an [employee self-service portal](/en/insights/employee-self-service-portal) cuts the questions HR receives during finalisation season.
+
+      ## Roles and controls
+
+      - **HR** owns contract, pay, dependant and workforce change data.
+      - **Payroll or C&B staff** run payroll and review exceptions.
+      - **The chief accountant** approves parameter changes and reconciles with the books and returns.
+      - **External specialists** advise when rules change or unusual cases arise.
+
+      The payroll module in [HrOnline](/en/products/hronline) manages insurance and tax parameters by effective date and connects directly to employee records and attendance, reducing re-keying between steps.
+
+      ## Frequently asked questions
+
+      ### How do we handle a mid-year regulatory change?
+
+      Add new parameters with the correct effective date, test on a group of employees and compare with manual calculation before applying to everyone. Never edit the old parameters.
+
+      ### What about employees working for several subsidiaries?
+
+      Each legal entity has its own filing obligations, so calculate per entity while also tracking each employee's total income to support correct finalisation.
+
+      ### Should employees update dependants themselves?
+
+      They can submit changes with documents through self-service, but HR must verify and approve them before they are used for tax.
+
+      ## Next steps
+
+      Check whether your current payroll hard-codes rates, caps or deductions in formulas, and how many differences your latest insurance reconciliation found. Those are the first two things to fix. To run payroll, insurance and tax on one consistent system, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-digital-employee-records
+  category: hrm
+  date: "2025-10-01"
+  sort: 219
+  cover: /images/blog/digital-employee-records.webp
+  coverIcon: FileText
+  vi:
+    slug: so-hoa-ho-so-nhan-su
+    title: "Số hóa hồ sơ nhân sự: từ tủ hồ sơ giấy đến một nguồn dữ liệu tập trung"
+    seoTitle: "Số hóa hồ sơ nhân sự: từ giấy đến dữ liệu tập trung"
+    seoDescription: "Số hóa hồ sơ nhân sự từng bước: kiểm kê hồ sơ giấy, thiết kế cấu trúc dữ liệu, scan và nhập liệu, kiểm tra chất lượng, phân quyền bảo mật và vận hành hằng ngày."
+    summary: "Hồ sơ nhân sự nằm rải rác trong tủ giấy, file Excel và email khiến việc tra cứu, báo cáo và tuân thủ đều khó. Bài viết hướng dẫn số hóa từng bước thành một nguồn dữ liệu tập trung."
+    tags: "Số hóa hồ sơ nhân sự, Hồ sơ điện tử, HRM, Dữ liệu nhân sự, Bảo mật"
+    figure:
+      type: steps
+      title: "Năm bước số hóa hồ sơ nhân sự"
+      alt: "Sơ đồ năm bước số hóa hồ sơ nhân sự: kiểm kê hồ sơ giấy, thiết kế cấu trúc dữ liệu, scan và nhập liệu, kiểm tra chất lượng, phân quyền và vận hành"
+      caption: "Số hóa không chỉ là scan giấy tờ: giá trị nằm ở dữ liệu có cấu trúc, được kiểm tra và cập nhật liên tục sau khi chuyển đổi."
+      items:
+        - { title: "Kiểm kê hồ sơ", text: "Liệt kê loại giấy tờ, nơi lưu, mức đầy đủ của từng hồ sơ" }
+        - { title: "Thiết kế cấu trúc", text: "Trường dữ liệu, loại tài liệu, quy tắc đặt tên, hiệu lực" }
+        - { title: "Scan và nhập liệu", text: "Số hóa theo đợt, ưu tiên nhân sự đang làm việc" }
+        - { title: "Kiểm tra chất lượng", text: "Đối chiếu dữ liệu với bản gốc, bổ sung phần còn thiếu" }
+        - { title: "Phân quyền, vận hành", text: "Bảo mật theo vai trò, cập nhật qua quy trình số" }
+    body: |
+      Ở nhiều doanh nghiệp, hồ sơ của một nhân viên nằm ở nhiều nơi: bản hợp đồng giấy trong tủ phòng nhân sự, bản scan chứng chỉ trong email, quyết định tăng lương trong một thư mục chung, thông tin người phụ thuộc trong file Excel của kế toán lương. Khi cần trả lời một câu hỏi đơn giản như "bao nhiêu hợp đồng sắp hết hạn trong quý tới" hay "nhân viên nào chưa nộp đủ giấy tờ", bộ phận nhân sự phải mất nhiều giờ lục tìm. **Số hóa hồ sơ nhân sự** là việc đưa toàn bộ thông tin này về một nguồn dữ liệu tập trung, có cấu trúc, được bảo mật và cập nhật liên tục.
+
+      Bài viết dành cho trưởng phòng nhân sự, giám đốc hành chính và người phụ trách công nghệ. Nếu bạn đang xây dựng lộ trình số hóa toàn bộ chức năng nhân sự, hãy đọc thêm bài [lộ trình số hóa quản trị nhân sự](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su). Bài này tập trung vào bước nền tảng: hồ sơ và dữ liệu nhân viên.
+
+      ![Sơ đồ năm bước số hóa hồ sơ nhân sự từ kiểm kê hồ sơ giấy, thiết kế cấu trúc, scan và nhập liệu đến kiểm tra và phân quyền vận hành](/images/blog/digital-employee-records-vi.webp)
+
+      ## Vì sao hồ sơ giấy và file rời rạc là rủi ro
+
+      - **Khó tra cứu và báo cáo:** mọi câu hỏi về cơ cấu nhân sự đều cần tổng hợp thủ công.
+      - **Dữ liệu không nhất quán:** cùng một nhân viên nhưng chức danh, ngày vào làm ở mỗi file một khác.
+      - **Rủi ro mất mát:** hồ sơ giấy có thể thất lạc, hư hỏng; file trên máy cá nhân mất khi máy hỏng hoặc người nghỉ việc.
+      - **Bảo mật kém:** tủ hồ sơ hoặc thư mục chung không kiểm soát được ai đã xem gì.
+      - **Khó phục vụ nhân viên:** nhân viên muốn xem lại hợp đồng hoặc xin xác nhận công tác đều phải chờ.
+
+      Với doanh nghiệp nhiều chi nhánh, vấn đề còn lớn hơn vì hồ sơ nằm ở từng địa điểm, trụ sở không có bức tranh đầy đủ.
+
+      ## Bước 1: Kiểm kê hồ sơ hiện có
+
+      Trước khi scan bất cứ thứ gì, hãy biết mình đang có gì. Lập bảng kiểm kê gồm:
+
+      - Danh sách loại giấy tờ trong một bộ hồ sơ nhân viên: sơ yếu lý lịch, giấy tờ tùy thân, bằng cấp, hợp đồng, phụ lục, quyết định, giấy khám sức khỏe, hồ sơ người phụ thuộc.
+      - Nơi lưu của từng loại: tủ giấy, thư mục chung, email, phần mềm cũ.
+      - Mức độ đầy đủ của hồ sơ theo nhóm nhân viên.
+      - Những giấy tờ bắt buộc phải giữ bản gốc theo quy định hiện hành, cần tiếp tục lưu trữ vật lý song song.
+
+      Kết quả kiểm kê giúp ước lượng khối lượng công việc và quyết định phạm vi, ví dụ số hóa đầy đủ cho nhân sự đang làm việc trước, nhân sự đã nghỉ xử lý sau.
+
+      ## Bước 2: Thiết kế cấu trúc dữ liệu
+
+      Đây là bước quyết định giá trị của dự án. Số hóa đúng nghĩa không chỉ là scan thành file PDF, mà tách thành hai phần:
+
+      | Thành phần | Ví dụ | Mục đích |
+      |---|---|---|
+      | Dữ liệu có cấu trúc | Họ tên, ngày sinh, phòng ban, chức danh, ngày vào làm, loại hợp đồng, ngày hết hạn | Tra cứu, lọc, báo cáo, cảnh báo, kết nối với lương |
+      | Tài liệu đính kèm | Bản scan hợp đồng, bằng cấp, giấy tờ tùy thân | Làm bằng chứng, đối chiếu khi cần |
+      | Lịch sử thay đổi | Điều chuyển, thăng chức, thay đổi lương theo ngày hiệu lực | Biết trạng thái ở bất kỳ thời điểm nào |
+
+      Một số nguyên tắc thiết kế:
+
+      - Mỗi nhân viên có một mã duy nhất, dùng chung cho chấm công, lương, đào tạo.
+      - Danh mục chuẩn cho phòng ban, chức danh, địa điểm, loại hợp đồng, không gõ tự do.
+      - Quy tắc đặt tên và phân loại tài liệu thống nhất, ví dụ theo mã nhân viên và loại giấy tờ.
+      - Các thay đổi quan trọng lưu dưới dạng sự kiện có ngày hiệu lực, không ghi đè.
+
+      ## Bước 3: Scan và nhập liệu theo đợt
+
+      Đừng cố làm toàn bộ trong một lần. Chia đợt theo chi nhánh hoặc phòng ban, mỗi đợt có người phụ trách và thời hạn. Một vài kinh nghiệm thực tế:
+
+      1. **Bắt đầu bằng dữ liệu có cấu trúc** từ các file Excel hiện có, làm sạch rồi nhập hàng loạt.
+      2. **Scan theo bộ hồ sơ**, đặt tên theo quy tắc ngay khi scan, tránh dồn một thư mục lớn rồi phân loại sau.
+      3. **Dùng công cụ đọc tài liệu** để trích xuất thông tin từ bản scan, ví dụ số và ngày hiệu lực của hợp đồng, sau đó người kiểm tra lại. Các công cụ [AI xử lý chứng từ](/vi/kien-thuc/ai-xu-ly-chung-tu) có thể giảm đáng kể công nhập liệu.
+      4. **Đánh dấu hồ sơ thiếu** để yêu cầu nhân viên bổ sung.
+
+      ## Bước 4: Kiểm tra chất lượng và để nhân viên xác nhận
+
+      Dữ liệu sau khi nhập cần được kiểm tra trước khi dùng cho các quy trình khác như tính lương:
+
+      - Kiểm tra ngẫu nhiên một tỷ lệ hồ sơ so với bản gốc.
+      - Chạy các quy tắc phát hiện lỗi: thiếu ngày vào làm, hợp đồng đã hết hạn nhưng nhân viên vẫn đang làm, mã số thuế trùng.
+      - Mời nhân viên tự xem và xác nhận thông tin của mình qua [cổng nhân viên tự phục vụ](/vi/kien-thuc/cong-nhan-vien-tu-phuc-vu), báo sai nếu có.
+
+      Bước xác nhận của nhân viên vừa giúp phát hiện lỗi, vừa tạo thói quen để nhân viên tự cập nhật thông tin cá nhân sau này, ví dụ địa chỉ, số tài khoản, người liên hệ khẩn cấp, với sự phê duyệt của nhân sự.
+
+      ## Bước 5: Phân quyền, bảo mật và vận hành hằng ngày
+
+      Hồ sơ nhân sự chứa nhiều dữ liệu cá nhân nhạy cảm, nên việc bảo vệ dữ liệu cần tuân thủ quy định hiện hành về bảo vệ dữ liệu cá nhân. Những nguyên tắc tối thiểu:
+
+      - **Phân quyền theo vai trò:** quản lý trực tiếp xem thông tin công việc của nhân viên mình, không xem lương nếu không cần; chỉ một số người được xem giấy tờ tùy thân.
+      - **Ghi nhật ký truy cập** và rà soát định kỳ.
+      - **Sao lưu** và kiểm tra khả năng khôi phục.
+      - **Quy định thời hạn lưu trữ** và cách xử lý hồ sơ nhân viên đã nghỉ.
+
+      Sau khi chuyển đổi, mọi thay đổi mới phải đi qua quy trình số: hợp đồng mới được tạo và ký trên hệ thống, quyết định điều chuyển cập nhật thẳng vào hồ sơ, giấy tờ bổ sung được tải lên đúng chỗ. Nếu vẫn cho phép song song cách làm cũ, dữ liệu sẽ sớm lệch trở lại. Bài [quản lý văn bản và chữ ký số](/vi/kien-thuc/quan-ly-van-ban-va-chu-ky-so) có thêm gợi ý về ký và lưu trữ tài liệu điện tử.
+
+      ## Những sai lầm cần tránh
+
+      - **Chỉ scan mà không trích xuất dữ liệu:** có kho PDF nhưng vẫn không lọc, không báo cáo, không cảnh báo được.
+      - **Làm một lần rồi thôi:** không thay đổi quy trình cập nhật nên dữ liệu nhanh chóng lỗi thời.
+      - **Mở quyền quá rộng:** để thuận tiện ban đầu, nhiều người được xem toàn bộ hồ sơ và không ai thu hồi lại.
+      - **Bỏ qua chi nhánh:** chỉ số hóa hồ sơ ở trụ sở, còn hồ sơ ở các địa điểm khác vẫn nằm trong tủ.
+      - **Không có người phụ trách sau khi vận hành:** cần một người ở bộ phận nhân sự chịu trách nhiệm chất lượng dữ liệu, xem báo cáo lỗi và nhắc bổ sung giấy tờ còn thiếu hằng tháng.
+
+      ## Giá trị sau khi số hóa
+
+      Khi hồ sơ đã tập trung, doanh nghiệp có thể: cảnh báo tự động hợp đồng sắp hết hạn, giấy khám sức khỏe đến kỳ; báo cáo cơ cấu nhân sự tức thì; kết nối với chấm công, tính lương và bảo hiểm mà không nhập lại; và phục vụ nhân viên nhanh hơn. Phân hệ hồ sơ nhân sự trong [HrOnline](/vi/san-pham/hronline) được thiết kế làm nguồn dữ liệu gốc cho các phân hệ chấm công, lương và đánh giá.
+
+      ## Câu hỏi thường gặp
+
+      ### Số hóa rồi có cần giữ bản giấy không?
+
+      Với một số giấy tờ, quy định hoặc yêu cầu đối chiếu vẫn cần bản gốc. Hãy xác định danh sách này với bộ phận pháp chế và tiếp tục lưu trữ vật lý có tổ chức, nhưng tra cứu hằng ngày qua bản số.
+
+      ### Mất bao lâu để số hóa xong?
+
+      Tùy số lượng nhân viên, mức độ đầy đủ của hồ sơ và nguồn lực. Chia đợt và ưu tiên nhân sự đang làm việc giúp có kết quả dùng được sớm.
+
+      ### Có nên thuê ngoài việc scan hồ sơ?
+
+      Có thể, nhưng cần hợp đồng bảo mật chặt chẽ, quy trình bàn giao rõ ràng và tốt nhất là thực hiện tại văn phòng doanh nghiệp, không mang hồ sơ ra ngoài.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một phòng ban, kiểm kê bộ hồ sơ của nhân viên ở đó và thử thiết kế cấu trúc dữ liệu theo bảng ở trên. Kết quả thí điểm sẽ cho bạn ước lượng thực tế cho toàn doanh nghiệp. Để có nền tảng hồ sơ nhân sự tập trung kết nối với chấm công và lương, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: digital-employee-records
+    title: "Digitising employee records: from paper files to one source of truth"
+    seoTitle: "Digitising employee records: from paper to one source"
+    seoDescription: "Digitise employee records step by step: inventory paper files, design the data structure, scan and capture, check quality, secure access and run it day to day."
+    summary: "Employee files scattered across cabinets, spreadsheets and email make lookups, reporting and compliance hard. Learn how to digitise them step by step into one source of truth."
+    tags: "Employee records, Digital HR files, HRM, HR data, Data security"
+    figure:
+      type: steps
+      title: "Five steps to digitise employee records"
+      alt: "Diagram of five steps to digitise employee records: inventory paper files, design the data structure, scan and capture, check quality, secure and operate"
+      caption: "Digitising is more than scanning: the value lies in structured data that is checked and kept current after the migration."
+      items:
+        - { title: "Inventory files", text: "List document types, storage locations and completeness" }
+        - { title: "Design the structure", text: "Fields, document types, naming rules, effective dates" }
+        - { title: "Scan and capture", text: "Digitise in waves, current employees first" }
+        - { title: "Check quality", text: "Compare with originals and fill in missing items" }
+        - { title: "Secure and operate", text: "Role-based access, updates through digital workflows" }
+    body: |
+      In many companies an employee's file is scattered: the signed contract in an HR cabinet, scanned certificates in email, salary decisions in a shared folder, dependant details in the payroll accountant's spreadsheet. Answering a simple question such as "how many contracts expire next quarter?" or "who has not submitted all their documents?" takes hours of searching. **Digitising employee records** brings all of this into one structured, secure and continuously updated source of truth.
+
+      This article is for HR managers, administration heads and IT leads. If you are planning to digitise the whole HR function, see the [HR digitalization roadmap](/en/insights/hr-digitalization-roadmap). Here we focus on the foundation: employee files and data.
+
+      ![Diagram of five steps to digitise employee records from inventorying paper files and designing the structure to scanning, quality checks and secure operation](/images/blog/digital-employee-records-en.webp)
+
+      ## Why paper and scattered files are a risk
+
+      - **Hard to search and report:** every workforce question needs manual consolidation.
+      - **Inconsistent data:** the same employee has different job titles or start dates in different files.
+      - **Loss:** paper gets misplaced or damaged; files on personal computers vanish when a laptop fails or someone leaves.
+      - **Weak security:** a cabinet or shared folder cannot show who viewed what.
+      - **Slow employee service:** staff who want to see their contract or need an employment letter have to wait.
+
+      For multi-branch companies the problem is bigger, because files sit at each location and head office never has the full picture.
+
+      ## Step 1: Inventory what you have
+
+      Before scanning anything, know what exists. Build an inventory:
+
+      - Document types in an employee file: CV, identity documents, qualifications, contracts and annexes, decisions, health checks, dependant documents.
+      - Where each type is stored: cabinets, shared folders, email, legacy software.
+      - How complete files are for each employee group.
+      - Documents whose originals must be kept under current regulations, which need continued physical storage.
+
+      The inventory lets you estimate effort and set scope, for example fully digitising current employees first and handling former employees later.
+
+      ## Step 2: Design the data structure
+
+      This step decides the value of the project. Real digitisation is not just turning paper into PDFs; it separates three things:
+
+      | Component | Examples | Purpose |
+      |---|---|---|
+      | Structured data | Name, date of birth, department, title, start date, contract type, expiry date | Search, filters, reports, alerts, payroll links |
+      | Attached documents | Scanned contracts, qualifications, identity documents | Evidence and verification |
+      | Change history | Transfers, promotions, pay changes with effective dates | Know the status at any point in time |
+
+      Design principles:
+
+      - One unique employee ID shared by attendance, payroll and training.
+      - Standard lists for departments, titles, locations and contract types, never free text.
+      - Consistent naming and classification for documents, for example by employee ID and document type.
+      - Important changes stored as effective-dated events, never overwritten.
+
+      ## Step 3: Scan and capture in waves
+
+      Do not try to do everything at once. Split the work into waves by branch or department, each with an owner and a deadline. Practical tips:
+
+      1. **Start with structured data** from existing spreadsheets: clean it, then bulk import.
+      2. **Scan file by file**, naming documents by the rules as you go rather than sorting one huge folder later.
+      3. **Use document reading tools** to extract details such as contract numbers and dates, then have a person check them. [AI document processing](/en/insights/ai-document-processing) can significantly cut data entry.
+      4. **Flag incomplete files** and ask employees to supply what is missing.
+
+      ## Step 4: Check quality and let employees confirm
+
+      Check imported data before other processes such as payroll rely on it:
+
+      - Spot-check a sample of files against the originals.
+      - Run error rules: missing start dates, expired contracts for active staff, duplicate tax IDs.
+      - Invite employees to review and confirm their own details through an [employee self-service portal](/en/insights/employee-self-service-portal), reporting any errors.
+
+      Employee confirmation finds errors and builds the habit of employees updating personal details later, such as address, bank account or emergency contact, with HR approval.
+
+      ## Step 5: Access, security and daily operation
+
+      Employee files contain sensitive personal data, so protection must follow current personal data protection regulations. Minimum principles:
+
+      - **Role-based access:** line managers see job information for their own team but not pay unless needed; only a few people can see identity documents.
+      - **Access logs**, reviewed regularly.
+      - **Backups** with tested restores.
+      - **Retention rules** for files of employees who have left.
+
+      After migration, every new change must flow through digital processes: new contracts created and signed in the system, transfer decisions updating the record directly, additional documents uploaded to the right place. If the old way is still allowed in parallel, data will drift apart again. See [document management and e-signature](/en/insights/document-management-and-e-signature) for signing and storing electronic documents.
+
+      ## Mistakes to avoid
+
+      - **Scanning without extracting data:** you end up with a library of PDFs but still cannot filter, report or raise alerts.
+      - **Treating it as a one-off:** if the update process does not change, the data goes stale quickly.
+      - **Granting access too widely:** for convenience at the start, many people get full access and nobody ever revokes it.
+      - **Forgetting the branches:** only head office files are digitised while files at other sites stay in cabinets.
+      - **No owner after go-live:** someone in HR must own data quality, review error reports and chase missing documents every month.
+
+      ## The value after digitisation
+
+      With records in one place you can alert on expiring contracts and due health checks, report workforce structure instantly, connect to attendance, payroll and insurance without re-keying, and serve employees faster. The employee records module in [HrOnline](/en/products/hronline) is designed as the master source for attendance, payroll and performance modules.
+
+      ## Frequently asked questions
+
+      ### Do we still need paper after digitising?
+
+      For some documents, regulations or verification needs still require originals. Agree that list with your legal team and keep organised physical storage, while day-to-day lookups use the digital copy.
+
+      ### How long does digitisation take?
+
+      It depends on headcount, file completeness and resources. Working in waves and prioritising current employees gives usable results early.
+
+      ### Should we outsource scanning?
+
+      You can, but with a strict confidentiality agreement, a clear handover process and ideally on your premises, without files leaving the office.
+
+      ## Next steps
+
+      Pick one department, inventory its employee files and try designing the data structure using the table above. The pilot gives you a realistic estimate for the whole company. For a central employee records platform connected to attendance and payroll, [book a consultation with xFlow AI](/en/consultation?product=hronline).

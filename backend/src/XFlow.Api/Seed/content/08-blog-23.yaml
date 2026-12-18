@@ -1,0 +1,1236 @@
+- type: post
+  postKind: knowledge
+  key: blog-procure-to-pay-process
+  category: business-management
+  date: "2025-09-04"
+  sort: 210
+  cover: /images/blog/procure-to-pay-process.webp
+  coverIcon: Receipt
+  vi:
+    slug: quy-trinh-procure-to-pay
+    title: "Quy trình procure-to-pay: mua hàng, nhận hàng và thanh toán nhà cung cấp liền mạch"
+    seoTitle: "Quy trình procure-to-pay: từ mua hàng đến thanh toán"
+    seoDescription: "Quy trình procure-to-pay từ đề nghị mua, đơn hàng, nhận hàng, hóa đơn đến thanh toán: đối chiếu ba bên, vai trò, chỉ số và cách số hóa để kiểm soát chi."
+    summary: "Procure-to-pay nối mua hàng, kho và kế toán thành một luồng. Bài viết hướng dẫn từng bước, cách đối chiếu ba bên, phân vai trò và chỉ số theo dõi để chi đúng, trả đúng hạn."
+    tags: "Procure-to-pay, Mua hàng, Công nợ phải trả, Kiểm soát chi phí, ERP"
+    figure:
+      type: steps
+      title: "Sáu bước của quy trình procure-to-pay"
+      alt: "Sơ đồ sáu bước quy trình procure-to-pay: đề nghị mua, đơn đặt hàng, nhận hàng, nhận hóa đơn, đối chiếu ba bên và thanh toán nhà cung cấp"
+      caption: "Mỗi bước để lại một chứng từ liên kết với bước trước, nhờ đó kế toán chỉ thanh toán khi hàng đã về và hóa đơn khớp đơn hàng."
+      items:
+        - { title: "Đề nghị mua hàng", text: "Bộ phận nêu nhu cầu, mã hàng, số lượng, ngân sách và thời điểm cần" }
+        - { title: "Đơn đặt hàng", text: "Mua hàng chọn nhà cung cấp, chốt giá, điều khoản và phát hành PO" }
+        - { title: "Nhận hàng", text: "Kho kiểm đếm, kiểm chất lượng và lập phiếu nhập theo đúng PO" }
+        - { title: "Nhận hóa đơn", text: "Kế toán ghi nhận hóa đơn điện tử, gắn với PO và phiếu nhập" }
+        - { title: "Đối chiếu ba bên", text: "So khớp số lượng, đơn giá giữa PO, phiếu nhập và hóa đơn" }
+        - { title: "Thanh toán", text: "Lập lịch chi theo hạn, phê duyệt và đối soát với ngân hàng" }
+    body: |
+      Ở nhiều doanh nghiệp, mua hàng, kho và kế toán là ba thế giới riêng. Mua hàng gửi đơn qua email, kho nhận hàng ghi vào sổ, kế toán nhận hóa đơn rồi đi hỏi từng nơi xem có nên trả tiền hay không. **Quy trình procure-to-pay** (thường viết tắt là P2P) là cách nhìn toàn bộ chuỗi đó như một luồng duy nhất: từ lúc một bộ phận phát sinh nhu cầu mua cho đến khi tiền đã chuyển cho nhà cung cấp và được hạch toán đúng.
+
+      Bài viết này dành cho giám đốc tài chính, trưởng phòng mua hàng và kế toán trưởng muốn siết kiểm soát chi mà không làm chậm vận hành. Nếu bạn chỉ quan tâm đến khâu duyệt đề nghị mua, bài [quy trình mua hàng và phê duyệt](/vi/kien-thuc/quy-trinh-mua-hang-va-phe-duyet) đi sâu hơn vào phần đó. Ở đây, trọng tâm là sự liên kết giữa các bước, đặc biệt là đoạn nhận hàng, hóa đơn và thanh toán, nơi phần lớn sai sót và rủi ro thực sự xảy ra.
+
+      ![Sơ đồ sáu bước quy trình procure-to-pay từ đề nghị mua hàng, đơn đặt hàng, nhận hàng, hóa đơn, đối chiếu ba bên đến thanh toán](/images/blog/procure-to-pay-process-vi.webp)
+
+      ## Procure-to-pay là gì và vì sao nên nhìn như một chuỗi
+
+      Procure-to-pay bao gồm mọi hoạt động từ xác định nhu cầu, chọn nhà cung cấp, đặt hàng, nhận hàng, ghi nhận hóa đơn, đối chiếu, thanh toán đến lưu trữ chứng từ. Khi mỗi bước do một phòng phụ trách và dùng một công cụ khác nhau, doanh nghiệp thường gặp những tình huống quen thuộc:
+
+      - Hóa đơn về nhưng không ai biết thuộc đơn hàng nào, kế toán phải gọi điện hỏi.
+      - Hàng giao thiếu hoặc lỗi nhưng hóa đơn vẫn được thanh toán đủ.
+      - Một nhà cung cấp được trả hai lần cho cùng một lô hàng vì hóa đơn gửi qua hai kênh.
+      - Phòng mua hàng không biết đơn nào đã thanh toán, nên khó đàm phán khi nhà cung cấp đòi nợ.
+      - Ban giám đốc không trả lời được câu hỏi đơn giản: tuần tới doanh nghiệp phải chi bao nhiêu cho nhà cung cấp.
+
+      Nhìn P2P như một chuỗi giúp mỗi chứng từ kế thừa thông tin của chứng từ trước. Đơn đặt hàng sinh ra từ đề nghị đã duyệt, phiếu nhập kho tham chiếu đơn đặt hàng, hóa đơn được gắn với cả hai. Khi liên kết này có mặt, kiểm soát gần như diễn ra tự động.
+
+      ## Sáu bước của quy trình và điểm kiểm soát ở từng bước
+
+      | Bước | Người thực hiện | Chứng từ | Điểm kiểm soát chính |
+      |---|---|---|---|
+      | Đề nghị mua | Bộ phận có nhu cầu | Phiếu đề nghị mua | Còn ngân sách, đúng mã hàng, có người duyệt theo hạn mức |
+      | Đơn đặt hàng | Phòng mua hàng | PO | Nhà cung cấp trong danh sách được duyệt, giá khớp báo giá hoặc hợp đồng khung |
+      | Nhận hàng | Kho, bộ phận sử dụng | Phiếu nhập kho, biên bản nghiệm thu | Số lượng, chất lượng, quy cách đúng PO |
+      | Nhận hóa đơn | Kế toán công nợ | Hóa đơn điện tử | Thông tin pháp lý hợp lệ, không trùng lặp |
+      | Đối chiếu | Kế toán công nợ | Bảng đối chiếu | Khớp số lượng và đơn giá trong ngưỡng cho phép |
+      | Thanh toán | Kế toán, thủ quỹ, kế toán trưởng | Đề nghị thanh toán, ủy nhiệm chi | Đúng hạn, đúng tài khoản thụ hưởng, đủ cấp duyệt |
+
+      Với dịch vụ (thuê ngoài, bảo trì, tư vấn), bước "nhận hàng" được thay bằng xác nhận hoàn thành hoặc nghiệm thu dịch vụ do bộ phận sử dụng ký. Đừng bỏ qua bước này chỉ vì không có hàng nhập kho, vì đây là nơi doanh nghiệp xác nhận đã thực sự nhận được giá trị.
+
+      ## Đối chiếu ba bên: trái tim của procure-to-pay
+
+      Đối chiếu ba bên (three-way match) là việc so khớp ba chứng từ trước khi thanh toán: đơn đặt hàng (đã đặt gì, giá nào), phiếu nhập kho (đã nhận gì) và hóa đơn (nhà cung cấp đòi tiền gì). Khi ba bên khớp, hóa đơn được chuyển sang trạng thái sẵn sàng thanh toán. Khi lệch, hệ thống giữ lại và báo cho người phụ trách.
+
+      Một vài nguyên tắc thực tế khi áp dụng:
+
+      - **Đặt ngưỡng chênh lệch hợp lý.** Chênh lệch nhỏ do làm tròn hoặc phí vận chuyển nhỏ có thể cho qua tự động, chênh lệch lớn hơn phải có người duyệt. Ngưỡng do kế toán trưởng quyết định, không để mỗi người tự hiểu.
+      - **Phân biệt lệch số lượng và lệch giá.** Lệch số lượng thường do kho hoặc nhà cung cấp giao thiếu, cần xử lý với kho. Lệch giá thường do mua hàng chưa cập nhật giá mới, cần xử lý với mua hàng.
+      - **Cho phép nhận hàng nhiều lần.** Một PO có thể giao làm nhiều đợt, mỗi đợt một hóa đơn. Hệ thống phải theo dõi được số lượng đã nhận, đã xuất hóa đơn và còn lại.
+      - **Đối chiếu hai bên cho trường hợp đặc biệt.** Một số khoản như phí thuê bao định kỳ có thể chỉ cần so PO với hóa đơn, nhưng danh sách ngoại lệ phải được phê duyệt rõ.
+
+      ## Thanh toán đúng hạn: không sớm, không trễ
+
+      Thanh toán sớm làm giảm dòng tiền, thanh toán trễ làm mất uy tín và có thể mất ưu đãi. Một quy trình P2P tốt biến khoản phải trả thành một lịch chi có thể dự báo:
+
+      1. Mỗi hóa đơn đã đối chiếu có ngày đến hạn tính từ điều khoản thanh toán trên PO hoặc hợp đồng.
+      2. Hằng tuần, kế toán lập danh sách đề xuất chi theo ngày đến hạn và mức ưu tiên.
+      3. Giám đốc tài chính duyệt theo khả năng dòng tiền, có thể dời một số khoản không cấp bách sau khi trao đổi với nhà cung cấp.
+      4. Lệnh chi được tạo theo lô, đối soát với sao kê ngân hàng sau khi thực hiện.
+
+      Khi lịch chi này kết nối với dự báo thu, doanh nghiệp có bức tranh dòng tiền đầy đủ. Bài [quản trị dòng tiền doanh nghiệp](/vi/kien-thuc/quan-tri-dong-tien-doanh-nghiep) trình bày cách ghép hai phía này với nhau, còn phía thu tiền khách hàng được mô tả trong bài [quy trình order-to-cash](/vi/kien-thuc/quy-trinh-order-to-cash).
+
+      ## Phân vai trò và tách bạch nhiệm vụ
+
+      Rủi ro gian lận lớn nhất trong P2P đến từ việc một người làm được nhiều bước liên tiếp. Nguyên tắc tối thiểu:
+
+      - Người tạo nhà cung cấp mới không phải là người duyệt thanh toán.
+      - Người đặt hàng không phải là người xác nhận nhận hàng.
+      - Thay đổi tài khoản ngân hàng của nhà cung cấp phải có bước xác minh độc lập, ví dụ gọi lại số điện thoại đã đăng ký từ trước.
+      - Người duyệt thanh toán nhìn thấy đầy đủ PO, phiếu nhập và hóa đơn trên cùng một màn hình, không duyệt "mù".
+
+      Doanh nghiệp quy mô vừa thường thiếu người để tách bạch hoàn toàn. Khi đó, hãy bù bằng kiểm soát phát hiện: báo cáo định kỳ các nhà cung cấp mới, các lần đổi tài khoản và các khoản chi vượt ngưỡng để kế toán trưởng rà soát.
+
+      ## Chỉ số theo dõi sức khỏe quy trình
+
+      Không cần nhiều chỉ số, chỉ cần vài chỉ số được xem đều đặn:
+
+      - Tỷ lệ đơn mua phát sinh không có PO (mua trước, hợp thức hóa sau).
+      - Số hóa đơn đang bị giữ do lệch đối chiếu và thời gian giữ trung bình.
+      - Thời gian từ khi nhận hóa đơn đến khi sẵn sàng thanh toán.
+      - Số khoản thanh toán trễ hạn và lý do.
+      - Chi tiêu theo nhà cung cấp, theo nhóm hàng, để phục vụ đàm phán và [đánh giá nhà cung cấp](/vi/kien-thuc/danh-gia-va-quan-ly-nha-cung-cap).
+
+      Theo dõi xu hướng của các chỉ số này qua từng tháng quan trọng hơn con số tuyệt đối. Nếu số hóa đơn bị giữ tăng dần, đó là tín hiệu dữ liệu giá hoặc quy trình nhận hàng đang có vấn đề.
+
+      ## Lộ trình số hóa procure-to-pay
+
+      Không nên số hóa tất cả cùng lúc. Một thứ tự hợp lý cho doanh nghiệp vừa:
+
+      1. **Chuẩn hóa danh mục:** mã hàng, nhà cung cấp, điều khoản thanh toán. Không có danh mục sạch, đối chiếu tự động không thể hoạt động.
+      2. **Bắt buộc có PO** cho các khoản chi trên một ngưỡng nhất định, kèm quy trình duyệt theo hạn mức.
+      3. **Liên kết phiếu nhập với PO** và cho phép nhận hàng từng phần.
+      4. **Tự động đối chiếu ba bên** với ngưỡng chênh lệch đã thống nhất.
+      5. **Lập lịch chi và kết nối ngân hàng** để đối soát nhanh.
+
+      Một hệ thống [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) tích hợp mua hàng, kho và kế toán là nền tảng tự nhiên cho P2P. Với chứng từ đầu vào nhiều, công cụ [AI và tự động hóa](/vi/giai-phap/ai-automation) có thể đọc hóa đơn, gợi ý PO tương ứng và đánh dấu các chênh lệch cần xem xét, giúp kế toán tập trung vào ngoại lệ thay vì nhập liệu.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhỏ có cần đối chiếu ba bên không?
+
+      Có, nhưng có thể làm đơn giản: bắt đầu với các khoản chi lớn và nhà cung cấp mua thường xuyên. Nguyên tắc chỉ trả tiền cho những gì đã đặt và đã nhận áp dụng cho mọi quy mô.
+
+      ### Xử lý thế nào khi nhà cung cấp giao vượt số lượng đặt?
+
+      Kho chỉ nhập đúng số lượng trên PO hoặc ghi nhận phần vượt ở trạng thái chờ. Mua hàng quyết định nhận thêm bằng cách điều chỉnh PO, hoặc trả lại phần vượt.
+
+      ### Mua gấp không kịp tạo PO thì sao?
+
+      Cho phép một quy trình mua khẩn có giới hạn giá trị, bắt buộc bổ sung PO trong thời hạn ngắn và đưa vào báo cáo ngoại lệ hằng tháng. Nếu mua khẩn diễn ra thường xuyên, vấn đề nằm ở khâu lập kế hoạch.
+
+      ### Procure-to-pay khác gì quy trình mua hàng?
+
+      Quy trình mua hàng thường dừng ở việc đặt hàng. Procure-to-pay kéo dài tới nhận hàng, hóa đơn, thanh toán và hạch toán, nên cần sự phối hợp của cả kho và kế toán.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một nhóm hàng chi tiêu lớn, vẽ lại luồng chứng từ hiện tại từ đề nghị mua đến thanh toán và đánh dấu những chỗ thông tin bị nhập lại hoặc bị đứt. Đó là điểm bắt đầu cho việc chuẩn hóa. Nếu bạn cần một hệ thống kết nối mua hàng, kho và công nợ phải trả, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van) để cùng xem xét bài toán cụ thể.
+  en:
+    slug: procure-to-pay-process
+    title: "The procure-to-pay process: purchasing, receiving and paying suppliers without gaps"
+    seoTitle: "Procure-to-pay process: from purchase to payment"
+    seoDescription: "A practical guide to the procure-to-pay process: requisitions, purchase orders, receiving, invoices, three-way matching, payment scheduling and controls."
+    summary: "Procure-to-pay connects purchasing, the warehouse and accounts payable into one flow. Learn the steps, how three-way matching works, who does what and which indicators to watch."
+    tags: "Procure-to-pay, Purchasing, Accounts payable, Spend control, ERP"
+    figure:
+      type: steps
+      title: "The six steps of procure-to-pay"
+      alt: "Diagram of the six procure-to-pay steps: purchase requisition, purchase order, goods receipt, supplier invoice, three-way match and supplier payment"
+      caption: "Each step leaves a document linked to the one before, so finance only pays when goods have arrived and the invoice matches the order."
+      items:
+        - { title: "Requisition", text: "A department states the item, quantity, budget and date needed" }
+        - { title: "Purchase order", text: "Purchasing picks the supplier, agrees price and terms, issues the PO" }
+        - { title: "Goods receipt", text: "The warehouse counts, inspects and records receipt against the PO" }
+        - { title: "Supplier invoice", text: "AP registers the e-invoice and links it to the PO and receipt" }
+        - { title: "Three-way match", text: "Quantities and prices are compared across PO, receipt and invoice" }
+        - { title: "Payment", text: "Payments are scheduled by due date, approved and reconciled" }
+    body: |
+      In many companies purchasing, the warehouse and accounting live in separate worlds. Purchasing emails orders, the warehouse logs deliveries in its own book, and accounting receives invoices and then chases everyone to find out whether they should be paid. The **procure-to-pay process** (P2P) treats that whole chain as one flow: from the moment a department needs something to the moment the supplier has been paid and the transaction is correctly booked.
+
+      This guide is for CFOs, purchasing managers and chief accountants who want tighter spend control without slowing operations down. If your main concern is approving purchase requests, our article on the [purchase approval workflow](/en/insights/purchase-approval-workflow) covers that step in depth. Here the focus is on how the steps connect, especially receiving, invoicing and payment, where most errors and real risks occur.
+
+      ![Diagram of the six procure-to-pay steps from requisition, purchase order, goods receipt and invoice to three-way match and payment](/images/blog/procure-to-pay-process-en.webp)
+
+      ## What procure-to-pay covers and why it is one chain
+
+      P2P spans identifying a need, choosing a supplier, ordering, receiving, recording the invoice, matching, paying and archiving the documents. When each step belongs to a different team with a different tool, familiar problems appear:
+
+      - Invoices arrive and nobody knows which order they belong to.
+      - Short or faulty deliveries are still paid in full.
+      - A supplier is paid twice because the same invoice came through two channels.
+      - Purchasing cannot see what has been paid, which weakens its position when suppliers chase payment.
+      - Management cannot answer a simple question: how much do we owe suppliers next week?
+
+      Seen as one chain, each document inherits data from the previous one. The PO is created from an approved requisition, the goods receipt references the PO, and the invoice is linked to both. Once those links exist, much of the control happens automatically.
+
+      ## The six steps and the control point at each
+
+      | Step | Owner | Document | Key control |
+      |---|---|---|---|
+      | Requisition | Requesting department | Purchase requisition | Budget available, correct item code, approver by limit |
+      | Purchase order | Purchasing | PO | Approved supplier, price matches quote or framework contract |
+      | Goods receipt | Warehouse or user department | Receipt note, acceptance record | Quantity, quality and specification match the PO |
+      | Invoice | Accounts payable | E-invoice | Legally valid, not a duplicate |
+      | Matching | Accounts payable | Match result | Quantity and price within tolerance |
+      | Payment | AP, treasury, chief accountant | Payment request, bank order | On time, correct beneficiary account, proper approval |
+
+      For services such as maintenance or consulting, goods receipt becomes a completion or acceptance confirmation signed by the user department. Do not skip it just because nothing enters the warehouse: it is how the company confirms it actually received value.
+
+      ## Three-way matching: the heart of P2P
+
+      Three-way matching compares three documents before payment: the purchase order (what was ordered, at what price), the goods receipt (what arrived) and the invoice (what the supplier is billing). If they agree, the invoice becomes ready to pay. If not, it is held and routed to the right person.
+
+      Practical rules that make matching work:
+
+      - **Set sensible tolerances.** Small rounding differences can pass automatically; larger gaps need approval. The chief accountant owns the tolerance, not individual clerks.
+      - **Separate quantity variances from price variances.** Quantity issues usually go back to the warehouse or supplier; price issues usually mean purchasing has not updated a price.
+      - **Support partial deliveries.** One PO may arrive in several shipments with several invoices. The system must track ordered, received, invoiced and remaining quantities.
+      - **Allow two-way matching by exception only.** Recurring subscriptions may only need PO versus invoice, but that exception list should be explicitly approved.
+
+      ## Paying on time: not early, not late
+
+      Paying early hurts cash flow; paying late damages relationships and may cost you favourable terms. A good P2P process turns payables into a predictable schedule:
+
+      1. Every matched invoice gets a due date from the payment terms on the PO or contract.
+      2. Each week AP proposes a payment list by due date and priority.
+      3. The CFO approves it against available cash and may defer non-urgent items after talking to suppliers.
+      4. Payments are released in batches and reconciled against bank statements.
+
+      Connected to expected customer receipts, this schedule gives a complete cash picture. See [cash flow management with integrated systems](/en/insights/cash-flow-management-integrated-systems) for how to combine both sides, and the [order-to-cash process](/en/insights/order-to-cash-process) for the customer side.
+
+      ## Roles and segregation of duties
+
+      The biggest fraud risk in P2P comes from one person controlling several consecutive steps. Minimum rules:
+
+      - Whoever creates new suppliers does not approve payments.
+      - Whoever places an order does not confirm its receipt.
+      - Changes to a supplier's bank details require independent verification, for example a call back to a number registered earlier.
+      - Payment approvers see the PO, receipt and invoice together, never approving blind.
+
+      Mid-sized companies often lack the headcount for full segregation. Compensate with detective controls: regular reports of new suppliers, bank detail changes and payments above a threshold for the chief accountant to review.
+
+      ## Indicators that show process health
+
+      A handful of indicators, reviewed regularly, is enough:
+
+      - Share of purchases made without a PO and regularised afterwards.
+      - Number of invoices on hold for matching issues, and how long they stay there.
+      - Time from invoice receipt to ready-for-payment.
+      - Late payments and their causes.
+      - Spend by supplier and category, which feeds negotiation and [supplier evaluation](/en/insights/supplier-evaluation-management).
+
+      Trends matter more than absolute numbers. A rising pile of held invoices signals problems in price data or receiving discipline.
+
+      ## A digitisation roadmap
+
+      Do not digitise everything at once. A sensible order for a mid-sized company:
+
+      1. **Clean master data:** items, suppliers, payment terms. Without it, automatic matching cannot work.
+      2. **Make POs mandatory** above a set value, with approval by limit.
+      3. **Link receipts to POs** and support partial receipts.
+      4. **Automate three-way matching** with agreed tolerances.
+      5. **Schedule payments and connect to banking** for fast reconciliation.
+
+      An [enterprise ERP](/en/solutions/enterprise-erp) that integrates purchasing, inventory and accounting is the natural foundation for P2P. Where invoice volumes are high, [AI and automation](/en/solutions/ai-automation) can read invoices, suggest the matching PO and flag variances, so accountants focus on exceptions rather than data entry.
+
+      ## Frequently asked questions
+
+      ### Does a smaller company need three-way matching?
+
+      Yes, in a simple form. Start with large spend categories and frequent suppliers. Paying only for what was ordered and received is a principle for any size.
+
+      ### What if a supplier delivers more than ordered?
+
+      The warehouse receives only the PO quantity or records the surplus as pending. Purchasing then either amends the PO or returns the excess.
+
+      ### What about urgent purchases with no time for a PO?
+
+      Allow an emergency route with a value cap, require the PO within a short period and report these cases monthly. Frequent emergencies point to a planning problem.
+
+      ### How is procure-to-pay different from purchasing?
+
+      Purchasing usually ends at the order. Procure-to-pay continues through receiving, invoicing, payment and booking, so it needs the warehouse and finance on board.
+
+      ## Next steps
+
+      Pick one high-spend category, map today's document flow from requisition to payment and mark every place where data is re-keyed or lost. That is where standardisation starts. If you need a system that connects purchasing, inventory and payables, [book a consultation with xFlow AI](/en/consultation) to discuss your situation.
+- type: post
+  postKind: knowledge
+  key: blog-project-management-for-service-firms
+  category: business-management
+  date: "2025-09-07"
+  sort: 211
+  cover: /images/blog/project-management-for-service-firms.webp
+  coverIcon: Briefcase
+  vi:
+    slug: quan-ly-du-an-doanh-nghiep-dich-vu
+    title: "Quản lý dự án cho doanh nghiệp dịch vụ: nguồn lực, timesheet và lợi nhuận từng dự án"
+    seoTitle: "Quản lý dự án doanh nghiệp dịch vụ: nguồn lực, lợi nhuận"
+    seoDescription: "Quản lý dự án cho doanh nghiệp dịch vụ: lập ngân sách theo giờ công, phân bổ nguồn lực, ghi timesheet đúng cách và theo dõi lợi nhuận từng dự án hằng tuần."
+    summary: "Với công ty tư vấn, thiết kế, kiểm toán hay phần mềm, giờ công là hàng hóa. Bài viết hướng dẫn quản lý nguồn lực, timesheet và biên lợi nhuận để không lỗ mà không biết."
+    tags: "Quản lý dự án, Doanh nghiệp dịch vụ, Timesheet, Phân bổ nguồn lực, Lợi nhuận dự án"
+    figure:
+      type: cycle
+      title: "Vòng quản lý dự án dịch vụ theo giờ công"
+      alt: "Sơ đồ vòng lặp quản lý dự án doanh nghiệp dịch vụ: lập ngân sách giờ công, phân bổ nguồn lực, ghi timesheet, theo dõi chi phí, xuất hóa đơn và rà soát lợi nhuận"
+      caption: "Mỗi vòng hằng tuần giúp so sánh giờ công kế hoạch với thực tế và điều chỉnh trước khi dự án vượt ngân sách."
+      items:
+        - { title: "Ngân sách giờ công", text: "Ước lượng giờ theo vai trò và hạng mục trước khi báo giá" }
+        - { title: "Phân bổ nguồn lực", text: "Gán người theo kỹ năng và công suất còn trống từng tuần" }
+        - { title: "Ghi timesheet", text: "Nhân sự ghi giờ theo dự án, hạng mục, có duyệt hằng tuần" }
+        - { title: "Theo dõi chi phí", text: "Quy đổi giờ thành chi phí, cộng chi phí trực tiếp khác" }
+        - { title: "Xuất hóa đơn", text: "Thu tiền theo mốc, theo giờ hoặc trọn gói đúng hợp đồng" }
+        - { title: "Rà soát lợi nhuận", text: "So sánh biên lợi nhuận thực tế với kế hoạch, điều chỉnh" }
+    body: |
+      Một công ty tư vấn, thiết kế, kiểm toán, marketing hay phát triển phần mềm không bán hàng hóa trong kho. Thứ họ bán là thời gian và chuyên môn của con người. Vì vậy, **quản lý dự án cho doanh nghiệp dịch vụ** khác hẳn quản lý dự án xây dựng hay sản xuất: chi phí lớn nhất là giờ công, và rủi ro lớn nhất là tiêu hết giờ công trước khi giao xong sản phẩm.
+
+      Nhiều công ty dịch vụ chỉ biết một dự án lỗ khi quyết toán cuối năm, lúc đã quá muộn để làm gì. Bài viết này dành cho giám đốc điều hành, giám đốc tài chính và trưởng bộ phận vận hành của doanh nghiệp dịch vụ chuyên nghiệp, tập trung vào ba yếu tố quyết định lợi nhuận: nguồn lực, timesheet và biên lợi nhuận theo từng dự án. Phần giao việc hằng ngày trong nội bộ được trình bày riêng trong bài [quản lý công việc và giao việc nội bộ](/vi/kien-thuc/quan-ly-cong-viec-giao-viec-noi-bo).
+
+      ![Sơ đồ vòng quản lý dự án doanh nghiệp dịch vụ gồm ngân sách giờ công, phân bổ nguồn lực, timesheet, chi phí, hóa đơn và rà soát lợi nhuận](/images/blog/project-management-for-service-firms-vi.webp)
+
+      ## Vì sao doanh nghiệp dịch vụ hay "lỗ mà không biết"
+
+      Có bốn nguyên nhân phổ biến:
+
+      - **Báo giá dựa trên cảm tính.** Giá được chốt theo kỳ vọng của khách hoặc theo dự án trước, không theo ước lượng giờ công chi tiết.
+      - **Phạm vi phình dần.** Khách yêu cầu thêm "một chút", đội dự án chiều theo để giữ quan hệ, nhưng không ai ghi nhận phần việc phát sinh.
+      - **Timesheet ghi cho có.** Nhân viên điền giờ vào cuối tháng theo trí nhớ, gom hết vào một dự án cho nhanh.
+      - **Không tách chi phí theo người.** Một giờ của chuyên gia cao cấp và một giờ của nhân viên mới được tính như nhau, làm méo bức tranh chi phí.
+
+      Kết quả là ban lãnh đạo thấy doanh thu tăng nhưng lợi nhuận không tăng theo, và không chỉ ra được dự án hay khách hàng nào đang kéo lợi nhuận xuống.
+
+      ## Lập ngân sách dự án theo giờ công
+
+      Ngân sách tốt bắt đầu trước khi ký hợp đồng. Hãy chia dự án thành các hạng mục hoặc giai đoạn, rồi ước lượng giờ cho từng vai trò:
+
+      | Hạng mục | Chuyên gia cao cấp | Chuyên viên | Nhân viên | Chi phí trực tiếp khác |
+      |---|---|---|---|---|
+      | Khảo sát, phân tích | Nhiều | Vừa | Ít | Đi lại |
+      | Thực hiện chính | Ít | Nhiều | Nhiều | Phần mềm, thuê ngoài |
+      | Rà soát, bàn giao | Vừa | Vừa | Ít | In ấn, hội thảo |
+
+      Mỗi vai trò có một **đơn giá chi phí nội bộ** (lương và chi phí liên quan quy đổi theo giờ) và một **đơn giá bán** dùng khi báo giá. Chênh lệch giữa hai đơn giá, nhân với số giờ, cho ra biên lợi nhuận dự kiến. Nên cộng thêm một khoản dự phòng rõ ràng cho rủi ro, thay vì ngầm độn vào từng hạng mục.
+
+      Ngân sách giờ công được duyệt trở thành đường cơ sở để so sánh trong suốt dự án. Nếu phạm vi thay đổi, ngân sách được điều chỉnh bằng một yêu cầu thay đổi có xác nhận của khách hàng.
+
+      ## Phân bổ nguồn lực: đúng người, đúng tuần
+
+      Ở công ty dịch vụ, cùng một người thường tham gia nhiều dự án. Thiếu một bức tranh chung về công suất sẽ dẫn tới hai cực: người giỏi bị quá tải, người khác lại ngồi chờ việc. Một hệ thống phân bổ nguồn lực nên cho phép:
+
+      - Xem công suất của từng người theo tuần: đã cam kết bao nhiêu giờ, còn trống bao nhiêu.
+      - Tìm người theo kỹ năng, cấp bậc và chi nhánh khi lên kế hoạch dự án mới.
+      - Đánh dấu nguồn lực "dự kiến" cho các cơ hội đang chào hàng, để không hứa với khách điều không làm được.
+      - Cảnh báo khi một người bị phân bổ vượt công suất trong nhiều tuần liên tiếp.
+
+      Chỉ số đáng theo dõi nhất ở đây là **mức sử dụng giờ tính phí**: tỷ trọng giờ làm cho dự án có thu tiền so với tổng giờ làm việc. Mỗi vai trò nên có mục tiêu riêng, vì quản lý cấp cao cần thời gian cho bán hàng và phát triển đội ngũ.
+
+      ## Timesheet: dữ liệu gốc của mọi báo cáo lợi nhuận
+
+      Timesheet thường bị nhân viên coi là thủ tục hành chính. Để timesheet trở thành dữ liệu đáng tin, hãy áp dụng vài nguyên tắc:
+
+      1. **Ghi hằng ngày, chốt hằng tuần.** Ghi muộn một tháng thì con số chỉ là ước đoán.
+      2. **Ghi theo dự án và hạng mục**, không chỉ theo dự án. Có hạng mục mới biết phần nào vượt ngân sách.
+      3. **Phân biệt giờ tính phí và không tính phí**, ví dụ đào tạo, bán hàng, việc nội bộ.
+      4. **Quản lý dự án duyệt hằng tuần**, có quyền trả lại nếu ghi sai mã.
+      5. **Dễ ghi trên điện thoại**, chỉ vài thao tác, có gợi ý từ lịch làm việc.
+
+      Timesheet cũng là căn cứ để xuất hóa đơn với hợp đồng tính theo giờ và để khách hàng đối chiếu. Khi nhân viên hiểu dữ liệu này dùng để bảo vệ họ khỏi quá tải và để đàm phán phạm vi với khách, sự hợp tác sẽ tốt hơn nhiều so với việc chỉ ra quy định.
+
+      ## Theo dõi lợi nhuận từng dự án hằng tuần
+
+      Báo cáo lợi nhuận dự án nên trả lời được bốn câu hỏi ngay trong tuần:
+
+      - Đã dùng bao nhiêu giờ và chi phí so với ngân sách?
+      - Khối lượng công việc đã hoàn thành tương ứng là bao nhiêu?
+      - Ước tính giờ cần thêm để hoàn thành là bao nhiêu (ước tính đến khi xong)?
+      - Biên lợi nhuận dự kiến cuối dự án là bao nhiêu nếu giữ nhịp hiện tại?
+
+      Câu hỏi thứ ba là quan trọng nhất. Một dự án đã dùng nửa ngân sách nhưng mới xong một phần ba khối lượng là tín hiệu đỏ, dù chi phí chưa vượt. Quản lý dự án cần cập nhật ước tính phần còn lại định kỳ, không chỉ báo cáo số đã tiêu.
+
+      Ở cấp danh mục, ban lãnh đạo nên xem lợi nhuận theo khách hàng, theo loại dịch vụ và theo người quản lý dự án. Những góc nhìn này giúp quyết định nên mở rộng mảng nào và nên điều chỉnh giá ở đâu. Cách thiết kế màn hình theo dõi cho từng trưởng bộ phận có thể tham khảo trong bài [dashboard KPI cho trưởng phòng](/vi/kien-thuc/dashboard-kpi-cho-truong-phong).
+
+      ## Kết nối dự án với hóa đơn và dòng tiền
+
+      Hợp đồng dịch vụ thường có ba kiểu thu tiền: trọn gói theo mốc, theo giờ thực tế, hoặc phí định kỳ. Mỗi kiểu đòi hỏi dữ liệu khác nhau:
+
+      - **Theo mốc:** cần xác nhận mốc hoàn thành và biên bản nghiệm thu với khách.
+      - **Theo giờ:** cần timesheet đã duyệt, có thể kèm mô tả công việc để khách đối chiếu.
+      - **Phí định kỳ:** cần theo dõi giờ thực tế để biết hợp đồng có còn lãi không.
+
+      Khi dự án, timesheet và hóa đơn nằm trên cùng một hệ thống, kế toán không phải chờ quản lý dự án gửi file để xuất hóa đơn, và giám đốc tài chính thấy được phần doanh thu đã thực hiện nhưng chưa xuất hóa đơn. Doanh nghiệp có thể kết hợp phân hệ nhân sự và chấm công của [HrOnline](/vi/san-pham/hronline) với một hệ thống quản lý dự án được [thiết kế theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau) để đơn giá chi phí theo người luôn được cập nhật từ dữ liệu lương.
+
+      ## Câu hỏi thường gặp
+
+      ### Nhân viên phản đối ghi timesheet thì làm sao?
+
+      Giải thích mục đích, giảm thao tác ghi xuống tối thiểu và để quản lý dự án dùng dữ liệu đó để bảo vệ đội khỏi phạm vi phát sinh. Khi nhân viên thấy lợi ích, tỷ lệ ghi đúng hạn sẽ cải thiện.
+
+      ### Có nên công khai đơn giá chi phí nội bộ cho quản lý dự án?
+
+      Nên cho quản lý dự án thấy chi phí theo cấp bậc thay vì lương từng người. Như vậy họ vẫn quản lý được lợi nhuận mà thông tin lương cá nhân được bảo mật.
+
+      ### Doanh nghiệp nhỏ có cần phần mềm riêng không?
+
+      Với vài dự án song song, bảng tính có kỷ luật vẫn dùng được. Khi số người tham gia nhiều dự án tăng lên và cần báo cáo theo tuần, phần mềm chuyên dụng sẽ tiết kiệm đáng kể thời gian tổng hợp.
+
+      ## Bước tiếp theo
+
+      Hãy chọn ba dự án gần nhất, so sánh giờ công thực tế với giờ đã báo giá và tìm xem phần chênh lệch nằm ở hạng mục nào. Kết quả đó sẽ cho bạn biết nên bắt đầu từ báo giá, phân bổ nguồn lực hay kỷ luật timesheet. Nếu cần một nền tảng quản lý dự án gắn với nhân sự và tài chính, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van). Bạn cũng có thể xem thêm về giải pháp cho ngành [dịch vụ chuyên nghiệp](/vi/nganh-nghe/dich-vu-chuyen-nghiep).
+  en:
+    slug: project-management-for-service-firms
+    title: "Project management for service firms: resources, timesheets and project margins"
+    seoTitle: "Project management for service firms: margins"
+    seoDescription: "Project management for service firms: budget in hours, allocate people by capacity, capture reliable timesheets and track the margin of every project weekly."
+    summary: "For consulting, design, audit or software firms, hours are the product. Learn how to manage resources, timesheets and project margins so no project quietly loses money."
+    tags: "Project management, Professional services, Timesheets, Resource planning, Project margin"
+    figure:
+      type: cycle
+      title: "The service project cycle, run on hours"
+      alt: "Cycle diagram of project management for service firms: hours budget, resource allocation, timesheets, cost tracking, invoicing and margin review"
+      caption: "Running this loop weekly compares planned and actual hours and lets you correct course before a project overruns."
+      items:
+        - { title: "Hours budget", text: "Estimate hours by role and work package before quoting" }
+        - { title: "Resource allocation", text: "Assign people by skill and free capacity each week" }
+        - { title: "Timesheets", text: "Staff log hours by project and task, approved weekly" }
+        - { title: "Cost tracking", text: "Convert hours into cost and add other direct expenses" }
+        - { title: "Invoicing", text: "Bill by milestone, by hours or fixed fee, per the contract" }
+        - { title: "Margin review", text: "Compare actual margin with plan and adjust" }
+    body: |
+      A consulting, design, audit, marketing or software firm does not sell goods from a warehouse. It sells people's time and expertise. That is why **project management for service firms** is so different from construction or manufacturing projects: the biggest cost is hours, and the biggest risk is burning through those hours before the work is delivered.
+
+      Many service firms only discover that a project lost money at year-end, when nothing can be done about it. This article is for CEOs, CFOs and operations heads at professional services companies and focuses on three drivers of profit: resources, timesheets and margin per project. Day-to-day internal task assignment is covered separately in our article on [internal task management](/en/insights/internal-task-management).
+
+      ![Cycle diagram of project management for service firms covering hours budget, resource allocation, timesheets, cost, invoicing and margin review](/images/blog/project-management-for-service-firms-en.webp)
+
+      ## Why service firms lose money without noticing
+
+      Four causes come up again and again:
+
+      - **Quotes based on gut feel.** Prices follow what the client expects or what the last project cost, not a detailed hours estimate.
+      - **Creeping scope.** The client asks for "just a little more", the team agrees to keep the relationship, and nobody records the extra work.
+      - **Timesheets filled in for form's sake.** Staff enter hours at month-end from memory, lumping everything into one project.
+      - **No cost per person.** An hour from a senior expert and an hour from a junior are treated the same, distorting the cost picture.
+
+      Leadership sees revenue rising while profit stays flat, and cannot point to the projects or clients dragging margins down.
+
+      ## Budgeting projects in hours
+
+      A good budget starts before the contract is signed. Break the project into work packages or phases and estimate hours per role:
+
+      | Work package | Senior expert | Consultant | Junior | Other direct costs |
+      |---|---|---|---|---|
+      | Discovery and analysis | High | Medium | Low | Travel |
+      | Core delivery | Low | High | High | Software, subcontractors |
+      | Review and handover | Medium | Medium | Low | Printing, workshops |
+
+      Each role has an **internal cost rate** (salary and related costs per hour) and a **billing rate** used in quotes. The difference, multiplied by hours, gives the expected margin. Add an explicit contingency for risk rather than quietly padding every line.
+
+      The approved hours budget becomes the baseline for the whole project. When scope changes, the budget changes through a change request the client confirms.
+
+      ## Allocating resources: the right people in the right week
+
+      In a service firm the same person often works on several projects. Without a shared view of capacity you get two extremes: your best people are overloaded while others wait for work. A resource planning tool should let you:
+
+      - See each person's weekly capacity: hours committed and hours free.
+      - Search by skill, seniority and office when staffing a new project.
+      - Pencil in tentative resources for deals in the pipeline, so you do not promise what you cannot deliver.
+      - Get alerts when someone is over-allocated for several weeks in a row.
+
+      The indicator to watch is **billable utilisation**: billable project hours relative to total working hours. Set targets by role, since senior managers need time for selling and developing the team.
+
+      ## Timesheets: the raw data behind every margin report
+
+      Staff often see timesheets as admin. To make them reliable data:
+
+      1. **Log daily, lock weekly.** Hours logged a month late are guesses.
+      2. **Log by project and task**, not just by project, so you can see which part overran.
+      3. **Separate billable from non-billable** time such as training, sales and internal work.
+      4. **Project managers approve weekly** and can send back wrong codes.
+      5. **Make mobile entry quick**, with suggestions from the calendar.
+
+      Timesheets also support hourly invoicing and client queries. When staff understand that this data protects them from overload and helps negotiate scope with clients, cooperation improves far more than any policy reminder can achieve.
+
+      ## Tracking project margin every week
+
+      A project margin report should answer four questions within the week:
+
+      - How many hours and how much cost have we used against budget?
+      - How much of the work is actually complete?
+      - How many more hours are needed to finish (estimate to complete)?
+      - What will the final margin be if the current pace continues?
+
+      The third question matters most. A project that has used half its budget but finished only a third of the work is a red flag, even though nothing has overrun yet. Project managers should refresh the estimate to complete regularly rather than only reporting what has been spent.
+
+      At portfolio level, leadership should view margin by client, service line and project manager. These views show where to grow and where pricing needs to change. For screen design ideas, see [KPI dashboards for department heads](/en/insights/department-kpi-dashboards).
+
+      ## Connecting projects to invoicing and cash
+
+      Service contracts are usually billed in one of three ways, each needing different data:
+
+      - **Milestones:** confirmed completion and a client acceptance record.
+      - **Time and materials:** approved timesheets, ideally with work descriptions the client can check.
+      - **Retainers:** actual hours tracked so you know whether the contract still pays.
+
+      When projects, timesheets and invoices live in one system, finance no longer waits for spreadsheets from project managers, and the CFO can see work delivered but not yet billed. Firms can combine the HR and attendance data in [HrOnline](/en/products/hronline) with a [custom-built](/en/solutions/custom-enterprise-software) project system so that cost rates per person always reflect payroll data.
+
+      ## Frequently asked questions
+
+      ### What if staff resist timesheets?
+
+      Explain the purpose, cut entry to a few taps and let project managers use the data to defend the team against scope creep. Once people see the benefit, on-time entry improves.
+
+      ### Should project managers see internal cost rates?
+
+      Show cost by grade rather than individual salaries. Managers can still manage margin while personal pay stays confidential.
+
+      ### Does a small firm need dedicated software?
+
+      With a few parallel projects, a disciplined spreadsheet works. Once many people split time across projects and you need weekly reporting, dedicated software saves a lot of consolidation effort.
+
+      ## Next steps
+
+      Take your three most recent projects, compare actual hours with quoted hours and find which work packages absorbed the difference. That tells you whether to start with quoting, resource planning or timesheet discipline. If you need a project platform tied to HR and finance, [book a consultation with xFlow AI](/en/consultation), or explore our approach for [professional services](/en/industries/professional-services).
+- type: post
+  postKind: knowledge
+  key: blog-group-governance-reporting
+  category: business-management
+  date: "2025-09-10"
+  sort: 212
+  cover: /images/blog/group-governance-reporting.webp
+  coverIcon: Landmark
+  vi:
+    slug: quan-tri-tap-doan-cong-ty-me-con
+    title: "Quản trị tập đoàn theo mô hình công ty mẹ – con: báo cáo, phân quyền và kiểm soát"
+    seoTitle: "Quản trị tập đoàn công ty mẹ – con: báo cáo và kiểm soát"
+    seoDescription: "Quản trị tập đoàn theo mô hình công ty mẹ – con: chọn mức độ kiểm soát, ma trận phân quyền, bộ báo cáo chuẩn, nhịp họp và nền tảng dữ liệu dùng chung."
+    summary: "Công ty mẹ cần nắm được công ty con mà không ôm hết mọi quyết định. Bài viết trình bày mô hình quản trị, ma trận phân quyền, bộ báo cáo chuẩn và nhịp kiểm soát cho tập đoàn."
+    tags: "Quản trị tập đoàn, Công ty mẹ con, Phân quyền, Báo cáo quản trị, Kiểm soát nội bộ"
+    figure:
+      type: layers
+      title: "Bốn tầng quản trị trong tập đoàn công ty mẹ – con"
+      alt: "Sơ đồ bốn tầng quản trị tập đoàn: hội đồng và công ty mẹ, khối chức năng tập đoàn, công ty con và nền tảng dữ liệu dùng chung"
+      caption: "Quyết định chiến lược đi từ trên xuống, dữ liệu vận hành đi từ dưới lên qua một nền tảng chung với định nghĩa thống nhất."
+      items:
+        - { title: "Công ty mẹ", text: "Chiến lược, phân bổ vốn, bổ nhiệm lãnh đạo, phê duyệt lớn" }
+        - { title: "Khối chức năng tập đoàn", text: "Tài chính, nhân sự, pháp chế, công nghệ đặt chuẩn chung" }
+        - { title: "Công ty con", text: "Vận hành kinh doanh trong khuôn khổ phân quyền được giao" }
+        - { title: "Dữ liệu dùng chung", text: "Danh mục, hệ thống, chỉ tiêu và định nghĩa thống nhất" }
+    body: |
+      Khi một doanh nghiệp phát triển thành nhóm công ty, câu hỏi khó nhất không còn là kinh doanh gì mà là điều hành thế nào. Công ty mẹ muốn biết chuyện gì đang xảy ra ở từng công ty con, nhưng nếu can thiệp quá sâu thì ban điều hành công ty con mất chủ động, còn nếu buông quá lỏng thì rủi ro tích tụ mà không ai thấy. **Quản trị tập đoàn theo mô hình công ty mẹ – con** là việc thiết kế cân bằng giữa hai đầu đó: ai quyết định gì, báo cáo gì, khi nào và dựa trên dữ liệu nào.
+
+      Bài viết dành cho chủ doanh nghiệp, hội đồng quản trị và giám đốc tài chính tập đoàn. Phần kỹ thuật hợp nhất số liệu trên hệ thống đã được trình bày trong bài [ERP đa công ty và hợp nhất báo cáo](/vi/kien-thuc/erp-da-cong-ty-hop-nhat-bao-cao). Ở đây, chúng ta tập trung vào khung quản trị: mức độ kiểm soát, phân quyền, bộ báo cáo và nhịp điều hành. Các nội dung pháp lý về quan hệ sở hữu và nghĩa vụ công bố thông tin cần được kiểm tra với chuyên gia theo quy định hiện hành.
+
+      ![Sơ đồ bốn tầng quản trị tập đoàn công ty mẹ – con gồm công ty mẹ, khối chức năng, công ty con và nền tảng dữ liệu dùng chung](/images/blog/group-governance-reporting-vi.webp)
+
+      ## Chọn mức độ kiểm soát phù hợp với từng công ty con
+
+      Không có một mô hình đúng cho mọi tập đoàn. Thường có ba cách tiếp cận, và một tập đoàn có thể áp dụng khác nhau cho từng công ty con:
+
+      | Mô hình | Công ty mẹ làm gì | Phù hợp khi |
+      |---|---|---|
+      | Kiểm soát tài chính | Đặt chỉ tiêu tài chính, phân bổ vốn, theo dõi kết quả | Các công ty con khác ngành, ít liên quan nhau |
+      | Kiểm soát chiến lược | Duyệt chiến lược, kế hoạch năm, đầu tư lớn, nhân sự chủ chốt | Các mảng có liên quan, cần định hướng chung |
+      | Kiểm soát vận hành | Chuẩn hóa quy trình, dùng chung hệ thống và dịch vụ | Các công ty con cùng ngành, quy trình tương tự |
+
+      Ví dụ, một tập đoàn có mảng xây dựng, mảng bất động sản và một công ty thương mại nhỏ có thể kiểm soát vận hành chặt với hai công ty xây dựng cùng ngành, nhưng chỉ kiểm soát tài chính với công ty thương mại. Điều quan trọng là quyết định này phải được nói rõ, để ban điều hành công ty con biết mình được tự chủ đến đâu.
+
+      ## Ma trận phân quyền: ai quyết định điều gì
+
+      Ma trận phân quyền là tài liệu nền tảng của quản trị tập đoàn. Nó liệt kê các loại quyết định và ghi rõ cấp nào đề xuất, cấp nào phê duyệt, cấp nào chỉ cần được thông báo. Các nhóm quyết định thường có trong ma trận:
+
+      - **Đầu tư và tài sản:** mua sắm tài sản lớn, đầu tư dự án mới, thanh lý tài sản.
+      - **Tài chính:** vay nợ, bảo lãnh, cho vay giữa các công ty trong nhóm, mở tài khoản ngân hàng.
+      - **Hợp đồng:** hợp đồng vượt một giá trị nhất định, hợp đồng với bên liên quan, hợp đồng dài hạn.
+      - **Nhân sự:** bổ nhiệm lãnh đạo, thay đổi cơ cấu tổ chức, chính sách lương thưởng.
+      - **Ngân sách:** kế hoạch năm, điều chỉnh ngân sách giữa kỳ, chi vượt kế hoạch.
+
+      Ma trận chỉ có giá trị khi được đưa vào hệ thống. Nếu quy trình phê duyệt trên phần mềm tự động định tuyến theo hạn mức và theo công ty, việc tuân thủ trở thành mặc định chứ không dựa vào trí nhớ. Bài [kiểm soát nội bộ trên hệ thống](/vi/kien-thuc/kiem-soat-noi-bo-tren-he-thong) trình bày cách biến quy định thành các bước kiểm soát cụ thể.
+
+      ## Bộ báo cáo chuẩn từ công ty con lên công ty mẹ
+
+      Công ty mẹ thường gặp hai vấn đề với báo cáo: đến chậm và không so sánh được. Mỗi công ty con dùng một mẫu, một cách tính, một định nghĩa doanh thu. Một bộ báo cáo chuẩn nên gồm:
+
+      1. **Báo cáo kết quả kinh doanh quản trị** theo cùng một hệ thống chỉ tiêu và cùng cách phân bổ chi phí.
+      2. **Dòng tiền và công nợ:** tiền mặt, khoản phải thu, phải trả, các khoản vay và bảo lãnh.
+      3. **Chỉ số vận hành chính** theo ngành, ví dụ tiến độ dự án, tồn kho, giỏ hàng chưa bán.
+      4. **Nhân sự:** số lượng, chi phí, biến động nhân sự chủ chốt.
+      5. **Rủi ro và sự kiện bất thường:** tranh chấp, sự cố, khoản chi vượt thẩm quyền.
+      6. **Giao dịch nội bộ** giữa các công ty trong nhóm để loại trừ khi hợp nhất.
+
+      Hãy viết sẵn một từ điển chỉ tiêu: mỗi chỉ tiêu có định nghĩa, công thức, nguồn dữ liệu và người chịu trách nhiệm. Không có từ điển này, mọi cuộc họp tập đoàn sẽ tốn thời gian tranh luận về con số thay vì về hành động.
+
+      ## Nhịp điều hành và lịch báo cáo
+
+      Báo cáo tốt nhưng không có nhịp sử dụng thì cũng vô ích. Một lịch điều hành gợi ý:
+
+      - **Hằng tuần:** công ty con theo dõi nội bộ; công ty mẹ chỉ xem dòng tiền và các cảnh báo.
+      - **Hằng tháng:** họp rà soát kết quả với từng công ty con, tập trung vào chênh lệch so với kế hoạch và hành động khắc phục.
+      - **Hằng quý:** rà soát chiến lược, dự báo lại cả năm, đánh giá rủi ro.
+      - **Hằng năm:** lập kế hoạch và ngân sách, đánh giá ban điều hành công ty con.
+
+      Lịch này cần có hạn chốt số liệu cụ thể cho từng công ty con. Khi hạn chốt được hệ thống hóa và nhắc tự động, khoảng thời gian từ cuối kỳ đến lúc có báo cáo hợp nhất sẽ rút ngắn đáng kể. Quy trình lập và theo dõi kế hoạch được trình bày chi tiết hơn trong bài [lập và kiểm soát ngân sách](/vi/kien-thuc/lap-va-kiem-soat-ngan-sach).
+
+      ## Khối chức năng dùng chung và vai trò của công ty mẹ
+
+      Nhiều tập đoàn gom các chức năng như kế toán, nhân sự, pháp chế, công nghệ về một trung tâm dịch vụ dùng chung. Cách làm này giúp chuẩn hóa và tiết kiệm, nhưng cũng tạo ra câu hỏi mới: trung tâm này phục vụ công ty con như một nhà cung cấp dịch vụ, hay kiểm soát công ty con thay cho công ty mẹ? Hãy tách bạch hai vai trò:
+
+      - **Đặt chuẩn và giám sát:** thuộc về công ty mẹ, ví dụ chính sách kế toán, khung lương, chuẩn an toàn thông tin.
+      - **Cung cấp dịch vụ:** thuộc về trung tâm dùng chung, có cam kết chất lượng và thời gian phục vụ với từng công ty con.
+
+      Kiểm toán nội bộ nên báo cáo trực tiếp cho hội đồng hoặc ủy ban kiểm toán, không trực thuộc ban điều hành mà nó kiểm tra.
+
+      ## Nền tảng dữ liệu và hệ thống dùng chung
+
+      Khung quản trị chỉ vận hành trơn tru khi dữ liệu chảy lên tự động. Các yếu tố nền tảng gồm:
+
+      - Hệ thống tài khoản quản trị và danh mục dùng chung: khách hàng, nhà cung cấp, sản phẩm, trung tâm chi phí.
+      - Mã hóa giao dịch nội bộ để đối chiếu và loại trừ được.
+      - Phân quyền theo công ty và theo vai trò, để công ty mẹ xem tổng thể còn công ty con chỉ xem phần của mình.
+      - Dashboard điều hành tập đoàn với khả năng đi từ số tổng xuống từng công ty, từng giao dịch.
+
+      Với tập đoàn đa ngành, không nhất thiết mọi công ty con phải dùng cùng một phần mềm nghiệp vụ. Có thể dùng hệ thống chuyên ngành, ví dụ [ConBase](/vi/san-pham/conbase) cho xây dựng hoặc [LandBase](/vi/san-pham/landbase) cho bất động sản, rồi kết nối dữ liệu về một lớp báo cáo chung. Xem thêm định hướng cho [tập đoàn đa ngành](/vi/nganh-nghe/tap-doan-da-nganh).
+
+      ## Những sai lầm thường gặp
+
+      - Công ty mẹ yêu cầu quá nhiều báo cáo chi tiết, khiến công ty con mất thời gian làm số thay vì kinh doanh.
+      - Ma trận phân quyền có trên giấy nhưng hệ thống phê duyệt vẫn đi theo thói quen cũ.
+      - Mỗi khối chức năng tập đoàn tự đặt mẫu báo cáo riêng, công ty con phải nộp cùng một số liệu nhiều lần.
+      - Đánh giá ban điều hành công ty con chỉ dựa vào lợi nhuận, bỏ qua dòng tiền và rủi ro.
+
+      ## Câu hỏi thường gặp
+
+      ### Công ty mẹ có nên dùng chung tài khoản đăng nhập với công ty con?
+
+      Không. Mỗi người nên có tài khoản riêng, phân quyền theo công ty và vai trò. Người ở công ty mẹ được cấp quyền xem nhiều công ty, mọi thao tác đều được ghi nhật ký.
+
+      ### Bao lâu nên cập nhật ma trận phân quyền?
+
+      Rà soát ít nhất mỗi năm một lần và mỗi khi có thay đổi lớn về cơ cấu, như thành lập hoặc mua lại công ty mới.
+
+      ### Công ty con mới mua lại nên tích hợp thế nào?
+
+      Bắt đầu bằng bộ báo cáo chuẩn và ma trận phân quyền ngay từ đầu, sau đó mới tính đến chuyển đổi hệ thống. Đòi đồng bộ hệ thống quá sớm dễ làm gián đoạn kinh doanh.
+
+      ## Bước tiếp theo
+
+      Hãy kiểm tra ba điều: tập đoàn đã có ma trận phân quyền bằng văn bản chưa, các công ty con có báo cáo theo cùng một từ điển chỉ tiêu chưa, và công ty mẹ mất bao lâu để có số liệu hợp nhất sau cuối tháng. Câu trả lời sẽ chỉ ra điểm cần ưu tiên. Để thiết kế nền tảng dữ liệu và báo cáo cho mô hình công ty mẹ – con, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: group-governance-reporting
+    title: "Group governance for parent and subsidiary companies: reporting, authority and control"
+    seoTitle: "Group governance: parent and subsidiary reporting"
+    seoDescription: "Group governance for parent and subsidiary companies: choose the level of control, set a delegation of authority, standard reporting packs and a review rhythm."
+    summary: "A parent company needs visibility over subsidiaries without making every decision. Learn governance models, delegation of authority, standard reporting packs and a review rhythm."
+    tags: "Group governance, Parent and subsidiary, Delegation of authority, Management reporting, Internal control"
+    figure:
+      type: layers
+      title: "Four layers of governance in a parent and subsidiary group"
+      alt: "Layered diagram of group governance: parent company, group functions, subsidiaries and a shared data and systems foundation"
+      caption: "Strategic decisions flow down; operating data flows up through a shared platform with consistent definitions."
+      items:
+        - { title: "Parent company", text: "Strategy, capital allocation, senior appointments, major approvals" }
+        - { title: "Group functions", text: "Finance, HR, legal and IT set common standards" }
+        - { title: "Subsidiaries", text: "Run the business within the authority delegated to them" }
+        - { title: "Shared data", text: "Common master data, systems, KPIs and definitions" }
+    body: |
+      When a business grows into a group of companies, the hardest question is no longer what to sell but how to run it. The parent wants to know what is happening in each subsidiary, yet if it intervenes too much local management loses ownership, and if it lets go too far risks build up unseen. **Group governance for parent and subsidiary companies** is about designing the balance: who decides what, who reports what, when, and on which data.
+
+      This article is for owners, boards and group CFOs. The technical side of consolidating figures in systems is covered in [multi-company ERP and consolidated reporting](/en/insights/multi-company-erp-consolidated-reporting). Here we focus on the governance framework: level of control, delegation of authority, reporting packs and operating rhythm. Legal matters such as ownership relationships and disclosure duties should be checked with specialists under current regulations.
+
+      ![Layered diagram of group governance with parent company, group functions, subsidiaries and a shared data foundation](/images/blog/group-governance-reporting-en.webp)
+
+      ## Choosing the right level of control for each subsidiary
+
+      There is no single correct model. Three approaches are common, and one group may apply different ones to different subsidiaries:
+
+      | Model | What the parent does | Fits when |
+      |---|---|---|
+      | Financial control | Sets financial targets, allocates capital, monitors results | Subsidiaries are in unrelated industries |
+      | Strategic control | Approves strategy, annual plans, major investments, key hires | Businesses are related and need shared direction |
+      | Operational control | Standardises processes, shares systems and services | Subsidiaries do similar work in the same industry |
+
+      For example, a group with construction, real estate and a small trading company might run tight operational control over two similar construction firms but only financial control over the trading arm. What matters is that the choice is explicit, so subsidiary management knows how much autonomy it has.
+
+      ## Delegation of authority: who decides what
+
+      A delegation of authority matrix is the backbone of group governance. It lists decision types and states who proposes, who approves and who simply needs to be informed. Typical decision groups:
+
+      - **Investment and assets:** large capital purchases, new projects, disposals.
+      - **Finance:** borrowing, guarantees, intra-group loans, opening bank accounts.
+      - **Contracts:** contracts above a set value, related-party contracts, long-term commitments.
+      - **People:** senior appointments, organisational changes, pay and bonus policy.
+      - **Budget:** the annual plan, mid-year reallocations, spending above plan.
+
+      The matrix only works when it lives inside your systems. If approval workflows route automatically by value and by company, compliance becomes the default instead of relying on memory. See [internal control in systems](/en/insights/internal-control-in-systems) for turning rules into concrete control steps.
+
+      ## A standard reporting pack from subsidiaries
+
+      Parents usually face two reporting problems: reports arrive late and cannot be compared, because each subsidiary uses its own template and its own definition of revenue. A standard pack should include:
+
+      1. **Management P&L** using one chart of indicators and one cost allocation method.
+      2. **Cash and balances:** cash, receivables, payables, loans and guarantees.
+      3. **Key operating indicators** by industry, such as project progress, inventory or unsold units.
+      4. **People:** headcount, cost, changes in key roles.
+      5. **Risks and unusual events:** disputes, incidents, spending above authority.
+      6. **Intra-group transactions** to eliminate on consolidation.
+
+      Write a KPI dictionary: each indicator has a definition, formula, data source and owner. Without it, group meetings are spent arguing about numbers instead of actions.
+
+      ## Operating rhythm and reporting calendar
+
+      Good reports are useless without a rhythm for using them. A suggested calendar:
+
+      - **Weekly:** subsidiaries track internally; the parent watches only cash and alerts.
+      - **Monthly:** results review with each subsidiary, focused on variances against plan and corrective actions.
+      - **Quarterly:** strategy review, full-year reforecast, risk assessment.
+      - **Annually:** planning and budgeting, evaluation of subsidiary leadership.
+
+      Each subsidiary needs firm data cut-off dates. Once cut-offs are built into the system with automatic reminders, the time from period end to a consolidated view shrinks considerably. For planning and tracking, see [budget planning and control](/en/insights/budget-planning-and-control).
+
+      ## Shared services and the role of the parent
+
+      Many groups centralise accounting, HR, legal and IT into a shared service centre. This standardises work and saves cost, but raises a question: does the centre serve subsidiaries as a provider, or control them on the parent's behalf? Keep the roles apart:
+
+      - **Setting standards and oversight** belongs to the parent: accounting policy, pay frameworks, information security standards.
+      - **Delivering services** belongs to the shared centre, with service commitments to each subsidiary.
+
+      Internal audit should report directly to the board or audit committee, not to the management it reviews.
+
+      ## Shared data and systems foundation
+
+      The framework runs smoothly only when data flows up automatically. Foundations include:
+
+      - A common management chart of accounts and shared master data: customers, suppliers, products, cost centres.
+      - Tagged intra-group transactions so they can be matched and eliminated.
+      - Access by company and role, so the parent sees the whole while each subsidiary sees only its own data.
+      - A group executive dashboard that drills from totals down to companies and transactions.
+
+      In a diversified group, every subsidiary need not run the same operational software. Industry systems such as [ConBase](/en/products/conbase) for construction or [LandBase](/en/products/landbase) for real estate can feed a common reporting layer. See our perspective on [multi-industry enterprises](/en/industries/multi-industry-enterprise).
+
+      ## Common pitfalls
+
+      - The parent demands so much detail that subsidiaries spend their time producing numbers instead of running the business.
+      - The authority matrix exists on paper while approval workflows still follow old habits.
+      - Each group function invents its own template, so subsidiaries submit the same figures several times.
+      - Subsidiary leaders are judged on profit alone, ignoring cash and risk.
+
+      ## Frequently asked questions
+
+      ### Should the parent share user accounts with subsidiaries?
+
+      No. Everyone needs a personal account with access by company and role. Parent staff can be granted multi-company views, with every action logged.
+
+      ### How often should the authority matrix be updated?
+
+      Review it at least yearly and whenever the structure changes, such as setting up or acquiring a company.
+
+      ### How should a newly acquired subsidiary be integrated?
+
+      Start with the standard reporting pack and authority matrix from day one, then plan system migration. Forcing system alignment too early can disrupt the business.
+
+      ## Next steps
+
+      Check three things: whether the group has a written authority matrix, whether subsidiaries report against one KPI dictionary, and how long it takes to get consolidated figures after month-end. The answers show where to start. To design the data and reporting foundation for your group, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-b2b-customer-retention
+  category: crm
+  date: "2025-09-13"
+  sort: 213
+  cover: /images/blog/b2b-customer-retention.webp
+  coverIcon: Handshake
+  vi:
+    slug: giu-chan-khach-hang-b2b
+    title: "Giữ chân khách hàng B2B: nhận diện sớm dấu hiệu rời bỏ và hành động kịp thời"
+    seoTitle: "Giữ chân khách hàng B2B: nhận diện sớm dấu hiệu rời bỏ"
+    seoDescription: "Giữ chân khách hàng B2B bằng dữ liệu: các tín hiệu rời bỏ cần theo dõi, cách chấm điểm sức khỏe khách hàng, quy trình cảnh báo và kịch bản cứu vãn trên CRM."
+    summary: "Khách hàng B2B hiếm khi rời đi đột ngột; họ để lại tín hiệu nhiều tháng trước. Bài viết chỉ ra các tín hiệu cần theo dõi, cách chấm điểm sức khỏe và quy trình hành động trên CRM."
+    tags: "Giữ chân khách hàng, B2B, CRM, Customer health score, Chăm sóc khách hàng"
+    figure:
+      type: cycle
+      title: "Vòng quản lý rủi ro rời bỏ của khách hàng B2B"
+      alt: "Sơ đồ vòng lặp giữ chân khách hàng B2B: thu thập tín hiệu, chấm điểm sức khỏe, cảnh báo và phân công, hành động cứu vãn, đánh giá kết quả"
+      caption: "Tín hiệu được thu thập liên tục, chấm điểm định kỳ và chuyển thành việc cụ thể cho người phụ trách khách hàng."
+      items:
+        - { title: "Thu thập tín hiệu", text: "Đơn hàng, công nợ, khiếu nại, tương tác, thay đổi nhân sự" }
+        - { title: "Chấm điểm sức khỏe", text: "Gộp tín hiệu thành điểm xanh, vàng, đỏ cho từng khách hàng" }
+        - { title: "Cảnh báo, phân công", text: "Khách hàng chuyển đỏ tạo việc cho người phụ trách kèm hạn" }
+        - { title: "Hành động cứu vãn", text: "Gặp gỡ, giải quyết vấn đề, điều chỉnh chính sách phù hợp" }
+        - { title: "Đánh giá kết quả", text: "Ghi nhận kết quả, tinh chỉnh trọng số và kịch bản" }
+    body: |
+      Trong kinh doanh B2B, mất một khách hàng lớn có thể ảnh hưởng đến kết quả cả năm, và chi phí để tìm một khách hàng mới thay thế thường cao hơn nhiều so với giữ khách hàng cũ. Điều đáng tiếc là phần lớn khách hàng không rời đi đột ngột. Họ giảm đơn dần, chậm thanh toán, ít phản hồi, đổi người phụ trách mua hàng, rồi một ngày thông báo đã chọn nhà cung cấp khác. **Giữ chân khách hàng B2B** vì vậy chủ yếu là bài toán nhận diện sớm những tín hiệu đó và hành động khi vẫn còn kịp.
+
+      Bài viết dành cho giám đốc kinh doanh, trưởng bộ phận chăm sóc khách hàng và chủ doanh nghiệp B2B. Phần nghiệp vụ chăm sóc định kỳ đã có trong bài [chăm sóc khách hàng sau bán](/vi/kien-thuc/cham-soc-khach-hang-sau-ban). Ở đây, trọng tâm là hệ thống cảnh báo sớm: tín hiệu nào cần theo dõi, cách gộp chúng thành điểm sức khỏe và quy trình xử lý khi khách hàng chuyển sang vùng rủi ro.
+
+      ![Sơ đồ vòng quản lý rủi ro rời bỏ khách hàng B2B từ thu thập tín hiệu, chấm điểm sức khỏe, cảnh báo đến hành động cứu vãn và đánh giá](/images/blog/b2b-customer-retention-vi.webp)
+
+      ## Vì sao khách hàng B2B rời bỏ
+
+      Trước khi xây hệ thống cảnh báo, hãy hiểu lý do. Với khách hàng doanh nghiệp, nguyên nhân thường rơi vào vài nhóm:
+
+      - **Giá trị nhận được giảm:** sản phẩm, dịch vụ không còn đáp ứng nhu cầu đã thay đổi của khách.
+      - **Trải nghiệm phục vụ kém:** giao hàng trễ, lỗi lặp lại, khiếu nại xử lý chậm.
+      - **Thay đổi phía khách hàng:** người ra quyết định mới, tái cấu trúc, thay đổi chiến lược mua hàng.
+      - **Đối thủ chủ động hơn:** chào giá tốt hơn hoặc giải pháp phù hợp hơn đúng lúc khách đang không hài lòng.
+      - **Quan hệ phụ thuộc vào một người:** nhân viên kinh doanh nghỉ việc và mang theo mối quan hệ.
+
+      Hãy rà lại vài khách hàng đã mất trong thời gian gần đây, hỏi trực tiếp lý do nếu có thể. Danh sách lý do thật của chính doanh nghiệp bạn là đầu vào tốt nhất để chọn tín hiệu theo dõi.
+
+      ## Các tín hiệu rời bỏ cần theo dõi
+
+      Tín hiệu tốt là tín hiệu có dữ liệu, xuất hiện sớm và liên quan đến lý do rời bỏ thực tế. Bảng dưới đây gợi ý các nhóm tín hiệu phổ biến:
+
+      | Nhóm tín hiệu | Ví dụ cụ thể | Nguồn dữ liệu |
+      |---|---|---|
+      | Mua hàng | Tần suất đặt hàng giảm, giá trị đơn giảm, bỏ một dòng sản phẩm | ERP, hệ thống bán hàng |
+      | Thanh toán | Chậm thanh toán hơn thường lệ, đề nghị giãn công nợ | Kế toán công nợ |
+      | Dịch vụ | Khiếu nại tăng, ticket mở lâu, cùng một lỗi lặp lại | Hệ thống ticket |
+      | Tương tác | Ít trả lời email, hủy họp, không tham dự sự kiện | CRM, lịch hẹn |
+      | Quan hệ | Người liên hệ chính nghỉ việc, đổi người phụ trách mua hàng | CRM, ghi chú của sales |
+      | Thị trường | Khách mời thầu lại, hỏi báo giá chi tiết hơn bình thường | Ghi nhận của sales |
+
+      Lưu ý rằng tín hiệu chỉ có ý nghĩa khi so với chính hành vi trước đây của khách hàng đó. Một khách vốn đặt hàng theo quý thì việc không có đơn trong tháng chưa phải là dấu hiệu xấu. Vì vậy cần lưu lịch sử đủ dài để có mức nền cho từng khách. Bài [hồ sơ khách hàng 360](/vi/kien-thuc/ho-so-khach-hang-360) hướng dẫn cách gom dữ liệu từ nhiều hệ thống về một hồ sơ.
+
+      ## Chấm điểm sức khỏe khách hàng
+
+      Điểm sức khỏe gộp nhiều tín hiệu thành một chỉ báo dễ đọc, thường chia ba mức xanh, vàng, đỏ. Cách xây dựng đơn giản cho doanh nghiệp mới bắt đầu:
+
+      1. Chọn bốn đến sáu tín hiệu quan trọng nhất từ bảng trên.
+      2. Với mỗi tín hiệu, đặt quy tắc chấm điểm rõ ràng, ví dụ giá trị mua quý này giảm mạnh so với trung bình bốn quý trước thì bị trừ điểm.
+      3. Gán trọng số theo mức độ liên quan đến rời bỏ trong lịch sử của doanh nghiệp.
+      4. Cộng điểm và chia ngưỡng xanh, vàng, đỏ.
+      5. Cho phép người phụ trách điều chỉnh thủ công kèm lý do, vì họ biết những điều dữ liệu chưa thấy.
+
+      Đừng cố làm mô hình phức tạp ngay từ đầu. Một bộ quy tắc minh bạch mà đội kinh doanh hiểu và tin sẽ hiệu quả hơn một mô hình phức tạp không ai giải thích được. Khi đã có đủ dữ liệu lịch sử, doanh nghiệp có thể dùng [AI và tự động hóa](/vi/giai-phap/ai-automation) để gợi ý trọng số hoặc phát hiện các mẫu hành vi khó thấy bằng mắt.
+
+      ## Quy trình từ cảnh báo đến hành động
+
+      Điểm sức khỏe chỉ có giá trị khi dẫn tới hành động. Một quy trình tối thiểu:
+
+      - **Khi khách chuyển sang vàng:** CRM tạo việc cho người phụ trách liên hệ trong thời hạn ngắn, ghi nhận nguyên nhân.
+      - **Khi khách chuyển sang đỏ:** cảnh báo cả trưởng nhóm, lập kế hoạch cứu vãn có người chịu trách nhiệm và thời hạn.
+      - **Họp rà soát định kỳ:** đội kinh doanh và dịch vụ xem danh sách khách vàng, đỏ, phân công hỗ trợ liên phòng ban.
+      - **Đóng vòng:** mỗi kế hoạch cứu vãn được ghi kết quả, giữ được, mất hay đang theo dõi.
+
+      Các kịch bản cứu vãn nên được chuẩn bị sẵn theo nguyên nhân: vấn đề chất lượng cần kỹ thuật vào cuộc; vấn đề giá cần phân tích lại tổng giá trị; thay đổi người ra quyết định cần lãnh đạo hai bên gặp gỡ để xây lại quan hệ.
+
+      ## Giảm phụ thuộc vào một người
+
+      Một nguyên nhân rời bỏ thường bị bỏ qua là khi quan hệ chỉ nằm ở một nhân viên kinh doanh. Để giảm rủi ro:
+
+      - Mọi trao đổi quan trọng được ghi nhận trên CRM, không chỉ trong điện thoại cá nhân.
+      - Mỗi khách hàng lớn có ít nhất hai đầu mối từ phía doanh nghiệp, ví dụ sales và người phụ trách dịch vụ.
+      - Khi bàn giao khách hàng, có cuộc gặp chuyển giao với khách thay vì chỉ thông báo qua email.
+
+      Với nhóm khách hàng lớn nhất, nên áp dụng mô hình quản lý khách hàng chiến lược được trình bày trong bài [quản lý khách hàng lớn KAM](/vi/kien-thuc/quan-ly-khach-hang-lon-kam).
+
+      ## Một ví dụ minh họa
+
+      Giả sử một nhà phân phối vật tư có một khách hàng là doanh nghiệp sản xuất mua đều đặn hằng tháng. Trong một quý, ba tín hiệu xuất hiện gần như cùng lúc: giá trị đơn hàng giảm so với mức nền, hai khiếu nại về giao hàng trễ chưa được đóng, và người phụ trách mua hàng phía khách vừa thay đổi. Từng tín hiệu riêng lẻ có thể bị bỏ qua, nhưng khi gộp lại, điểm sức khỏe chuyển sang đỏ.
+
+      CRM tạo việc cho người phụ trách và cảnh báo trưởng nhóm. Kế hoạch cứu vãn gồm: đóng dứt điểm hai khiếu nại kèm báo cáo nguyên nhân, đặt lịch gặp người phụ trách mua hàng mới để giới thiệu đội ngũ, và rà soát lịch giao hàng cho quý tới. Dù kết quả cuối cùng ra sao, doanh nghiệp đã hành động khi khách hàng vẫn đang cân nhắc, chứ không phải sau khi họ đã ký với nhà cung cấp khác.
+
+      ## Đo lường hiệu quả giữ chân khách hàng
+
+      Một vài chỉ số giúp ban lãnh đạo theo dõi:
+
+      - Tỷ lệ khách hàng giữ lại theo năm, theo phân khúc.
+      - Doanh thu giữ lại từ khách hàng hiện hữu, gồm cả phần tăng thêm và phần giảm đi.
+      - Số khách chuyển từ đỏ về xanh sau kế hoạch cứu vãn.
+      - Thời gian từ khi có cảnh báo đến khi có hành động đầu tiên.
+
+      Chỉ số cuối cùng thường bị bỏ quên nhưng phản ánh đúng kỷ luật vận hành: cảnh báo tốt đến đâu cũng vô ích nếu không ai phản hồi.
+
+      ## Câu hỏi thường gặp
+
+      ### Cần bao nhiêu dữ liệu để bắt đầu chấm điểm sức khỏe?
+
+      Có thể bắt đầu với dữ liệu đơn hàng và công nợ sẵn có trong vài năm gần nhất. Các tín hiệu khác bổ sung dần khi quy trình ghi nhận trên CRM ổn định.
+
+      ### Ai nên chịu trách nhiệm giữ chân khách hàng?
+
+      Người phụ trách khách hàng chịu trách nhiệm chính, nhưng chất lượng giao hàng và dịch vụ thuộc về nhiều phòng ban. Vì vậy cần cuộc họp rà soát liên phòng ban và chỉ tiêu chung.
+
+      ### Có nên giảm giá để giữ khách?
+
+      Chỉ khi nguyên nhân thực sự là giá. Giảm giá cho một khách đang không hài lòng vì chất lượng phục vụ chỉ trì hoãn việc rời bỏ và làm mất biên lợi nhuận.
+
+      ## Bước tiếp theo
+
+      Lấy danh sách khách hàng đã mất trong thời gian gần đây, xem lại dữ liệu của họ trong những tháng trước khi rời đi và đánh dấu tín hiệu nào đã xuất hiện sớm. Đó là bộ tín hiệu đầu tiên cho hệ thống cảnh báo của bạn. Nếu cần một CRM có thể kết nối dữ liệu đơn hàng, công nợ và dịch vụ, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: b2b-customer-retention
+    title: "B2B customer retention: spotting churn signals early and acting in time"
+    seoTitle: "B2B customer retention: spot churn signals early"
+    seoDescription: "Improve B2B customer retention with data: which churn signals to track, how to build a customer health score, and how to turn alerts into recovery plans in CRM."
+    summary: "B2B customers rarely leave overnight; they send signals months ahead. Learn which signals to watch, how to score customer health and how to turn alerts into action in your CRM."
+    tags: "Customer retention, B2B, CRM, Customer health score, Account management"
+    figure:
+      type: cycle
+      title: "The B2B churn risk management loop"
+      alt: "Cycle diagram of B2B customer retention: collect signals, score customer health, alert and assign, run recovery actions, review outcomes"
+      caption: "Signals are collected continuously, scored regularly and turned into concrete tasks for the account owner."
+      items:
+        - { title: "Collect signals", text: "Orders, payments, complaints, engagement and contact changes" }
+        - { title: "Score health", text: "Combine signals into a green, amber or red score per account" }
+        - { title: "Alert and assign", text: "Accounts turning red create dated tasks for the owner" }
+        - { title: "Recovery action", text: "Meet, fix the root issue, adjust terms where justified" }
+        - { title: "Review outcomes", text: "Record results, refine weights and playbooks" }
+    body: |
+      In B2B, losing one large customer can dent a whole year's results, and winning a replacement usually costs far more than keeping the original. The frustrating part is that most customers do not leave suddenly. Orders shrink, payments slow, emails go unanswered, the buyer changes, and one day they announce a new supplier. **B2B customer retention** is therefore mostly about spotting those signals early and acting while there is still time.
+
+      This article is for sales directors, customer service heads and owners of B2B companies. Routine care activities are covered in [after-sales customer care](/en/insights/after-sales-customer-care). Here we focus on an early-warning system: which signals to watch, how to combine them into a health score, and what to do when an account moves into the danger zone.
+
+      ![Cycle diagram of B2B customer retention from collecting signals and scoring health to alerts, recovery actions and review](/images/blog/b2b-customer-retention-en.webp)
+
+      ## Why B2B customers leave
+
+      Before building alerts, understand the causes. For business customers they usually fall into a few groups:
+
+      - **Declining value:** your product or service no longer fits their changing needs.
+      - **Poor service experience:** late deliveries, repeated defects, slow complaint handling.
+      - **Changes on their side:** a new decision maker, restructuring, a new purchasing strategy.
+      - **A more active competitor:** a better offer at exactly the moment they are unhappy.
+      - **A relationship held by one person:** your salesperson leaves and the relationship goes too.
+
+      Review a few customers you lost recently and ask them directly why, if you can. Your own list of real reasons is the best input for choosing signals.
+
+      ## Churn signals worth tracking
+
+      Good signals have data behind them, appear early and relate to real reasons for leaving:
+
+      | Signal group | Examples | Data source |
+      |---|---|---|
+      | Buying | Fewer orders, smaller orders, a product line dropped | ERP, sales system |
+      | Payment | Paying later than usual, asking for extended terms | Accounts receivable |
+      | Service | More complaints, long-open tickets, the same defect recurring | Ticketing system |
+      | Engagement | Fewer replies, cancelled meetings, skipped events | CRM, calendar |
+      | Relationship | Main contact leaves, new buyer assigned | CRM, sales notes |
+      | Market | Customer re-tenders or requests unusually detailed quotes | Sales notes |
+
+      Signals only mean something relative to that customer's own history. An account that orders quarterly is not at risk because a month passes without an order, so keep enough history to set a baseline per customer. Our guide to the [customer 360 profile](/en/insights/customer-360-profile) explains how to bring data from several systems into one view.
+
+      ## Scoring customer health
+
+      A health score combines signals into one readable indicator, usually green, amber or red. A simple starting approach:
+
+      1. Pick the four to six most important signals.
+      2. Define a clear rule for each, for example deduct points when this quarter's purchases fall sharply below the average of the previous four.
+      3. Weight each signal by how strongly it has preceded churn in your own history.
+      4. Add up the points and set thresholds for green, amber and red.
+      5. Let account owners override the score with a reason, since they know things the data does not.
+
+      Avoid complexity at the start. Transparent rules the sales team understands and trusts beat a sophisticated model nobody can explain. With enough history, [AI and automation](/en/solutions/ai-automation) can suggest weights or surface patterns that are hard to see manually.
+
+      ## From alert to action
+
+      A score only matters if it leads to action. A minimum process:
+
+      - **Amber:** the CRM creates a task for the owner to contact the customer within a short deadline and record the cause.
+      - **Red:** the team lead is alerted and a recovery plan is created with an owner and dates.
+      - **Regular review:** sales and service review amber and red accounts together and assign cross-functional help.
+      - **Close the loop:** every recovery plan ends with an outcome: retained, lost or still monitoring.
+
+      Prepare recovery playbooks by cause: quality issues need technical staff involved; price issues need a fresh look at total value; a new decision maker calls for senior leaders from both sides to rebuild the relationship.
+
+      ## Reducing dependence on one person
+
+      A frequently overlooked cause is a relationship that lives with one salesperson. To reduce the risk:
+
+      - Record important conversations in the CRM, not just on personal phones.
+      - Give every major account at least two contacts on your side, such as sales and service.
+      - When handing over an account, hold a transition meeting with the customer instead of sending an email.
+
+      For your largest customers, apply the model described in [key account management](/en/insights/key-account-management).
+
+      ## An illustrative example
+
+      Imagine a materials distributor with a manufacturing customer that orders every month. Within one quarter three signals appear almost together: order value drops below the baseline, two late-delivery complaints remain open, and the customer's buyer has just changed. Each signal alone might be ignored; combined, they turn the health score red.
+
+      The CRM creates a task for the account owner and alerts the team lead. The recovery plan: close both complaints with a root-cause note, meet the new buyer to introduce the team, and review the delivery schedule for the next quarter. Whatever the outcome, the company acted while the customer was still deciding, not after the contract went elsewhere.
+
+      ## Measuring retention
+
+      A few indicators help leadership follow progress:
+
+      - Customer retention rate by year and segment.
+      - Revenue retained from existing customers, including expansion and contraction.
+      - Accounts moving from red back to green after a recovery plan.
+      - Time from alert to first action.
+
+      The last one is often ignored, yet it shows operating discipline: the best alert is worthless if nobody responds.
+
+      ## Frequently asked questions
+
+      ### How much data do we need to start scoring?
+
+      Start with the order and payment data you already have for recent years. Add other signals as CRM recording becomes reliable.
+
+      ### Who owns customer retention?
+
+      The account owner leads, but delivery and service quality depend on several departments. That is why a cross-functional review and shared targets matter.
+
+      ### Should we cut prices to keep a customer?
+
+      Only if price is the real cause. Discounting for a customer unhappy with service simply delays the exit and erodes margin.
+
+      ## Next steps
+
+      Take the customers you lost recently, review their data in the months before they left and mark which signals appeared early. That becomes the first signal set for your early-warning system. If you need a CRM that connects orders, receivables and service data, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-sales-playbook-in-crm
+  category: crm
+  date: "2025-09-16"
+  sort: 214
+  cover: /images/blog/sales-playbook-in-crm.webp
+  coverIcon: ListChecks
+  vi:
+    slug: chuan-hoa-quy-trinh-ban-hang-tren-crm
+    title: "Chuẩn hóa quy trình bán hàng (sales playbook) trên CRM cho đội kinh doanh B2B"
+    seoTitle: "Sales playbook trên CRM: chuẩn hóa quy trình bán hàng"
+    seoDescription: "Chuẩn hóa quy trình bán hàng thành sales playbook trên CRM: định nghĩa giai đoạn, tiêu chí chuyển bước, hoạt động bắt buộc, tài liệu mẫu và cách đo để cải tiến."
+    summary: "Mỗi nhân viên kinh doanh bán theo một kiểu khiến kết quả phụ thuộc vào vài cá nhân giỏi. Bài viết hướng dẫn biến kinh nghiệm thành sales playbook và đưa nó vào CRM để cả đội dùng."
+    tags: "Sales playbook, Quy trình bán hàng, CRM, Đào tạo kinh doanh, B2B"
+    figure:
+      type: steps
+      title: "Sáu bước xây dựng sales playbook trên CRM"
+      alt: "Sơ đồ sáu bước chuẩn hóa quy trình bán hàng trên CRM: phân tích thương vụ, giai đoạn, tiêu chí chuyển bước, tài liệu, cấu hình CRM, cải tiến"
+      caption: "Playbook bắt đầu từ cách những thương vụ thành công đã diễn ra, rồi được cấu hình vào CRM để hướng dẫn từng bước cho cả đội."
+      items:
+        - { title: "Phân tích thương vụ", text: "Xem lại thương vụ thắng và thua để tìm điểm chung" }
+        - { title: "Định nghĩa giai đoạn", text: "Đặt tên giai đoạn theo hành trình mua của khách hàng" }
+        - { title: "Tiêu chí chuyển bước", text: "Điều kiện kiểm chứng được để qua giai đoạn tiếp theo" }
+        - { title: "Hoạt động và tài liệu", text: "Việc cần làm, câu hỏi, mẫu email, tài liệu từng bước" }
+        - { title: "Cấu hình CRM", text: "Trường bắt buộc, checklist, nhắc việc, phê duyệt" }
+        - { title: "Đo và cải tiến", text: "Theo dõi tỷ lệ chuyển đổi, thời gian, cập nhật playbook" }
+    body: |
+      Ở nhiều đội kinh doanh B2B, mỗi người có một cách bán riêng. Người giỏi chốt được hợp đồng lớn nhưng không ai biết họ làm thế nào; người mới vào phải tự mò mẫm nhiều tháng; trưởng phòng nhìn pipeline mà không biết "đang đàm phán" của người này có giống "đang đàm phán" của người kia không. **Chuẩn hóa quy trình bán hàng** bằng một sales playbook là cách biến kinh nghiệm của những người giỏi nhất thành cách làm chung, và đưa playbook đó vào CRM để nó được dùng mỗi ngày chứ không nằm trong ngăn kéo.
+
+      Bài viết dành cho giám đốc kinh doanh, trưởng nhóm sales và người phụ trách vận hành bán hàng. Nếu bạn đang cần quản lý và dự báo từ pipeline, hãy đọc thêm bài [quản lý pipeline bán hàng](/vi/kien-thuc/quan-ly-pipeline-ban-hang). Ở đây, trọng tâm là nội dung của playbook và cách cấu hình nó trên hệ thống.
+
+      ![Sơ đồ sáu bước chuẩn hóa quy trình bán hàng thành sales playbook trên CRM từ phân tích thương vụ đến đo lường và cải tiến](/images/blog/sales-playbook-in-crm-vi.webp)
+
+      ## Sales playbook là gì và không phải là gì
+
+      Sales playbook là bộ hướng dẫn thực hành cho từng giai đoạn bán hàng: ở giai đoạn này cần đạt được điều gì, làm những việc gì, hỏi khách những câu gì, dùng tài liệu nào và khi nào thì được chuyển sang bước tiếp theo.
+
+      Playbook **không phải** là kịch bản đọc thuộc lòng, cũng không phải bản mô tả quy trình dài hàng chục trang. Một playbook tốt ngắn gọn, gắn với tình huống thật và có thể mở ra ngay trong lúc làm việc. Nó cũng không thay thế sự linh hoạt của người bán, mà đặt ra mức sàn: những việc tối thiểu ai cũng phải làm để không bỏ sót.
+
+      ## Bắt đầu từ những thương vụ thật
+
+      Đừng viết playbook từ lý thuyết. Hãy chọn một nhóm thương vụ thắng và thua gần đây, ngồi cùng những người đã trực tiếp bán và trả lời:
+
+      - Khách hàng đã đi qua những bước ra quyết định nào, ai tham gia ở từng bước?
+      - Thông tin nào nếu biết sớm hơn thì đã thay đổi kết quả?
+      - Ở thương vụ thua, điểm rơi nằm ở đâu: chưa gặp đúng người ra quyết định, báo giá chậm, không chứng minh được giá trị?
+      - Tài liệu, bằng chứng nào thực sự giúp thuyết phục khách?
+
+      Kết quả của bước này là một bản đồ hành trình mua hàng của khách, làm nền cho việc định nghĩa giai đoạn.
+
+      Ví dụ, một đội bán phần mềm cho doanh nghiệp sản xuất có thể nhận ra rằng hầu hết thương vụ thắng đều có một buổi khảo sát tại nhà máy trước khi gửi đề xuất, còn phần lớn thương vụ thua thì bỏ qua bước này. Phát hiện đó trở thành một hoạt động bắt buộc ở giai đoạn đánh giá nhu cầu, và CRM có thể nhắc người bán đặt lịch khảo sát.
+
+      ## Định nghĩa giai đoạn và tiêu chí chuyển bước
+
+      Giai đoạn bán hàng nên phản ánh tiến trình của khách hàng, không chỉ hoạt động của người bán. Quan trọng nhất là **tiêu chí chuyển bước** phải kiểm chứng được, không dựa vào cảm giác.
+
+      | Giai đoạn | Mục tiêu | Tiêu chí để chuyển bước |
+      |---|---|---|
+      | Tiếp cận | Xác nhận khách có nhu cầu thật | Đã có cuộc trao đổi, ghi nhận vấn đề khách đang gặp |
+      | Đánh giá nhu cầu | Hiểu bài toán và người ra quyết định | Biết ngân sách dự kiến, thời điểm, người duyệt cuối |
+      | Đề xuất giải pháp | Trình bày giá trị phù hợp | Khách xác nhận giải pháp đáp ứng yêu cầu chính |
+      | Báo giá, đàm phán | Thống nhất phạm vi và điều khoản | Báo giá đã gửi, khách phản hồi điều khoản cụ thể |
+      | Chốt hợp đồng | Hoàn tất ký kết | Hợp đồng đã ký hoặc đơn hàng đã xác nhận |
+
+      Với những thương vụ phức tạp, có thể dùng một khung đánh giá thống nhất cho cả đội, ví dụ kiểm tra ngân sách, thẩm quyền, nhu cầu và thời điểm. Điều quan trọng là cả đội dùng chung một khung, để trưởng phòng đọc pipeline của bất kỳ ai cũng hiểu như nhau.
+
+      ## Hoạt động, câu hỏi và tài liệu cho từng giai đoạn
+
+      Với mỗi giai đoạn, playbook liệt kê:
+
+      - **Hoạt động bắt buộc:** ví dụ cuộc họp khám phá nhu cầu, khảo sát hiện trạng, buổi trình diễn sản phẩm.
+      - **Câu hỏi gợi ý:** những câu giúp làm rõ vấn đề, ngân sách, quy trình duyệt của khách.
+      - **Tài liệu mẫu:** hồ sơ năng lực, mẫu đề xuất, mẫu email theo dõi, bảng so sánh phương án.
+      - **Cách xử lý phản đối thường gặp:** giá cao, đang dùng giải pháp khác, chưa phải thời điểm.
+      - **Khi nào cần hỗ trợ:** thương vụ vượt một quy mô nhất định cần trưởng nhóm hoặc chuyên gia kỹ thuật tham gia.
+
+      Giữ nội dung ngắn. Một trang cho mỗi giai đoạn là đủ. Phần chi tiết hơn có thể đặt ở thư viện tài liệu và liên kết từ playbook.
+
+      ## Đưa playbook vào CRM
+
+      Playbook chỉ sống khi nó nằm đúng chỗ người bán làm việc. Những cách cấu hình phổ biến:
+
+      1. **Giai đoạn và trường bắt buộc:** không thể chuyển thương vụ sang "Báo giá" nếu chưa điền người ra quyết định và ngân sách dự kiến.
+      2. **Checklist theo giai đoạn:** hiển thị các hoạt động cần làm, đánh dấu khi xong.
+      3. **Nhắc việc tự động:** ví dụ sau buổi trình diễn, CRM nhắc gửi email tổng kết trong hai ngày.
+      4. **Tài liệu gắn theo giai đoạn:** mở đúng mẫu đề xuất hoặc bảng so sánh ngay trong màn hình thương vụ.
+      5. **Phê duyệt theo ngưỡng:** chiết khấu vượt mức cho phép cần trưởng phòng duyệt trên hệ thống.
+
+      Cẩn thận đừng biến CRM thành rào cản. Mỗi trường bắt buộc phải có lý do rõ ràng; nếu không, người bán sẽ điền cho có và dữ liệu mất giá trị. Bài [để đội sales sử dụng CRM](/vi/kien-thuc/de-doi-sales-su-dung-crm) có thêm gợi ý về việc giữ trải nghiệm nhập liệu nhẹ nhàng.
+
+      ## Đào tạo, huấn luyện và cải tiến liên tục
+
+      Playbook được triển khai qua ba hoạt động:
+
+      - **Đào tạo ban đầu** theo từng giai đoạn, có tình huống thực hành.
+      - **Huấn luyện hằng tuần:** trưởng nhóm cùng người bán xem lại một vài thương vụ trên CRM, đối chiếu với playbook.
+      - **Rà soát định kỳ:** dựa trên dữ liệu chuyển đổi giữa các giai đoạn và thời gian ở mỗi giai đoạn để cập nhật playbook.
+
+      Dữ liệu từ CRM sẽ cho thấy giai đoạn nào đang là điểm nghẽn. Ví dụ, nếu nhiều thương vụ dừng lâu ở "Đề xuất giải pháp", có thể tài liệu chứng minh giá trị chưa đủ mạnh hoặc người bán chưa gặp đúng người ra quyết định. Khi có đủ lịch sử, công cụ [AI và tự động hóa](/vi/giai-phap/ai-automation) có thể gợi ý bước tiếp theo cho từng thương vụ dựa trên các thương vụ tương tự đã thắng.
+
+      ## Những sai lầm khi xây dựng playbook
+
+      - **Viết quá dài:** tài liệu hàng chục trang không ai đọc trong lúc đang bán hàng.
+      - **Chỉ ban lãnh đạo viết:** thiếu góc nhìn của người trực tiếp bán, playbook xa rời thực tế.
+      - **Biến mọi thứ thành bắt buộc:** CRM trở thành gánh nặng, người bán tìm cách đi vòng.
+      - **Triển khai một lần rồi để đó:** thị trường, sản phẩm thay đổi nhưng playbook vẫn như cũ.
+      - **Không gắn với đánh giá:** nếu cuộc họp đánh giá chỉ nhìn doanh số mà không nhìn cách làm, playbook sẽ dần bị bỏ quên.
+
+      Cách tránh đơn giản nhất là bắt đầu nhỏ: một nhóm thí điểm, một đến hai giai đoạn trọng yếu, đo kết quả rồi mới mở rộng.
+
+      ## Câu hỏi thường gặp
+
+      ### Một doanh nghiệp có nhiều dòng sản phẩm có cần nhiều playbook?
+
+      Thường nên có một khung giai đoạn chung để báo cáo thống nhất, và phần hoạt động, tài liệu riêng cho từng dòng sản phẩm hoặc nhóm khách hàng có quy trình mua khác biệt.
+
+      ### Nhân viên giỏi có bị gò bó bởi playbook không?
+
+      Playbook đặt mức tối thiểu, không giới hạn mức tối đa. Hãy mời chính những người giỏi tham gia viết playbook; họ sẽ là người bảo vệ nó.
+
+      ### Bao lâu nên cập nhật playbook?
+
+      Rà soát định kỳ theo quý và mỗi khi có sản phẩm mới, thị trường mới hoặc thay đổi lớn về chính sách giá.
+
+      ## Bước tiếp theo
+
+      Hãy chọn giai đoạn mà pipeline của bạn đang tắc nhiều nhất, viết ra tiêu chí chuyển bước và ba hoạt động bắt buộc cho giai đoạn đó, rồi thử với một nhóm nhỏ trong vài tuần. Khi cần một CRM có thể cấu hình giai đoạn, checklist và phê duyệt theo quy trình riêng của doanh nghiệp, ví dụ [CrmLogistics](/vi/san-pham/crmlogistics) cho ngành logistics, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: sales-playbook-in-crm
+    title: "Building a sales playbook into your CRM: turning individual know-how into team practice"
+    seoTitle: "Sales playbook in CRM: standardise how you sell"
+    seoDescription: "Build a sales playbook into your CRM: define stages around the buyer, set verifiable exit criteria, required activities and templates, then measure and improve."
+    summary: "When every rep sells differently, results depend on a few stars. Learn how to turn proven know-how into a sales playbook and build it into your CRM so the whole team uses it."
+    tags: "Sales playbook, Sales process, CRM, Sales coaching, B2B sales"
+    figure:
+      type: steps
+      title: "Six steps to build a sales playbook into CRM"
+      alt: "Six steps to build a sales playbook in CRM: analyse deals, define stages, exit criteria, activities and content, configure CRM, improve"
+      caption: "A playbook starts from how real deals were won, then lives inside the CRM to guide every rep step by step."
+      items:
+        - { title: "Analyse real deals", text: "Review won and lost deals to find common patterns" }
+        - { title: "Define stages", text: "Name stages after the customer's buying journey" }
+        - { title: "Set exit criteria", text: "Verifiable conditions for moving to the next stage" }
+        - { title: "Activities and content", text: "Tasks, questions, email templates and collateral" }
+        - { title: "Configure the CRM", text: "Required fields, checklists, reminders, approvals" }
+        - { title: "Measure and improve", text: "Track conversion and time per stage, update the playbook" }
+    body: |
+      In many B2B sales teams, everyone sells their own way. Top performers close big deals but nobody knows how; new hires spend months figuring things out; and the sales manager cannot tell whether one rep's "negotiating" means the same as another's. **Building a sales playbook into your CRM** turns your best people's know-how into shared practice, and puts that practice where reps work every day instead of in a forgotten document.
+
+      This article is for sales directors, team leads and sales operations managers. If your focus is managing and forecasting from the pipeline, see [sales pipeline management](/en/insights/sales-pipeline-management). Here we cover what goes into a playbook and how to configure it in your system.
+
+      ![Diagram of six steps to build a sales playbook into a CRM, from analysing real deals to measuring and improving](/images/blog/sales-playbook-in-crm-en.webp)
+
+      ## What a sales playbook is, and is not
+
+      A sales playbook is practical guidance for each stage of the sale: what must be achieved, which activities to perform, which questions to ask, which materials to use and when the deal may move forward.
+
+      It is **not** a script to memorise, nor a fifty-page process manual. A good playbook is short, tied to real situations and available in the moment. It does not remove a rep's judgement; it sets a floor, the minimum everyone does so nothing important is missed.
+
+      ## Start from real deals
+
+      Do not write a playbook from theory. Take a set of recent won and lost deals, sit down with the people who ran them and answer:
+
+      - Which decision steps did the customer go through, and who was involved at each?
+      - What information, known earlier, would have changed the outcome?
+      - Where did lost deals break down: wrong contact, slow quote, value never proven?
+      - Which materials and evidence actually persuaded customers?
+
+      The output is a map of the customer's buying journey, which becomes the basis for your stages.
+
+      For example, a team selling software to manufacturers might discover that every deal it won included a site visit before the proposal, while most lost deals skipped it. That single insight becomes a required activity in the qualification stage, and the CRM can remind reps to book the visit.
+
+      ## Define stages and exit criteria
+
+      Stages should reflect the customer's progress, not just seller activity. Above all, **exit criteria** must be verifiable rather than based on feel.
+
+      | Stage | Goal | Exit criteria |
+      |---|---|---|
+      | Prospecting | Confirm a real need | A conversation held, the customer's problem recorded |
+      | Qualification | Understand the problem and decision makers | Budget range, timing and final approver known |
+      | Solution proposal | Present relevant value | Customer confirms the solution meets key requirements |
+      | Quote and negotiation | Agree scope and terms | Quote sent, customer responds on specific terms |
+      | Close | Complete the deal | Contract signed or order confirmed |
+
+      For complex deals, use one qualification framework across the team, such as checking budget, authority, need and timing. What matters is that everyone uses the same one, so a manager reads anyone's pipeline the same way.
+
+      ## Activities, questions and content per stage
+
+      For each stage the playbook lists:
+
+      - **Required activities:** a discovery meeting, a site assessment, a product demo.
+      - **Suggested questions:** to clarify the problem, budget and the customer's approval process.
+      - **Templates:** company profile, proposal template, follow-up emails, option comparisons.
+      - **Common objections and responses:** price, an incumbent solution, wrong timing.
+      - **When to escalate:** deals above a certain size involve the team lead or a technical specialist.
+
+      Keep it short: one page per stage is enough, with links to a content library for detail.
+
+      ## Building the playbook into the CRM
+
+      A playbook only lives where reps actually work. Common configurations:
+
+      1. **Stages with required fields:** a deal cannot move to "Quote" without a decision maker and budget range.
+      2. **Stage checklists:** show required activities and tick them off.
+      3. **Automatic reminders:** after a demo, the CRM prompts a summary email within two days.
+      4. **Content by stage:** the right proposal template or comparison sheet opens from the deal screen.
+      5. **Threshold approvals:** discounts above the allowed level need manager approval in the system.
+
+      Do not turn the CRM into a barrier. Every required field needs a clear reason, otherwise reps fill it with anything and the data loses value. Our article on [CRM adoption by sales teams](/en/insights/crm-adoption-by-sales-teams) has more ideas for keeping data entry light.
+
+      ## Training, coaching and continuous improvement
+
+      A playbook is rolled out through three activities:
+
+      - **Initial training** stage by stage, with practice scenarios.
+      - **Weekly coaching:** team leads review a few deals in the CRM with each rep against the playbook.
+      - **Periodic review:** use stage conversion and time-in-stage data to update the playbook.
+
+      CRM data shows where the bottleneck is. If many deals stall at "Solution proposal", perhaps the value evidence is weak or reps have not reached the real decision maker. With enough history, [AI and automation](/en/solutions/ai-automation) can suggest next steps for each deal based on similar deals that were won.
+
+      ## Common mistakes when building a playbook
+
+      - **Making it too long:** nobody reads a thick manual in the middle of a deal.
+      - **Leaving it to management alone:** without input from people who sell, the playbook drifts from reality.
+      - **Making everything mandatory:** the CRM becomes a burden and reps work around it.
+      - **Launching once and forgetting it:** markets and products change while the playbook stays frozen.
+      - **Ignoring it in reviews:** if performance reviews look only at revenue, never at how deals are run, the playbook fades away.
+
+      The simplest safeguard is to start small: one pilot team, one or two critical stages, measure the effect and only then expand.
+
+      ## Frequently asked questions
+
+      ### Do we need separate playbooks for different product lines?
+
+      Usually keep one common stage framework for consistent reporting, with specific activities and content for product lines or segments whose buying process differs.
+
+      ### Will a playbook constrain our best salespeople?
+
+      It sets a minimum, not a ceiling. Invite your best people to write it; they will become its strongest advocates.
+
+      ### How often should the playbook be updated?
+
+      Review it quarterly and whenever you launch a product, enter a new market or change pricing policy significantly.
+
+      ## Next steps
+
+      Pick the stage where your pipeline stalls most, write its exit criteria and three required activities, and pilot them with a small group for a few weeks. If you need a CRM that can be configured with your own stages, checklists and approvals, for example [CrmLogistics](/en/products/crmlogistics) for logistics companies, [book a consultation with xFlow AI](/en/consultation).

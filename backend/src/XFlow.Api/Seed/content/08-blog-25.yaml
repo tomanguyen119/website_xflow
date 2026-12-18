@@ -1,0 +1,1260 @@
+- type: post
+  postKind: knowledge
+  key: blog-leave-management
+  category: hrm
+  date: "2025-10-04"
+  sort: 220
+  cover: /images/blog/leave-management.webp
+  coverIcon: CalendarCheck
+  vi:
+    slug: quan-ly-nghi-phep
+    title: "Quản lý nghỉ phép: chính sách, quỹ phép và phê duyệt trực tuyến"
+    seoTitle: "Quản lý nghỉ phép: chính sách, quỹ phép, duyệt online"
+    seoDescription: "Quản lý nghỉ phép bài bản: viết chính sách rõ ràng, tính quỹ phép tự động, duyệt đơn trực tuyến và liên thông chấm công, tính lương để hết tranh cãi cuối năm."
+    summary: "Nghỉ phép là nghiệp vụ nhỏ nhưng gây nhiều thắc mắc nhất. Bài viết hướng dẫn chuẩn hóa chính sách, cấu hình quỹ phép, thiết kế luồng duyệt trực tuyến và kết nối với chấm công, tính lương."
+    tags: "Quản lý nghỉ phép, Quỹ phép, Phê duyệt trực tuyến, HRM, Chấm công"
+    figure:
+      type: steps
+      title: "Luồng quản lý nghỉ phép trực tuyến từ chính sách đến bảng lương"
+      alt: "Sơ đồ 5 bước quản lý nghỉ phép: cấu hình chính sách, cấp quỹ phép, gửi đơn, phê duyệt và liên thông chấm công, tính lương"
+      caption: "Khi chính sách được cấu hình một lần trên hệ thống, mỗi đơn nghỉ đều tự trừ quỹ phép và đổ thẳng vào bảng công."
+      items:
+        - { title: "Cấu hình chính sách", text: "Loại nghỉ, đối tượng áp dụng, cách tính và quy tắc chuyển phép" }
+        - { title: "Cấp quỹ phép", text: "Hệ thống tự cộng phép theo thâm niên, ngày vào làm và kỳ tích lũy" }
+        - { title: "Gửi đơn trên di động", text: "Nhân viên xem số dư, chọn loại nghỉ, đính kèm giấy tờ nếu cần" }
+        - { title: "Phê duyệt theo tuyến", text: "Quản lý trực tiếp duyệt, thông báo người thay thế và HR" }
+        - { title: "Liên thông bảng công", text: "Ngày nghỉ đã duyệt tự vào chấm công và tính lương cuối kỳ" }
+    body: |
+      Hỏi bất kỳ phòng nhân sự nào, câu hỏi họ nhận nhiều nhất mỗi tháng thường là "em còn bao nhiêu ngày phép?". **Quản lý nghỉ phép** nghe đơn giản, nhưng khi doanh nghiệp có vài trăm người, nhiều chi nhánh, nhiều loại hợp đồng và quy tắc chuyển phép khác nhau, việc theo dõi bằng đơn giấy và file Excel nhanh chóng trở thành nguồn sai sót, tranh cãi và mất thời gian của cả nhân viên lẫn quản lý.
+
+      Bài viết này dành cho trưởng phòng nhân sự, giám đốc điều hành và người phụ trách hệ thống HR ở doanh nghiệp quy mô vừa. Chúng ta sẽ đi qua bốn phần: viết chính sách nghỉ phép đủ rõ để cấu hình được, cách tính quỹ phép, thiết kế luồng phê duyệt trực tuyến và kết nối nghỉ phép với chấm công, tính lương.
+
+      ![Sơ đồ 5 bước quản lý nghỉ phép trực tuyến: cấu hình chính sách, cấp quỹ phép, gửi đơn, phê duyệt và liên thông bảng công](/images/blog/leave-management-vi.webp)
+
+      ## Vì sao quản lý nghỉ phép thủ công gây nhiều rắc rối
+
+      Những vấn đề quen thuộc khi nghỉ phép còn chạy bằng giấy tờ và bảng tính:
+
+      - **Số dư phép không ai chắc chắn:** HR giữ một file, quản lý ghi nhớ một kiểu, nhân viên tự tính một kiểu. Đến cuối năm, ba con số thường không khớp nhau.
+      - **Đơn nghỉ thất lạc hoặc duyệt muộn:** đơn giấy nằm trên bàn quản lý đang đi công tác, nhân viên nghỉ rồi mới có chữ ký.
+      - **Bảng công sai:** ngày nghỉ có phép bị tính là vắng mặt, hoặc ngược lại, dẫn đến khiếu nại lương.
+      - **Thiếu người đột ngột:** nhiều người cùng bộ phận nghỉ một lúc vì không ai nhìn thấy lịch nghỉ chung.
+      - **Áp dụng chính sách không nhất quán:** mỗi chi nhánh hiểu quy định chuyển phép, nghỉ không lương hay nghỉ bù theo một cách.
+
+      Gốc rễ của các vấn đề này không nằm ở công cụ mà ở chỗ chính sách chưa được viết đủ rõ để máy có thể thực thi. Vì vậy, bước đầu tiên luôn là chuẩn hóa chính sách.
+
+      ## Bước 1: Viết chính sách nghỉ phép đủ rõ để cấu hình
+
+      Một chính sách nghỉ phép tốt phải trả lời được các câu hỏi mà hệ thống sẽ cần khi xử lý một đơn nghỉ. Doanh nghiệp nên liệt kê từng loại nghỉ và xác định các thuộc tính sau:
+
+      | Thuộc tính | Câu hỏi cần trả lời | Ví dụ cách thiết lập |
+      |---|---|---|
+      | Loại nghỉ | Có những loại nào? | Phép năm, nghỉ ốm, nghỉ việc riêng có lương, nghỉ không lương, nghỉ bù |
+      | Đối tượng | Ai được hưởng? | Nhân viên chính thức, thử việc, cộng tác viên |
+      | Cách tích lũy | Cộng một lần hay theo tháng? | Cộng dần mỗi tháng, tính theo ngày vào làm |
+      | Đơn vị nghỉ | Tối thiểu bao lâu? | Nửa ngày, theo giờ hoặc cả ngày |
+      | Chuyển phép | Phép còn lại xử lý ra sao? | Chuyển sang quý đầu năm sau rồi hết hạn |
+      | Hồ sơ kèm theo | Cần giấy tờ gì? | Giấy xác nhận của cơ sở y tế với nghỉ ốm |
+      | Báo trước | Phải gửi đơn trước bao lâu? | Nghỉ dài ngày cần gửi trước một tuần |
+
+      Lưu ý rằng số ngày phép năm tối thiểu, các trường hợp nghỉ việc riêng có hưởng lương và chế độ nghỉ ốm, thai sản được quy định trong Bộ luật Lao động và pháp luật bảo hiểm xã hội. Doanh nghiệp có thể áp dụng chính sách tốt hơn nhưng không được thấp hơn mức tối thiểu theo quy định hiện hành. Hãy để bộ phận pháp chế hoặc chuyên gia nhân sự rà soát trước khi ban hành.
+
+      ## Bước 2: Tính quỹ phép tự động thay vì cập nhật tay
+
+      Quỹ phép là phần dễ sai nhất khi làm thủ công, vì nó phụ thuộc vào nhiều yếu tố thay đổi theo thời gian. Một hệ thống quản lý nghỉ phép nên tự động xử lý:
+
+      - **Ngày vào làm và ngày chính thức:** nhân viên vào giữa năm được hưởng phép tương ứng thời gian làm việc.
+      - **Thâm niên:** nếu chính sách cộng thêm ngày phép theo số năm làm việc, hệ thống tự cộng khi đến mốc.
+      - **Chuyển phép và hết hạn:** phép năm trước được chuyển sang, kèm hạn sử dụng, và tự hết hạn đúng ngày.
+      - **Điều chỉnh đặc biệt:** phép thưởng, nghỉ bù khi làm ngày lễ hoặc cuối tuần được ghi nhận như một khoản cộng riêng, có lý do và người duyệt.
+      - **Nghỉ việc giữa chừng:** khi nhân viên nghỉ việc, hệ thống tính số phép chưa dùng để đưa vào quyết toán.
+
+      Mỗi thay đổi số dư nên được lưu thành một dòng lịch sử: cộng bao nhiêu, trừ bao nhiêu, vì đơn nào, ai điều chỉnh. Khi có thắc mắc, HR chỉ cần mở lịch sử ra thay vì dò lại cả năm dữ liệu.
+
+      ## Bước 3: Thiết kế luồng phê duyệt nghỉ phép trực tuyến
+
+      Phê duyệt trực tuyến giúp quản lý duyệt đơn ngay trên điện thoại, nhưng luồng duyệt cần được thiết kế hợp lý để không biến thành thủ tục rườm rà.
+
+      ### Nguyên tắc thiết kế luồng duyệt
+
+      1. **Một cấp duyệt cho phần lớn trường hợp:** quản lý trực tiếp là người hiểu rõ nhất khối lượng công việc của nhóm.
+      2. **Thêm cấp theo điều kiện:** nghỉ dài ngày, nghỉ không lương hoặc nghỉ vào mùa cao điểm có thể cần thêm trưởng bộ phận hoặc HR.
+      3. **Ủy quyền khi vắng mặt:** quản lý đi công tác có thể ủy quyền duyệt cho cấp phó trong khoảng thời gian xác định.
+      4. **Thời hạn xử lý:** đơn chưa được duyệt sau một khoảng thời gian sẽ được nhắc lại hoặc chuyển lên cấp trên.
+      5. **Hiển thị lịch nhóm:** người duyệt nhìn thấy ai trong nhóm đã nghỉ cùng thời điểm trước khi quyết định.
+
+      Về phía nhân viên, trải nghiệm tốt nhất là gửi đơn qua [cổng nhân viên tự phục vụ](/vi/kien-thuc/cong-nhan-vien-tu-phuc-vu) hoặc ứng dụng di động: thấy ngay số dư từng loại phép, chọn ngày, hệ thống tự tính số ngày nghỉ trừ ngày lễ và ngày nghỉ hằng tuần theo lịch làm việc của người đó, rồi theo dõi trạng thái đơn mà không phải hỏi ai.
+
+      ## Bước 4: Liên thông nghỉ phép với chấm công và tính lương
+
+      Nghỉ phép chỉ thật sự "xong" khi nó được phản ánh đúng vào bảng công và bảng lương. Đây là điểm khác biệt lớn giữa một công cụ nhận đơn đơn thuần và một hệ thống quản trị nhân sự tích hợp.
+
+      - Đơn nghỉ đã duyệt tự động ghi vào bảng công với mã nghỉ tương ứng, nên không còn bị đánh vắng mặt.
+      - Ca làm việc của người nghỉ được đánh dấu để quản lý ca biết cần bố trí người thay, đặc biệt với mô hình [xếp ca làm việc](/vi/kien-thuc/xep-ca-lam-viec) theo cửa hàng hoặc nhà máy.
+      - Khi khóa công cuối kỳ, nghỉ có lương, nghỉ không lương và nghỉ hưởng bảo hiểm xã hội được tách riêng để tính lương đúng.
+      - Đơn nghỉ được hủy hoặc sửa sau khi đã duyệt sẽ tự cập nhật lại bảng công, kèm nhật ký thay đổi.
+
+      Quy trình từ bảng công đến phiếu lương được phân tích chi tiết hơn trong bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Các chỉ số nghỉ phép ban lãnh đạo nên theo dõi
+
+      Dữ liệu nghỉ phép tập trung còn cho phép nhìn ra những tín hiệu quản trị hữu ích:
+
+      - **Số dư phép tồn đọng theo bộ phận:** bộ phận nào nhân viên gần như không nghỉ có thể đang quá tải.
+      - **Nghỉ ốm và nghỉ đột xuất lặp lại:** tín hiệu về sức khỏe, mức độ gắn kết hoặc vấn đề trong nhóm.
+      - **Phân bố nghỉ theo tháng:** giúp lên kế hoạch nhân sự cho mùa cao điểm.
+      - **Thời gian duyệt đơn trung bình:** cho biết quản lý nào đang làm chậm quy trình.
+      - **Nghĩa vụ tài chính từ phép chưa dùng:** con số CFO cần biết khi chính sách cho phép thanh toán phép còn lại.
+
+      ## Những sai lầm thường gặp khi số hóa nghỉ phép
+
+      - **Đưa nguyên chính sách mơ hồ lên hệ thống:** nếu quy tắc chưa rõ trên giấy, phần mềm chỉ làm cho sự mơ hồ chạy nhanh hơn.
+      - **Không chốt số dư đầu kỳ:** chuyển sang hệ thống mới mà không đối chiếu và xác nhận số dư phép với từng nhân viên sẽ tạo ra tranh cãi ngay tháng đầu.
+      - **Quá nhiều cấp duyệt:** mỗi cấp thêm vào làm chậm quy trình và khiến nhân viên quay lại nhắn tin xin nghỉ.
+      - **Tách rời khỏi chấm công:** nếu đơn nghỉ và bảng công nằm ở hai nơi, HR vẫn phải đối chiếu thủ công.
+      - **Không truyền thông cho nhân viên:** cần hướng dẫn ngắn gọn về cách xem số dư, gửi đơn và hủy đơn.
+
+      Với doanh nghiệp đang tìm một nền tảng thống nhất cho hồ sơ, chấm công, nghỉ phép và tính lương, [HrOnline](/vi/san-pham/hronline) của xFlow AI cho phép cấu hình nhiều loại nghỉ, quy tắc tích lũy, luồng duyệt theo điều kiện và liên thông trực tiếp với bảng công.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên cho phép nghỉ theo giờ không?
+
+      Tùy đặc thù công việc. Với khối văn phòng, nghỉ theo giờ hoặc nửa ngày giúp nhân viên giải quyết việc cá nhân mà không phải dùng cả ngày phép. Với khối sản xuất theo ca, nghỉ theo ca thường hợp lý hơn. Quan trọng là quy tắc làm tròn được ghi rõ trong chính sách.
+
+      ### Phép năm còn lại cuối năm nên xử lý thế nào?
+
+      Doanh nghiệp có thể cho chuyển sang năm sau với hạn sử dụng, hoặc thanh toán theo chính sách nội bộ. Các trường hợp bắt buộc thanh toán, chẳng hạn khi nghỉ việc, cần tuân theo quy định hiện hành; hãy kiểm tra với bộ phận pháp chế hoặc chuyên gia nhân sự.
+
+      ### Chuyển dữ liệu phép từ Excel sang hệ thống mới thế nào cho an toàn?
+
+      Chốt số dư tại một ngày cụ thể, gửi cho từng nhân viên xác nhận, xử lý các trường hợp chênh lệch rồi mới nhập làm số dư đầu kỳ. Từ thời điểm đó, mọi thay đổi chỉ diễn ra trên hệ thống.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc rà soát chính sách nghỉ phép hiện tại theo bảng thuộc tính ở trên: loại nghỉ nào còn thiếu quy tắc, chi nhánh nào đang áp dụng khác nhau. Danh sách đó là đầu vào tốt để cấu hình hệ thống. Nếu bạn muốn được hỗ trợ chuẩn hóa chính sách và số hóa quy trình nghỉ phép, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: leave-management
+    title: "Leave management: policies, balances and online approval"
+    seoTitle: "Leave management: policies, balances and approval"
+    seoDescription: "Leave management done right: write clear policies, calculate balances automatically, approve requests online and connect leave to attendance and payroll."
+    summary: "Leave is a small process that creates a surprising number of questions. Learn how to standardise policies, configure balances, design online approval and connect leave with attendance and payroll."
+    tags: "Leave management, Leave balances, Online approval, HRM, Attendance"
+    figure:
+      type: steps
+      title: "Online leave management from policy to payroll"
+      alt: "Five-step leave management flow: configure policy, grant balances, submit requests, approve and sync with attendance and payroll"
+      caption: "Once the policy is configured in the system, every approved request deducts the balance and flows straight into the timesheet."
+      items:
+        - { title: "Configure policy", text: "Leave types, eligibility, accrual rules and carry-over" }
+        - { title: "Grant balances", text: "Accrue leave automatically by start date, tenure and period" }
+        - { title: "Request on mobile", text: "Employees see balances, pick a type and attach documents" }
+        - { title: "Route for approval", text: "Line manager approves; backup and HR are notified" }
+        - { title: "Sync to timesheet", text: "Approved leave feeds attendance and payroll at period end" }
+    body: |
+      Ask any HR team what question they hear most often and the answer is usually "how many days of leave do I have left?". **Leave management** sounds simple, but once a company has several hundred people, multiple branches, different contract types and different carry-over rules, tracking leave with paper forms and spreadsheets becomes a steady source of errors, disputes and wasted time for employees and managers alike.
+
+      This guide is for HR managers, operations leaders and whoever owns the HR system in a mid-sized company. It covers four things: writing a leave policy precise enough to configure, calculating balances, designing online approval, and connecting leave with attendance and payroll.
+
+      ![Five-step online leave management flow: configure policy, grant balances, submit requests, approve and sync with the timesheet](/images/blog/leave-management-en.webp)
+
+      ## Why manual leave tracking causes so much friction
+
+      The familiar symptoms of paper-and-spreadsheet leave management:
+
+      - **Nobody is sure of the balance.** HR keeps one file, the manager remembers another figure and the employee calculates a third. By year end the numbers rarely match.
+      - **Requests get lost or approved late.** A paper form sits on the desk of a manager who is travelling, and the signature arrives after the leave has been taken.
+      - **Timesheets are wrong.** Approved leave is marked as absence, or the other way round, and payroll complaints follow.
+      - **Sudden gaps in coverage.** Several people in one team take the same days off because nobody can see a shared calendar.
+      - **Inconsistent policy.** Each branch interprets carry-over, unpaid leave or time off in lieu slightly differently.
+
+      The root cause is rarely the tool. It is that the policy has never been written clearly enough for a system to enforce it. So the first step is always to standardise the policy.
+
+      ## Step 1: Write a policy a system can actually enforce
+
+      A good leave policy answers every question the system will ask when processing a request. List each leave type and define these attributes:
+
+      | Attribute | Question to answer | Example setting |
+      |---|---|---|
+      | Leave type | Which types exist? | Annual, sick, paid personal, unpaid, time off in lieu |
+      | Eligibility | Who qualifies? | Permanent staff, probationers, contractors |
+      | Accrual | Granted at once or monthly? | Monthly accrual from the start date |
+      | Unit | What is the minimum? | Half day, hourly or full day |
+      | Carry-over | What happens to unused days? | Carried into the first quarter, then expires |
+      | Evidence | What documents are needed? | Medical certificate for sick leave |
+      | Notice | How far in advance? | One week for extended leave |
+
+      Minimum annual leave, paid personal leave and sickness or maternity entitlements are set by Vietnamese labour and social insurance law. A company can be more generous but never below the statutory minimum under current regulations, so have legal or an HR specialist review the policy before you publish it.
+
+      ## Step 2: Calculate balances automatically
+
+      Balances are where manual tracking breaks down, because they depend on factors that change over time. A leave management system should handle:
+
+      - **Start date and confirmation date**, so mid-year joiners get a pro-rated entitlement.
+      - **Tenure**, adding extra days automatically when an employee reaches a milestone, if your policy rewards length of service.
+      - **Carry-over and expiry**, moving unused days forward with an expiry date and removing them on time.
+      - **Special adjustments**, such as bonus leave or time off in lieu for working on a holiday, each recorded with a reason and an approver.
+      - **Leavers**, calculating unused leave so it can be included in final settlement.
+
+      Every balance change should be logged: how much was added or deducted, by which request and by whom. When a question comes up, HR opens the history instead of reconstructing a year of data.
+
+      ## Step 3: Design online approval that stays light
+
+      Online approval lets managers act from their phone, but the routing needs to be designed carefully so it does not turn into bureaucracy.
+
+      ### Approval design principles
+
+      1. **One approver for most cases.** The line manager understands the team's workload best.
+      2. **Conditional extra steps.** Long absences, unpaid leave or leave during peak season can add a department head or HR.
+      3. **Delegation.** A travelling manager can delegate approval to a deputy for a set period.
+      4. **Time limits.** Requests left pending are reminded and then escalated.
+      5. **Team calendar.** The approver sees who else is off before deciding.
+
+      For employees, the best experience is an [employee self-service portal](/en/insights/employee-self-service-portal) or mobile app: they see every balance, pick dates, the system excludes holidays and rest days based on their own work schedule, and they can follow the status without chasing anyone.
+
+      ## Step 4: Connect leave with attendance and payroll
+
+      Leave is only truly done when it is reflected correctly in the timesheet and payroll. This is the real difference between a simple request form and an integrated HR system.
+
+      - Approved leave is written to the timesheet with the right code, so it is never marked as absence.
+      - The employee's shift is flagged so supervisors can arrange cover, which matters for [shift scheduling](/en/insights/shift-scheduling) in stores and factories.
+      - At period close, paid leave, unpaid leave and leave covered by social insurance are separated so pay is calculated correctly.
+      - Cancelled or edited requests update the timesheet automatically, with an audit trail.
+
+      The path from timesheet to payslip is covered in more depth in our article on [payroll automation](/en/insights/payroll-automation).
+
+      ## Leave metrics worth watching
+
+      Centralised leave data also surfaces useful management signals:
+
+      - **Unused balances by department.** A team that never takes leave may be overloaded.
+      - **Repeated sick or short-notice leave.** A signal about health, engagement or team issues.
+      - **Leave distribution by month.** Helps plan staffing for peak periods.
+      - **Average approval time.** Shows which managers slow the process down.
+      - **Financial liability of unused leave.** A figure the CFO needs if unused days can be paid out.
+
+      ## Common mistakes when digitising leave
+
+      - **Moving a vague policy into software.** The system will just make the ambiguity run faster.
+      - **Skipping the opening balance check.** Migrating without confirming each employee's balance creates disputes in month one.
+      - **Too many approval layers.** Every extra step slows things down and pushes people back to chat messages.
+      - **Keeping leave separate from attendance.** HR still has to reconcile by hand.
+      - **No employee communication.** A short guide on checking balances and submitting or cancelling requests goes a long way.
+
+      If you need one platform for employee records, attendance, leave and payroll, [HrOnline](/en/products/hronline) by xFlow AI supports multiple leave types, accrual rules, conditional approval routing and direct timesheet integration.
+
+      ## Frequently asked questions
+
+      ### Should we allow leave by the hour?
+
+      It depends on the work. For office teams, hourly or half-day leave lets people handle personal matters without using a full day. For shift-based production, leave by shift is usually more practical. Either way, state the rounding rules in the policy.
+
+      ### How should unused annual leave be handled at year end?
+
+      You can carry it into the next year with an expiry date or pay it out under internal policy. Cases where payment is mandatory, such as when someone leaves, follow current regulations, so confirm with legal or an HR specialist.
+
+      ### How do we migrate leave data from spreadsheets safely?
+
+      Freeze balances on a specific date, send them to each employee to confirm, resolve differences and only then load them as opening balances. From that point on, all changes happen in the system.
+
+      ## Next steps
+
+      Start by reviewing your current leave policy against the attribute table above: which leave types lack clear rules, and which branches apply them differently. That list is the right input for configuring a system. If you would like help standardising policy and moving leave online, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-competency-framework
+  category: hrm
+  date: "2025-10-07"
+  sort: 221
+  cover: /images/blog/competency-framework.webp
+  coverIcon: Award
+  vi:
+    slug: xay-dung-khung-nang-luc
+    title: "Xây dựng khung năng lực cho doanh nghiệp và gắn vào đánh giá, đào tạo"
+    seoTitle: "Xây dựng khung năng lực: gắn vào đánh giá và đào tạo"
+    seoDescription: "Hướng dẫn xây dựng khung năng lực thực tế: chọn nhóm năng lực, mô tả mức độ bằng hành vi, gán cho vị trí và dùng cho đánh giá, đào tạo, tuyển dụng, thăng tiến."
+    summary: "Khung năng lực chỉ có giá trị khi được dùng hằng ngày. Bài viết hướng dẫn cách xây dựng khung gọn, mô tả hành vi đo được và kết nối với đánh giá, đào tạo, tuyển dụng và lộ trình thăng tiến."
+    tags: "Khung năng lực, Đánh giá năng lực, Đào tạo nội bộ, Quản trị nhân sự, HRM"
+    figure:
+      type: layers
+      title: "Cấu trúc khung năng lực doanh nghiệp theo bốn tầng"
+      alt: "Sơ đồ bốn tầng của khung năng lực: giá trị cốt lõi, năng lực chung, năng lực quản lý và năng lực chuyên môn theo vị trí"
+      caption: "Tầng trên áp dụng cho mọi người, tầng dưới càng gắn chặt với từng vị trí và từng nghề cụ thể."
+      items:
+        - { title: "Giá trị cốt lõi", text: "Hành vi thể hiện văn hóa, áp dụng cho toàn bộ nhân viên" }
+        - { title: "Năng lực chung", text: "Giao tiếp, giải quyết vấn đề, hợp tác, dùng công cụ số" }
+        - { title: "Năng lực quản lý", text: "Lập kế hoạch, phát triển đội ngũ, ra quyết định" }
+        - { title: "Năng lực chuyên môn", text: "Kỹ năng nghề riêng của từng vị trí, có mức độ yêu cầu" }
+    body: |
+      Nhiều doanh nghiệp đã từng **xây dựng khung năng lực**, thuê tư vấn, in thành bộ tài liệu dày, rồi để nó nằm trong ngăn tủ. Lý do không phải khung năng lực vô ích, mà vì nó không được gắn vào những việc nhân sự và quản lý làm hằng ngày: tuyển người, đánh giá, đào tạo, đề bạt. Một khung năng lực tốt phải gọn đủ để quản lý dùng được, cụ thể đủ để đo được và kết nối được với dữ liệu nhân sự.
+
+      Bài viết này dành cho giám đốc nhân sự, trưởng phòng đào tạo và ban giám đốc doanh nghiệp vừa đang muốn có một nền tảng chung để nói về "người giỏi là người như thế nào" ở công ty mình.
+
+      ![Sơ đồ bốn tầng của khung năng lực: giá trị cốt lõi, năng lực chung, năng lực quản lý và năng lực chuyên môn theo vị trí](/images/blog/competency-framework-vi.webp)
+
+      ## Khung năng lực là gì và giải quyết vấn đề gì
+
+      Khung năng lực là bộ danh mục các kiến thức, kỹ năng và hành vi mà doanh nghiệp cần ở từng vị trí, kèm mô tả các mức độ thành thạo. Nó trả lời ba câu hỏi:
+
+      - Vị trí này cần những năng lực gì, ở mức độ nào?
+      - Người đang giữ vị trí hiện đạt mức nào?
+      - Khoảng cách giữa yêu cầu và thực tế cần được lấp bằng cách nào?
+
+      Khi chưa có khung năng lực, mỗi quản lý đánh giá nhân viên theo cảm nhận riêng, tuyển dụng dựa vào phỏng vấn tự do, còn đào tạo được tổ chức theo đề xuất rời rạc. Khung năng lực tạo ra một "ngôn ngữ chung" để các quyết định nhân sự nhất quán hơn.
+
+      ## Bước 1: Chọn cấu trúc gọn, đừng ôm quá nhiều năng lực
+
+      Sai lầm phổ biến nhất là liệt kê quá nhiều năng lực. Một vị trí có hai mươi năng lực sẽ không ai đánh giá nghiêm túc. Cấu trúc bốn tầng như sơ đồ trên thường đủ cho doanh nghiệp vừa:
+
+      | Tầng | Áp dụng cho | Số lượng gợi ý |
+      |---|---|---|
+      | Giá trị cốt lõi | Toàn bộ nhân viên | Ba đến năm |
+      | Năng lực chung | Toàn bộ nhân viên | Bốn đến sáu |
+      | Năng lực quản lý | Trưởng nhóm trở lên | Bốn đến sáu |
+      | Năng lực chuyên môn | Từng nhóm vị trí | Năm đến tám mỗi nhóm |
+
+      Một nhân viên cụ thể thường được đánh giá trên khoảng mười đến mười lăm năng lực. Con số này đủ để phản ánh bức tranh toàn diện mà vẫn khả thi khi đánh giá định kỳ.
+
+      ## Bước 2: Mô tả mức độ bằng hành vi quan sát được
+
+      Đây là phần quyết định khung năng lực có dùng được hay không. Mô tả kiểu "giao tiếp tốt" hay "chủ động trong công việc" không giúp hai quản lý đánh giá giống nhau. Hãy viết mỗi mức độ bằng hành vi cụ thể mà người khác có thể quan sát.
+
+      Ví dụ với năng lực "Giải quyết vấn đề", có thể chia bốn mức:
+
+      1. **Cơ bản:** nhận diện được vấn đề và báo cáo kịp thời cho cấp trên kèm thông tin đầy đủ.
+      2. **Thành thạo:** tự phân tích nguyên nhân, đề xuất được ít nhất một phương án xử lý và thực hiện khi được duyệt.
+      3. **Nâng cao:** xử lý được vấn đề phức tạp liên quan nhiều bộ phận, ngăn vấn đề lặp lại bằng cải tiến quy trình.
+      4. **Chuyên gia:** hướng dẫn người khác cách phân tích, xây dựng phương pháp xử lý dùng chung cho bộ phận.
+
+      Mẹo thực hành: tổ chức buổi làm việc với hai đến ba quản lý giỏi của từng bộ phận, đề nghị họ kể những tình huống cụ thể phân biệt người làm tốt và người làm chưa tốt. Những câu chuyện đó là nguyên liệu tốt nhất để viết mô tả hành vi.
+
+      ## Bước 3: Gán khung năng lực cho từng vị trí
+
+      Sau khi có từ điển năng lực, doanh nghiệp xác định mỗi vị trí cần năng lực nào và ở mức nào. Đây gọi là hồ sơ năng lực vị trí. Một vài lưu ý:
+
+      - **Nhóm vị trí tương đồng:** thay vì làm riêng cho từng chức danh, hãy gom theo nhóm như "chuyên viên kế toán", "kỹ sư hiện trường", "nhân viên kinh doanh dự án".
+      - **Mức yêu cầu theo cấp bậc:** cùng năng lực nhưng chuyên viên yêu cầu mức thành thạo, trưởng nhóm yêu cầu mức nâng cao.
+      - **Đánh dấu năng lực then chốt:** mỗi vị trí nên có hai đến ba năng lực bắt buộc, thiếu là không thể đảm nhiệm.
+      - **Liên kết với mô tả công việc:** khung năng lực bổ sung cho mô tả công việc, không thay thế nó.
+
+      ## Bước 4: Gắn khung năng lực vào đánh giá, đào tạo và tuyển dụng
+
+      Khung năng lực phát huy giá trị khi trở thành dữ liệu sống trong hệ thống nhân sự.
+
+      ### Đánh giá năng lực định kỳ
+
+      Kết hợp đánh giá năng lực với đánh giá kết quả công việc: KPI hay OKR cho biết nhân viên đạt được gì, khung năng lực cho biết họ làm điều đó bằng cách nào và có thể làm tốt hơn ở đâu. Quy trình nên gồm tự đánh giá, quản lý đánh giá và buổi trao đổi để thống nhất. Chi tiết về tổ chức chu kỳ đánh giá có trong bài [quy trình đánh giá hiệu suất minh bạch](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat).
+
+      ### Kế hoạch đào tạo theo khoảng cách năng lực
+
+      Khi hệ thống biết mức yêu cầu và mức thực tế của từng người, khoảng cách năng lực được tổng hợp theo bộ phận. Phòng đào tạo có cơ sở để chọn khóa học ưu tiên thay vì tổng hợp đề xuất cảm tính. Xem thêm cách vận hành chương trình trong bài [quản lý đào tạo nội bộ](/vi/kien-thuc/quan-ly-dao-tao-noi-bo).
+
+      ### Tuyển dụng và thăng tiến
+
+      Bộ câu hỏi phỏng vấn được xây dựng theo năng lực then chốt của vị trí, giúp các vòng phỏng vấn so sánh ứng viên trên cùng tiêu chí. Với thăng tiến, khung năng lực cho biết nhân viên còn thiếu gì để lên cấp tiếp theo, đồng thời là đầu vào cho [quy hoạch nhân sự kế thừa](/vi/kien-thuc/quy-hoach-nhan-su-ke-thua).
+
+      ## Triển khai khung năng lực trên hệ thống
+
+      Quản lý khung năng lực bằng file Word và Excel sẽ nhanh chóng mất kiểm soát khi có nhiều vị trí và nhiều chu kỳ đánh giá. Một hệ thống quản trị nhân sự nên hỗ trợ:
+
+      - Từ điển năng lực với mô tả hành vi theo mức độ, có phiên bản khi cập nhật.
+      - Hồ sơ năng lực vị trí gắn với sơ đồ tổ chức và chức danh.
+      - Phiếu đánh giá năng lực tự sinh theo vị trí của từng nhân viên.
+      - Báo cáo khoảng cách năng lực theo cá nhân, bộ phận và toàn công ty.
+      - Liên kết với khóa học, kế hoạch phát triển cá nhân và lịch sử đào tạo.
+
+      [HrOnline](/vi/san-pham/hronline) của xFlow AI có các phân hệ đánh giá, đào tạo và KPI dùng chung một dữ liệu nhân sự, giúp khung năng lực không bị tách rời khỏi các quy trình khác.
+
+      ## Những sai lầm cần tránh
+
+      - **Sao chép khung năng lực mẫu:** khung của doanh nghiệp khác phản ánh chiến lược và văn hóa của họ, không phải của bạn.
+      - **Làm một lần cho hoàn hảo:** hãy bắt đầu với vài nhóm vị trí quan trọng, chạy thử một chu kỳ rồi mở rộng.
+      - **Gắn trực tiếp năng lực với lương ngay từ đầu:** khi nhân viên biết điểm năng lực quyết định thu nhập, đánh giá dễ bị thổi phồng. Nên dùng cho phát triển trước, sau đó mới cân nhắc liên kết với đãi ngộ.
+      - **Không đào tạo người đánh giá:** quản lý cần được hướng dẫn cách quan sát hành vi và đưa ra nhận xét có bằng chứng.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhỏ và vừa có cần khung năng lực không?
+
+      Có, nhưng ở dạng gọn. Bắt đầu với giá trị cốt lõi và năng lực chuyên môn cho các vị trí ảnh hưởng nhiều nhất đến kết quả kinh doanh. Không cần làm đủ bốn tầng ngay.
+
+      ### Bao lâu nên cập nhật khung năng lực một lần?
+
+      Nên rà soát hằng năm, hoặc khi doanh nghiệp thay đổi chiến lược, công nghệ hay mô hình tổ chức. Cập nhật cần có phiên bản để kết quả đánh giá các năm vẫn so sánh được.
+
+      ### Ai nên tham gia xây dựng khung năng lực?
+
+      Phòng nhân sự điều phối, nhưng nội dung chuyên môn phải do các quản lý giỏi trong từng bộ phận đóng góp. Ban giám đốc phê duyệt giá trị cốt lõi và năng lực quản lý.
+
+      ## Bước tiếp theo
+
+      Chọn một nhóm vị trí quan trọng, viết năm đến tám năng lực với mô tả hành vi theo mức độ, rồi chạy thử trong chu kỳ đánh giá tới. Kết quả thử nghiệm sẽ cho bạn biết cần điều chỉnh gì trước khi mở rộng. Nếu bạn muốn số hóa khung năng lực và kết nối với đánh giá, đào tạo, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: competency-framework
+    title: "Building a competency framework and linking it to reviews and training"
+    seoTitle: "Building a competency framework for reviews and training"
+    seoDescription: "A practical guide to building a competency framework: keep it lean, describe levels as behaviours and use it for reviews, training, hiring and promotion."
+    summary: "A competency framework only creates value when people use it every day. Learn how to keep it lean, describe observable behaviours and connect it to reviews, training, hiring and career paths."
+    tags: "Competency framework, Performance reviews, Training, HR management, HRM"
+    figure:
+      type: layers
+      title: "A four-layer company competency framework"
+      alt: "Four-layer competency framework diagram: core values, common competencies, leadership competencies and role-specific technical competencies"
+      caption: "The top layers apply to everyone; the lower layers get more specific to each role and profession."
+      items:
+        - { title: "Core values", text: "Behaviours that express the culture, for every employee" }
+        - { title: "Common competencies", text: "Communication, problem solving, teamwork, digital tools" }
+        - { title: "Leadership", text: "Planning, developing people, making decisions" }
+        - { title: "Technical skills", text: "Role-specific expertise with a required proficiency level" }
+    body: |
+      Plenty of companies have tried **building a competency framework**: they hired consultants, printed a thick binder and then left it on a shelf. The problem is not that frameworks are useless. It is that they were never wired into the everyday work of HR and managers: hiring, reviews, training and promotion. A good framework is lean enough for managers to use, specific enough to measure and connected to your HR data.
+
+      This guide is for HR directors, learning and development leads and leadership teams in mid-sized companies who want a shared definition of what good looks like in their organisation.
+
+      ![Four-layer competency framework diagram: core values, common competencies, leadership competencies and role-specific technical skills](/images/blog/competency-framework-en.webp)
+
+      ## What a competency framework is and what it solves
+
+      A competency framework is a catalogue of the knowledge, skills and behaviours each role needs, with a description of each proficiency level. It answers three questions:
+
+      - Which competencies does this role need, and at what level?
+      - Where does the current job holder stand today?
+      - How will the gap be closed?
+
+      Without one, every manager rates people on gut feel, interviews are unstructured and training is a collection of ad hoc requests. Two managers can look at the same employee and reach opposite conclusions, and neither can explain the difference in a way the employee finds fair. A framework gives the company a common language, so people decisions become more consistent and easier to explain.
+
+      ## Step 1: Keep the structure lean
+
+      The most common mistake is listing too many competencies. Nobody rates twenty competencies seriously. The four-layer structure above is usually enough for a mid-sized company:
+
+      | Layer | Applies to | Suggested number |
+      |---|---|---|
+      | Core values | Everyone | Three to five |
+      | Common competencies | Everyone | Four to six |
+      | Leadership | Team leads and above | Four to six |
+      | Technical | Each role family | Five to eight per family |
+
+      Any one employee is then assessed on roughly ten to fifteen competencies: enough for a rounded picture, still practical for a regular review cycle.
+
+      ## Step 2: Describe levels as observable behaviours
+
+      This is what makes or breaks a framework. Phrases like "communicates well" or "shows initiative" will never lead two managers to the same rating. Write every level as specific behaviour someone else can observe.
+
+      For a "Problem solving" competency, four levels might read:
+
+      1. **Foundation:** spots problems and escalates them promptly with the relevant facts.
+      2. **Proficient:** analyses root causes, proposes at least one solution and carries it out once approved.
+      3. **Advanced:** resolves complex cross-department issues and prevents recurrence by improving the process.
+      4. **Expert:** coaches others in analysis and builds methods the whole department uses.
+
+      A practical tip: run a working session with two or three strong managers from each department and ask them for real situations that separate great performers from average ones. Those stories are the best raw material for behaviour descriptions.
+
+      ## Step 3: Map competencies to roles
+
+      With a competency dictionary in place, define which competencies each role needs and at what level, the role profile. Keep in mind:
+
+      - **Group similar roles** into families such as "accountant", "site engineer" or "project sales" rather than profiling every job title.
+      - **Set levels by grade.** The same competency may require Proficient for specialists and Advanced for team leads.
+      - **Flag critical competencies.** Each role should have two or three that are non-negotiable.
+      - **Complement the job description**, do not replace it.
+
+      ## Step 4: Use the framework for reviews, training and hiring
+
+      The framework earns its keep when it becomes live data in your HR system.
+
+      ### Regular competency reviews
+
+      Pair competency reviews with results reviews. KPIs or OKRs show what someone achieved; the framework shows how they achieved it and where they can grow. Include self-assessment, manager assessment and a calibration conversation. See our guide to a [transparent performance review process](/en/insights/performance-review-process) for how to run the cycle.
+
+      ### Training plans based on gaps
+
+      Once the system holds required and actual levels for each person, gaps roll up by department. L&D can prioritise courses on evidence rather than collecting wish lists. Our article on [internal training management](/en/insights/internal-training-management) covers how to run the programme.
+
+      ### Hiring and promotion
+
+      Interview questions built around a role's critical competencies let every panel compare candidates on the same criteria. For promotion, the framework shows what someone still needs for the next level, and it feeds directly into [succession planning](/en/insights/succession-planning).
+
+      ## Running the framework in a system
+
+      Word documents and spreadsheets fall apart once you have many roles and several review cycles. An HR system should provide:
+
+      - A competency dictionary with level descriptions and version history.
+      - Role profiles linked to the org chart and job titles.
+      - Review forms generated automatically from each employee's role.
+      - Gap reports by person, department and company.
+      - Links to courses, individual development plans and training history.
+
+      [HrOnline](/en/products/hronline) by xFlow AI runs reviews, training and KPIs on the same employee data, so the framework never drifts away from the rest of your HR processes.
+
+      ## Mistakes to avoid
+
+      - **Copying a template.** Another company's framework reflects its strategy and culture, not yours.
+      - **Trying to perfect it in one go.** Start with a few key role families, run one cycle, then expand.
+      - **Tying scores straight to pay.** When ratings drive income, they inflate. Use the framework for development first and consider linking it to rewards later.
+      - **Not training assessors.** Managers need guidance on observing behaviour and giving evidence-based feedback.
+      - **Letting it go stale.** If role profiles are not updated when jobs change, people quickly stop trusting the ratings.
+
+      ## Frequently asked questions
+
+      ### Does a mid-sized company really need a competency framework?
+
+      Yes, in a lean form. Start with core values and technical competencies for the roles that most affect business results. You do not need all four layers on day one.
+
+      ### How often should the framework be updated?
+
+      Review it annually, or when strategy, technology or structure changes. Keep versions so results from different years remain comparable.
+
+      ### Who should build it?
+
+      HR coordinates, but strong managers in each department must supply the technical content. Leadership signs off core values and leadership competencies.
+
+      ## Next steps
+
+      Pick one important role family, write five to eight competencies with behavioural level descriptions and pilot them in your next review cycle. The pilot will show what to adjust before you scale. If you want to digitise your framework and connect it to reviews and training, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-salary-structure-design
+  category: hrm
+  date: "2025-10-10"
+  sort: 222
+  cover: /images/blog/salary-structure-design.webp
+  coverIcon: Coins
+  vi:
+    slug: xay-dung-thang-bang-luong
+    title: "Xây dựng thang bảng lương minh bạch theo vị trí, năng lực và kết quả"
+    seoTitle: "Xây dựng thang bảng lương minh bạch theo vị trí"
+    seoDescription: "Cách xây dựng thang bảng lương minh bạch: đánh giá giá trị công việc, phân ngạch, đặt khoảng lương, quy tắc xếp bậc, tăng lương theo năng lực và kết quả."
+    summary: "Thang bảng lương rõ ràng giúp trả lương công bằng, giữ người giỏi và kiểm soát quỹ lương. Bài viết hướng dẫn từng bước từ đánh giá vị trí, phân ngạch, đặt khoảng lương đến quy tắc tăng lương."
+    tags: "Thang bảng lương, Chính sách lương, Đãi ngộ, Quỹ lương, HRM"
+    figure:
+      type: steps
+      title: "Sáu bước xây dựng thang bảng lương theo vị trí và năng lực"
+      alt: "Sơ đồ sáu bước xây dựng thang bảng lương: đánh giá công việc, phân ngạch, đặt khoảng lương, chia bậc, quy tắc tăng lương và vận hành"
+      caption: "Thang bảng lương tốt bắt đầu từ giá trị của vị trí, sau đó mới đến con người đang giữ vị trí đó."
+      items:
+        - { title: "Đánh giá công việc", text: "Chấm điểm vị trí theo trách nhiệm, độ phức tạp và tác động" }
+        - { title: "Phân ngạch", text: "Gom các vị trí có điểm tương đương vào cùng một ngạch" }
+        - { title: "Đặt khoảng lương", text: "Xác định mức tối thiểu, điểm giữa, mức tối đa mỗi ngạch" }
+        - { title: "Chia bậc", text: "Chia khoảng lương thành các bậc gắn với mức năng lực" }
+        - { title: "Quy tắc điều chỉnh", text: "Tăng bậc theo năng lực, thưởng theo kết quả công việc" }
+        - { title: "Vận hành trên hệ thống", text: "Xếp lương, mô phỏng quỹ lương, rà soát định kỳ" }
+    body: |
+      "Tại sao bạn ấy cùng vị trí mà lương cao hơn em?" là câu hỏi mà quản lý nào cũng sợ nhận được, nhất là khi chính họ cũng không trả lời được. **Xây dựng thang bảng lương** minh bạch là cách để doanh nghiệp trả lương có nguyên tắc: vị trí nào đáng giá bao nhiêu, người giỏi hơn được trả cao hơn ra sao và kết quả công việc được ghi nhận thế nào. Không có thang bảng lương, mỗi lần tuyển người hay tăng lương lại là một cuộc thương lượng riêng, và sự bất hợp lý tích tụ qua từng năm.
+
+      Bài viết dành cho chủ doanh nghiệp, giám đốc nhân sự và giám đốc tài chính đang muốn chuẩn hóa chính sách lương theo ba trục: vị trí, năng lực và kết quả.
+
+      ![Sơ đồ sáu bước xây dựng thang bảng lương theo vị trí và năng lực, từ đánh giá công việc đến vận hành trên hệ thống](/images/blog/salary-structure-design-vi.webp)
+
+      ## Ba trục của một hệ thống lương công bằng
+
+      Một chính sách lương được nhân viên chấp nhận thường dựa trên ba yếu tố, mỗi yếu tố được trả bằng một thành phần khác nhau:
+
+      | Trục | Câu hỏi | Thành phần thu nhập thường dùng |
+      |---|---|---|
+      | Vị trí (P1) | Công việc này có giá trị bao nhiêu với doanh nghiệp? | Ngạch lương, khoảng lương của ngạch |
+      | Năng lực (P2) | Người giữ vị trí làm tốt đến mức nào? | Bậc lương trong ngạch |
+      | Kết quả (P3) | Kỳ này đạt được gì? | Thưởng KPI, thưởng dự án, hoa hồng |
+
+      Mô hình này thường được gọi là 3P. Điểm quan trọng là không trộn lẫn ba trục: lương cơ bản phản ánh vị trí và năng lực, còn kết quả từng kỳ nên được trả bằng thưởng biến đổi. Nếu dùng tăng lương cố định để thưởng cho một kỳ làm tốt, quỹ lương sẽ phình to mà không gắn với hiệu quả về sau.
+
+      ## Bước 1: Đánh giá giá trị công việc
+
+      Trước khi bàn đến con số, doanh nghiệp cần xếp hạng các vị trí theo giá trị tương đối. Cách phổ biến là chấm điểm mỗi vị trí theo một bộ tiêu chí thống nhất, ví dụ:
+
+      - **Kiến thức và kinh nghiệm yêu cầu:** trình độ chuyên môn, số năm kinh nghiệm cần có.
+      - **Phạm vi trách nhiệm:** quản lý người, quản lý tài sản, ngân sách.
+      - **Độ phức tạp của quyết định:** công việc theo quy trình có sẵn hay phải xử lý tình huống mới.
+      - **Tác động đến kết quả kinh doanh:** sai sót ở vị trí này gây hậu quả lớn đến đâu.
+      - **Điều kiện làm việc:** môi trường, áp lực, tần suất đi công tác.
+
+      Hội đồng chấm điểm nên gồm nhân sự, đại diện ban giám đốc và trưởng các bộ phận. Mục tiêu không phải tìm con số tuyệt đối mà là thứ tự hợp lý giữa các vị trí.
+
+      ## Bước 2: Phân ngạch và đặt khoảng lương
+
+      Các vị trí có tổng điểm gần nhau được gom vào cùng một ngạch. Doanh nghiệp vừa thường chỉ cần khoảng tám đến mười hai ngạch cho toàn bộ tổ chức, từ nhân viên thực hiện đến ban điều hành.
+
+      Mỗi ngạch có một khoảng lương với ba mốc:
+
+      - **Mức tối thiểu:** dành cho người mới đáp ứng yêu cầu cơ bản của vị trí.
+      - **Điểm giữa:** mức cho người làm thành thạo, thường được so với mặt bằng thị trường.
+      - **Mức tối đa:** trần cho người giỏi nhất ở ngạch đó; muốn cao hơn cần lên ngạch mới.
+
+      Để đặt điểm giữa, doanh nghiệp tham khảo dữ liệu lương thị trường từ các nguồn đáng tin cậy, tin tuyển dụng cùng ngành và thông tin từ quá trình tuyển dụng của chính mình. Hãy quyết định rõ chiến lược: trả ngang thị trường, cao hơn cho vị trí then chốt hay thấp hơn nhưng bù bằng phúc lợi khác. Các ngạch liền kề nên có phần chồng lấn để người giỏi ở ngạch dưới không bị "kẹt trần" quá sớm.
+
+      ## Bước 3: Chia bậc theo năng lực
+
+      Trong mỗi ngạch, khoảng lương được chia thành các bậc. Cách gắn bậc với năng lực giúp việc xếp lương có căn cứ:
+
+      1. Bậc thấp tương ứng mức năng lực cơ bản trong [khung năng lực](/vi/kien-thuc/xay-dung-khung-nang-luc) của vị trí.
+      2. Các bậc giữa tương ứng mức thành thạo.
+      3. Các bậc cao tương ứng mức nâng cao hoặc chuyên gia.
+
+      Số bậc không nên quá nhiều. Năm đến bảy bậc mỗi ngạch thường đủ để ghi nhận sự tiến bộ mà vẫn dễ giải thích. Khoảng cách giữa các bậc nên đủ lớn để nhân viên cảm nhận được ý nghĩa khi lên bậc.
+
+      ## Bước 4: Đặt quy tắc điều chỉnh lương
+
+      Thang bảng lương chỉ minh bạch khi quy tắc di chuyển trong thang cũng minh bạch:
+
+      - **Xếp lương khi tuyển dụng:** ứng viên được xếp vào ngạch theo vị trí, bậc theo kết quả đánh giá năng lực khi phỏng vấn; vượt điểm giữa cần cấp phê duyệt cao hơn.
+      - **Tăng bậc:** xét theo chu kỳ cố định, dựa trên đánh giá năng lực và thời gian giữ bậc tối thiểu.
+      - **Lên ngạch:** khi được bổ nhiệm vị trí mới, không phải do thâm niên.
+      - **Thưởng theo kết quả:** gắn với KPI cá nhân, bộ phận và công ty, chi trả theo kỳ. Cách thiết kế cho khối kinh doanh có trong bài [KPI và hoa hồng kinh doanh](/vi/kien-thuc/kpi-va-hoa-hong-kinh-doanh).
+      - **Điều chỉnh thị trường:** rà soát khoảng lương hằng năm để không bị tụt hậu.
+
+      ## Tuân thủ quy định khi xây dựng thang bảng lương
+
+      Thang bảng lương phải đáp ứng các yêu cầu của pháp luật lao động, chẳng hạn mức lương thấp nhất không thấp hơn lương tối thiểu vùng, nguyên tắc trả lương bình đẳng và nghĩa vụ công khai hoặc thông báo thang bảng lương theo quy định hiện hành. Lương ghi trong thang bảng lương cũng liên quan đến căn cứ đóng bảo hiểm xã hội và cách tính thuế thu nhập cá nhân, vì vậy cần thống nhất giữa nhân sự, kế toán và pháp chế. Các quy định này có thể thay đổi, nên hãy kiểm tra với chuyên gia trước khi ban hành.
+
+      ## Vận hành thang bảng lương trên hệ thống
+
+      Khi thang bảng lương nằm trên hệ thống nhân sự thay vì file Excel rời rạc, doanh nghiệp có thể:
+
+      - Gắn mỗi nhân viên với ngạch, bậc và lịch sử thay đổi lương, kèm quyết định đi kèm.
+      - Cảnh báo khi đề xuất lương vượt khoảng của ngạch hoặc vượt hạn mức phê duyệt.
+      - Mô phỏng quỹ lương trước kỳ điều chỉnh: nếu tăng bậc cho danh sách đề xuất thì tổng chi phí tăng bao nhiêu.
+      - Phân tích vị trí lương của từng người so với điểm giữa để phát hiện người bị trả thấp hoặc cao bất hợp lý.
+      - Đưa dữ liệu ngạch, bậc thẳng vào [tính lương tự động](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      [HrOnline](/vi/san-pham/hronline) của xFlow AI cho phép quản lý cấu trúc lương, quy trình đề xuất điều chỉnh có phê duyệt và liên thông với bảng lương hằng tháng.
+
+      ## Những sai lầm thường gặp
+
+      - **Bắt đầu từ lương hiện tại của từng người:** thang bảng lương dựng quanh con người sẽ hợp thức hóa những bất hợp lý đang có.
+      - **Quá nhiều ngạch và bậc:** cấu trúc phức tạp khiến chính quản lý cũng không giải thích được cho nhân viên.
+      - **Dùng tăng lương để thưởng kết quả ngắn hạn:** quỹ lương cố định tăng mãi mà hiệu quả không tăng theo.
+      - **Không truyền thông:** ban hành thang bảng lương mà không giải thích nguyên tắc sẽ tạo thêm thắc mắc thay vì giảm bớt.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên công khai thang bảng lương cho toàn bộ nhân viên?
+
+      Mức độ công khai tùy văn hóa doanh nghiệp. Tối thiểu, nhân viên nên biết ngạch, bậc của mình, khoảng lương của ngạch và điều kiện để lên bậc. Việc công khai lương của từng cá nhân là lựa chọn khác và cần cân nhắc kỹ.
+
+      ### Nhân viên hiện tại có lương vượt khoảng thì xử lý thế nào?
+
+      Thường không giảm lương mà giữ nguyên, tạm ngừng tăng lương cố định cho đến khi khoảng lương được điều chỉnh, trong khi vẫn được thưởng theo kết quả. Mọi thay đổi bất lợi cho người lao động cần tuân theo quy định hiện hành.
+
+      ### Bao lâu nên rà soát thang bảng lương một lần?
+
+      Nên rà soát hằng năm, gắn với kỳ lập ngân sách. Khi doanh nghiệp tái cấu trúc hoặc thị trường lao động biến động mạnh, có thể rà soát sớm hơn.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc liệt kê toàn bộ vị trí hiện có, chấm điểm sơ bộ theo năm tiêu chí ở trên và so với mức lương đang trả. Những điểm bất hợp lý sẽ lộ ra rất nhanh. Nếu bạn muốn số hóa cấu trúc lương và quy trình điều chỉnh lương, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: salary-structure-design
+    title: "Designing a transparent salary structure by role, competency and results"
+    seoTitle: "Salary structure design by role, competency, results"
+    seoDescription: "How to design a transparent salary structure: evaluate jobs, build grades, set pay ranges, define steps and link increases to competency and bonuses to results."
+    summary: "A clear salary structure helps you pay fairly, keep strong people and control payroll cost. This guide walks through job evaluation, grading, pay ranges, steps and the rules for moving through them."
+    tags: "Salary structure, Pay policy, Compensation, Payroll budget, HRM"
+    figure:
+      type: steps
+      title: "Six steps to a salary structure based on role and competency"
+      alt: "Six-step salary structure design: evaluate jobs, build grades, set pay ranges, define steps, set adjustment rules and run it in a system"
+      caption: "A good salary structure starts with the value of the role, and only then looks at the person in it."
+      items:
+        - { title: "Evaluate jobs", text: "Score roles on responsibility, complexity and impact" }
+        - { title: "Build grades", text: "Group roles with similar scores into the same grade" }
+        - { title: "Set pay ranges", text: "Define minimum, midpoint and maximum for each grade" }
+        - { title: "Define steps", text: "Split each range into steps linked to competency levels" }
+        - { title: "Adjustment rules", text: "Step increases for competency, bonuses for results" }
+        - { title: "Run it in a system", text: "Place people, model payroll cost, review regularly" }
+    body: |
+      "Why does my colleague in the same job earn more than me?" is the question every manager dreads, especially when they cannot answer it. **Designing a salary structure** gives a company principled answers: what each role is worth, how stronger people are paid more and how results are rewarded. Without one, every hire and every raise becomes a separate negotiation, and inconsistencies pile up year after year.
+
+      This guide is for business owners, HR directors and CFOs who want to standardise pay along three dimensions: role, competency and results.
+
+      ![Six-step salary structure design based on role and competency, from job evaluation to running the structure in a system](/images/blog/salary-structure-design-en.webp)
+
+      ## Three dimensions of fair pay
+
+      Pay policies that employees accept usually rest on three factors, each paid through a different component:
+
+      | Dimension | Question | Typical pay component |
+      |---|---|---|
+      | Role (P1) | What is this job worth to the company? | Grade and its pay range |
+      | Competency (P2) | How well does the person do the job? | Step within the grade |
+      | Results (P3) | What was achieved this period? | KPI bonus, project bonus, commission |
+
+      This is often called the 3P model. The key is not to mix the dimensions. Base pay reflects role and competency; period results are rewarded with variable pay. Using permanent raises to reward one good quarter inflates payroll without any link to future performance.
+
+      ## Step 1: Evaluate jobs
+
+      Before talking numbers, rank roles by relative value. The usual method is to score each role against shared criteria such as:
+
+      - **Required knowledge and experience.**
+      - **Scope of responsibility:** people, assets, budget.
+      - **Decision complexity:** following procedures or handling new situations.
+      - **Business impact:** how costly a mistake in this role would be.
+      - **Working conditions:** environment, pressure, travel.
+
+      The scoring panel should include HR, a leadership representative and department heads. The goal is not an absolute number but a sensible order between roles.
+
+      ## Step 2: Build grades and pay ranges
+
+      Roles with similar scores go into the same grade. A mid-sized company usually needs only eight to twelve grades from front-line staff to the executive team.
+
+      Each grade has a range with three reference points:
+
+      - **Minimum** for someone who just meets the role's basic requirements.
+      - **Midpoint** for a fully proficient performer, usually benchmarked against the market.
+      - **Maximum**, the ceiling for the strongest people in the grade; beyond that requires a move up.
+
+      To set midpoints, use reliable market pay data, job ads in your industry and what you learn from your own hiring. Decide your strategy: pay at market, above market for critical roles, or below market offset by other benefits. Adjacent grades should overlap so strong performers in a lower grade do not hit the ceiling too early.
+
+      ## Step 3: Define steps by competency
+
+      Within each grade, split the range into steps and link them to competency levels:
+
+      1. Lower steps match the foundation level in the role's [competency framework](/en/insights/competency-framework).
+      2. Middle steps match proficient.
+      3. Upper steps match advanced or expert.
+
+      Keep the number of steps modest. Five to seven per grade is enough to recognise progress and still easy to explain, and the gap between steps should be large enough to feel meaningful.
+
+      ## Step 4: Set the rules for moving through the structure
+
+      A structure is only transparent if the rules for moving through it are too:
+
+      - **Placement at hire:** grade by role, step by assessed competency; offers above midpoint need higher-level approval.
+      - **Step increases:** on a fixed cycle, based on competency reviews and minimum time in step.
+      - **Grade promotion:** when someone takes on a new role, not because of tenure.
+      - **Results bonuses:** tied to individual, team and company KPIs, paid per period. For sales teams, see our article on [sales KPIs and commission](/en/insights/sales-kpi-and-commission).
+      - **Market adjustments:** review ranges every year so they do not fall behind.
+
+      ## Staying compliant
+
+      A salary structure must meet Vietnamese labour law, for example the lowest step cannot fall below the regional minimum wage, pay must be non-discriminatory, and there are obligations to publish or notify the structure under current regulations. Salary figures also affect the social insurance contribution base and personal income tax, so HR, accounting and legal need to agree. Rules change, so check with a specialist before you publish.
+
+      ## Running the structure in a system
+
+      When the salary structure lives in your HR system rather than scattered spreadsheets, you can:
+
+      - Link every employee to a grade, a step and a full pay history with the supporting decisions.
+      - Flag proposals that exceed the grade range or the approver's authority.
+      - Model payroll cost before a review: what does approving this list of step increases add in total?
+      - Analyse each person's position against the midpoint to find people paid unusually low or high.
+      - Feed grade and step data straight into [payroll automation](/en/insights/payroll-automation).
+
+      [HrOnline](/en/products/hronline) by xFlow AI manages pay structures, approval-based adjustment requests and links them to monthly payroll.
+
+      ## Common mistakes
+
+      - **Building around current salaries.** A structure designed around individuals simply legitimises today's inconsistencies.
+      - **Too many grades and steps.** If managers cannot explain the structure, employees will not trust it.
+      - **Using raises to reward short-term results.** Fixed payroll keeps growing while performance does not.
+      - **Skipping communication.** Publishing a structure without explaining its principles creates more questions, not fewer. Brief managers first so they can answer their teams with confidence.
+
+      ## Frequently asked questions
+
+      ### Should the salary structure be visible to all employees?
+
+      That depends on your culture. At a minimum, employees should know their grade, step, the range for their grade and what it takes to move up. Publishing individual salaries is a separate decision that needs careful thought.
+
+      ### What about current employees paid above the range?
+
+      Usually you do not cut pay. You hold base pay, pause fixed increases until ranges catch up and keep rewarding results through bonuses. Any change that disadvantages an employee must follow current regulations.
+
+      ### How often should we review the structure?
+
+      Annually, aligned with budgeting. Review earlier after a restructure or a sharp shift in the labour market.
+
+      ## Next steps
+
+      List every role you have today, score them roughly against the five criteria above and compare the result with what you actually pay. The inconsistencies show up quickly. If you want to digitise your pay structure and the salary review process, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-employee-offboarding
+  category: hrm
+  date: "2025-10-13"
+  sort: 223
+  cover: /images/blog/employee-offboarding.webp
+  coverIcon: KeyRound
+  vi:
+    slug: quy-trinh-nghi-viec
+    title: "Quy trình nghỉ việc chuyên nghiệp: bàn giao, quyết toán và thu hồi quyền truy cập"
+    seoTitle: "Quy trình nghỉ việc: bàn giao, quyết toán, thu hồi quyền"
+    seoDescription: "Thiết kế quy trình nghỉ việc chuyên nghiệp: checklist bàn giao công việc, thu hồi tài sản, khóa tài khoản đúng hạn, quyết toán chính xác và phỏng vấn nghỉ việc."
+    summary: "Một nhân viên nghỉ việc kéo theo hàng chục đầu việc ở nhiều bộ phận. Bài viết hướng dẫn chuẩn hóa quy trình nghỉ việc với checklist bàn giao, thu hồi quyền truy cập, quyết toán và lưu hồ sơ."
+    tags: "Quy trình nghỉ việc, Offboarding, Bàn giao công việc, Bảo mật dữ liệu, HRM"
+    figure:
+      type: steps
+      title: "Sáu bước của quy trình nghỉ việc chuyên nghiệp"
+      alt: "Sơ đồ sáu bước quy trình nghỉ việc: tiếp nhận đơn, kế hoạch bàn giao, thu hồi tài sản, khóa truy cập, quyết toán và phỏng vấn nghỉ việc"
+      caption: "Mỗi bước có người phụ trách và hạn hoàn thành rõ ràng, được theo dõi trên một checklist chung thay vì qua tin nhắn."
+      items:
+        - { title: "Tiếp nhận đơn", text: "Ghi nhận ngày nghỉ dự kiến, lý do, xác nhận của quản lý" }
+        - { title: "Kế hoạch bàn giao", text: "Liệt kê công việc, tài liệu, khách hàng và người nhận" }
+        - { title: "Thu hồi tài sản", text: "Máy tính, điện thoại, thẻ ra vào, con dấu, hồ sơ giấy" }
+        - { title: "Khóa truy cập", text: "Email, phần mềm, thư mục chia sẻ, nhóm chat, VPN" }
+        - { title: "Quyết toán", text: "Lương, phép chưa dùng, tạm ứng, bảo hiểm, thuế" }
+        - { title: "Phỏng vấn và lưu trữ", text: "Lắng nghe phản hồi, hoàn tất hồ sơ, giữ liên lạc" }
+    body: |
+      Doanh nghiệp thường đầu tư nhiều công sức cho ngày đầu tiên của nhân viên mới, nhưng lại để ngày cuối cùng diễn ra tùy hứng. Hệ quả là tài liệu quan trọng nằm trong máy cá nhân, khách hàng không biết liên hệ ai, tài khoản phần mềm vẫn hoạt động nhiều tuần sau khi người đã đi, còn khoản quyết toán thì bị khiếu nại vì sai sót. Một **quy trình nghỉ việc** chuyên nghiệp giúp bảo vệ dữ liệu, giữ liên tục công việc và để người ra đi mang theo ấn tượng tốt về doanh nghiệp.
+
+      Bài viết dành cho trưởng phòng nhân sự, trưởng bộ phận IT và quản lý trực tiếp, những người cùng chịu trách nhiệm khi một nhân viên rời công ty.
+
+      ![Sơ đồ sáu bước quy trình nghỉ việc chuyên nghiệp: tiếp nhận đơn, bàn giao, thu hồi tài sản, khóa truy cập, quyết toán và phỏng vấn nghỉ việc](/images/blog/employee-offboarding-vi.webp)
+
+      ## Vì sao cần chuẩn hóa quy trình nghỉ việc
+
+      Nghỉ việc là quy trình liên phòng ban điển hình. Một người rời đi có thể kéo theo việc của nhân sự, kế toán, IT, hành chính, quản lý trực tiếp và đôi khi cả bộ phận kinh doanh. Khi không có quy trình chung, mỗi bên chờ bên kia và nhiều đầu việc bị bỏ sót. Các rủi ro thường gặp:
+
+      - **Rủi ro bảo mật:** tài khoản email, phần mềm quản trị, thư mục đám mây không được khóa kịp thời.
+      - **Mất tri thức:** quy trình, mối quan hệ khách hàng, mật khẩu hệ thống chỉ nằm trong đầu một người.
+      - **Thất thoát tài sản:** thiết bị, công cụ, tạm ứng chưa hoàn không được đối chiếu.
+      - **Tranh chấp quyết toán:** sai ngày công, quên phép chưa dùng, chậm thủ tục bảo hiểm.
+      - **Ảnh hưởng thương hiệu tuyển dụng:** trải nghiệm rời đi tệ sẽ được kể lại với những ứng viên tương lai.
+
+      ## Bước 1: Tiếp nhận đơn và lập kế hoạch nghỉ việc
+
+      Ngay khi nhận đơn, hệ thống nên ghi nhận ngày nộp đơn, ngày làm việc cuối cùng dự kiến, lý do và loại chấm dứt hợp đồng. Thời hạn báo trước phụ thuộc vào loại hợp đồng và trường hợp cụ thể theo quy định hiện hành, vì vậy HR cần kiểm tra trước khi xác nhận ngày nghỉ.
+
+      Sau đó, một checklist nghỉ việc được tạo tự động theo vị trí. Nhân viên kinh doanh có checklist khác với kế toán hay kỹ sư công trường. Mỗi đầu việc có người phụ trách và hạn hoàn thành, được nhắc tự động. Khởi động checklist ngay từ ngày nhận đơn, thay vì dồn vào tuần cuối, giúp các bên có đủ thời gian bàn giao tử tế và tránh cảnh chạy chữ ký vào phút chót.
+
+      ## Bước 2: Bàn giao công việc có cấu trúc
+
+      Bàn giao là phần dễ bị làm qua loa nhất. Để bàn giao thực chất, quản lý trực tiếp cần chỉ định người nhận và yêu cầu biên bản theo mẫu:
+
+      | Hạng mục bàn giao | Nội dung cần có | Người xác nhận |
+      |---|---|---|
+      | Công việc đang làm | Danh sách việc, trạng thái, hạn, bước tiếp theo | Quản lý trực tiếp |
+      | Khách hàng và đối tác | Danh sách liên hệ, cam kết đang dở, lịch hẹn | Trưởng bộ phận kinh doanh |
+      | Tài liệu và dữ liệu | Vị trí lưu trữ, chuyển quyền sở hữu tệp | Người nhận bàn giao |
+      | Tài khoản dùng chung | Danh sách tài khoản, đổi mật khẩu sau bàn giao | IT |
+      | Hồ sơ giấy, con dấu, chứng từ | Biên bản kiểm đếm | Hành chính, kế toán |
+
+      Với vị trí có khách hàng, nên tổ chức buổi giới thiệu người phụ trách mới trước ngày nghỉ. Dữ liệu khách hàng nằm sẵn trên CRM sẽ giúp việc chuyển giao nhanh hơn rất nhiều so với danh bạ cá nhân.
+
+      ## Bước 3: Thu hồi tài sản và quyền truy cập
+
+      ### Tài sản
+
+      Khi tài sản được quản lý theo mã và gắn với từng người, danh sách cần thu hồi có sẵn ngay: máy tính, điện thoại, thẻ ra vào, đồng phục, dụng cụ, xe công ty. Cách quản lý này được trình bày trong bài [quản lý tài sản, thiết bị bằng mã QR](/vi/kien-thuc/quan-ly-tai-san-thiet-bi).
+
+      ### Quyền truy cập
+
+      Đây là bước quan trọng nhất về bảo mật. Nguyên tắc nên áp dụng:
+
+      1. **Lập danh mục quyền theo người:** IT phải biết mỗi nhân viên đang có tài khoản ở những hệ thống nào. Nếu quyền được cấp theo vai trò, việc thu hồi gần như tự động; xem thêm bài [phân quyền theo vai trò (RBAC)](/vi/kien-thuc/phan-quyen-theo-vai-tro).
+      2. **Khóa đúng thời điểm:** khóa vào cuối ngày làm việc cuối cùng; với trường hợp nhạy cảm, khóa ngay khi thông báo chấm dứt.
+      3. **Không xóa vội dữ liệu:** khóa tài khoản trước, chuyển quyền sở hữu tệp và hộp thư cho quản lý, sau đó mới xóa theo chính sách lưu trữ.
+      4. **Rà soát quyền đặc biệt:** tài khoản quản trị, chữ ký số, quyền ngân hàng điện tử, quyền trên trang mạng xã hội của công ty.
+      5. **Ghi nhật ký:** lưu thời điểm khóa từng hệ thống làm bằng chứng khi cần đối chiếu.
+
+      ## Bước 4: Quyết toán chính xác và đúng hạn
+
+      Quyết toán nghỉ việc thường gồm lương những ngày làm việc cuối, các khoản phụ cấp, phép năm chưa nghỉ, trợ cấp nếu thuộc trường hợp được hưởng, trừ đi tạm ứng chưa hoàn và các khoản khấu trừ hợp lệ. Thời hạn thanh toán, các khoản trợ cấp và thủ tục chốt sổ bảo hiểm xã hội đều có quy định riêng theo quy định hiện hành; hãy kiểm tra với bộ phận pháp chế hoặc chuyên gia nhân sự cho từng trường hợp.
+
+      Khi dữ liệu chấm công, [nghỉ phép](/vi/kien-thuc/quan-ly-nghi-phep), tạm ứng và lương nằm cùng một hệ thống, bảng quyết toán được tính tự động, kế toán chỉ cần kiểm tra và duyệt chi. Đồng thời, hệ thống nên hỗ trợ xuất các chứng từ cần thiết cho người lao động như xác nhận thu nhập, chứng từ khấu trừ thuế.
+
+      ## Bước 5: Phỏng vấn nghỉ việc và giữ quan hệ
+
+      Phỏng vấn nghỉ việc là nguồn phản hồi trung thực hiếm có. Một vài lưu ý:
+
+      - Người phỏng vấn nên là HR hoặc quản lý cấp trên, không phải quản lý trực tiếp.
+      - Dùng bộ câu hỏi cố định để tổng hợp được theo thời gian: lý do chính, điều nên giữ, điều nên thay đổi.
+      - Tổng hợp định kỳ theo bộ phận và báo cáo ban lãnh đạo; nếu nhiều người rời đi vì cùng một lý do, đó là tín hiệu cần hành động.
+      - Giữ mạng lưới cựu nhân viên: người ra đi vui vẻ có thể quay lại hoặc giới thiệu ứng viên tốt.
+
+      ## Số hóa quy trình nghỉ việc trên hệ thống
+
+      Một hệ thống quản trị nhân sự nên cho phép nhân viên nộp đơn trực tuyến, tự sinh checklist theo vị trí, giao việc cho từng bộ phận, nhắc hạn, ghi nhận biên bản bàn giao và tính quyết toán từ dữ liệu sẵn có. Quy trình này là phần đối xứng với [onboarding nhân viên mới](/vi/kien-thuc/onboarding-nhan-vien-moi): mọi thứ được cấp khi vào thì phải được thu hồi khi ra. [HrOnline](/vi/san-pham/hronline) của xFlow AI hỗ trợ quản lý vòng đời nhân viên từ tuyển dụng đến nghỉ việc trên cùng một dữ liệu.
+
+      ## Câu hỏi thường gặp
+
+      ### Khi nào nên khóa tài khoản của người nghỉ việc?
+
+      Thông thường là cuối ngày làm việc cuối cùng. Với vị trí có quyền truy cập dữ liệu nhạy cảm hoặc trường hợp chấm dứt không thuận lợi, nên khóa ngay thời điểm thông báo và bố trí bàn giao có giám sát.
+
+      ### Có được giữ lương để buộc nhân viên bàn giao không?
+
+      Không nên dùng việc giữ lương làm công cụ ép bàn giao. Quyền và nghĩa vụ của hai bên khi chấm dứt hợp đồng được quy định cụ thể; hãy tham khảo bộ phận pháp chế. Cách bền vững là có checklist rõ ràng và bắt đầu bàn giao sớm.
+
+      ### Ai chịu trách nhiệm chính trong quy trình nghỉ việc?
+
+      HR điều phối và theo dõi checklist, nhưng quản lý trực tiếp chịu trách nhiệm về chất lượng bàn giao công việc, còn IT chịu trách nhiệm thu hồi quyền truy cập.
+
+      ## Bước tiếp theo
+
+      Hãy rà lại trường hợp nghỉ việc gần nhất ở doanh nghiệp bạn: mất bao lâu để khóa hết tài khoản, có bàn giao bằng văn bản không, quyết toán có bị thắc mắc không. Câu trả lời sẽ cho thấy cần ưu tiên cải thiện ở đâu. Nếu bạn muốn số hóa quy trình nghỉ việc và toàn bộ vòng đời nhân viên, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: employee-offboarding
+    title: "Professional employee offboarding: handover, final pay and access removal"
+    seoTitle: "Employee offboarding: handover, final pay, access removal"
+    seoDescription: "Design a professional employee offboarding process: handover checklists, asset return, timely account removal, accurate final pay and useful exit interviews."
+    summary: "One resignation triggers dozens of tasks across departments. Learn how to standardise employee offboarding with a handover checklist, access removal, final settlement and proper record keeping."
+    tags: "Employee offboarding, Handover, Access removal, Data security, HRM"
+    figure:
+      type: steps
+      title: "Six steps of a professional offboarding process"
+      alt: "Six-step employee offboarding process: receive resignation, plan handover, recover assets, remove access, final pay and exit interview"
+      caption: "Every step has an owner and a due date, tracked on one shared checklist instead of in chat threads."
+      items:
+        - { title: "Receive resignation", text: "Record last day, reason and the manager's confirmation" }
+        - { title: "Plan the handover", text: "List tasks, documents, customers and who takes them over" }
+        - { title: "Recover assets", text: "Laptop, phone, access card, company seal, paper files" }
+        - { title: "Remove access", text: "Email, business apps, shared folders, chat groups, VPN" }
+        - { title: "Final settlement", text: "Salary, unused leave, advances, insurance and tax" }
+        - { title: "Exit interview", text: "Gather feedback, close the file, stay in touch" }
+    body: |
+      Companies put real effort into an employee's first day and then leave the last day to chance. The result is familiar: important files sitting on a personal laptop, customers who do not know who to call, software accounts still active weeks after someone left, and a final payment disputed because of errors. A professional **employee offboarding** process protects your data, keeps work moving and lets people leave with a good impression of the company.
+
+      This guide is for HR managers, IT leads and line managers, who share responsibility whenever someone leaves.
+
+      ![Six-step employee offboarding process: resignation, handover, asset recovery, access removal, final settlement and exit interview](/images/blog/employee-offboarding-en.webp)
+
+      ## Why offboarding needs a standard process
+
+      Offboarding is a classic cross-department process. One departure touches HR, accounting, IT, administration, the line manager and sometimes sales. Without a shared process, everyone waits for someone else and tasks fall through the cracks. Typical risks:
+
+      - **Security:** email, business systems and cloud folders are not locked in time.
+      - **Lost knowledge:** procedures, customer relationships and system credentials live in one person's head.
+      - **Missing assets:** equipment, tools and unreturned cash advances are never reconciled.
+      - **Settlement disputes:** wrong days worked, forgotten leave balances, delayed insurance paperwork.
+      - **Employer brand damage:** a poor exit experience gets retold to future candidates.
+
+      ## Step 1: Receive the resignation and plan the exit
+
+      As soon as a resignation arrives, record the submission date, expected last day, reason and type of termination. Notice periods depend on the contract type and circumstances under current regulations, so HR should check before confirming the last day.
+
+      The system then generates an offboarding checklist based on the role. A salesperson's checklist differs from an accountant's or a site engineer's. Every task has an owner and a due date, with automatic reminders. Starting the checklist on the day the resignation arrives, rather than in the final week, gives everyone time to do the handover properly and avoids a last-minute scramble for signatures.
+
+      ## Step 2: Structure the handover
+
+      Handover is where offboarding is most often rushed. The line manager should name a successor and require a standard handover record:
+
+      | Handover item | What to include | Signed off by |
+      |---|---|---|
+      | Work in progress | Tasks, status, deadlines, next steps | Line manager |
+      | Customers and partners | Contacts, open commitments, upcoming meetings | Head of sales |
+      | Documents and data | Storage locations, file ownership transfer | Successor |
+      | Shared accounts | Account list, passwords reset after handover | IT |
+      | Paper files, seals, vouchers | Counted and recorded | Admin, accounting |
+
+      For customer-facing roles, introduce the new owner before the last day. When customer data already lives in the CRM rather than a personal phone book, the transition is far smoother.
+
+      ## Step 3: Recover assets and remove access
+
+      ### Assets
+
+      When assets are tagged and assigned to individuals, the return list is ready instantly: laptop, phone, access card, uniform, tools, company vehicle. Our article on [asset and equipment management with QR codes](/en/insights/fixed-asset-and-equipment-management) explains the approach.
+
+      ### Access
+
+      This is the most important step for security:
+
+      1. **Know who has what.** IT must know every system each employee can access. If access is granted by role, removal is almost automatic; see [role-based access control](/en/insights/role-based-access-control).
+      2. **Lock at the right time.** At the end of the last working day, or immediately on notice for sensitive cases.
+      3. **Do not delete in a hurry.** Lock first, transfer file and mailbox ownership to the manager, and delete later under your retention policy.
+      4. **Check special privileges.** Admin accounts, digital signatures, online banking rights and company social media pages.
+      5. **Log everything.** Record when each system was locked in case you need evidence later.
+
+      ## Step 4: Settle accurately and on time
+
+      Final settlement usually covers pay for the last days worked, allowances, unused annual leave and any severance the person is entitled to, minus outstanding advances and valid deductions. Payment deadlines, entitlements and the social insurance closing procedure are all governed by current regulations, so confirm each case with legal or an HR specialist.
+
+      When attendance, [leave](/en/insights/leave-management), advances and payroll share one system, the settlement is calculated automatically and accounting only needs to review and approve payment. The system should also produce the documents the employee needs, such as income confirmations and tax withholding certificates.
+
+      ## Step 5: Exit interviews and staying in touch
+
+      Exit interviews are a rare source of honest feedback:
+
+      - The interviewer should be HR or a more senior manager, not the direct line manager.
+      - Use a fixed question set so answers can be compared over time: main reason for leaving, what to keep, what to change.
+      - Summarise by department regularly and share with leadership. When several people leave for the same reason, it is time to act.
+      - Keep an alumni network. People who leave on good terms may come back or refer strong candidates.
+
+      ## Digitising offboarding
+
+      An HR system should let employees resign online, generate a role-based checklist, assign tasks to each department, chase deadlines, store handover records and calculate settlement from existing data. Offboarding is the mirror image of [digital employee onboarding](/en/insights/digital-employee-onboarding): everything granted on the way in must be recovered on the way out. [HrOnline](/en/products/hronline) by xFlow AI manages the employee lifecycle from recruitment to exit on the same data.
+
+      ## Frequently asked questions
+
+      ### When should a leaver's accounts be locked?
+
+      Usually at the end of the last working day. For roles with access to sensitive data, or when a termination is not amicable, lock access at the moment of notice and arrange a supervised handover.
+
+      ### Can we withhold pay until the handover is complete?
+
+      Withholding pay should not be used to force a handover. Both parties' rights and obligations at termination are set out in law, so consult legal. The sustainable answer is a clear checklist and starting the handover early.
+
+      ### Who owns the offboarding process?
+
+      HR coordinates and tracks the checklist, the line manager is accountable for the quality of the work handover and IT is accountable for removing access.
+
+      ## Next steps
+
+      Look back at the most recent departure in your company: how long did it take to lock every account, was the handover written down, was the final pay questioned? The answers show where to improve first. If you want to digitise offboarding and the wider employee lifecycle, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-internal-communication-platform
+  category: hrm
+  date: "2025-10-16"
+  sort: 224
+  cover: /images/blog/internal-communication-platform.webp
+  coverIcon: MessageSquare
+  vi:
+    slug: truyen-thong-noi-bo-doanh-nghiep
+    title: "Truyền thông nội bộ trên nền tảng số: thông báo, tin tức và gắn kết"
+    seoTitle: "Truyền thông nội bộ doanh nghiệp trên nền tảng số"
+    seoDescription: "Xây dựng truyền thông nội bộ trên nền tảng số: phân loại kênh, thông báo có xác nhận đã đọc, bản tin, khảo sát nhanh và đo mức độ tiếp nhận của nhân viên."
+    summary: "Nhóm chat không phải là kênh truyền thông nội bộ. Bài viết hướng dẫn tổ chức kênh, chuẩn hóa thông báo, xây dựng bản tin và hoạt động gắn kết trên nền tảng số cho doanh nghiệp nhiều chi nhánh."
+    tags: "Truyền thông nội bộ, Gắn kết nhân viên, Thông báo nội bộ, Văn hóa doanh nghiệp, HRM"
+    figure:
+      type: compare
+      title: "Nhóm chat rời rạc và nền tảng truyền thông nội bộ"
+      alt: "Sơ đồ so sánh truyền thông nội bộ qua nhóm chat rời rạc với nền tảng truyền thông nội bộ có phân kênh, xác nhận đã đọc và lưu trữ"
+      caption: "Nhóm chat phù hợp để trao đổi công việc nhanh; thông tin chính thức cần một kênh có cấu trúc, có lưu trữ và đo được."
+      left:
+        title: "Nhóm chat rời rạc"
+        points:
+          - "Thông báo chính thức trôi giữa tin nhắn trao đổi"
+          - "Không biết ai đã đọc, ai chưa"
+          - "Nhân viên mới không xem được thông tin cũ"
+          - "Khối sản xuất, hiện trường dễ bị bỏ sót"
+      right:
+        title: "Nền tảng truyền thông nội bộ"
+        points:
+          - "Kênh phân theo đối tượng và mức độ quan trọng"
+          - "Xác nhận đã đọc với thông báo bắt buộc"
+          - "Thư viện chính sách, tin tức tra cứu được"
+          - "Đo lường mức tiếp nhận và phản hồi"
+    body: |
+      Ở nhiều doanh nghiệp, **truyền thông nội bộ** đang diễn ra qua hàng chục nhóm chat: nhóm toàn công ty, nhóm từng chi nhánh, nhóm phòng ban, nhóm dự án. Một thông báo thay đổi chính sách phúc lợi nằm lẫn giữa lời chúc sinh nhật và ảnh chụp hóa đơn, ba ngày sau đã trôi mất. Nhân viên mới vào không biết quy định nào đang có hiệu lực, còn ban lãnh đạo không biết thông điệp quan trọng đã đến được bao nhiêu người.
+
+      Bài viết này dành cho giám đốc nhân sự, người phụ trách truyền thông nội bộ và ban điều hành doanh nghiệp vừa, đặc biệt những nơi có nhiều chi nhánh, nhà máy hoặc lực lượng làm việc ngoài văn phòng. Trọng tâm là cách tổ chức kênh, nội dung và đo lường, chứ không phải chọn một ứng dụng nhắn tin.
+
+      ![Sơ đồ so sánh truyền thông nội bộ qua nhóm chat rời rạc và qua nền tảng truyền thông nội bộ có phân kênh, xác nhận đã đọc và lưu trữ](/images/blog/internal-communication-platform-vi.webp)
+
+      ## Truyền thông nội bộ phục vụ những mục tiêu gì
+
+      Trước khi bàn đến công cụ, cần thống nhất truyền thông nội bộ để làm gì. Có bốn nhóm mục tiêu chính:
+
+      - **Thông tin vận hành:** lịch nghỉ lễ, thay đổi quy trình, quy định mới, thông báo khẩn.
+      - **Định hướng chiến lược:** mục tiêu năm, kết quả kinh doanh, ưu tiên của ban lãnh đạo.
+      - **Gắn kết và văn hóa:** vinh danh, chào mừng người mới, hoạt động đội nhóm, câu chuyện từ các bộ phận.
+      - **Lắng nghe:** thu thập ý kiến, khảo sát nhanh, kênh góp ý ẩn danh.
+
+      Mỗi nhóm mục tiêu cần hình thức và nhịp độ khác nhau. Trộn tất cả vào một nhóm chat là lý do khiến thông tin quan trọng bị chìm.
+
+      ## Thiết kế hệ thống kênh truyền thông
+
+      Một cấu trúc kênh rõ ràng giúp nhân viên biết tìm thông tin ở đâu và người gửi biết đăng ở đâu:
+
+      | Kênh | Nội dung | Ai đăng | Yêu cầu với người nhận |
+      |---|---|---|---|
+      | Thông báo chính thức | Chính sách, quy định, lịch nghỉ, thay đổi tổ chức | Nhân sự, ban giám đốc | Bắt buộc đọc, có xác nhận |
+      | Tin tức nội bộ | Kết quả kinh doanh, dự án mới, vinh danh | Truyền thông nội bộ | Khuyến khích đọc |
+      | Kênh đơn vị | Thông tin riêng của chi nhánh, nhà máy | Trưởng đơn vị | Theo đối tượng |
+      | Thư viện tài liệu | Sổ tay nhân viên, chính sách, biểu mẫu | Nhân sự | Tra cứu khi cần |
+      | Lắng nghe | Khảo sát nhanh, góp ý | Nhân sự | Tự nguyện |
+
+      Nhóm chat vẫn có chỗ đứng cho trao đổi công việc hằng ngày, nhưng không nên là nơi phát hành thông tin chính thức.
+
+      ## Chuẩn hóa thông báo chính thức
+
+      Thông báo chính thức là loại nội dung có hậu quả nếu nhân viên không nắm được. Một quy trình gọn gồm:
+
+      1. **Soạn theo mẫu:** tiêu đề nói rõ nội dung, tóm tắt ba dòng đầu, chi tiết bên dưới, ngày hiệu lực và người liên hệ.
+      2. **Duyệt trước khi đăng:** thông báo ảnh hưởng toàn công ty nên qua người có thẩm quyền.
+      3. **Chọn đúng đối tượng:** gửi theo chi nhánh, phòng ban, chức danh thay vì gửi tất cả.
+      4. **Yêu cầu xác nhận đã đọc:** với quy định an toàn, chính sách mới hoặc thay đổi chế độ.
+      5. **Nhắc người chưa đọc:** hệ thống tự nhắc và báo cho quản lý trực tiếp danh sách còn thiếu.
+      6. **Lưu trữ có phiên bản:** khi chính sách thay đổi, bản cũ vẫn tra được kèm ngày hết hiệu lực.
+
+      Viết ngắn và rõ quan trọng hơn viết đẹp. Một thông báo tốt trả lời được: điều gì thay đổi, ảnh hưởng đến ai, từ khi nào và cần làm gì.
+
+      ## Tiếp cận nhân viên không ngồi văn phòng
+
+      Công nhân nhà máy, kỹ sư công trường, nhân viên cửa hàng hay tài xế thường là nhóm bị bỏ sót nhiều nhất. Một số cách tiếp cận:
+
+      - **Ứng dụng di động gắn với tài khoản nhân viên:** cùng ứng dụng dùng để chấm công, xem phiếu lương hay gửi đơn, nhờ đó tỷ lệ mở ứng dụng tự nhiên cao hơn.
+      - **Màn hình thông báo tại nhà máy, công trường:** hiển thị tin quan trọng ở khu vực nghỉ giữa ca.
+      - **Tổ trưởng là người truyền đạt:** với thông báo quan trọng, tổ trưởng phổ biến trong buổi họp đầu ca và xác nhận trên hệ thống thay cho tổ.
+      - **Nội dung dạng ngắn:** hình ảnh, video ngắn dễ tiếp nhận hơn văn bản dài trên điện thoại.
+
+      Cách tích hợp truyền thông vào [cổng nhân viên tự phục vụ](/vi/kien-thuc/cong-nhan-vien-tu-phuc-vu) giúp nhân viên chỉ cần nhớ một nơi cho mọi việc liên quan đến công ty.
+
+      ## Bản tin và hoạt động gắn kết
+
+      Gắn kết không đến từ khẩu hiệu mà từ việc nhân viên thấy mình là một phần của câu chuyện chung. Một vài hoạt động dễ duy trì trên nền tảng số:
+
+      - **Bản tin định kỳ:** mỗi tháng một số, gồm thông điệp lãnh đạo, kết quả nổi bật, người mới, dự án mới.
+      - **Vinh danh đồng nghiệp:** cho phép nhân viên gửi lời cảm ơn công khai kèm giá trị cốt lõi được thể hiện.
+      - **Câu chuyện từ hiện trường:** mời các chi nhánh, công trường gửi ảnh và câu chuyện thực tế.
+      - **Khảo sát nhanh:** một đến ba câu hỏi về một chủ đề cụ thể, công bố kết quả và hành động tiếp theo.
+
+      Điều quan trọng là phản hồi lại những gì đã lắng nghe. Hỏi ý kiến mà không bao giờ chia sẻ kết quả sẽ làm giảm niềm tin nhanh hơn không hỏi.
+
+      ## Đo lường hiệu quả truyền thông nội bộ
+
+      Một nền tảng số cho phép đo những điều trước đây chỉ đoán:
+
+      - Mức độ đã đọc của từng thông báo theo chi nhánh, phòng ban.
+      - Thời gian trung bình từ khi đăng đến khi đa số người nhận đã đọc.
+      - Nội dung được tương tác nhiều và nội dung bị bỏ qua.
+      - Số câu hỏi lặp lại gửi về phòng nhân sự sau mỗi thông báo, một chỉ dấu cho thấy thông báo chưa rõ.
+
+      Khi nhiều câu hỏi về chính sách lặp lại, doanh nghiệp có thể cân nhắc bổ sung [chatbot AI hỏi đáp chính sách nhân sự](/vi/kien-thuc/chatbot-ai-hoi-dap-chinh-sach-nhan-su) dựa trên chính thư viện tài liệu nội bộ.
+
+      ## Những sai lầm thường gặp
+
+      - **Gửi mọi thứ cho mọi người:** khi nhân viên nhận quá nhiều thông báo không liên quan, họ sẽ bỏ qua cả thông báo quan trọng.
+      - **Chỉ truyền thông một chiều:** nền tảng chỉ dùng để đăng quy định sẽ nhanh chóng bị xem là bảng tin hành chính.
+      - **Ra mắt rồi bỏ mặc:** kênh tin tức không được cập nhật đều đặn sẽ mất người đọc chỉ sau vài tháng.
+
+      ## Chọn nền tảng phù hợp
+
+      Khi đánh giá giải pháp, hãy ưu tiên các tiêu chí: gắn với dữ liệu nhân sự để gửi đúng đối tượng mà không phải tạo danh sách thủ công; có xác nhận đã đọc và nhắc tự động; dùng tốt trên di động; phân quyền người đăng theo đơn vị; lưu trữ và tìm kiếm được. [HrOnline](/vi/san-pham/hronline) của xFlow AI tích hợp thông báo nội bộ với hồ sơ nhân sự, cổng nhân viên và ứng dụng di động, giúp thông tin đến đúng người mà không cần duy trì thêm một hệ thống riêng.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên bỏ hẳn nhóm chat nội bộ không?
+
+      Không cần. Nhóm chat vẫn hiệu quả cho trao đổi công việc nhanh. Điều cần thay đổi là thông tin chính thức phải được phát hành trên kênh có lưu trữ và xác nhận, nhóm chat chỉ dẫn link về đó.
+
+      ### Ai nên phụ trách truyền thông nội bộ ở doanh nghiệp vừa?
+
+      Thường là phòng nhân sự, với sự tham gia của một người có kỹ năng viết. Ban lãnh đạo cần trực tiếp xuất hiện định kỳ, vì thông điệp từ lãnh đạo có sức nặng riêng.
+
+      ### Làm sao để nhân viên thực sự đọc thông báo?
+
+      Gửi ít hơn nhưng đúng đối tượng hơn, viết ngắn với ý chính ở đầu, và dành xác nhận bắt buộc cho thông tin thật sự quan trọng. Khi mọi thứ đều "quan trọng", không gì còn quan trọng nữa.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê mười thông báo gần nhất của doanh nghiệp, ghi lại chúng được gửi qua kênh nào và có cách nào biết ai đã đọc không. Bức tranh đó sẽ cho thấy cần thiết kế lại kênh nào trước. Nếu bạn muốn xây dựng truyền thông nội bộ gắn với dữ liệu nhân sự, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: internal-communication-platform
+    title: "Digital internal communication: announcements, news and engagement"
+    seoTitle: "Digital internal communication: news and engagement"
+    seoDescription: "Build digital internal communication that works: clear channels, announcements with read receipts, newsletters, pulse checks and measuring what employees see."
+    summary: "A chat group is not an internal communication channel. Learn how to organise channels, standardise announcements and run news and engagement on a digital platform for multi-site companies."
+    tags: "Internal communication, Employee engagement, Announcements, Company culture, HRM"
+    figure:
+      type: compare
+      title: "Scattered chat groups vs an internal communication platform"
+      alt: "Comparison of internal communication through scattered chat groups versus a platform with structured channels, read receipts and an archive"
+      caption: "Chat groups are fine for quick work conversations; official information needs a structured channel that is archived and measurable."
+      left:
+        title: "Scattered chat groups"
+        points:
+          - "Official notices get lost among casual messages"
+          - "No way to know who has read what"
+          - "New joiners cannot see past information"
+          - "Factory and field staff are easily missed"
+      right:
+        title: "Internal comms platform"
+        points:
+          - "Channels by audience and importance"
+          - "Read receipts for mandatory announcements"
+          - "Searchable library of policies and news"
+          - "Measurable reach and feedback"
+    body: |
+      In many companies, **internal communication** happens across dozens of chat groups: one for the whole company, one per branch, one per department, one per project. A change to the benefits policy sits between birthday wishes and photos of receipts, and three days later it has scrolled out of sight. New joiners cannot tell which rules are current, and leadership has no idea how many people an important message actually reached.
+
+      This guide is for HR directors, whoever owns internal communication and the leadership team of mid-sized companies, especially those with several branches, factories or a large workforce outside the office. The focus is on how to organise channels, content and measurement, not on choosing a messaging app.
+
+      ![Comparison of internal communication through scattered chat groups and through a platform with structured channels, read receipts and an archive](/images/blog/internal-communication-platform-en.webp)
+
+      ## What internal communication is for
+
+      Before discussing tools, agree on purpose. There are four main goals:
+
+      - **Operational information:** holiday schedules, process changes, new rules, urgent notices.
+      - **Strategic direction:** annual goals, business results, leadership priorities.
+      - **Engagement and culture:** recognition, welcoming new people, team events, stories from across the business.
+      - **Listening:** collecting views, pulse checks, anonymous suggestions.
+
+      Each goal needs its own format and rhythm. Mixing everything into one chat group is exactly why important information gets buried.
+
+      ## Design a channel structure
+
+      Clear channels tell employees where to look and tell senders where to post:
+
+      | Channel | Content | Posted by | Expectation |
+      |---|---|---|---|
+      | Official announcements | Policies, rules, holidays, org changes | HR, leadership | Must read, with confirmation |
+      | Company news | Results, new projects, recognition | Internal comms | Encouraged |
+      | Site channels | Branch or factory-specific updates | Site managers | By audience |
+      | Document library | Handbook, policies, forms | HR | Look up when needed |
+      | Listening | Pulse checks, suggestions | HR | Voluntary |
+
+      Chat groups still have a place for daily work conversations, but they should not be where official information is published.
+
+      ## Standardise official announcements
+
+      Official announcements have consequences if people miss them. A lean process:
+
+      1. **Use a template:** a headline that says what it is about, a three-line summary, details below, effective date and a contact.
+      2. **Approve before publishing:** company-wide notices go through someone with authority.
+      3. **Target the audience:** by branch, department or job title instead of everyone.
+      4. **Require read confirmation** for safety rules, new policies or changes to benefits.
+      5. **Chase non-readers:** automatic reminders, with a list sent to each line manager.
+      6. **Keep versions:** when a policy changes, the old one stays searchable with its end date.
+
+      Clear beats clever. A good announcement answers what is changing, who is affected, from when and what they need to do.
+
+      ## Reach people who do not sit at a desk
+
+      Factory workers, site engineers, store staff and drivers are the most often missed. Some approaches:
+
+      - **A mobile app tied to the employee account,** the same one used for attendance, payslips and requests, so people already open it regularly.
+      - **Screens on the factory floor or site office** showing key notices where people take breaks.
+      - **Team leaders as relays:** they brief the team at the start of a shift and confirm in the system on the team's behalf.
+      - **Short formats:** images and short videos work better on a phone than long text.
+
+      Building communication into the [employee self-service portal](/en/insights/employee-self-service-portal) means people only need to remember one place for everything work-related.
+
+      ## Newsletters and engagement
+
+      Engagement does not come from slogans but from people seeing themselves as part of a shared story. Activities that are easy to sustain:
+
+      - **A monthly newsletter** with a leadership message, highlights, new joiners and new projects.
+      - **Peer recognition:** public thank-you notes tagged with the core value they reflect.
+      - **Stories from the field:** branches and sites share real photos and stories.
+      - **Pulse checks:** one to three questions on a single topic, followed by the results and what will happen next.
+
+      What matters most is closing the loop. Asking for opinions and never sharing what you heard erodes trust faster than not asking at all.
+
+      ## Measure internal communication
+
+      A digital platform measures what used to be guesswork:
+
+      - Read rates for each announcement by branch and department.
+      - Time from posting until most recipients have read it.
+      - Which content gets engagement and which is ignored.
+      - Repeat questions reaching HR after an announcement, a sign that it was unclear.
+
+      When the same policy questions keep coming back, consider an [AI chatbot for HR policy questions](/en/insights/hr-policy-ai-chatbot) grounded in your own document library.
+
+      ## Common mistakes
+
+      - **Sending everything to everyone.** When people receive too many irrelevant notices, they start ignoring the important ones too.
+      - **One-way communication only.** A platform used purely to post rules is soon seen as an administrative noticeboard.
+      - **Launching and walking away.** A news channel that is not updated regularly loses its readers within months.
+      - **Leaving managers out.** Team leaders who are not briefed before a big announcement cannot answer their people's questions.
+
+      ## Choosing a platform
+
+      When evaluating options, prioritise: integration with HR data so you can target audiences without building lists by hand; read confirmation and automatic reminders; a good mobile experience; posting rights by business unit; and a searchable archive. [HrOnline](/en/products/hronline) by xFlow AI connects internal announcements with employee records, the self-service portal and the mobile app, so information reaches the right people without running yet another system.
+
+      ## Frequently asked questions
+
+      ### Should we shut down internal chat groups?
+
+      No. They remain useful for quick work conversations. What changes is that official information is published on an archived, trackable channel, and chat groups simply link to it.
+
+      ### Who should own internal communication in a mid-sized company?
+
+      Usually HR, with someone who writes well. Leadership should appear regularly in person, because messages from the top carry their own weight.
+
+      ### How do we get people to actually read announcements?
+
+      Send fewer, better-targeted messages, put the key point first and reserve mandatory confirmation for what truly matters. When everything is urgent, nothing is.
+
+      ## Next steps
+
+      List your last ten company announcements, note which channel each went through and whether you could tell who read it. That picture shows which channels to redesign first. If you want internal communication that is connected to your HR data, [book a consultation with xFlow AI](/en/consultation?product=hronline).

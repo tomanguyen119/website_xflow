@@ -1,0 +1,1266 @@
+- type: post
+  postKind: knowledge
+  key: blog-erp-for-trading-companies
+  category: erp
+  date: "2025-08-05"
+  sort: 200
+  cover: /images/blog/erp-for-trading-companies.webp
+  coverIcon: Store
+  vi:
+    slug: erp-cho-doanh-nghiep-thuong-mai-phan-phoi
+    title: "ERP cho doanh nghiệp thương mại, phân phối: mua hàng, kho, bán hàng và công nợ"
+    seoTitle: "ERP cho doanh nghiệp thương mại, phân phối"
+    seoDescription: "ERP cho doanh nghiệp thương mại, phân phối: nối mua hàng, kho, bán hàng và công nợ thành một luồng, kiểm soát giá bán, biên lợi nhuận và hạn mức tín dụng."
+    summary: "Doanh nghiệp thương mại sống nhờ vòng quay hàng và tiền. Bài viết chỉ ra cách ERP nối mua hàng, kho, bán hàng và công nợ thành một luồng để kiểm soát biên lợi nhuận và dòng tiền."
+    tags: "ERP, Thương mại phân phối, Quản lý kho, Công nợ, Bán hàng"
+    figure:
+      type: cycle
+      title: "Vòng quay hàng và tiền của doanh nghiệp thương mại trên ERP"
+      alt: "Sơ đồ vòng lặp ERP cho doanh nghiệp thương mại phân phối: mua hàng, nhập kho, bán hàng, giao hàng, thu tiền và bổ sung hàng"
+      caption: "Mỗi bước sinh ra chứng từ cho bước sau; khi vòng quay khép kín trên một hệ thống, biên lợi nhuận và dòng tiền hiện ra theo từng mã hàng và từng khách."
+      items:
+        - { title: "Mua hàng", text: "Đơn mua theo nhu cầu thật, giá và điều khoản từ hợp đồng nhà cung cấp" }
+        - { title: "Nhập kho", text: "Nhận hàng đối chiếu đơn mua, ghi lô, hạn dùng, vị trí và giá vốn" }
+        - { title: "Bán hàng", text: "Đơn bán áp bảng giá, chiết khấu và hạn mức tín dụng tự động" }
+        - { title: "Giao hàng", text: "Xuất kho, giao hàng, xác nhận và xử lý hàng trả lại" }
+        - { title: "Thu tiền", text: "Hóa đơn, công nợ theo tuổi nợ, đối chiếu và cấn trừ thanh toán" }
+        - { title: "Bổ sung hàng", text: "Tồn kho tối thiểu và tốc độ bán kích hoạt đề xuất mua mới" }
+    body: |
+      Với doanh nghiệp thương mại và phân phối, lợi nhuận không nằm ở một khâu riêng lẻ mà ở tốc độ quay vòng giữa hàng và tiền: mua đúng hàng, bán đúng giá, giao đúng hạn và thu tiền đúng kỳ. Đó là lý do **ERP cho doanh nghiệp thương mại, phân phối** cần được nhìn như một luồng liên tục từ mua hàng, kho, bán hàng đến công nợ, chứ không phải bốn phần mềm đặt cạnh nhau.
+
+      Bài viết này dành cho chủ doanh nghiệp, giám đốc tài chính và trưởng phòng kinh doanh ở các công ty nhập khẩu, bán buôn, phân phối hàng tiêu dùng, vật tư hoặc thiết bị. Nội dung tập trung vào luồng nghiệp vụ lõi và các điểm kiểm soát đặc thù của ngành thương mại; phần quản lý kênh phân phối, đội bán hàng thị trường và điểm bán được bàn riêng trong bài [hệ thống quản lý phân phối DMS](/vi/kien-thuc/quan-ly-kenh-phan-phoi-dms).
+
+      ![Sơ đồ vòng quay hàng và tiền trên ERP cho doanh nghiệp thương mại phân phối gồm mua hàng, nhập kho, bán hàng, giao hàng, thu tiền và bổ sung hàng](/images/blog/erp-for-trading-companies-vi.webp)
+
+      ## Vì sao doanh nghiệp thương mại dễ "vỡ" khi dùng công cụ rời rạc
+
+      Mô hình thương mại có biên lợi nhuận trên mỗi đơn vị thường mỏng, số mã hàng nhiều và số giao dịch lớn. Một sai lệch nhỏ lặp lại hàng trăm lần mỗi ngày sẽ thành khoản thất thoát đáng kể. Những triệu chứng quen thuộc khi mua hàng, kho, bán hàng và kế toán mỗi bên một công cụ:
+
+      - Kinh doanh chốt đơn nhưng không biết tồn khả dụng, phải gọi điện hỏi kho; hàng đã giữ cho khách khác vẫn bị bán trùng.
+      - Bảng giá và chính sách chiết khấu nằm trong file của từng nhân viên, mỗi người áp một kiểu.
+      - Giá vốn chỉ được tính vào cuối tháng, nên không ai biết đơn hàng vừa bán có lãi hay không.
+      - Khách hàng đã vượt hạn mức nợ nhưng vẫn được giao hàng vì kế toán và kinh doanh không nhìn chung một số liệu.
+      - Hàng cận date, hàng chậm luân chuyển chỉ được phát hiện khi kiểm kê.
+
+      Điểm chung của các triệu chứng trên là dữ liệu không đi theo chứng từ. ERP giải quyết bằng cách để mỗi bước sinh ra chứng từ cho bước sau, và mọi bộ phận đọc cùng một số liệu.
+
+      ## Luồng nghiệp vụ lõi: từ đơn mua đến tiền về
+
+      ### Mua hàng
+
+      Đơn mua nên được tạo từ nhu cầu thật: đề xuất bổ sung tồn kho, đơn bán đặt trước hoặc kế hoạch mùa vụ. Giá mua, điều khoản thanh toán và thời gian giao hàng lấy từ hợp đồng hoặc bảng giá nhà cung cấp đã duyệt. Quy trình phê duyệt nhiều cấp cho đơn mua lớn đã được phân tích trong bài [số hóa quy trình mua hàng và phê duyệt](/vi/kien-thuc/quy-trinh-mua-hang-va-phe-duyet).
+
+      ### Nhập kho và giá vốn
+
+      Khi nhận hàng, thủ kho đối chiếu với đơn mua: đủ, thiếu hay sai quy cách. Hệ thống ghi nhận lô, hạn dùng, vị trí, đồng thời phân bổ chi phí mua như vận chuyển, bốc xếp, thuế nhập khẩu vào giá vốn. Đây là điểm nhiều doanh nghiệp nhập khẩu bỏ qua, dẫn đến giá vốn thấp hơn thực tế và lãi "ảo".
+
+      ### Bán hàng
+
+      Đơn bán tự động áp bảng giá theo nhóm khách, khu vực, số lượng và chương trình khuyến mại đang hiệu lực. Hệ thống kiểm tra tồn khả dụng (tồn thực trừ hàng đã giữ) và hạn mức tín dụng của khách trước khi cho phép xác nhận.
+
+      ### Giao hàng và hàng trả lại
+
+      Phiếu xuất kho sinh từ đơn bán đã duyệt. Hàng trả lại cần lý do rõ ràng (lỗi, cận date, giao sai) để phân tích sau này, và phải tự động điều chỉnh công nợ, tồn kho.
+
+      ### Hóa đơn và công nợ
+
+      Hóa đơn được lập từ phiếu giao, công nợ phải thu ghi nhận theo kỳ hạn thanh toán. Khi tiền về, kế toán cấn trừ vào đúng hóa đơn để tuổi nợ phản ánh chính xác. Chi tiết về nhắc nợ và cảnh báo rủi ro có trong bài [quản lý công nợ phải thu](/vi/kien-thuc/quan-ly-cong-no-phai-thu).
+
+      ## Các điểm kiểm soát đặc thù của ngành thương mại
+
+      | Điểm kiểm soát | Rủi ro nếu thiếu | Cách ERP hỗ trợ |
+      |---|---|---|
+      | Bảng giá và chiết khấu tập trung | Bán sai giá, chiết khấu vượt thẩm quyền | Giá lấy tự động, chiết khấu vượt mức phải được duyệt |
+      | Hạn mức tín dụng theo khách | Nợ xấu, giao hàng cho khách đang quá hạn | Chặn hoặc yêu cầu duyệt khi vượt hạn mức hoặc có nợ quá hạn |
+      | Tồn khả dụng theo kho | Bán trùng, hứa giao hàng không có | Giữ hàng theo đơn, cập nhật tồn theo thời gian thực |
+      | Quản lý lô, hạn dùng | Hàng hết hạn, khiếu nại chất lượng | Xuất theo nguyên tắc hết hạn trước, cảnh báo cận date |
+      | Giá vốn đầy đủ | Lãi ảo, định giá sai | Phân bổ chi phí mua vào giá vốn khi nhập kho |
+      | Biên lợi nhuận theo đơn | Bán nhiều mà lãi ít | Hiển thị lãi gộp dự kiến ngay trên đơn bán |
+
+      Không phải doanh nghiệp nào cũng cần tất cả các điểm trên ngay từ đầu. Hãy chọn những điểm đang gây thất thoát lớn nhất và cấu hình chặt ở đó trước.
+
+      ## Đa kho, đa chi nhánh và chuyển kho nội bộ
+
+      Doanh nghiệp phân phối thường có kho tổng, kho vùng và đôi khi kho ký gửi tại đại lý. Một số nguyên tắc nên thống nhất trước khi triển khai:
+
+      - **Mỗi kho là một đơn vị tồn riêng**, chuyển kho phải có phiếu xuất ở kho đi và phiếu nhập ở kho đến; hàng đang đi đường được theo dõi riêng.
+      - **Quy định rõ kho nào phục vụ khu vực nào**, để đơn bán tự gợi ý kho xuất phù hợp.
+      - **Hàng ký gửi** vẫn thuộc sở hữu doanh nghiệp cho đến khi đại lý bán ra, nên cần một loại kho riêng và quy trình đối chiếu định kỳ.
+      - **Kiểm kê chu kỳ** theo nhóm hàng giá trị cao hoặc luân chuyển nhanh, thay vì chỉ kiểm kê toàn bộ cuối năm.
+
+      Phần định mức tồn, cảnh báo và kiểm kê được trình bày chi tiết trong bài [quản lý tồn kho bằng ERP](/vi/kien-thuc/quan-ly-ton-kho-bang-erp).
+
+      ## Báo cáo mà ban giám đốc doanh nghiệp thương mại thực sự cần
+
+      Thay vì hàng chục báo cáo, hãy bắt đầu với một nhóm nhỏ trả lời đúng câu hỏi điều hành:
+
+      1. **Lãi gộp theo mã hàng, nhóm hàng, khách hàng và nhân viên bán hàng**: biết ai, cái gì đang tạo ra lợi nhuận thật.
+      2. **Số ngày tồn kho và danh sách hàng chậm luân chuyển**: xác định hàng cần đẩy bán hoặc ngừng nhập.
+      3. **Tuổi nợ phải thu theo khách và theo nhân viên phụ trách**: ưu tiên thu hồi đúng chỗ.
+      4. **Công nợ phải trả đến hạn trong các tuần tới**: chủ động kế hoạch dòng tiền.
+      5. **Tỷ lệ đáp ứng đơn hàng**: bao nhiêu đơn được giao đủ, đúng hạn so với cam kết.
+
+      Khi năm báo cáo này đọc từ cùng một nguồn dữ liệu, cuộc họp giao ban sẽ chuyển từ tranh luận "số nào đúng" sang thảo luận "làm gì tiếp".
+
+      ## Lộ trình triển khai gợi ý
+
+      Ví dụ, một doanh nghiệp phân phối có ba kho và vài nghìn mã hàng có thể đi theo thứ tự sau:
+
+      - **Giai đoạn 1:** chuẩn hóa danh mục hàng hóa, khách hàng, nhà cung cấp, bảng giá; triển khai mua hàng, kho, bán hàng và công nợ cơ bản.
+      - **Giai đoạn 2:** hạn mức tín dụng, chính sách chiết khấu nhiều tầng, quản lý lô và hạn dùng, phân bổ chi phí mua vào giá vốn.
+      - **Giai đoạn 3:** kết nối với DMS hoặc kênh bán trực tuyến, ứng dụng di động cho nhân viên giao hàng, dự báo nhu cầu.
+
+      Nguyên tắc chung là đi từ dữ liệu danh mục sạch, rồi mới đến tính năng nâng cao. Nhóm [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI thường bắt đầu bằng việc vẽ lại luồng hàng và tiền hiện tại trước khi đề xuất phạm vi, vì mỗi doanh nghiệp thương mại có cách chiết khấu và giao hàng rất riêng.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp thương mại nhỏ có cần ERP không?
+
+      Nếu số mã hàng ít, một kho và vài nhân viên bán hàng, phần mềm bán hàng kết hợp kế toán có thể đủ. ERP trở nên cần thiết khi có nhiều kho, nhiều chính sách giá, công nợ phức tạp và ban giám đốc cần biết lãi lỗ theo từng đơn.
+
+      ### ERP có thay thế được phần mềm kế toán không?
+
+      ERP thường bao gồm phân hệ tài chính kế toán, nhưng nhiều doanh nghiệp vẫn giữ phần mềm kế toán hiện có và kết nối với ERP trong giai đoạn đầu. Điều quan trọng là xác định rõ hệ thống nào là nguồn dữ liệu gốc cho từng loại chứng từ.
+
+      ### Nên quản lý giá vốn theo phương pháp nào?
+
+      Phương pháp tính giá xuất kho cần phù hợp đặc điểm hàng hóa và tuân thủ chuẩn mực kế toán theo quy định hiện hành. Hãy thống nhất với kế toán trưởng và đơn vị tư vấn thuế trước khi cấu hình, vì thay đổi giữa chừng rất tốn công.
+
+      ### Mất bao lâu để thấy hiệu quả?
+
+      Hiệu quả đầu tiên thường đến từ việc giảm bán sai giá, giảm giao hàng cho khách quá hạn nợ và có tồn kho chính xác. Thời gian cụ thể phụ thuộc vào chất lượng dữ liệu ban đầu và mức độ tham gia của các trưởng bộ phận.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng cách vẽ lại một đơn hàng điển hình đi qua doanh nghiệp: ai tạo, ai duyệt, dữ liệu nằm ở đâu và chỗ nào phải nhập lại. Bản đồ đó sẽ cho thấy nơi ERP tạo ra giá trị lớn nhất. Nếu cần một góc nhìn bên ngoài, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) để cùng xFlow AI rà soát luồng mua hàng, kho, bán hàng và công nợ của doanh nghiệp bạn.
+  en:
+    slug: erp-for-trading-companies
+    title: "ERP for trading and distribution companies: purchasing, stock, sales and receivables"
+    seoTitle: "ERP for trading and distribution companies"
+    seoDescription: "ERP for trading and distribution companies: connect purchasing, stock, sales and receivables in one flow to control pricing, margins and customer credit."
+    summary: "Trading companies live on how fast goods turn into cash. See how ERP links purchasing, stock, sales and receivables into one flow so margins and cash stay under control."
+    tags: "ERP, Trading and distribution, Inventory, Receivables, Sales"
+    figure:
+      type: cycle
+      title: "The goods-to-cash cycle of a trading company on ERP"
+      alt: "Cycle diagram of ERP for trading and distribution companies: purchasing, goods receipt, sales, delivery, collection and replenishment"
+      caption: "Each step creates the document for the next one; when the cycle runs in one system, margin and cash become visible by item and by customer."
+      items:
+        - { title: "Purchasing", text: "Purchase orders driven by real demand, with agreed supplier prices and terms" }
+        - { title: "Goods receipt", text: "Receipts matched to orders, recording batch, expiry, location and cost" }
+        - { title: "Sales orders", text: "Price lists, discounts and customer credit limits applied automatically" }
+        - { title: "Delivery", text: "Picking, shipping, delivery confirmation and handling of returns" }
+        - { title: "Collection", text: "Invoices, receivables by age, reconciliation and payment matching" }
+        - { title: "Replenishment", text: "Minimum stock levels and sales velocity trigger new purchase proposals" }
+    body: |
+      For trading and distribution businesses, profit does not sit in any single department. It comes from how quickly goods turn into cash: buying the right stock, selling at the right price, delivering on time and collecting on schedule. That is why **ERP for trading and distribution companies** should be seen as one continuous flow across purchasing, stock, sales and receivables, not four separate tools that happen to sit side by side.
+
+      This article is for owners, CFOs and sales directors at importers, wholesalers and distributors of consumer goods, materials or equipment. It focuses on the core flow and the controls that matter most in trading. Field sales, distributor channels and retail outlets are covered separately in our article on [distribution management systems](/en/insights/distribution-management-system).
+
+      ![Cycle diagram of ERP for a trading and distribution company covering purchasing, goods receipt, sales, delivery, collection and replenishment](/images/blog/erp-for-trading-companies-en.webp)
+
+      ## Why trading companies struggle with disconnected tools
+
+      Trading margins per unit are usually thin, item counts are high and transaction volumes are large. A small error repeated hundreds of times a day becomes a real leak. Typical symptoms when purchasing, warehouse, sales and accounting each run their own tool:
+
+      - Sales confirms an order without knowing available stock, and goods reserved for one customer get sold to another.
+      - Price lists and discount rules live in each salesperson's spreadsheet.
+      - Cost of goods is only calculated at month end, so nobody knows whether yesterday's order made money.
+      - A customer over their credit limit still receives goods because sales and finance look at different numbers.
+      - Slow-moving and near-expiry stock is discovered only at the stock count.
+
+      What these symptoms share is that data does not travel with the documents. ERP fixes this by letting every step create the document for the next, so every team reads the same figures.
+
+      ## The core flow: from purchase order to cash in the bank
+
+      ### Purchasing
+
+      Purchase orders should come from real demand: replenishment proposals, back-to-back customer orders or seasonal plans. Prices, payment terms and lead times come from approved supplier agreements. Multi-level approval for large purchases is covered in [digitizing purchasing and approvals](/en/insights/purchase-approval-workflow).
+
+      ### Goods receipt and landed cost
+
+      On receipt, the warehouse checks goods against the order and records batch, expiry and location. Freight, handling and import duties should be allocated into the item cost at this point. Many importers skip this step and end up with understated costs and margins that look better than they are.
+
+      ### Sales orders
+
+      Sales orders pick up the correct price list by customer group, region, quantity and active promotion. The system checks available stock (on hand minus reserved) and the customer's credit position before the order can be confirmed.
+
+      ### Delivery and returns
+
+      Delivery notes are generated from approved orders. Returns need a clear reason code (damaged, near expiry, wrong item) for later analysis, and must update stock and the customer balance automatically.
+
+      ### Invoicing and receivables
+
+      Invoices are raised from deliveries and receivables are tracked against payment terms. When cash arrives, it is matched to specific invoices so the ageing report stays accurate. Collection reminders and risk alerts are discussed in [accounts receivable management](/en/insights/accounts-receivable-management).
+
+      ## Controls that matter most in trading
+
+      | Control | Risk without it | How ERP helps |
+      |---|---|---|
+      | Central price lists and discounts | Wrong prices, discounts beyond authority | Prices applied automatically, excess discounts need approval |
+      | Customer credit limits | Bad debt, shipping to overdue accounts | Block or require approval when limits or overdue balances are hit |
+      | Available stock by warehouse | Double selling, broken delivery promises | Reservations per order, real-time stock updates |
+      | Batch and expiry tracking | Expired goods, quality complaints | First-expiry-first-out picking, near-expiry alerts |
+      | Full landed cost | Inflated margins, wrong pricing | Purchase costs allocated into stock value on receipt |
+      | Margin per order | High volume, low profit | Expected gross margin shown on the sales order |
+
+      You rarely need every control on day one. Start with the ones that cause the biggest leaks today and configure them tightly.
+
+      ## Multiple warehouses and internal transfers
+
+      Distributors typically run a central warehouse, regional warehouses and sometimes consignment stock at dealers. Agree on a few principles before go-live:
+
+      - **Each warehouse is its own stock location.** Transfers need an issue at the source and a receipt at the destination, with goods in transit tracked separately.
+      - **Define which warehouse serves which region** so sales orders suggest the right source automatically.
+      - **Consignment stock** still belongs to you until the dealer sells it, so it needs its own location type and regular reconciliation.
+      - **Use cycle counts** for high-value or fast-moving items instead of relying on one year-end count.
+
+      ## Reports leadership actually needs
+
+      Rather than dozens of reports, start with a small set that answers real management questions:
+
+      1. **Gross margin by item, category, customer and salesperson**, to see who and what really generates profit.
+      2. **Days of stock and a slow-moving list**, to decide what to push or stop buying.
+      3. **Receivables ageing by customer and account owner**, to focus collection effort.
+      4. **Payables due over the coming weeks**, to plan cash.
+      5. **Order fill rate**, meaning how many orders ship complete and on time against the promise.
+
+      When these five reports come from one source, the weekly meeting moves from arguing over whose numbers are right to deciding what to do next.
+
+      ## A suggested rollout path
+
+      For example, a distributor with three warehouses and a few thousand items might proceed like this:
+
+      - **Phase 1:** clean up item, customer, supplier and price master data; go live with purchasing, stock, sales and basic receivables.
+      - **Phase 2:** credit limits, tiered discounts, batch and expiry tracking, landed cost allocation.
+      - **Phase 3:** integration with a DMS or online channels, a mobile app for delivery staff, demand forecasting.
+
+      Clean master data first, advanced features second. The xFlow AI [enterprise ERP solution](/en/solutions/enterprise-erp) team usually starts by mapping how goods and cash actually move today before proposing scope, because every trading business discounts and delivers in its own way.
+
+      ## Frequently asked questions
+
+      ### Does a small trading company need ERP?
+
+      With few items, one warehouse and a small sales team, a sales tool plus accounting software may be enough. ERP becomes necessary once you have several warehouses, multiple price policies, complex receivables and leadership wants profit per order.
+
+      ### Can ERP replace our accounting software?
+
+      Most ERP systems include finance, but many companies keep their existing accounting software and integrate it during the first phase. What matters is being clear which system is the source of truth for each document type.
+
+      ### Which inventory costing method should we use?
+
+      The costing method should fit your goods and comply with accounting standards under current regulations. Agree on it with your chief accountant and tax adviser before configuration, because changing it later is painful.
+
+      ### How soon will we see results?
+
+      Early gains usually come from fewer pricing errors, fewer shipments to overdue customers and accurate stock. Timing depends on the quality of your starting data and how involved department heads are.
+
+      ## Next steps
+
+      Start by tracing one typical order through your business: who creates it, who approves it, where the data lives and where it is re-keyed. That map will show where ERP adds the most value. If you would like an outside view, [book a consultation](/en/consultation) and review your purchasing, stock, sales and receivables flow with xFlow AI.
+- type: post
+  postKind: knowledge
+  key: blog-erp-vs-accounting-software
+  category: erp
+  date: "2025-08-08"
+  sort: 201
+  cover: /images/blog/erp-vs-accounting-software.webp
+  coverIcon: Calculator
+  vi:
+    slug: erp-va-phan-mem-ke-toan
+    title: "ERP và phần mềm kế toán: khác nhau ở đâu và khi nào cần nâng cấp"
+    seoTitle: "ERP và phần mềm kế toán: khác nhau ở đâu"
+    seoDescription: "ERP và phần mềm kế toán khác nhau về phạm vi, thời điểm ghi nhận dữ liệu và người dùng. Dấu hiệu cần nâng cấp và cách chuyển đổi mà không gián đoạn sổ sách."
+    summary: "Phần mềm kế toán ghi lại những gì đã xảy ra; ERP điều phối nghiệp vụ khi nó đang diễn ra. Bài viết so sánh hai loại hệ thống, chỉ ra dấu hiệu cần nâng cấp và cách chuyển đổi an toàn."
+    tags: "ERP, Phần mềm kế toán, Tài chính kế toán, Chuyển đổi số"
+    figure:
+      type: compare
+      title: "Phần mềm kế toán và ERP: hai vai trò khác nhau"
+      alt: "Sơ đồ so sánh ERP và phần mềm kế toán theo phạm vi, người dùng, thời điểm ghi nhận dữ liệu và loại báo cáo"
+      caption: "Phần mềm kế toán là sổ sách của doanh nghiệp; ERP là hệ thống vận hành, trong đó kế toán là điểm cuối của mọi luồng nghiệp vụ."
+      left:
+        title: "Phần mềm kế toán"
+        points:
+          - "Phạm vi: sổ sách, thuế, báo cáo tài chính"
+          - "Người dùng chính: phòng kế toán"
+          - "Ghi nhận sau khi nghiệp vụ đã xảy ra"
+          - "Báo cáo theo kỳ, phục vụ tuân thủ"
+      right:
+        title: "ERP"
+        points:
+          - "Phạm vi: mua, bán, kho, sản xuất, dự án, tài chính"
+          - "Người dùng: hầu hết các phòng ban"
+          - "Ghi nhận ngay khi nghiệp vụ phát sinh"
+          - "Báo cáo quản trị gần thời gian thực"
+    body: |
+      Nhiều doanh nghiệp đã dùng phần mềm kế toán nhiều năm và tự hỏi: có thật sự cần ERP không, hay chỉ cần mua thêm vài phân hệ? Để trả lời, cần hiểu rõ **ERP và phần mềm kế toán khác nhau ở đâu**. Sự khác biệt không nằm ở số lượng tính năng, mà ở vai trò: một bên ghi sổ những gì đã xảy ra, bên kia điều phối nghiệp vụ khi nó đang diễn ra.
+
+      Bài viết dành cho giám đốc tài chính, kế toán trưởng và chủ doanh nghiệp đang cân nhắc bước nâng cấp hệ thống. Chúng tôi sẽ so sánh hai loại phần mềm, liệt kê dấu hiệu cho thấy phần mềm kế toán đã chạm giới hạn và gợi ý cách chuyển đổi mà không làm gián đoạn sổ sách.
+
+      ![Sơ đồ so sánh ERP và phần mềm kế toán theo phạm vi, người dùng, thời điểm ghi nhận dữ liệu và loại báo cáo](/images/blog/erp-vs-accounting-software-vi.webp)
+
+      ## Phần mềm kế toán làm tốt điều gì
+
+      Phần mềm kế toán được thiết kế để phục vụ phòng kế toán: hạch toán chứng từ, quản lý sổ cái, công nợ, tài sản cố định, kê khai thuế và lập báo cáo tài chính theo chế độ kế toán hiện hành. Các sản phẩm phổ biến trên thị trường thường làm rất tốt những việc này và được cập nhật khi quy định thay đổi.
+
+      Đặc điểm cốt lõi của phần mềm kế toán là **ghi nhận sau**. Một đơn hàng được bán, hàng được giao, rồi chứng từ mới được chuyển về để kế toán nhập. Dữ liệu chính xác về mặt sổ sách, nhưng thường đến muộn và thiếu bối cảnh vận hành: ai bán, bán theo chính sách nào, giao từ kho nào, có phát sinh khiếu nại không.
+
+      ## ERP khác ở điểm nào
+
+      ERP (Enterprise Resource Planning) là hệ thống vận hành dùng chung cho nhiều phòng ban. Kế toán vẫn là một phân hệ quan trọng, nhưng là **điểm cuối** của các luồng nghiệp vụ chứ không phải điểm bắt đầu.
+
+      | Tiêu chí | Phần mềm kế toán | ERP |
+      |---|---|---|
+      | Phạm vi | Sổ sách, thuế, báo cáo tài chính | Mua hàng, bán hàng, kho, sản xuất, dự án, nhân sự, tài chính |
+      | Người dùng | Chủ yếu phòng kế toán | Kinh doanh, mua hàng, kho, sản xuất, kế toán, ban giám đốc |
+      | Thời điểm ghi nhận | Sau khi nghiệp vụ xong, chứng từ chuyển về | Ngay khi nghiệp vụ phát sinh, tại nơi phát sinh |
+      | Kiểm soát | Kiểm tra hậu kiểm trên chứng từ | Kiểm soát trước: phê duyệt, hạn mức, chặn sai lệch |
+      | Báo cáo | Báo cáo tài chính, thuế theo kỳ | Báo cáo quản trị theo đơn hàng, dự án, sản phẩm, gần thời gian thực |
+      | Dữ liệu danh mục | Chủ yếu tài khoản, đối tượng công nợ | Hàng hóa, khách hàng, nhà cung cấp, định mức, giá, dùng chung |
+
+      Nói đơn giản: phần mềm kế toán trả lời câu hỏi "tháng trước doanh nghiệp lãi bao nhiêu", còn ERP giúp trả lời "đơn hàng này có lãi không, và có nên giao không".
+
+      Ví dụ, một nhà phân phối có nhân viên kinh doanh cho thêm chiết khấu để chốt đơn. Nếu chỉ có phần mềm kế toán, khoản chiết khấu đó chỉ lộ ra vài tuần sau dưới dạng biên lợi nhuận giảm trong báo cáo tháng, khi hàng đã giao từ lâu. Với ERP, chiết khấu vượt thẩm quyền sẽ tự động chuyển cấp trên phê duyệt, và lãi gộp dự kiến hiển thị ngay trước khi ai đó bấm duyệt.
+
+      ## Dấu hiệu phần mềm kế toán đã chạm giới hạn
+
+      Phần mềm kế toán không "sai", nhưng nó có thể không còn đủ khi doanh nghiệp lớn lên. Các dấu hiệu thường gặp:
+
+      1. Kế toán mất nhiều ngày đầu tháng chỉ để nhập lại chứng từ từ file Excel của kinh doanh và kho.
+      2. Ban giám đốc muốn biết lãi lỗ theo dự án, theo kênh hoặc theo khách hàng nhưng phải chờ kế toán làm báo cáo thủ công.
+      3. Tồn kho trên sổ kế toán và trên thực tế lệch nhau, không truy được nguyên nhân.
+      4. Phê duyệt mua hàng, tạm ứng, thanh toán diễn ra ngoài hệ thống, kế toán chỉ nhìn thấy khi đã chi tiền.
+      5. Doanh nghiệp có nhiều chi nhánh hoặc công ty con, mỗi nơi một file dữ liệu kế toán riêng.
+      6. Các phòng ban đã tự mua phần mềm riêng (bán hàng, kho, nhân sự) và phải đối chiếu số liệu với kế toán hằng tháng.
+
+      Nếu doanh nghiệp gặp phần lớn các dấu hiệu này, vấn đề không nằm ở phần mềm kế toán mà ở chỗ **nghiệp vụ không được ghi nhận tại nguồn**. Đây là lúc nên cân nhắc ERP, như phân tích trong bài [ERP cho doanh nghiệp vừa](/vi/kien-thuc/erp-cho-doanh-nghiep-vua).
+
+      ## Khi nào chưa cần nâng cấp
+
+      Cũng có những trường hợp giữ phần mềm kế toán là hợp lý:
+
+      - Doanh nghiệp dịch vụ quy mô nhỏ, ít hàng tồn kho, ít luồng phê duyệt.
+      - Vấn đề chỉ nằm ở một bộ phận, ví dụ bán hàng, và có thể giải quyết bằng một phần mềm chuyên biệt kết nối với kế toán.
+      - Ban lãnh đạo chưa sẵn sàng thay đổi quy trình; mua ERP khi đó chỉ tạo ra một phần mềm kế toán đắt tiền hơn.
+
+      ## Ba con đường nâng cấp
+
+      ### 1. Giữ phần mềm kế toán, bổ sung hệ thống vận hành
+
+      Doanh nghiệp triển khai các phân hệ vận hành (mua hàng, kho, bán hàng, dự án) và đẩy bút toán tổng hợp sang phần mềm kế toán qua tích hợp. Ưu điểm là kế toán không phải đổi công cụ quen thuộc. Nhược điểm là cần duy trì kết nối và quy tắc ánh xạ tài khoản. Về cách kết nối an toàn, xem thêm bài [tích hợp hệ thống qua API](/vi/kien-thuc/tich-hop-he-thong-qua-api).
+
+      ### 2. Chuyển hẳn sang ERP có phân hệ tài chính
+
+      Toàn bộ sổ sách chạy trên ERP. Dữ liệu liền mạch nhất, nhưng đòi hỏi chuẩn bị kỹ: hệ thống tài khoản, số dư đầu kỳ, mẫu biểu báo cáo theo quy định hiện hành và đào tạo lại phòng kế toán.
+
+      ### 3. Lộ trình kết hợp
+
+      Giai đoạn đầu chạy song song theo hướng 1, sau khi các phân hệ vận hành ổn định mới chuyển kế toán sang ERP vào thời điểm đầu năm tài chính. Cách này giảm rủi ro nhưng kéo dài thời gian dự án.
+
+      ## Những điểm kế toán trưởng cần kiểm tra trước khi chuyển đổi
+
+      - **Hệ thống tài khoản và đối tượng hạch toán:** ERP cần ánh xạ đúng với chế độ kế toán doanh nghiệp đang áp dụng.
+      - **Quy tắc sinh bút toán tự động:** mỗi loại chứng từ nghiệp vụ (phiếu nhập, phiếu xuất, hóa đơn) sinh bút toán gì, vào tài khoản nào.
+      - **Thời điểm chuyển đổi:** đầu năm tài chính hoặc đầu quý giúp việc đối chiếu số dư đơn giản hơn.
+      - **Hóa đơn điện tử và kê khai thuế:** kiểm tra khả năng kết nối với nhà cung cấp hóa đơn điện tử và xuất dữ liệu kê khai theo quy định hiện hành.
+      - **Phân quyền và nhật ký thay đổi:** ai được sửa, hủy chứng từ đã ghi sổ và hệ thống lưu vết ra sao.
+      - **Kế hoạch chạy song song:** tối thiểu một kỳ khóa sổ đối chiếu giữa hệ thống cũ và mới.
+
+      Nên mời đơn vị tư vấn thuế hoặc kiểm toán độc lập rà soát cấu hình trước khi đưa vào vận hành chính thức.
+
+      ## Câu hỏi thường gặp
+
+      ### ERP có thay thế hoàn toàn phần mềm kế toán không?
+
+      Có thể, nếu ERP có phân hệ tài chính đáp ứng chế độ kế toán và yêu cầu kê khai theo quy định hiện hành. Tuy nhiên nhiều doanh nghiệp chọn giữ phần mềm kế toán và tích hợp, ít nhất trong giai đoạn đầu.
+
+      ### Phòng kế toán có phải làm nhiều việc hơn khi dùng ERP?
+
+      Thường là ngược lại. Khi chứng từ được tạo tại nguồn, kế toán chuyển từ nhập liệu sang kiểm soát, đối chiếu và phân tích. Đổi lại, các phòng ban khác phải nhập đúng và đủ ngay từ đầu.
+
+      ### Chi phí ERP so với phần mềm kế toán ra sao?
+
+      ERP có phạm vi rộng hơn nên chi phí triển khai và vận hành cao hơn. Hãy so sánh trên tổng chi phí sở hữu, gồm cả thời gian nhập liệu và đối chiếu đang tốn hiện nay. Bài [tổng chi phí sở hữu ERP](/vi/kien-thuc/tong-chi-phi-so-huu-erp) liệt kê các khoản thường bị bỏ sót.
+
+      ## Bước tiếp theo
+
+      Trước khi quyết định, hãy liệt kê những báo cáo ban giám đốc đang cần nhưng phòng kế toán không thể cung cấp kịp thời, và tìm xem dữ liệu bị đứt ở khâu nào. Nếu muốn có đánh giá khách quan về việc giữ, tích hợp hay chuyển hẳn sang ERP, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với đội ngũ [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI.
+  en:
+    slug: erp-vs-accounting-software
+    title: "ERP vs accounting software: the differences and when to upgrade"
+    seoTitle: "ERP vs accounting software: when to upgrade"
+    seoDescription: "ERP vs accounting software: how they differ in scope, users and when data is captured, the signs you have outgrown accounting tools, and how to switch safely."
+    summary: "Accounting software records what has happened; ERP coordinates work as it happens. A practical comparison, the signs you need to upgrade and three safe migration paths."
+    tags: "ERP, Accounting software, Finance, Digital transformation"
+    figure:
+      type: compare
+      title: "Accounting software and ERP: two different jobs"
+      alt: "Comparison diagram of ERP and accounting software by scope, users, timing of data capture and type of reporting"
+      caption: "Accounting software is the company's ledger; ERP runs operations, with accounting as the end point of every business flow."
+      left:
+        title: "Accounting software"
+        points:
+          - "Scope: ledgers, tax, financial statements"
+          - "Main users: the finance team"
+          - "Records transactions after they happen"
+          - "Periodic reports for compliance"
+      right:
+        title: "ERP"
+        points:
+          - "Scope: buying, selling, stock, production, finance"
+          - "Users: most departments"
+          - "Captures transactions as they happen"
+          - "Near real-time management reporting"
+    body: |
+      Many companies have used the same accounting package for years and now wonder whether they really need ERP or just a few extra modules. To answer that, you need to be clear on **ERP vs accounting software** and how they actually differ. The difference is not the length of the feature list. It is the role each plays: one records what has already happened, the other coordinates work while it is happening.
+
+      This article is for CFOs, chief accountants and owners considering an upgrade. We compare the two, list the signs that accounting software has hit its limits, and outline how to migrate without disrupting your books.
+
+      ![Comparison diagram of ERP and accounting software by scope, users, timing of data capture and type of reporting](/images/blog/erp-vs-accounting-software-en.webp)
+
+      ## What accounting software does well
+
+      Accounting software is built for the finance team: posting vouchers, keeping the general ledger, managing receivables and payables, fixed assets, tax filings and statutory financial statements. Established products do this well and are updated when regulations change.
+
+      Its defining trait is that it **records after the fact**. A sale is made, goods are shipped, and then paperwork travels to accounting to be keyed in. The books end up correct, but the data arrives late and without operational context: who sold it, under which price policy, from which warehouse, and whether there was a complaint.
+
+      ## How ERP is different
+
+      ERP (Enterprise Resource Planning) is an operational system shared by many departments. Finance is still a key module, but it is the **end point** of business flows rather than the starting point.
+
+      | Criterion | Accounting software | ERP |
+      |---|---|---|
+      | Scope | Ledgers, tax, financial statements | Purchasing, sales, stock, production, projects, HR, finance |
+      | Users | Mostly finance | Sales, purchasing, warehouse, production, finance, leadership |
+      | When data is captured | After the event, when documents arrive | As the event happens, where it happens |
+      | Control | Review after the fact | Preventive: approvals, limits, blocking errors |
+      | Reporting | Periodic statutory and tax reports | Management reports by order, project or product, close to real time |
+      | Master data | Mainly accounts and counterparties | Items, customers, suppliers, bills of materials, prices, shared by all |
+
+      Put simply, accounting software tells you how much profit you made last month. ERP helps you decide whether this order is profitable and whether it should ship.
+
+      For example, imagine a distributor whose salesperson offers an extra discount to close a deal. With accounting software alone, the discount appears weeks later as a lower margin in the monthly report, long after the goods have shipped. With ERP, the discount above the salesperson's authority triggers an approval, and the expected margin is visible before anyone signs off.
+
+      ## Signs you have outgrown accounting software
+
+      Accounting software is not wrong; it simply may no longer be enough as you grow. Common signs:
+
+      1. Finance spends the first days of every month re-keying data from sales and warehouse spreadsheets.
+      2. Leadership wants profit by project, channel or customer but must wait for manual reports.
+      3. Stock in the books and stock on the shelves disagree, and nobody can trace why.
+      4. Purchase, advance and payment approvals happen outside the system; finance only sees them once money has left.
+      5. Several branches or subsidiaries each keep their own accounting data file.
+      6. Departments have bought their own tools for sales, stock or HR and reconcile with finance every month.
+
+      If most of these apply, the problem is not the accounting package. It is that **transactions are not captured at the source**. That is the point to consider ERP, as discussed in [ERP for mid-sized companies](/en/insights/erp-for-mid-sized-companies).
+
+      ## When you do not need to upgrade yet
+
+      Keeping accounting software can be the right call when:
+
+      - You are a small service business with little stock and few approval flows.
+      - The pain sits in one department, such as sales, and a specialist tool integrated with accounting would solve it.
+      - Leadership is not ready to change processes. Buying ERP then just produces a more expensive accounting system.
+
+      ## Three upgrade paths
+
+      ### 1. Keep accounting software, add an operational system
+
+      Roll out operational modules (purchasing, stock, sales, projects) and post summarized entries to the accounting package through an integration. Finance keeps a familiar tool, but you must maintain the interface and account mapping rules. See [system integration with APIs](/en/insights/system-integration-with-apis) for how to do this safely.
+
+      ### 2. Move fully to ERP with a finance module
+
+      All books run in ERP. Data is as seamless as it gets, but preparation is significant: chart of accounts, opening balances, statutory report templates under current regulations, and retraining the finance team.
+
+      ### 3. A combined path
+
+      Start with path one, then move accounting into ERP at the start of a financial year once operational modules are stable. Lower risk, longer project.
+
+      ## What the chief accountant should check before switching
+
+      - **Chart of accounts and analysis dimensions** mapped correctly to the accounting regime you apply.
+      - **Automatic posting rules**: which entries each operational document (receipt, issue, invoice) creates and to which accounts.
+      - **Cut-over timing**: the start of a financial year or quarter makes balance reconciliation simpler.
+      - **E-invoicing and tax filing**: confirm integration with your e-invoice provider and the ability to export filing data under current regulations.
+      - **Permissions and audit trail**: who may amend or cancel posted documents, and how changes are logged.
+      - **Parallel run plan**: at least one period close reconciled between old and new systems.
+
+      Have your tax adviser or independent auditor review the configuration before going live.
+
+      ## Frequently asked questions
+
+      ### Can ERP completely replace accounting software?
+
+      Yes, if its finance module meets your accounting regime and filing requirements under current regulations. Many companies still keep their accounting package and integrate it, at least in the first phase.
+
+      ### Will finance have more work with ERP?
+
+      Usually less. When documents are created at the source, finance shifts from data entry to control, reconciliation and analysis. In return, other departments must enter data correctly from the start.
+
+      ### How does the cost compare?
+
+      ERP covers more ground, so implementation and running costs are higher. Compare on total cost of ownership, including the time you currently spend re-keying and reconciling. Our article on [ERP total cost of ownership](/en/insights/erp-total-cost-of-ownership) lists the items most often missed.
+
+      ## Next steps
+
+      Before deciding, list the reports leadership needs but finance cannot deliver on time, and find where the data breaks. If you want an objective view on whether to keep, integrate or replace, [book a consultation](/en/consultation) with the xFlow AI [enterprise ERP](/en/solutions/enterprise-erp) team.
+- type: post
+  postKind: knowledge
+  key: blog-erp-requirements-workshop
+  category: erp
+  date: "2025-08-11"
+  sort: 202
+  cover: /images/blog/erp-requirements-workshop.webp
+  coverIcon: Users
+  vi:
+    slug: workshop-khao-sat-yeu-cau-erp
+    title: "Tổ chức workshop khảo sát yêu cầu ERP hiệu quả: chuẩn bị, điều phối và chốt kết quả"
+    seoTitle: "Workshop khảo sát yêu cầu ERP hiệu quả"
+    seoDescription: "Cách tổ chức workshop khảo sát yêu cầu ERP: chọn người tham dự, chuẩn bị tài liệu, điều phối theo kịch bản nghiệp vụ và chốt biên bản để tránh phát sinh về sau."
+    summary: "Workshop khảo sát quyết định phần lớn chất lượng dự án ERP. Hướng dẫn chuẩn bị, điều phối theo kịch bản nghiệp vụ, xử lý bất đồng giữa phòng ban và chốt kết quả có người ký."
+    tags: "ERP, Khảo sát yêu cầu, Workshop, Quản lý dự án, Phân tích nghiệp vụ"
+    figure:
+      type: steps
+      title: "Năm bước tổ chức workshop khảo sát yêu cầu ERP"
+      alt: "Sơ đồ năm bước tổ chức workshop khảo sát yêu cầu ERP: chuẩn bị, thu thập tài liệu, điều phối theo kịch bản, xử lý khoảng trống và chốt biên bản"
+      caption: "Phần lớn giá trị của workshop được tạo ra trước và sau buổi họp: chuẩn bị kỹ và chốt kết quả có người chịu trách nhiệm."
+      items:
+        - { title: "Chuẩn bị phạm vi", text: "Xác định quy trình, người tham dự, người ra quyết định cho từng buổi" }
+        - { title: "Thu thập tài liệu", text: "Mẫu biểu, báo cáo, file Excel đang dùng và các ngoại lệ thường gặp" }
+        - { title: "Điều phối theo kịch bản", text: "Đi qua một giao dịch thực từ đầu đến cuối, không hỏi chung chung" }
+        - { title: "Phân loại khoảng trống", text: "Đáp ứng sẵn, cấu hình, thay đổi quy trình hay phát triển thêm" }
+        - { title: "Chốt và ký biên bản", text: "Tài liệu yêu cầu được trưởng bộ phận xác nhận trong thời hạn rõ ràng" }
+    body: |
+      Trong một dự án ERP, phần lớn các tranh cãi lúc nghiệm thu đều bắt nguồn từ giai đoạn khảo sát: yêu cầu bị bỏ sót, hiểu sai hoặc chưa ai chốt. Vì vậy, biết cách **tổ chức workshop khảo sát yêu cầu ERP hiệu quả** là kỹ năng quan trọng của cả trưởng dự án phía doanh nghiệp lẫn đội tư vấn triển khai.
+
+      Bài viết này tập trung vào phần thực hành của workshop: ai cần tham dự, chuẩn bị những gì, điều phối buổi làm việc ra sao và chốt kết quả như thế nào. Cách viết tài liệu yêu cầu sau workshop được trình bày riêng trong bài [cách viết yêu cầu phần mềm](/vi/kien-thuc/cach-viet-yeu-cau-phan-mem).
+
+      ![Sơ đồ năm bước tổ chức workshop khảo sát yêu cầu ERP từ chuẩn bị phạm vi đến chốt và ký biên bản](/images/blog/erp-requirements-workshop-vi.webp)
+
+      ## Vì sao workshop khảo sát hay thất bại
+
+      Những buổi khảo sát kém hiệu quả thường có chung vài đặc điểm:
+
+      - **Sai người tham dự:** chỉ có nhân viên mới hoặc chỉ có trưởng phòng, thiếu người trực tiếp làm việc hằng ngày.
+      - **Câu hỏi quá chung:** "Anh chị muốn hệ thống có gì?" dẫn đến danh sách mong muốn dài nhưng không gắn với quy trình thực.
+      - **Mô tả quy trình lý tưởng thay vì thực tế:** mọi người kể cách lẽ ra phải làm, bỏ qua các ngoại lệ đang xảy ra hằng ngày.
+      - **Không có người quyết định:** các phòng ban bất đồng và buổi họp kết thúc mà không có kết luận.
+      - **Không chốt biên bản:** vài tuần sau, mỗi bên nhớ một kiểu.
+
+      Workshop hiệu quả là workshop được thiết kế để tránh từng điểm trên.
+
+      ## Bước 1: Chuẩn bị phạm vi và người tham dự
+
+      Chia khảo sát theo luồng nghiệp vụ thay vì theo phòng ban, ví dụ "mua hàng đến thanh toán", "đơn bán đến thu tiền", "kế hoạch đến sản xuất", "ghi nhận đến báo cáo". Mỗi luồng là một hoặc vài buổi workshop.
+
+      | Vai trò | Ai | Trách nhiệm trong workshop |
+      |---|---|---|
+      | Người ra quyết định | Trưởng bộ phận sở hữu quy trình | Chốt cách làm khi có nhiều phương án |
+      | Người dùng chính | Nhân viên làm việc hằng ngày | Mô tả quy trình thực tế, ngoại lệ, mẫu biểu |
+      | Phòng ban liên quan | Đại diện bộ phận đầu vào, đầu ra | Xác nhận điểm giao nhận dữ liệu |
+      | Điều phối viên | Tư vấn triển khai hoặc chuyên viên phân tích | Dẫn dắt, đặt câu hỏi, ghi nhận |
+      | Thư ký | Thành viên dự án | Ghi biên bản, danh sách vấn đề mở |
+
+      Mỗi buổi nên giới hạn khoảng sáu đến mười người. Đông hơn, buổi họp dễ biến thành hội nghị.
+
+      ## Bước 2: Thu thập tài liệu trước buổi họp
+
+      Gửi yêu cầu chuẩn bị ít nhất vài ngày trước workshop:
+
+      - Mẫu chứng từ đang dùng: đơn mua, phiếu nhập, đề nghị thanh toán, hợp đồng.
+      - Các file Excel theo dõi và báo cáo đang nộp cho cấp trên.
+      - Sơ đồ quy trình hoặc quy định nội bộ hiện có, kể cả khi đã cũ.
+      - Danh sách các tình huống ngoại lệ: hàng trả lại, đơn hủy, thanh toán một phần, điều chỉnh giá.
+      - Số liệu quy mô ước lượng: số đơn mỗi tháng, số mã hàng, số kho, số người dùng.
+
+      Điều phối viên nên đọc trước các tài liệu này để buổi họp dành cho thảo luận chứ không phải đọc file.
+
+      ## Bước 3: Điều phối theo kịch bản nghiệp vụ
+
+      Thay vì hỏi "quy trình mua hàng thế nào", hãy yêu cầu nhóm đi qua **một giao dịch thực** từ đầu đến cuối: một đề xuất mua cụ thể tháng trước, ai tạo, gửi qua kênh nào, ai duyệt, mất bao lâu, chứng từ nào sinh ra, kế toán nhận được gì.
+
+      Một số kỹ thuật hữu ích:
+
+      - **Vẽ quy trình trực tiếp trên bảng** khi mọi người đang nói, để ai cũng thấy và chỉnh ngay.
+      - **Hỏi "nếu... thì sao?"** để lôi ra ngoại lệ: nếu nhà cung cấp giao thiếu, nếu khách trả hàng sau khi đã xuất hóa đơn.
+      - **Phân biệt "phải có" và "nên có"**: mỗi yêu cầu được gắn mức ưu tiên ngay tại chỗ.
+      - **Ghi lại lý do**, không chỉ yêu cầu: "cần duyệt hai cấp vì đã từng có sai sót" giúp đội triển khai đề xuất giải pháp tốt hơn.
+      - **Giữ một danh sách vấn đề mở** cho những điểm chưa thể chốt, kèm người chịu trách nhiệm và hạn trả lời.
+
+      Nếu doanh nghiệp đã chọn giải pháp, điều phối viên có thể trình diễn nhanh cách hệ thống xử lý tình huống tương tự. Điều này giúp người dùng hình dung và giảm yêu cầu tùy biến không cần thiết.
+
+      ### Gợi ý chương trình một buổi workshop nửa ngày
+
+      - **Mở đầu (khoảng 15 phút):** nhắc lại mục tiêu, phạm vi, người ra quyết định và nguyên tắc làm việc.
+      - **Quy trình hiện tại (khoảng 60 phút):** đi qua hai đến ba giao dịch thực, vẽ sơ đồ, ghi nhận ngoại lệ.
+      - **Nghỉ giải lao:** điều phối viên rà nhanh các điểm còn thiếu.
+      - **Quy trình tương lai (khoảng 60 phút):** thảo luận cách làm mới, điểm kiểm soát, phê duyệt, báo cáo cần có.
+      - **Tổng kết (khoảng 20 phút):** đọc lại quyết định đã chốt, vấn đề mở, người phụ trách và hạn trả lời.
+
+      Giữ đúng giờ kết thúc cũng là một cách thể hiện sự tôn trọng với thời gian của các trưởng bộ phận, và giúp họ sẵn lòng tham gia các buổi tiếp theo.
+
+      ## Bước 4: Phân loại khoảng trống
+
+      Sau mỗi buổi, từng yêu cầu nên được phân vào một trong bốn nhóm:
+
+      1. **Đáp ứng sẵn:** hệ thống có sẵn chức năng, chỉ cần hướng dẫn.
+      2. **Cấu hình:** đáp ứng bằng tham số, phân quyền, luồng duyệt, mẫu in.
+      3. **Thay đổi quy trình:** doanh nghiệp điều chỉnh cách làm để theo thông lệ tốt hơn.
+      4. **Phát triển thêm:** cần lập trình bổ sung, kèm ước lượng công sức và tác động bảo trì.
+
+      Nhóm thứ tư cần được ban chỉ đạo dự án xem xét kỹ. Mỗi tùy biến là một khoản chi phí lâu dài khi nâng cấp phiên bản, như phân tích trong bài [vì sao dự án ERP thất bại](/vi/kien-thuc/vi-sao-du-an-erp-that-bai).
+
+      ## Bước 5: Chốt biên bản và tài liệu yêu cầu
+
+      Biên bản workshop nên được gửi trong vòng một đến hai ngày làm việc, gồm quy trình hiện tại, quy trình tương lai, danh sách yêu cầu có ưu tiên, các vấn đề mở và quyết định đã chốt. Trưởng bộ phận xác nhận trong thời hạn rõ ràng; quá hạn không phản hồi được hiểu là đồng ý, và nguyên tắc này cần được ban chỉ đạo thông qua từ đầu dự án.
+
+      ## Xử lý bất đồng giữa các phòng ban
+
+      Bất đồng là bình thường, vì mỗi phòng ban tối ưu cho mục tiêu của mình. Kinh doanh muốn giao hàng nhanh, tài chính muốn kiểm soát công nợ, kho muốn ít ngoại lệ. Một số nguyên tắc:
+
+      - Đưa bất đồng về câu hỏi chung: phương án nào tốt cho doanh nghiệp, rủi ro là gì.
+      - Không cố giải quyết tại chỗ nếu cần dữ liệu thêm; đưa vào danh sách vấn đề mở.
+      - Bất đồng liên phòng ban được chuyển lên ban chỉ đạo dự án, không để trưởng dự án tự quyết.
+
+      ## Câu hỏi thường gặp
+
+      ### Một dự án ERP cần bao nhiêu buổi workshop?
+
+      Tùy phạm vi và độ phức tạp. Thông thường mỗi luồng nghiệp vụ chính cần một đến ba buổi, cộng thêm buổi xác nhận tổng thể. Nên lên lịch trước cho cả giai đoạn để người tham dự sắp xếp thời gian.
+
+      ### Có nên khảo sát trực tuyến không?
+
+      Có thể, nhưng các buổi về luồng nghiệp vụ phức tạp nên gặp trực tiếp, vì việc vẽ quy trình và xử lý bất đồng hiệu quả hơn khi mọi người cùng ở một phòng.
+
+      ### Ai nên làm điều phối viên?
+
+      Người hiểu cả nghiệp vụ lẫn hệ thống, thường là tư vấn triển khai. Phía doanh nghiệp nên cử một người đồng điều phối để đảm bảo câu hỏi bám sát thực tế nội bộ.
+
+      ## Bước tiếp theo
+
+      Trước khi lên lịch workshop, hãy rà lại [checklist triển khai ERP](/vi/kien-thuc/checklist-trien-khai-erp) để chắc chắn ban chỉ đạo và trưởng dự án đã sẵn sàng. Nếu doanh nghiệp cần hỗ trợ thiết kế bộ câu hỏi và điều phối khảo sát, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với đội ngũ [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI.
+  en:
+    slug: erp-requirements-workshop
+    title: "Running effective ERP requirements workshops: preparation, facilitation and sign-off"
+    seoTitle: "Running effective ERP requirements workshops"
+    seoDescription: "How to run ERP requirements workshops: pick attendees, gather documents, facilitate with real transactions and get signed outcomes that prevent disputes."
+    summary: "Requirements workshops shape most of an ERP project's quality. How to prepare, facilitate around real transactions, handle disagreement between departments and get sign-off."
+    tags: "ERP, Requirements gathering, Workshops, Project management, Business analysis"
+    figure:
+      type: steps
+      title: "Five steps to an effective ERP requirements workshop"
+      alt: "Five-step diagram for ERP requirements workshops: scope preparation, document collection, scenario-based facilitation, gap classification and sign-off"
+      caption: "Most of a workshop's value is created before and after the meeting: careful preparation and outcomes with a named owner."
+      items:
+        - { title: "Prepare the scope", text: "Define the process, attendees and decision maker for each session" }
+        - { title: "Collect documents", text: "Current forms, reports, spreadsheets and common exceptions" }
+        - { title: "Walk real scenarios", text: "Trace one actual transaction end to end instead of asking in general" }
+        - { title: "Classify the gaps", text: "Standard, configuration, process change or new development" }
+        - { title: "Confirm and sign off", text: "Department heads confirm the requirements within a set deadline" }
+    body: |
+      In ERP projects, most arguments at acceptance trace back to requirements: something was missed, misunderstood or never agreed. Knowing how to run **effective ERP requirements workshops** is therefore a core skill for both the client-side project manager and the implementation team.
+
+      This article covers the practical side: who should attend, what to prepare, how to run the session and how to lock in the outcome. How to write up the requirements document afterwards is covered in [how to write software requirements](/en/insights/writing-software-requirements).
+
+      ![Five-step diagram for running ERP requirements workshops, from scope preparation to sign-off](/images/blog/erp-requirements-workshop-en.webp)
+
+      ## Why requirements workshops go wrong
+
+      Weak workshops tend to share the same traits:
+
+      - **The wrong people in the room:** only juniors or only managers, and nobody who does the work every day.
+      - **Questions that are too general:** "What do you want the system to do?" produces a long wish list unconnected to real processes.
+      - **The ideal process instead of the real one:** people describe how things should work and skip the daily exceptions.
+      - **No decision maker:** departments disagree and the session ends without a conclusion.
+      - **No written sign-off:** a few weeks later everyone remembers it differently.
+
+      A good workshop is designed to avoid each of these.
+
+      ## Step 1: Prepare scope and attendees
+
+      Organize sessions around end-to-end flows rather than departments: procure-to-pay, order-to-cash, plan-to-produce, record-to-report. Each flow gets one or a few sessions.
+
+      | Role | Who | Responsibility |
+      |---|---|---|
+      | Decision maker | Head of the department that owns the process | Decides when there are competing options |
+      | Key users | Staff who do the work daily | Describe the real process, exceptions and forms |
+      | Adjacent teams | Upstream and downstream departments | Confirm data handover points |
+      | Facilitator | Implementation consultant or business analyst | Leads, asks questions, captures outcomes |
+      | Scribe | Project team member | Minutes and the open-issues list |
+
+      Keep each session to roughly six to ten people. Larger groups turn workshops into conferences. If more departments want a voice, invite them to a short review session afterwards rather than to the working session itself.
+
+      ## Step 2: Collect documents in advance
+
+      Send a preparation request several days before:
+
+      - Current forms: purchase orders, goods receipts, payment requests, contracts.
+      - Tracking spreadsheets and the reports sent to management.
+      - Existing process maps or internal policies, even outdated ones.
+      - A list of exceptions: returns, cancellations, partial payments, price adjustments.
+      - Rough volumes: orders per month, item count, warehouses, users.
+
+      The facilitator should read these beforehand so the session is spent discussing, not opening files.
+
+      ## Step 3: Facilitate with real scenarios
+
+      Instead of asking "How does purchasing work?", ask the group to walk through **one real transaction**: a specific purchase request from last month. Who raised it, through which channel, who approved it, how long it took, which documents were created and what finance received.
+
+      Useful techniques:
+
+      - **Draw the process live** on a whiteboard so everyone can see and correct it.
+      - **Ask "what if?"** to surface exceptions: what if the supplier delivers short, what if a customer returns goods after invoicing.
+      - **Separate must-have from nice-to-have** and tag each requirement on the spot.
+      - **Capture the reason**, not just the requirement. "Two-level approval because of past errors" helps the team propose better solutions.
+      - **Keep an open-issues list** with an owner and a due date for anything that cannot be settled in the room.
+
+      If the system has already been chosen, a quick demonstration of how it handles a similar case helps users picture the result and reduces unnecessary customization requests.
+
+      ### A sample half-day agenda
+
+      - **Opening (about 15 minutes):** restate the goal, scope, decision maker and ground rules.
+      - **Current process (about 60 minutes):** walk two or three real transactions, draw the flow, capture exceptions.
+      - **Break:** the facilitator quickly reviews what is still missing.
+      - **Future process (about 60 minutes):** discuss the new way of working, controls, approvals and required reports.
+      - **Wrap-up (about 20 minutes):** read back decisions, open issues, owners and due dates.
+
+      Finishing on time also shows respect for department heads' time and makes them more willing to come back for the next session.
+
+      ## Step 4: Classify the gaps
+
+      After each session, place every requirement in one of four groups:
+
+      1. **Standard:** the function exists; users just need training.
+      2. **Configuration:** met through parameters, permissions, approval flows or print templates.
+      3. **Process change:** the business adapts its practice to a better standard.
+      4. **Development:** extra coding is required, with an effort estimate and maintenance impact.
+
+      The fourth group deserves steering committee scrutiny. Every customization is a long-term cost at upgrade time, as discussed in [why ERP projects fail](/en/insights/why-erp-projects-fail).
+
+      ## Step 5: Confirm and sign off
+
+      Send minutes within one or two working days covering the current process, the future process, prioritized requirements, open issues and decisions made. Department heads confirm within a set deadline. Agree with the steering committee at the outset that no response by the deadline counts as acceptance.
+
+      ## Handling disagreement between departments
+
+      Disagreement is normal because each team optimizes for its own goals. Sales wants fast delivery, finance wants credit control, the warehouse wants fewer exceptions. A few rules help:
+
+      - Reframe the debate around the company: which option is better overall, and what is the risk?
+      - Do not force a decision in the room if more data is needed; log it as an open issue.
+      - Escalate cross-department conflicts to the steering committee rather than leaving them to the project manager.
+
+      ## Frequently asked questions
+
+      ### How many workshops does an ERP project need?
+
+      It depends on scope and complexity. Each major flow typically needs one to three sessions plus an overall confirmation session. Schedule the whole phase upfront so attendees can plan.
+
+      ### Can workshops be run online?
+
+      Yes, but complex flows work better in person, because drawing processes and resolving disagreement is easier in the same room.
+
+      ### Who should facilitate?
+
+      Someone who understands both the business and the system, usually the implementation consultant. The client should appoint a co-facilitator to keep questions grounded in internal reality.
+
+      ## Next steps
+
+      Before scheduling workshops, review the [ERP implementation checklist](/en/insights/erp-implementation-checklist) to make sure the steering committee and project lead are ready. If you need help designing questions and facilitating sessions, [book a consultation](/en/consultation) with the xFlow AI [enterprise ERP](/en/solutions/enterprise-erp) team.
+- type: post
+  postKind: knowledge
+  key: blog-erp-user-acceptance-testing
+  category: erp
+  date: "2025-08-14"
+  sort: 203
+  cover: /images/blog/erp-user-acceptance-testing.webp
+  coverIcon: ClipboardCheck
+  vi:
+    slug: kiem-thu-chap-nhan-nguoi-dung-erp
+    title: "Kiểm thử chấp nhận người dùng (UAT) trong dự án ERP: kịch bản, dữ liệu và tiêu chí đạt"
+    seoTitle: "Kiểm thử chấp nhận người dùng (UAT) cho ERP"
+    seoDescription: "Kiểm thử chấp nhận người dùng (UAT) trong dự án ERP: cách viết kịch bản theo luồng nghiệp vụ, chuẩn bị dữ liệu, phân loại lỗi và đặt tiêu chí go-live rõ ràng."
+    summary: "UAT là lần cuối người dùng thật kiểm tra ERP trước khi vận hành. Hướng dẫn lập kế hoạch, viết kịch bản đầu cuối, chuẩn bị dữ liệu, phân loại lỗi và quyết định đủ điều kiện go-live."
+    tags: "ERP, UAT, Kiểm thử phần mềm, Go-live, Quản lý dự án"
+    figure:
+      type: steps
+      title: "Quy trình kiểm thử chấp nhận người dùng (UAT) cho ERP"
+      alt: "Sơ đồ các bước kiểm thử chấp nhận người dùng UAT trong dự án ERP: kế hoạch, kịch bản, dữ liệu, thực hiện, xử lý lỗi và ký nghiệm thu"
+      caption: "UAT không phải buổi demo cuối dự án mà là một giai đoạn có kế hoạch, dữ liệu thật và tiêu chí đạt được thống nhất từ trước."
+      items:
+        - { title: "Lập kế hoạch", text: "Phạm vi, lịch, người kiểm thử theo vai trò và tiêu chí đạt" }
+        - { title: "Viết kịch bản", text: "Kịch bản đầu cuối theo luồng nghiệp vụ, kèm kết quả mong đợi" }
+        - { title: "Chuẩn bị dữ liệu", text: "Danh mục và số dư đã chuyển đổi, người dùng và phân quyền thật" }
+        - { title: "Thực hiện kiểm thử", text: "Người dùng tự thao tác, ghi kết quả và bằng chứng cho từng bước" }
+        - { title: "Xử lý lỗi", text: "Phân loại mức độ, sửa, kiểm thử lại và theo dõi đến khi đóng" }
+        - { title: "Ký nghiệm thu", text: "Đánh giá theo tiêu chí, quyết định go-live hoặc lùi lịch" }
+    body: |
+      Sau nhiều tháng khảo sát, cấu hình và chuyển đổi dữ liệu, dự án ERP đi đến một cột mốc quan trọng: **kiểm thử chấp nhận người dùng (UAT)**. Đây là lần cuối những người sẽ dùng hệ thống hằng ngày kiểm tra xem ERP có thực sự chạy được nghiệp vụ của doanh nghiệp hay không, trước khi quyết định go-live.
+
+      Nhiều dự án coi UAT là vài buổi demo, người dùng gật đầu, rồi phát hiện vấn đề nghiêm trọng ngay tuần đầu vận hành. Bài viết này hướng dẫn cách tổ chức UAT bài bản: lập kế hoạch, viết kịch bản, chuẩn bị dữ liệu, xử lý lỗi và đặt tiêu chí go-live, dành cho trưởng dự án, trưởng bộ phận và người dùng chủ chốt.
+
+      ![Sơ đồ quy trình kiểm thử chấp nhận người dùng UAT trong dự án ERP từ lập kế hoạch, viết kịch bản đến ký nghiệm thu](/images/blog/erp-user-acceptance-testing-vi.webp)
+
+      ## UAT khác gì các loại kiểm thử khác
+
+      Trong một dự án ERP thường có nhiều vòng kiểm thử, mỗi vòng trả lời một câu hỏi khác nhau:
+
+      | Loại kiểm thử | Ai thực hiện | Câu hỏi cần trả lời |
+      |---|---|---|
+      | Kiểm thử đơn vị, chức năng | Đội triển khai | Từng chức năng, cấu hình có chạy đúng không |
+      | Kiểm thử tích hợp | Đội triển khai cùng IT doanh nghiệp | Các phân hệ và hệ thống bên ngoài có trao đổi dữ liệu đúng không |
+      | Kiểm thử chuyển đổi dữ liệu | Đội dữ liệu, kế toán | Số dư, danh mục chuyển sang có khớp với hệ thống cũ không |
+      | UAT | Người dùng nghiệp vụ | Hệ thống có chạy được công việc thật của doanh nghiệp không |
+
+      Điểm mấu chốt: UAT do **người dùng nghiệp vụ** thực hiện, không phải đội triển khai làm thay. Đội triển khai chỉ hỗ trợ và ghi nhận.
+
+      ## Điều kiện để bắt đầu UAT
+
+      Bắt đầu UAT khi hệ thống chưa sẵn sàng sẽ lãng phí thời gian của người dùng và làm họ mất niềm tin. Trước khi mở UAT, nên kiểm tra:
+
+      - Kiểm thử chức năng và tích hợp đã hoàn tất, không còn lỗi nghiêm trọng đã biết.
+      - Dữ liệu danh mục và số dư đầu kỳ đã được nạp vào môi trường UAT, như hướng dẫn trong bài [chuyển đổi dữ liệu khi triển khai ERP](/vi/kien-thuc/chuyen-doi-du-lieu-khi-trien-khai-erp).
+      - Người dùng đã được đào tạo cơ bản theo vai trò.
+      - Tài khoản và phân quyền được thiết lập giống môi trường thật.
+      - Kịch bản kiểm thử đã được trưởng bộ phận duyệt.
+
+      ## Viết kịch bản UAT theo luồng nghiệp vụ
+
+      Kịch bản UAT tốt đi theo **luồng đầu cuối** chứ không theo màn hình. Ví dụ, thay vì "kiểm thử màn hình đơn mua hàng", hãy viết "mua một lô vật tư có hai mức duyệt, nhận hàng thiếu, nhà cung cấp giao bù, thanh toán làm hai đợt".
+
+      Mỗi kịch bản nên có:
+
+      - **Mã và tên kịch bản**, luồng nghiệp vụ liên quan.
+      - **Điều kiện đầu vào**: dữ liệu cần có sẵn, người dùng thực hiện.
+      - **Các bước thao tác** và người thực hiện ở từng bước, vì một luồng thường đi qua nhiều phòng ban.
+      - **Kết quả mong đợi** cụ thể: chứng từ nào được tạo, số tồn kho thay đổi ra sao, bút toán nào được sinh.
+      - **Kết quả thực tế** và bằng chứng (ảnh chụp, mã chứng từ).
+
+      Đừng quên các kịch bản ngoại lệ: hủy đơn, trả hàng, điều chỉnh giá, thanh toán một phần, khóa sổ cuối tháng. Đây thường là nơi lỗi ẩn nấp. Nguồn tốt nhất để viết kịch bản chính là biên bản [workshop khảo sát yêu cầu ERP](/vi/kien-thuc/workshop-khao-sat-yeu-cau-erp), vì ở đó các giao dịch thực và ngoại lệ đã được ghi lại.
+
+      ## Tổ chức thực hiện UAT
+
+      Một số thực hành giúp UAT hiệu quả:
+
+      - **Tập trung người kiểm thử** vào một phòng trong các ngày UAT, có đội triển khai hỗ trợ tại chỗ. Người dùng được giải phóng khỏi một phần công việc thường ngày trong thời gian này.
+      - **Chạy luồng theo thứ tự thật**: mua hàng xong mới đến nhập kho, rồi bán hàng, rồi khóa sổ, để phát hiện lỗi ở điểm giao giữa các phòng.
+      - **Ghi nhận mọi lỗi vào một công cụ chung**, không ghi qua tin nhắn hay giấy.
+      - **Họp nhanh cuối ngày** để rà lỗi mới, ưu tiên sửa và lên kế hoạch kiểm thử lại.
+
+      ## Phân loại và xử lý lỗi
+
+      Không phải mọi phát hiện đều là lỗi, và không phải mọi lỗi đều chặn go-live. Cần thống nhất cách phân loại từ đầu:
+
+      | Mức độ | Mô tả | Xử lý |
+      |---|---|---|
+      | Nghiêm trọng | Không thể thực hiện nghiệp vụ chính, sai số liệu tài chính | Bắt buộc sửa trước go-live |
+      | Cao | Nghiệp vụ chạy được nhưng phải làm thủ công đáng kể | Sửa trước go-live hoặc có phương án tạm được duyệt |
+      | Trung bình | Bất tiện, có cách làm thay đơn giản | Có thể sửa sau go-live theo kế hoạch |
+      | Thấp | Giao diện, câu chữ, mẫu in nhỏ | Đưa vào danh sách cải tiến |
+      | Yêu cầu mới | Không có trong phạm vi đã chốt | Chuyển sang quy trình quản lý thay đổi |
+
+      Nhóm cuối rất quan trọng. UAT là lúc người dùng thấy hệ thống thật và nảy ra ý tưởng mới. Ghi nhận chúng, nhưng đừng để chúng lẫn với lỗi và làm trễ go-live.
+
+      ## Tiêu chí đạt và quyết định go-live
+
+      Tiêu chí đạt nên được ban chỉ đạo thống nhất trước khi UAT bắt đầu, ví dụ:
+
+      - Toàn bộ kịch bản thuộc luồng nghiệp vụ chính đã được thực hiện và đạt.
+      - Không còn lỗi nghiêm trọng mở; lỗi mức cao đều có phương án tạm được trưởng bộ phận chấp nhận.
+      - Số dư chuyển đổi đã được kế toán trưởng đối chiếu và ký xác nhận.
+      - Người dùng chủ chốt của từng phòng ban xác nhận sẵn sàng.
+
+      Biên bản nghiệm thu UAT có chữ ký của trưởng bộ phận là căn cứ để ban chỉ đạo quyết định go-live hoặc lùi lịch. Lùi lịch vài tuần thường ít tốn kém hơn nhiều so với vận hành một hệ thống chưa sẵn sàng. Sau go-live, các mục còn lại chuyển sang giai đoạn hỗ trợ như trong bài [vận hành ERP sau go-live](/vi/kien-thuc/van-hanh-erp-sau-go-live).
+
+      ## Những sai lầm thường gặp khi làm UAT
+
+      - **Đội triển khai thao tác thay người dùng** để "cho nhanh". Kết quả là người dùng không thực sự hiểu hệ thống và lỗi thao tác chỉ lộ ra sau go-live.
+      - **Chỉ kiểm thử luồng chuẩn.** Hệ thống chạy tốt với đơn hàng đẹp, nhưng vấp ngay ở đơn trả lại hoặc thanh toán một phần.
+      - **Bỏ qua phân quyền.** Kiểm thử bằng tài khoản quản trị nên không phát hiện được người dùng thật thiếu quyền hoặc thừa quyền.
+      - **Không kiểm thử báo cáo và khóa sổ.** Các báo cáo quản trị, mẫu in và quy trình cuối kỳ cũng là một phần của nghiệp vụ, cần có kịch bản riêng.
+      - **Không kiểm thử lại sau khi sửa.** Một bản sửa có thể làm hỏng chức năng khác; mọi lỗi đã sửa cần được người phát hiện xác nhận đóng.
+      - **Để yêu cầu mới lẫn vào danh sách lỗi**, khiến danh sách không bao giờ ngắn lại và ngày go-live bị đẩy lùi mãi.
+
+      Tránh được các sai lầm này, UAT sẽ trở thành bước chuẩn bị tốt nhất cho tuần đầu vận hành, đồng thời là buổi đào tạo thực hành hiệu quả cho người dùng chủ chốt.
+
+      ## Câu hỏi thường gặp
+
+      ### UAT nên kéo dài bao lâu?
+
+      Phụ thuộc vào phạm vi và số luồng nghiệp vụ. Nên dự trù ít nhất hai vòng: vòng đầu phát hiện lỗi, vòng sau kiểm thử lại sau khi sửa. Đừng nén UAT để bù cho các giai đoạn trước bị trễ.
+
+      ### Ai nên tham gia kiểm thử?
+
+      Người dùng chủ chốt của từng phòng ban, những người hiểu nghiệp vụ hằng ngày và sẽ hướng dẫn lại đồng nghiệp. Trưởng bộ phận tham gia ở các kịch bản phê duyệt và ký nghiệm thu.
+
+      ### Có nên dùng dữ liệu thật trong UAT?
+
+      Nên dùng dữ liệu đã chuyển đổi từ hệ thống cũ, vì dữ liệu mẫu dễ che giấu lỗi. Với dữ liệu nhạy cảm như lương, cần phân quyền chặt hoặc che bớt thông tin trong môi trường kiểm thử.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu soạn danh sách kịch bản UAT ngay từ khi chốt yêu cầu, không đợi đến cuối dự án. Nếu doanh nghiệp cần hỗ trợ xây dựng bộ kịch bản và tiêu chí nghiệm thu, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với đội ngũ [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI.
+  en:
+    slug: erp-user-acceptance-testing
+    title: "User acceptance testing (UAT) in ERP projects: scenarios, data and exit criteria"
+    seoTitle: "User acceptance testing (UAT) for ERP projects"
+    seoDescription: "User acceptance testing in ERP projects: write end-to-end scenarios, prepare real data, classify defects and agree clear exit criteria before go-live."
+    summary: "UAT is the last chance for real users to test ERP before it runs the business. How to plan, write end-to-end scenarios, prepare data, triage defects and decide on go-live."
+    tags: "ERP, UAT, Software testing, Go-live, Project management"
+    figure:
+      type: steps
+      title: "The user acceptance testing (UAT) process for ERP"
+      alt: "Step diagram of user acceptance testing in ERP projects: plan, write scenarios, prepare data, execute, fix defects and sign off"
+      caption: "UAT is not a final demo but a planned phase with real data and exit criteria agreed in advance."
+      items:
+        - { title: "Plan", text: "Scope, schedule, testers by role and exit criteria" }
+        - { title: "Write scenarios", text: "End-to-end scenarios per business flow with expected results" }
+        - { title: "Prepare data", text: "Migrated master data and balances, real users and permissions" }
+        - { title: "Execute", text: "Users run the steps themselves and record results and evidence" }
+        - { title: "Fix defects", text: "Triage by severity, fix, retest and track until closed" }
+        - { title: "Sign off", text: "Assess against criteria and decide to go live or postpone" }
+    body: |
+      After months of workshops, configuration and data migration, an ERP project reaches a decisive milestone: **user acceptance testing (UAT)**. This is the last chance for the people who will use the system every day to confirm it can actually run the business before go-live.
+
+      Many projects treat UAT as a few demos where users nod along, then discover serious problems in the first week of live operation. This guide covers how to run UAT properly: planning, scenarios, data, defect handling and go-live criteria. It is written for project managers, department heads and key users.
+
+      ![Step diagram of user acceptance testing in an ERP project, from planning and scenario writing to sign-off](/images/blog/erp-user-acceptance-testing-en.webp)
+
+      ## How UAT differs from other testing
+
+      ERP projects usually include several rounds of testing, each answering a different question:
+
+      | Test type | Who runs it | Question answered |
+      |---|---|---|
+      | Unit and functional testing | Implementation team | Does each function and setting work correctly? |
+      | Integration testing | Implementation team with client IT | Do modules and external systems exchange data correctly? |
+      | Data migration testing | Data team and finance | Do migrated balances and master data match the old system? |
+      | UAT | Business users | Can the system run our real work? |
+
+      The key point: UAT is performed by **business users**, not by the implementation team on their behalf. The implementers support and record.
+
+      ## Entry criteria for UAT
+
+      Starting UAT before the system is ready wastes users' time and erodes trust. Before opening UAT, check that:
+
+      - Functional and integration testing are complete with no known critical defects.
+      - Master data and opening balances are loaded into the UAT environment, as described in our [ERP data migration guide](/en/insights/erp-data-migration-guide).
+      - Users have had basic role-based training.
+      - Accounts and permissions mirror production.
+      - Department heads have approved the test scenarios.
+
+      ## Writing UAT scenarios around business flows
+
+      Good UAT scenarios follow **end-to-end flows**, not screens. Instead of "test the purchase order screen", write "buy a batch of materials requiring two approval levels, receive a short delivery, receive the balance later, pay in two instalments".
+
+      Each scenario should include:
+
+      - **ID and name**, plus the business flow it belongs to.
+      - **Preconditions**: data that must exist and who performs the test.
+      - **Steps** and the person responsible for each, since flows usually cross departments.
+      - **Specific expected results**: which documents are created, how stock changes, which journal entries post.
+      - **Actual results** with evidence such as screenshots or document numbers.
+
+      Do not forget exception scenarios: cancellations, returns, price adjustments, partial payments, month-end close. That is where defects hide. The best source for scenarios is the output of your [ERP requirements workshops](/en/insights/erp-requirements-workshop), where real transactions and exceptions were captured.
+
+      ## Running UAT
+
+      Practices that make UAT effective:
+
+      - **Bring testers together** in one room during UAT days, with the implementation team on hand. Free them from part of their daily workload for the period.
+      - **Run flows in real sequence**: purchase, then receipt, then sale, then period close, so handover defects between departments surface.
+      - **Log every defect in one shared tool**, not in chat messages or on paper.
+      - **Hold a short end-of-day review** to triage new defects, set fix priorities and plan retests.
+
+      ## Triaging defects
+
+      Not every finding is a defect, and not every defect blocks go-live. Agree on a classification upfront:
+
+      | Severity | Description | Handling |
+      |---|---|---|
+      | Critical | Core process impossible, financial figures wrong | Must be fixed before go-live |
+      | High | Process works but with significant manual effort | Fix before go-live or approved workaround |
+      | Medium | Inconvenient, with a simple workaround | Can be fixed after go-live as planned |
+      | Low | Cosmetic, wording, minor print layouts | Add to the improvement backlog |
+      | New requirement | Outside the agreed scope | Route to change management |
+
+      The last category matters. UAT is when users first see the real system and new ideas appear. Capture them, but do not let them mix with defects and delay go-live.
+
+      ## Exit criteria and the go-live decision
+
+      The steering committee should agree exit criteria before UAT begins, for example:
+
+      - All scenarios in core business flows executed and passed.
+      - No open critical defects; every high-severity item has a workaround accepted by the department head.
+      - Migrated balances reconciled and signed off by the chief accountant.
+      - Key users in each department confirm readiness.
+
+      A UAT sign-off signed by department heads is the basis for the steering committee to go live or postpone. A delay of a few weeks is usually far cheaper than running the business on a system that is not ready. After go-live, remaining items move into the support phase described in [ERP post-go-live support](/en/insights/erp-post-go-live-support).
+
+      ## Common UAT mistakes
+
+      - **Implementers clicking on behalf of users** to save time. Users never really learn the system, and handling errors only appear after go-live.
+      - **Testing only the happy path.** The system handles a clean order well but stumbles on a return or a partial payment.
+      - **Ignoring permissions.** Testing with administrator accounts hides the fact that real users have too few or too many rights.
+      - **Skipping reports and period close.** Management reports, print layouts and month-end procedures are part of the business and need their own scenarios.
+      - **No retest after fixes.** One fix can break something else; every fixed defect should be confirmed closed by the person who found it.
+      - **Letting new requests creep into the defect list**, so it never shrinks and go-live keeps slipping.
+
+      Avoid these and UAT becomes the best preparation for the first week of live operation, as well as hands-on training for your key users.
+
+      ## Frequently asked questions
+
+      ### How long should UAT take?
+
+      It depends on scope and the number of flows. Plan at least two cycles: one to find defects, one to retest after fixes. Do not compress UAT to make up for earlier delays.
+
+      ### Who should take part?
+
+      Key users from each department who know the daily work and will later coach colleagues. Department heads join for approval scenarios and sign-off.
+
+      ### Should UAT use real data?
+
+      Use data migrated from the old system, because sample data tends to hide problems. For sensitive data such as payroll, restrict access tightly or mask details in the test environment.
+
+      ## Next steps
+
+      Start building your UAT scenario list as soon as requirements are agreed, not at the end of the project. If you need help designing scenarios and acceptance criteria, [book a consultation](/en/consultation) with the xFlow AI [enterprise ERP](/en/solutions/enterprise-erp) team.
+- type: post
+  postKind: knowledge
+  key: blog-product-costing-in-erp
+  category: erp
+  date: "2025-08-17"
+  sort: 204
+  cover: /images/blog/product-costing-in-erp.webp
+  coverIcon: Factory
+  vi:
+    slug: tinh-gia-thanh-san-pham-tren-erp
+    title: "Tính giá thành sản phẩm trên ERP cho doanh nghiệp sản xuất"
+    seoTitle: "Tính giá thành sản phẩm trên ERP cho nhà máy"
+    seoDescription: "Tính giá thành sản phẩm trên ERP: định mức nguyên vật liệu, ghi nhận chi phí theo lệnh sản xuất, phân bổ chi phí chung và phân tích chênh lệch để định giá đúng."
+    summary: "Giá thành sai dẫn đến định giá sai và quyết định sai. Bài viết giải thích cách ERP tập hợp chi phí theo lệnh sản xuất, phân bổ chi phí chung và chỉ ra chênh lệch giữa định mức và thực tế."
+    tags: "ERP, Giá thành sản phẩm, Sản xuất, Kế toán quản trị, Định mức"
+    figure:
+      type: layers
+      title: "Các lớp cấu thành giá thành sản phẩm trên ERP"
+      alt: "Sơ đồ các lớp tính giá thành sản phẩm trên ERP: dữ liệu định mức, chi phí trực tiếp theo lệnh sản xuất, phân bổ chi phí chung và phân tích chênh lệch"
+      caption: "Giá thành đáng tin cậy được xây từ dưới lên: định mức đúng, chi phí ghi nhận theo lệnh sản xuất, phân bổ có căn cứ và đối chiếu chênh lệch đều đặn."
+      items:
+        - { title: "Phân tích chênh lệch", text: "So sánh định mức và thực tế theo vật tư, nhân công, chi phí chung" }
+        - { title: "Phân bổ chi phí chung", text: "Khấu hao, điện, quản lý xưởng phân bổ theo tiêu thức có căn cứ" }
+        - { title: "Chi phí trực tiếp", text: "Vật tư xuất và giờ công ghi nhận theo từng lệnh sản xuất" }
+        - { title: "Dữ liệu định mức", text: "Định mức nguyên vật liệu, công đoạn, đơn giá chuẩn" }
+    body: |
+      Với doanh nghiệp sản xuất, câu hỏi "sản phẩm này thực sự tốn bao nhiêu để làm ra" quyết định giá bán, cơ cấu sản phẩm và cả chiến lược khách hàng. Thế nhưng ở nhiều nhà máy, giá thành vẫn được tính vào cuối tháng bằng bảng tính, dựa trên các tiêu thức phân bổ ít ai còn nhớ lý do. **Tính giá thành sản phẩm trên ERP** giúp chuyển con số này từ một ước tính cuối kỳ thành dữ liệu được tập hợp liên tục theo từng lệnh sản xuất.
+
+      Bài viết dành cho giám đốc nhà máy, giám đốc tài chính và kế toán giá thành. Nội dung tập trung vào cách tổ chức dữ liệu và quy trình để giá thành trên hệ thống đáng tin cậy, không đi sâu vào hạch toán chi tiết, vốn cần tuân thủ chế độ kế toán theo quy định hiện hành và nên được thống nhất với kế toán trưởng.
+
+      ![Sơ đồ các lớp tính giá thành sản phẩm trên ERP gồm dữ liệu định mức, chi phí trực tiếp, phân bổ chi phí chung và phân tích chênh lệch](/images/blog/product-costing-in-erp-vi.webp)
+
+      ## Vì sao giá thành tính bằng bảng tính thường sai
+
+      Những nguyên nhân phổ biến:
+
+      - **Định mức cũ:** bảng định mức nguyên vật liệu không được cập nhật khi thay đổi thiết kế, nhà cung cấp hoặc quy trình.
+      - **Xuất kho không gắn lệnh sản xuất:** vật tư được xuất "cho xưởng" chung chung, cuối tháng mới chia lại theo ước lượng.
+      - **Hao hụt và phế phẩm không được ghi nhận:** chi phí bị dồn vào sản phẩm đạt, làm méo giá thành từng mã.
+      - **Phân bổ chi phí chung theo một tiêu thức duy nhất:** ví dụ chia toàn bộ theo sản lượng, trong khi sản phẩm phức tạp tốn nhiều giờ máy hơn hẳn.
+      - **Số liệu đến quá muộn:** khi có giá thành tháng trước thì đơn hàng tháng này đã báo giá xong.
+
+      Kết quả là có những sản phẩm tưởng lãi nhưng thực ra lỗ, và ngược lại. Các quyết định về giá và cơ cấu sản phẩm vì thế dựa trên nền móng không vững.
+
+      ## Nền tảng dữ liệu: định mức và đơn giá chuẩn
+
+      ERP chỉ tính giá thành tốt khi dữ liệu nền được chuẩn hóa:
+
+      - **Định mức nguyên vật liệu (BOM):** mỗi thành phẩm, bán thành phẩm có danh sách vật tư và số lượng tiêu hao chuẩn, kèm tỷ lệ hao hụt cho phép.
+      - **Quy trình công nghệ (routing):** các công đoạn, máy hoặc tổ sản xuất thực hiện, thời gian chuẩn cho mỗi công đoạn.
+      - **Đơn giá chuẩn:** đơn giá vật tư, đơn giá giờ công, đơn giá giờ máy dùng để tính giá thành kế hoạch.
+      - **Phiên bản và hiệu lực:** khi định mức thay đổi, hệ thống giữ lịch sử để so sánh và truy vết.
+
+      Định mức cũng là đầu vào cho lập kế hoạch nhu cầu vật tư, như trình bày trong bài [lập kế hoạch sản xuất trên hệ thống](/vi/kien-thuc/lap-ke-hoach-san-xuat). Vì vậy đầu tư làm sạch định mức mang lại lợi ích kép.
+
+      Cần phân rõ người chịu trách nhiệm. Phòng kỹ thuật hoặc công nghệ thường sở hữu định mức và quy trình công nghệ, phòng mua hàng đề xuất đơn giá vật tư chuẩn, còn phòng tài chính duyệt các đơn giá dùng để tính giá thành. Định mức không có người sở hữu sẽ lặng lẽ lỗi thời, và mọi con số giá thành xây trên nó đều sai theo.
+
+      ## Tập hợp chi phí theo lệnh sản xuất
+
+      Lệnh sản xuất là "thùng chứa" chi phí. Mọi khoản chi phí trực tiếp đều nên gắn vào lệnh:
+
+      1. **Nguyên vật liệu:** phiếu xuất kho được lập từ lệnh sản xuất, theo định mức; xuất vượt định mức cần lý do và phê duyệt; vật tư thừa được nhập trả lại kho.
+      2. **Nhân công trực tiếp:** giờ công được ghi nhận theo lệnh và công đoạn, qua bảng chấm công sản xuất hoặc thiết bị tại xưởng.
+      3. **Giờ máy:** thời gian chạy máy theo lệnh, làm căn cứ phân bổ khấu hao và năng lượng.
+      4. **Sản lượng hoàn thành và phế phẩm:** báo cáo hoàn thành ghi rõ số đạt, số hỏng, số làm lại. Dữ liệu này nên liên thông với [quản lý chất lượng sản xuất](/vi/kien-thuc/quan-ly-chat-luong-san-xuat).
+      5. **Sản phẩm dở dang:** cuối kỳ, lệnh chưa hoàn thành được đánh giá dở dang theo phương pháp doanh nghiệp đã chọn.
+
+      ## Phân bổ chi phí sản xuất chung
+
+      Chi phí chung như khấu hao, điện, nước, lương quản lý xưởng, bảo trì không gắn trực tiếp với một lệnh, nên phải phân bổ. Lựa chọn tiêu thức ảnh hưởng mạnh đến giá thành từng sản phẩm:
+
+      | Loại chi phí chung | Tiêu thức gợi ý | Lưu ý |
+      |---|---|---|
+      | Khấu hao máy móc | Giờ máy theo lệnh | Cần ghi nhận giờ máy đủ tin cậy |
+      | Điện năng | Giờ máy hoặc công suất thiết bị | Với xưởng có đồng hồ riêng, phân bổ theo xưởng trước |
+      | Lương quản lý xưởng | Giờ công trực tiếp | Đơn giản, dễ giải thích |
+      | Bảo trì, sửa chữa | Giờ máy hoặc theo dây chuyền | Tách chi phí sửa chữa lớn để xem xét riêng |
+      | Kiểm tra chất lượng | Số lô hoặc số lần kiểm | Phù hợp khi sản phẩm cần kiểm tra khác nhau |
+
+      Nguyên tắc chung: tiêu thức phải phản ánh nguyên nhân phát sinh chi phí và lấy được từ dữ liệu có sẵn trên hệ thống. Tiêu thức hoàn hảo nhưng không ai ghi nhận được thì vô dụng.
+
+      ## Giá thành kế hoạch, giá thành thực tế và phân tích chênh lệch
+
+      ERP cho phép tính hai con số song song:
+
+      - **Giá thành kế hoạch (chuẩn):** từ định mức và đơn giá chuẩn, dùng để báo giá và lập ngân sách.
+      - **Giá thành thực tế:** từ chi phí thực tế tập hợp theo lệnh và phân bổ cuối kỳ.
+
+      Giá trị thật nằm ở **chênh lệch giữa hai con số**. Chênh lệch nên được tách theo nguyên nhân:
+
+      - Chênh lệch giá vật tư: mua đắt hay rẻ hơn đơn giá chuẩn.
+      - Chênh lệch lượng vật tư: dùng nhiều hay ít hơn định mức, do hao hụt, phế phẩm hay định mức sai.
+      - Chênh lệch hiệu suất nhân công và máy: thời gian thực tế so với thời gian chuẩn.
+      - Chênh lệch chi phí chung: chi phí thực tế so với dự toán, và sản lượng thực tế so với công suất kế hoạch.
+
+      Ví dụ, một xưởng thấy chênh lệch lượng vật tư lớn ở một dòng sản phẩm. Khi truy về từng lệnh, có thể phát hiện một máy cắt cũ gây phế phẩm cao, hoặc định mức chưa cập nhật sau khi đổi quy cách nguyên liệu. Đó là thông tin hành động được, khác hẳn một con số giá thành bình quân cuối tháng.
+
+      ## Lộ trình triển khai thực tế
+
+      - **Bước 1:** chuẩn hóa mã vật tư, định mức và quy trình công nghệ cho nhóm sản phẩm chủ lực.
+      - **Bước 2:** bắt buộc xuất kho và báo cáo hoàn thành theo lệnh sản xuất.
+      - **Bước 3:** ghi nhận giờ công, giờ máy theo lệnh, bắt đầu bằng công đoạn chiếm nhiều chi phí nhất.
+      - **Bước 4:** thống nhất tiêu thức phân bổ với kế toán trưởng, chạy song song với cách tính cũ ít nhất một kỳ để so sánh.
+      - **Bước 5:** đưa báo cáo chênh lệch vào cuộc họp giao ban sản xuất hằng tháng.
+
+      Doanh nghiệp có thể tham khảo thêm cách xFlow AI tiếp cận ngành [sản xuất](/vi/nganh-nghe/san-xuat) và [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep).
+
+      ## Câu hỏi thường gặp
+
+      ### Nên dùng giá thành chuẩn hay giá thành thực tế?
+
+      Hai con số bổ trợ nhau. Giá thành chuẩn dùng cho báo giá và kiểm soát; giá thành thực tế dùng cho sổ sách và đánh giá hiệu quả. Phương pháp ghi sổ cần tuân thủ chế độ kế toán theo quy định hiện hành.
+
+      ### Doanh nghiệp sản xuất theo đơn hàng tính giá thành thế nào?
+
+      Mỗi đơn hàng hoặc mỗi lệnh sản xuất là một đối tượng tập hợp chi phí riêng. ERP giúp so sánh giá thành thực tế với giá đã báo cho khách, từ đó cải thiện báo giá lần sau.
+
+      ### Bao lâu nên rà soát định mức một lần?
+
+      Nên rà soát khi thay đổi thiết kế, nguyên liệu, nhà cung cấp hoặc khi chênh lệch lượng vật tư vượt ngưỡng doanh nghiệp đặt ra, cộng thêm một lần rà soát tổng thể định kỳ.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một dòng sản phẩm chủ lực, so sánh giá thành đang dùng với chi phí thực tế của vài lệnh sản xuất gần nhất, và xem chênh lệch đến từ đâu. Nếu cần hỗ trợ thiết kế mô hình giá thành trên hệ thống, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) với xFlow AI.
+  en:
+    slug: product-costing-in-erp
+    title: "Product costing in ERP for manufacturers: from bills of materials to variance analysis"
+    seoTitle: "Product costing in ERP for manufacturers"
+    seoDescription: "Product costing in ERP: bills of materials, costs per production order, overhead allocation and variance analysis so manufacturers can price with confidence."
+    summary: "Wrong product costs lead to wrong prices and wrong decisions. How ERP collects costs by production order, allocates overhead and shows the gap between standard and actual."
+    tags: "ERP, Product costing, Manufacturing, Management accounting, Bill of materials"
+    figure:
+      type: layers
+      title: "The layers of product costing in ERP"
+      alt: "Layered diagram of product costing in ERP: standards data, direct costs by production order, overhead allocation and variance analysis"
+      caption: "Reliable product cost is built from the bottom up: accurate standards, costs captured per order, sound allocation and regular variance review."
+      items:
+        - { title: "Variance analysis", text: "Standard versus actual for materials, labor and overhead" }
+        - { title: "Overhead allocation", text: "Depreciation, power and plant management allocated on sound drivers" }
+        - { title: "Direct costs", text: "Materials issued and hours booked against each production order" }
+        - { title: "Standards data", text: "Bills of materials, routings and standard rates" }
+    body: |
+      For manufacturers, the question "what does this product really cost to make?" drives pricing, product mix and even customer strategy. Yet in many plants, costs are still worked out at month end in spreadsheets, using allocation keys nobody can fully explain. **Product costing in ERP** turns that number from a period-end estimate into data collected continuously against each production order.
+
+      This article is for plant managers, CFOs and cost accountants. It focuses on organizing data and processes so system costs can be trusted. It does not cover detailed bookkeeping, which must follow the accounting regime under current regulations and should be agreed with your chief accountant.
+
+      ![Layered diagram of product costing in ERP showing standards data, direct costs, overhead allocation and variance analysis](/images/blog/product-costing-in-erp-en.webp)
+
+      ## Why spreadsheet costing is often wrong
+
+      Common causes:
+
+      - **Outdated standards:** bills of materials are not updated when designs, suppliers or processes change.
+      - **Materials issued without a production order:** stock goes "to the shop floor" and is split by estimate at month end.
+      - **Scrap and losses not recorded:** costs pile onto good output and distort each item's cost.
+      - **One allocation key for everything:** overhead split purely by volume, even though complex products use far more machine time.
+      - **Data arrives too late:** by the time last month's cost is known, this month's quotes have already gone out.
+
+      The result: some products look profitable but lose money, and vice versa, so pricing and mix decisions rest on weak foundations.
+
+      ## The foundation: standards and rates
+
+      ERP can only cost well when the underlying data is clean:
+
+      - **Bills of materials:** each finished and semi-finished item lists its components and standard quantities, with allowed loss.
+      - **Routings:** operations, the machine or work center performing them and standard time for each.
+      - **Standard rates:** material prices, labor hour rates and machine hour rates used for planned cost.
+      - **Versions and validity dates:** when a standard changes, history is kept for comparison and traceability.
+
+      Bills of materials also feed material planning, as explained in [production planning for manufacturers](/en/insights/production-planning-for-manufacturers), so cleaning them up pays off twice.
+
+      Assign clear ownership too. Engineering or technology usually owns bills of materials and routings, purchasing proposes standard material prices, and finance approves the rates used for costing. When nobody owns a standard, it quietly drifts out of date and every cost built on it inherits the error.
+
+      ## Collecting costs by production order
+
+      The production order is the container for cost. Every direct cost should attach to it:
+
+      1. **Materials:** issues are created from the order based on the bill of materials; over-issues need a reason and approval; leftovers are returned to stock.
+      2. **Direct labor:** hours are booked by order and operation through shop-floor time recording.
+      3. **Machine time:** run time per order, used to allocate depreciation and energy.
+      4. **Output and scrap:** completion reports record good, scrapped and reworked quantities. This should connect with [manufacturing quality control](/en/insights/manufacturing-quality-control).
+      5. **Work in progress:** open orders at period end are valued using the method your company has chosen.
+
+      ## Allocating production overhead
+
+      Overhead such as depreciation, utilities, plant management salaries and maintenance cannot be traced to a single order, so it must be allocated. The choice of driver strongly affects each product's cost:
+
+      | Overhead type | Suggested driver | Note |
+      |---|---|---|
+      | Machine depreciation | Machine hours per order | Requires reliable machine time capture |
+      | Electricity | Machine hours or equipment rating | With separate meters, allocate by workshop first |
+      | Plant management salaries | Direct labor hours | Simple and easy to explain |
+      | Maintenance and repairs | Machine hours or by line | Treat major repairs separately |
+      | Quality inspection | Number of batches or inspections | Useful when products need different testing |
+
+      The rule of thumb: a driver should reflect what causes the cost and be available from data already in the system. A perfect driver that nobody records is useless.
+
+      ## Standard cost, actual cost and variance analysis
+
+      ERP can calculate two numbers side by side:
+
+      - **Standard cost**, from bills of materials and standard rates, used for quoting and budgeting.
+      - **Actual cost**, from costs collected by order plus period-end allocation.
+
+      The real value lies in **the gap between them**, broken down by cause:
+
+      - Material price variance: buying above or below the standard price.
+      - Material usage variance: using more or less than standard because of scrap, losses or wrong standards.
+      - Labor and machine efficiency variance: actual time against standard time.
+      - Overhead variance: actual spending against budget, and actual volume against planned capacity.
+
+      For example, a workshop sees a large material usage variance on one product line. Drilling into individual orders might reveal an old cutting machine producing high scrap, or a standard that was never updated after a change in raw material specification. That is actionable information, unlike an average cost figure at month end.
+
+      ## A practical rollout path
+
+      - **Step 1:** standardize item codes, bills of materials and routings for the main product families.
+      - **Step 2:** make material issues and completion reports mandatory against production orders.
+      - **Step 3:** capture labor and machine hours by order, starting with the most expensive operations.
+      - **Step 4:** agree allocation drivers with the chief accountant and run them in parallel with the old method for at least one period.
+      - **Step 5:** bring the variance report into the monthly production review.
+
+      See how xFlow AI approaches [manufacturing](/en/industries/manufacturing) and [enterprise ERP](/en/solutions/enterprise-erp) for more context.
+
+      ## Frequently asked questions
+
+      ### Should we use standard or actual costing?
+
+      They complement each other. Standard cost supports quoting and control; actual cost supports the books and performance review. The bookkeeping method must follow the accounting regime under current regulations.
+
+      ### How does costing work for make-to-order production?
+
+      Each customer order or production order is its own cost object. ERP lets you compare actual cost with the price quoted to the customer and improve the next quote.
+
+      ### How often should standards be reviewed?
+
+      Whenever designs, materials or suppliers change, or when usage variance exceeds a threshold you set, plus a regular full review.
+
+      ## Next steps
+
+      Pick one key product line, compare the cost you currently use with the actual cost of a few recent production orders, and see where the gap comes from. If you need help designing a costing model in your system, [book a consultation](/en/consultation) with xFlow AI.
