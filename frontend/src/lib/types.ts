@@ -6,6 +6,7 @@ export interface SectionItem {
   subtitle?: string
   description?: string
   link?: string
+  image?: string
   tags?: string[]
 }
 export interface SectionButton {

@@ -132,6 +132,7 @@ function Features({ s, tone }: SP) {
   const v = s.variant ?? 'cards'
   const items = s.items ?? []
   const cols = items.length === 4 || items.length === 8 ? 'lg:grid-cols-4' : items.length === 2 ? 'lg:grid-cols-2' : 'lg:grid-cols-3'
+  const withImages = items.some((it) => it.image)
   return (
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
@@ -164,6 +165,22 @@ function Features({ s, tone }: SP) {
           {items.map((it, i) => {
             const inner = (
               <>
+                {it.image ? (
+                  <img
+                    src={it.image}
+                    alt={it.title ?? ''}
+                    loading="lazy"
+                    decoding="async"
+                    width={800}
+                    height={600}
+                    className="-mx-6 -mt-6 mb-5 aspect-[4/3] w-[calc(100%+3rem)] max-w-none rounded-t-2xl bg-white object-contain"
+                  />
+                ) : withImages ? (
+                  // keep cards aligned when only some items have a photo
+                  <div className="-mx-6 -mt-6 mb-5 flex aspect-[4/3] w-[calc(100%+3rem)] items-center justify-center rounded-t-2xl bg-brand-gradient-soft" aria-hidden="true">
+                    <Icon name={it.icon} className="h-20 w-20 text-cobalt-300" />
+                  </div>
+                ) : null}
                 <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-gradient text-white shadow-glow">
                   <Icon name={it.icon} className="h-6 w-6" />
                 </span>

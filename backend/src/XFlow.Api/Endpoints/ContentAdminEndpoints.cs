@@ -178,10 +178,18 @@ public static class ContentAdminEndpoints
         return SafeLinkPrefixes.Any(p => link.StartsWith(p, StringComparison.OrdinalIgnoreCase)) && !link.StartsWith("//") ? link : null;
     }
 
+    /// <summary>Image sources: only site-relative paths or https URLs.</summary>
+    public static string? SafeImage(string? src)
+    {
+        if (string.IsNullOrWhiteSpace(src)) return null;
+        src = src.Trim();
+        return (src.StartsWith('/') && !src.StartsWith("//")) || src.StartsWith("https://", StringComparison.OrdinalIgnoreCase) ? src : null;
+    }
+
     private static List<Section> CleanSections(List<Section>? sections) =>
         (sections ?? []).Where(s => Section.Types.Contains(s.Type)).Select(s => s with
         {
-            Items = s.Items?.Select(i => i with { Link = SafeLink(i.Link) }).ToList(),
+            Items = s.Items?.Select(i => i with { Link = SafeLink(i.Link), Image = SafeImage(i.Image) }).ToList(),
             Buttons = s.Buttons?.Select(b => b with { Link = SafeLink(b.Link) }).ToList(),
         }).ToList();
 

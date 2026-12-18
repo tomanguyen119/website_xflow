@@ -85,9 +85,9 @@
         title: "Giải thưởng và ghi nhận"
         subtitle: "Các giải thưởng dành cho nền tảng quản lý nhân sự HrOnline."
         items:
-          - { icon: medal, title: "Sao Khuê 2022", subtitle: "2022", description: "Giải thưởng Sao Khuê 2022 do Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA) tổ chức tại Hà Nội, trao cho sản phẩm Nền tảng quản lý nhân sự HrOnline." }
+          - { icon: medal, title: "Sao Khuê 2022", subtitle: "2022", image: /images/awards/sao-khue-2022.webp, description: "Giải thưởng Sao Khuê 2022 do Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA) tổ chức tại Hà Nội, trao cho sản phẩm Nền tảng quản lý nhân sự HrOnline." }
           - { icon: trophy, title: "Thương hiệu hàng đầu Việt Nam 2021", subtitle: "2021", description: "Giải thưởng tại chương trình \"Thương hiệu hàng đầu Việt Nam – Vietnam Top Brand 2021\" do Asia Business Center tổ chức." }
-          - { icon: award, title: "Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng", subtitle: "2020", description: "Do Viện Khảo sát đánh giá, Liên hiệp Khoa học Phát triển Doanh nghiệp Việt Nam và Công ty Cổ phần Tư vấn và Đất Việt Media tổ chức trao tặng." }
+          - { icon: award, title: "Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng", subtitle: "2020", image: /images/awards/top-10-thuong-hieu-uy-tin-2020.webp, description: "Do Viện Khảo sát đánh giá, Liên hiệp Khoa học Phát triển Doanh nghiệp Việt Nam và Công ty Cổ phần Tư vấn và Đất Việt Media tổ chức trao tặng." }
       - type: features
         eyebrow: "DEVELOPMENT PHILOSOPHY"
         title: "Triết lý phát triển"
@@ -187,9 +187,9 @@
         title: "Awards and recognition"
         subtitle: "Awards received by the HrOnline HR management platform."
         items:
-          - { icon: medal, title: "Sao Khue 2022", subtitle: "2022", description: "The Sao Khue 2022 award, organized by the Vietnam Software and IT Services Association (VINASA) in Hanoi, for the HrOnline HR management platform." }
+          - { icon: medal, title: "Sao Khue 2022", subtitle: "2022", image: /images/awards/sao-khue-2022.webp, description: "The Sao Khue 2022 award, organized by the Vietnam Software and IT Services Association (VINASA) in Hanoi, for the HrOnline HR management platform." }
           - { icon: trophy, title: "Vietnam Top Brand 2021", subtitle: "2021", description: "Awarded at the \"Vietnam Top Brand 2021\" program organized by Asia Business Center." }
-          - { icon: award, title: "Top 10 Reputable Brands – Quality Products – Trusted Services", subtitle: "2020", description: "Presented by the Survey and Evaluation Institute, the Vietnam Union of Science for Enterprise Development and Dat Viet Media Consulting JSC." }
+          - { icon: award, title: "Top 10 Reputable Brands – Quality Products – Trusted Services", subtitle: "2020", image: /images/awards/top-10-thuong-hieu-uy-tin-2020.webp, description: "Presented by the Survey and Evaluation Institute, the Vietnam Union of Science for Enterprise Development and Dat Viet Media Consulting JSC." }
       - type: features
         eyebrow: "DEVELOPMENT PHILOSOPHY"
         title: "How we build"

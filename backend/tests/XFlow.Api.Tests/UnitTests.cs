@@ -52,6 +52,15 @@ public class SecurityTests
     [InlineData("tel:0900000000", "tel:0900000000")]
     public void SafeLink_blocks_script_urls(string input, string? expected) => Assert.Equal(expected, ContentAdminEndpoints.SafeLink(input));
 
+    [Theory]
+    [InlineData("/images/awards/sao-khue-2022.webp", "/images/awards/sao-khue-2022.webp")]
+    [InlineData("https://cdn.example.com/a.webp", "https://cdn.example.com/a.webp")]
+    [InlineData("javascript:alert(1)", null)]
+    [InlineData("//evil.example/a.png", null)]
+    [InlineData("http://insecure.example/a.png", null)]
+    [InlineData("data:image/png;base64,AAAA", null)]
+    public void SafeImage_allows_only_site_paths_and_https(string input, string? expected) => Assert.Equal(expected, ContentAdminEndpoints.SafeImage(input));
+
     [Fact]
     public void File_signatures_must_match_extension()
     {

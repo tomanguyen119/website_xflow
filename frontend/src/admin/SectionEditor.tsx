@@ -226,6 +226,7 @@ function ItemsEditor({ items, onChange }: { items: SectionItem[]; onChange: (v: 
             <Textarea rows={2} className="sm:col-span-2" placeholder={L('Mô tả', 'Description')} value={it.description ?? ''} onChange={(e) => set(i, 'description', e.target.value)} />
             <div className="space-y-2 sm:col-span-2">
               <Input placeholder={L('Liên kết (/vi/..., https://...)', 'Link (/en/..., https://...)')} value={it.link ?? ''} onChange={(e) => set(i, 'link', e.target.value)} />
+              <Input placeholder={L('Ảnh (/uploads/..., /images/...)', 'Image (/uploads/..., /images/...)')} value={it.image ?? ''} onChange={(e) => set(i, 'image', e.target.value)} />
               <Input placeholder={L('Thẻ, cách nhau bằng dấu phẩy', 'Tags, comma separated')} value={(it.tags ?? []).join(', ')} onChange={(e) => set(i, 'tags', e.target.value)} />
             </div>
           </div>

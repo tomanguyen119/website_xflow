@@ -119,6 +119,8 @@ public sealed record SectionItem
     public string? Subtitle { get; init; }
     public string? Description { get; init; }
     public string? Link { get; init; }
+    /// <summary>Optional image (site-relative path or https URL), e.g. an award photo.</summary>
+    public string? Image { get; init; }
     public List<string>? Tags { get; init; }
 }
 
