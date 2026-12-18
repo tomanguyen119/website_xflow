@@ -38,6 +38,8 @@ builder.Services.ConfigureHttpJsonOptions(o =>
 {
     o.SerializerOptions.DefaultIgnoreCondition = Json.Options.DefaultIgnoreCondition;
     o.SerializerOptions.Encoder = Json.Options.Encoder;
+    // Dapper dynamic rows serialize as dictionaries: keep their keys camelCase like typed DTOs.
+    o.SerializerOptions.DictionaryKeyPolicy = System.Text.Json.JsonNamingPolicy.CamelCase;
 });
 
 // --- Authentication: HttpOnly cookie, SameSite=Strict, plus antiforgery header for CMS writes
