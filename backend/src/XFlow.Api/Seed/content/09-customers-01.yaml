@@ -26,12 +26,14 @@
       items:
         - { title: "Xác định bài toán", text: "Lương, thưởng, hợp đồng, bảo hiểm, đánh giá cần được tự động hóa" }
         - { title: "Nghiên cứu giải pháp", text: "Hơn 2 năm tìm hiểu, đánh giá các giải pháp phù hợp" }
-        - { title: "Chọn đối tác DX07", text: "Ban Chuyển đổi số lựa chọn đơn vị triển khai HrOnline" }
+        - { title: "Chọn đối tác DX07", text: "Ban Chuyển đổi số lựa chọn xFlow AI triển khai HrOnline" }
         - { title: "Khởi động dự án", text: "Lễ khởi động ngày 01/10/2024, giới thiệu lộ trình triển khai" }
     body: |
       Ngày 01/10/2024, Công ty CP Kinh doanh Khí miền Nam (Gas South) chính thức khởi động dự án triển khai **phần mềm quản lý nhân sự HrOnline**. Theo câu chuyện được chia sẻ trên hronline.vn năm 2025, đây là một bước trong hành trình chuyển đổi số của Gas South, với mục tiêu tối ưu hóa các quy trình quản lý nhân sự và nâng cao hiệu quả vận hành.
 
       Bài viết dưới đây tóm lược bối cảnh của Gas South, bài toán nhân sự mà doanh nghiệp nêu ra, phạm vi giải pháp HrOnline được mô tả trong dự án, đồng thời rút ra một số gợi ý chung cho các doanh nghiệp năng lượng và sản xuất có đội ngũ làm việc phân tán ở nhiều tỉnh thành.
+
+      HrOnline là giải pháp quản trị nhân sự của xFlow AI.
 
       ![Sơ đồ bốn bước dẫn đến dự án HrOnline của Gas South: xác định bài toán, nghiên cứu giải pháp, chọn đối tác DX07 và khởi động dự án](/images/customers/gas-south-vi.webp)
 
@@ -61,9 +63,9 @@
 
       ## Hành trình lựa chọn giải pháp
 
-      Theo câu chuyện được chia sẻ, Ban Chuyển đổi số của Gas South đã dành hơn 2 năm nghiên cứu, tìm kiếm giải pháp phù hợp trước khi lựa chọn đơn vị triển khai dự án *Phần mềm quản lý nhân sự* (mã dự án DX07). Mục tiêu của dự án là tự động hóa quy trình và tối ưu hóa công tác quản lý nhân sự.
+      Theo câu chuyện được chia sẻ, Ban Chuyển đổi số của Gas South đã dành hơn 2 năm nghiên cứu, tìm kiếm giải pháp phù hợp trước khi lựa chọn xFlow AI làm đối tác triển khai dự án *Phần mềm quản lý nhân sự* (mã dự án DX07). Mục tiêu của dự án là tự động hóa quy trình và tối ưu hóa công tác quản lý nhân sự.
 
-      Tại lễ khởi động, đại diện đơn vị triển khai đã giới thiệu tổng quan lộ trình triển khai và các lợi ích mà Gas South kỳ vọng nhận được khi sử dụng HrOnline, kèm cam kết hỗ trợ doanh nghiệp trong từng giai đoạn của dự án.
+      Tại lễ khởi động, đại diện xFlow AI đã giới thiệu tổng quan lộ trình triển khai và các lợi ích mà Gas South kỳ vọng nhận được khi sử dụng HrOnline, kèm cam kết hỗ trợ doanh nghiệp trong từng giai đoạn của dự án.
 
       ## Giải pháp HrOnline cho Gas South
 
@@ -137,12 +139,14 @@
       items:
         - { title: "Define the problem", text: "Payroll, bonuses, contracts, insurance and reviews needed automation" }
         - { title: "Research solutions", text: "More than two years spent looking for a suitable solution" }
-        - { title: "Choose a DX07 partner", text: "The Digital Transformation Board selected an HrOnline implementer" }
+        - { title: "Choose a DX07 partner", text: "The Digital Transformation Board selected xFlow AI to roll out HrOnline" }
         - { title: "Kick off the project", text: "Kickoff on 1 October 2024 with an overview of the rollout roadmap" }
     body: |
       On 1 October 2024, Southern Gas Trading JSC (Gas South) officially kicked off a project to implement the **HrOnline HR management software**. In the story published on hronline.vn in 2025, the project is described as a step in Gas South's digital transformation, aimed at streamlining HR processes and improving operational efficiency.
 
       This case study summarizes who Gas South is, the HR problem the company set out to solve, the scope of the HrOnline solution described for the project, and some general takeaways for energy and manufacturing companies with a workforce spread across many provinces.
+
+      HrOnline is xFlow AI's HR management solution.
 
       ![Four-step diagram of Gas South's path to HrOnline: define the problem, research solutions, choose a DX07 partner and kick off the project](/images/customers/gas-south-en.webp)
 
@@ -172,9 +176,9 @@
 
       ## Choosing a solution
 
-      The published story notes that Gas South's Digital Transformation Board spent more than two years researching and looking for a suitable solution before selecting an implementation partner for its *HR Management Software* project (project code DX07). The aim was to automate processes and improve HR management.
+      The published story notes that Gas South's Digital Transformation Board spent more than two years researching and looking for a suitable solution before selecting xFlow AI as the implementation partner for its *HR Management Software* project (project code DX07). The aim was to automate processes and improve HR management.
 
-      At the kickoff ceremony, representatives of the implementation team presented an overview of the rollout roadmap and the benefits Gas South expected from HrOnline, and committed to supporting the company through each phase of the project.
+      At the kickoff ceremony, representatives of xFlow AI presented an overview of the rollout roadmap and the benefits Gas South expected from HrOnline, and committed to supporting the company through each phase of the project.
 
       ## The HrOnline solution
 
@@ -268,6 +272,8 @@
 
       Bài viết dưới đây tóm lược hồ sơ doanh nghiệp, các vấn đề nhân sự được nêu trong câu chuyện gốc, cách các phân hệ HrOnline tương ứng với từng vấn đề, cùng một số gợi ý chung cho các doanh nghiệp phân phối trong ngành y tế.
 
+      HrOnline là giải pháp quản trị nhân sự của xFlow AI.
+
       ![Sơ đồ bốn lớp phân hệ HrOnline cho VT Healthcare gồm C&B, tuyển dụng, đánh giá hiệu suất và quản lý đào tạo](/images/customers/vt-healthcare-vi.webp)
 
       ## Về VT Healthcare
@@ -307,7 +313,7 @@
 
       ## Giá trị ghi nhận
 
-      Theo câu chuyện được chia sẻ, giải pháp HrOnline giúp VT Healthcare tối ưu hóa quy trình và nâng cao chất lượng đội ngũ, đáp ứng tiêu chuẩn cao của ngành y tế. Bài viết đánh giá đây là một bước tiến trong việc số hóa quản lý nhân sự ngành y tế.
+      Theo câu chuyện được chia sẻ, giải pháp HrOnline giúp VT Healthcare tối ưu hóa quy trình và nâng cao chất lượng đội ngũ, đáp ứng tiêu chuẩn cao của ngành y tế. Bài viết đánh giá sự hợp tác giữa xFlow AI và VT Healthcare là một bước tiến trong việc số hóa quản lý nhân sự ngành y tế.
 
       Câu chuyện gốc không công bố số liệu định lượng về kết quả. Khi tự đánh giá một dự án tương tự, doanh nghiệp có thể theo dõi các chỉ số nội bộ như thời gian chốt lương, số lần điều chỉnh bảng lương hoặc thời gian tuyển cho các vị trí chuyên môn.
 
@@ -362,6 +368,8 @@
 
       This case study summarizes the company profile, the HR problems described in the original story, how HrOnline modules map to each of them, and some general takeaways for distributors in the healthcare sector.
 
+      HrOnline is xFlow AI's HR management solution.
+
       ![Layered diagram of HrOnline modules for VT Healthcare: C&B, recruitment, performance reviews and training management](/images/customers/vt-healthcare-en.webp)
 
       ## About VT Healthcare
@@ -401,7 +409,7 @@
 
       ## Reported value
 
-      The published story states that HrOnline helped VT Healthcare streamline its processes and raise the quality of its team in line with the high standards of the healthcare sector, and presents the collaboration as a step forward in digitizing HR in healthcare.
+      The published story states that HrOnline helped VT Healthcare streamline its processes and raise the quality of its team in line with the high standards of the healthcare sector, and presents the collaboration between xFlow AI and VT Healthcare as a step forward in digitizing HR in healthcare.
 
       The original story does not publish quantitative results. When evaluating a similar project, a company can track its own internal indicators, such as payroll closing time, the number of payroll corrections or time-to-hire for specialist roles.
 
@@ -468,6 +476,8 @@
       White Palace là thương hiệu trong lĩnh vực tổ chức hội nghị và sự kiện tại Việt Nam, gắn bó với ngành dịch vụ từ năm 2007. Câu chuyện được chia sẻ trên hronline.vn mô tả bài toán **quản lý đào tạo nhân viên** của White Palace và cách các tính năng đào tạo của **HrOnline** được đề xuất để giải quyết bài toán này, từ xây dựng khóa học theo từng loại hình dịch vụ đến E-learning và kiểm tra trực tuyến.
 
       Bài viết dưới đây tóm lược bối cảnh, các thách thức đào tạo được nêu trong câu chuyện gốc, giải pháp tương ứng và một số gợi ý chung cho doanh nghiệp hội nghị, sự kiện và nhà hàng khách sạn.
+
+      HrOnline là giải pháp quản trị nhân sự của xFlow AI.
 
       ![Sơ đồ bốn lớp quản lý đào tạo HrOnline cho White Palace: khóa học theo dịch vụ, E-learning đa thiết bị, kiểm tra trực tuyến và báo cáo](/images/customers/white-palace-vi.webp)
 
@@ -558,6 +568,8 @@
       White Palace is a conventions and events brand in Vietnam that has been in the service industry since 2007. The story published on hronline.vn describes White Palace's **employee training management** challenge and how **HrOnline** training features are positioned to address it, from service-specific courses to e-learning and online assessments.
 
       This case study summarizes the background, the training challenges described in the original story, the matching solution and some general takeaways for conference, event and hospitality businesses.
+
+      HrOnline is xFlow AI's HR management solution.
 
       ![Layered diagram of HrOnline training management for White Palace: service-specific courses, multi-device e-learning, online tests and reports](/images/customers/white-palace-en.webp)
 
@@ -662,6 +674,8 @@
 
       Bài viết dưới đây tóm lược bối cảnh của Jumbo Seafood Việt Nam, các vấn đề nhân sự được nêu trong câu chuyện gốc, giải pháp tương ứng và một số gợi ý chung cho doanh nghiệp F&B.
 
+      HrOnline là giải pháp quản trị nhân sự của xFlow AI.
+
       ![Sơ đồ bốn bước HrOnline cho Jumbo Seafood: thiết lập ca, xoay và đổi ca, tính lương tự động và báo cáo tổng hợp](/images/customers/jumbo-seafood-vi.webp)
 
       ## Về Jumbo Seafood Việt Nam
@@ -755,6 +769,8 @@
       Jumbo Seafood Vietnam is an exclusive seafood restaurant brand from Singapore, known for its chili crab and black pepper crab. The story published on hronline.vn describes the restaurant's **shift, attendance and payroll** challenges and how **HrOnline software** supports flexible shift management, automated payroll and staff reviews.
 
       This case study summarizes the background, the HR problems described in the original story, the matching solution and some general takeaways for food and beverage businesses.
+
+      HrOnline is xFlow AI's HR management solution.
 
       ![Four-step HrOnline diagram for Jumbo Seafood: set up shifts, rotate and swap shifts, automated payroll and summary reports](/images/customers/jumbo-seafood-en.webp)
 
@@ -864,6 +880,8 @@
 
       Bài viết dưới đây tóm lược bối cảnh, các thách thức được nêu trong câu chuyện gốc, giải pháp tương ứng và một số gợi ý chung cho doanh nghiệp giải trí, dịch vụ có nhu cầu tuyển dụng thường xuyên.
 
+      HrOnline là giải pháp quản trị nhân sự của xFlow AI.
+
       ![Sơ đồ năm bước tuyển dụng HrOnline cho Lucky Zone: đăng tin, sàng lọc hồ sơ, phỏng vấn, thông báo kết quả, hồ sơ và đào tạo](/images/customers/lucky-zone-vi.webp)
 
       ## Về Lucky Zone
@@ -952,6 +970,8 @@
       Lucky Zone is an entertainment brand founded in the 2000s, starting as a nightclub in Saigon and expanding from there. The story published on hronline.vn describes Lucky Zone's **recruitment management** challenge amid high staff turnover, and how **HrOnline recruitment software** helps automate the process from job posting to result notification.
 
       This case study summarizes the background, the challenges described in the original story, the matching solution and some general takeaways for entertainment and service businesses that hire continuously.
+
+      HrOnline is xFlow AI's HR management solution.
 
       ![Five-step HrOnline recruitment diagram for Lucky Zone: job posting, CV screening, interviews, result notification, records and training](/images/customers/lucky-zone-en.webp)
 
