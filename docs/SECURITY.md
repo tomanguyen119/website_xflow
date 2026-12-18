@@ -5,7 +5,7 @@
 | Rủi ro | Biện pháp | Vị trí |
 |---|---|---|
 | SQL Injection | Mọi truy vấn qua Dapper với tham số. Không ghép chuỗi đầu vào vào SQL. Sắp xếp và lọc dùng whitelist. | `Data/`, `Endpoints/` |
-| XSS | React tự escape. Markdown render bằng `marked` rồi qua DOMPurify. Link trong CMS chỉ chấp nhận `/`, `#`, `https://`, `http://`, `mailto:`, `tel:` (chặn `javascript:` và `//host`). JSON nhúng vào HTML được escape `<`, `>`, `&`. Có CSP chặt. | `SafeLink`, `Seo/SpaHostMiddleware.cs`, `Infrastructure/SecurityHeaders.cs` |
+| XSS | React tự escape. Markdown render bằng `marked` rồi qua DOMPurify. Link trong CMS chỉ chấp nhận `/`, `#`, `https://`, `http://`, `mailto:`, `tel:` (chặn `javascript:`, `//host` và `/\host`). JSON nhúng vào HTML được escape `<`, `>`, `&`. Có CSP chặt. | `SafeLink`, `Seo/SpaHostMiddleware.cs`, `Infrastructure/SecurityHeaders.cs` |
 | CSRF | Cookie phiên `SameSite=Strict` và `HttpOnly`. Mọi thao tác ghi của CMS bắt buộc header `X-XSRF-TOKEN` (ASP.NET Antiforgery). | `Auth/AuthEndpoints.cs` |
 | Brute force | Khóa tài khoản 15 phút sau 5 lần đăng nhập sai. Rate limit theo IP: form 5/phút, đăng nhập 10/5 phút, API 600/phút. Form có honeypot và chặn gửi quá nhanh (< 2,5 giây). | `Program.cs`, `Leads/LeadService.cs` |
 | Mật khẩu | Băm bằng ASP.NET Identity `PasswordHasher` (PBKDF2). Tối thiểu 10 ký tự, có chữ hoa, chữ thường và số. | `Auth/` |
@@ -14,6 +14,9 @@
 | Audit | Ghi lại: đăng nhập (thành công/thất bại), thay đổi nội dung, publish, xóa, cài đặt, người dùng, phân quyền, lead. Mỗi lần lưu nội dung tạo một phiên bản có thể khôi phục. | `AuditLogs`, `ContentVersions` |
 | Secrets | Không có secret production trong repo. Dùng biến môi trường, `.env` (đã nằm trong gitignore) hoặc user-secrets. `appsettings.Development.json` chỉ chứa mật khẩu dev cho container local. | `.gitignore`, `.env.example` |
 | HTTP headers | HSTS (production), `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`, CSP. | `SecurityHeaders.cs` |
+| IP giả mạo | Chỉ tin header `X-Forwarded-For` từ reverse proxy đã khai báo (`ReverseProxy:KnownProxies` / `ReverseProxy:KnownNetworks`, mặc định chỉ loopback). Client không thể tự gửi `X-Forwarded-For` để né rate limit hoặc ghi sai IP vào audit. | `Program.cs` |
+| CSV injection | Ô CSV xuất lead bắt đầu bằng `=`, `+`, `-`, `@`, tab hoặc CR được thêm dấu `'` để Excel không chạy như công thức. | `Endpoints/LeadAdminEndpoints.cs` |
+| Thư viện | `npm audit` và `dotnet list package --vulnerable --include-transitive` không còn lỗ hổng đã biết (lần rà 12/2026). | `package.json`, `*.csproj` |
 | Webhook CRM | Payload ký HMAC-SHA256 bằng `webhook_secret`. Gửi qua outbox, có retry. | `Email/Outbox.cs` |
 
 ## Checklist vận hành
@@ -24,6 +27,7 @@
   ```bash
   docker compose pull db && docker compose build --pull app && docker compose up -d
   ```
+- Chạy lại `npm audit` (frontend) và `dotnet list package --vulnerable --include-transitive` (backend) mỗi tháng.
 - Xem **Nhật ký hệ thống** hằng tuần, chú ý các sự kiện `auth.login_failed`.
 
 ## Sao lưu

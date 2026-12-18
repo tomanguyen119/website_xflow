@@ -175,7 +175,8 @@ public static class ContentAdminEndpoints
     {
         if (string.IsNullOrWhiteSpace(link)) return null;
         link = link.Trim();
-        return SafeLinkPrefixes.Any(p => link.StartsWith(p, StringComparison.OrdinalIgnoreCase)) && !link.StartsWith("//") ? link : null;
+        // "//host" and "/\host" are protocol-relative in browsers, i.e. links to another site
+        return SafeLinkPrefixes.Any(p => link.StartsWith(p, StringComparison.OrdinalIgnoreCase)) && !link.StartsWith("//") && !link.StartsWith("/\\") ? link : null;
     }
 
     /// <summary>Image sources: only site-relative paths or https URLs.</summary>
@@ -183,7 +184,7 @@ public static class ContentAdminEndpoints
     {
         if (string.IsNullOrWhiteSpace(src)) return null;
         src = src.Trim();
-        return (src.StartsWith('/') && !src.StartsWith("//")) || src.StartsWith("https://", StringComparison.OrdinalIgnoreCase) ? src : null;
+        return (src.StartsWith('/') && !src.StartsWith("//") && !src.StartsWith("/\\")) || src.StartsWith("https://", StringComparison.OrdinalIgnoreCase) ? src : null;
     }
 
     private static List<Section> CleanSections(List<Section>? sections) =>

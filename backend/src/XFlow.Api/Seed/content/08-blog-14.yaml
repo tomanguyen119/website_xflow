@@ -1,0 +1,1238 @@
+- type: post
+  postKind: knowledge
+  key: blog-customer-segmentation
+  category: crm
+  date: "2026-02-17"
+  sort: 165
+  cover: /images/blog/customer-segmentation.webp
+  coverIcon: Target
+  vi:
+    slug: phan-khuc-khach-hang
+    title: "Phân khúc khách hàng từ dữ liệu CRM để bán hàng đúng trọng tâm"
+    seoTitle: "Phân khúc khách hàng từ dữ liệu CRM hiệu quả"
+    seoDescription: "Phân khúc khách hàng từ dữ liệu CRM: chọn tiêu chí phù hợp B2B, chuẩn bị dữ liệu, xây ma trận giá trị và tiềm năng, gắn hành động bán hàng cho từng nhóm."
+    summary: "Hướng dẫn phân khúc khách hàng dựa trên dữ liệu sẵn có trong CRM: tiêu chí nào phù hợp, dữ liệu cần làm sạch, cách lập ma trận phân nhóm và biến phân khúc thành hành động bán hàng."
+    tags: "Phân khúc khách hàng, CRM, Dữ liệu khách hàng, Chiến lược bán hàng"
+    figure:
+      type: steps
+      title: "5 bước phân khúc khách hàng từ dữ liệu CRM"
+      alt: "Sơ đồ 5 bước phân khúc khách hàng từ dữ liệu CRM: làm sạch dữ liệu, chọn tiêu chí, phân nhóm, gắn hành động, đo lường và điều chỉnh"
+      caption: "Phân khúc chỉ có giá trị khi mỗi nhóm có một cách tiếp cận riêng và được đo lường định kỳ."
+      items:
+        - { title: "Làm sạch dữ liệu", text: "Gộp trùng, chuẩn hóa ngành nghề, quy mô, khu vực, gắn doanh thu" }
+        - { title: "Chọn tiêu chí", text: "Đặc điểm doanh nghiệp, giá trị giao dịch, nhu cầu, giai đoạn" }
+        - { title: "Phân nhóm", text: "Lập ma trận giá trị hiện tại và tiềm năng, đặt tên dễ hiểu" }
+        - { title: "Gắn hành động", text: "Nhịp chăm sóc, kênh, sản phẩm, người phụ trách cho từng nhóm" }
+        - { title: "Đo và điều chỉnh", text: "Theo dõi doanh thu, tỷ lệ chốt theo nhóm, cập nhật định kỳ" }
+    body: |
+      Đội kinh doanh nào cũng có giới hạn thời gian. Khi mọi khách hàng được đối xử như nhau, nhân viên thường dành nhiều công sức cho khách dễ gọi nhất, chứ không phải khách mang lại giá trị lớn nhất. **Phân khúc khách hàng từ dữ liệu CRM** giúp doanh nghiệp chia danh sách khách hàng thành các nhóm có đặc điểm và nhu cầu giống nhau, để quyết định nên đầu tư thời gian, ưu đãi và nguồn lực vào đâu.
+
+      Bài viết tập trung vào doanh nghiệp B2B và B2B2C có sẵn dữ liệu trong CRM hoặc phần mềm bán hàng. Khác với chấm điểm lead, vốn dùng để ưu tiên khách hàng tiềm năng mới, phân khúc ở đây chủ yếu áp dụng cho tập khách hàng hiện có và khách đã có tương tác.
+
+      ![Sơ đồ 5 bước phân khúc khách hàng từ dữ liệu CRM gồm làm sạch dữ liệu, chọn tiêu chí, phân nhóm, gắn hành động và đo lường](/images/blog/customer-segmentation-vi.webp)
+
+      ## Vì sao phân khúc thường thất bại
+
+      Nhiều doanh nghiệp đã từng chia khách hàng thành nhóm A, B, C, nhưng sau vài tháng không ai dùng. Nguyên nhân phổ biến:
+
+      - **Phân khúc chỉ nằm trên slide**, không được gắn vào hồ sơ khách hàng trong CRM.
+      - **Tiêu chí quá nhiều**, tạo ra hàng chục nhóm nhỏ mà không nhóm nào có hành động riêng.
+      - **Dữ liệu đầu vào sai**: ngành nghề nhập tùy ý, một khách hàng xuất hiện ba lần với ba tên khác nhau.
+      - **Không cập nhật**: khách hàng đã thay đổi nhưng nhãn phân khúc vẫn giữ từ năm trước.
+
+      Một phân khúc tốt phải đơn giản, gắn vào dữ liệu, có hành động đi kèm và được làm mới định kỳ.
+
+      ## Bước 1: Làm sạch dữ liệu trước khi phân nhóm
+
+      Phân khúc dựa trên dữ liệu bẩn sẽ cho ra kết luận sai. Những việc cần làm:
+
+      - **Gộp khách hàng trùng** dựa trên mã số thuế, số điện thoại, email, tên chuẩn hóa.
+      - **Chuẩn hóa danh mục**: ngành nghề, quy mô, khu vực phải chọn từ danh sách có sẵn, không gõ tự do.
+      - **Gắn dữ liệu giao dịch**: doanh thu, số đơn hàng, ngày mua gần nhất, công nợ. Nếu dữ liệu này nằm ở phần mềm kế toán hoặc ERP, cần tích hợp hoặc nhập định kỳ.
+      - **Xác định quan hệ công ty mẹ và công ty con**, để không đánh giá thấp một tập đoàn chỉ vì mỗi công ty con mua ít.
+
+      Bức tranh khách hàng hợp nhất là nền móng của mọi phân tích, xem thêm bài [hồ sơ khách hàng 360 độ](/vi/kien-thuc/ho-so-khach-hang-360).
+
+      ## Bước 2: Chọn tiêu chí phân khúc phù hợp
+
+      Có bốn nhóm tiêu chí thường dùng trong B2B:
+
+      | Nhóm tiêu chí | Ví dụ | Trả lời câu hỏi |
+      |---|---|---|
+      | Đặc điểm doanh nghiệp | Ngành, quy mô nhân sự, khu vực, loại hình | Khách hàng là ai? |
+      | Giá trị giao dịch | Doanh thu, tần suất mua, lần mua gần nhất, biên lợi nhuận | Khách hàng đóng góp bao nhiêu? |
+      | Nhu cầu và hành vi | Nhóm sản phẩm quan tâm, kênh liên hệ, mức độ nhạy cảm về giá | Khách hàng cần gì? |
+      | Giai đoạn quan hệ | Mới, đang tăng trưởng, ổn định, suy giảm, ngừng mua | Quan hệ đang ở đâu? |
+
+      Lời khuyên là bắt đầu với **hai trục**: giá trị hiện tại và tiềm năng tăng trưởng. Các tiêu chí khác dùng để tinh chỉnh cách tiếp cận trong từng nhóm, không phải để tạo thêm nhóm.
+
+      ### Đo giá trị hiện tại
+
+      Một cách đơn giản và dễ hiểu là kết hợp ba yếu tố: lần mua gần nhất, tần suất mua và tổng giá trị mua trong một khoảng thời gian. Mỗi yếu tố chia thành vài mức, cộng lại thành điểm giá trị. Với doanh nghiệp có biên lợi nhuận khác nhau giữa các dòng sản phẩm, nên dùng lợi nhuận gộp thay vì doanh thu.
+
+      ### Ước lượng tiềm năng
+
+      Tiềm năng khó đo hơn và thường cần đánh giá của nhân viên kinh doanh kết hợp dữ liệu: quy mô doanh nghiệp, số chi nhánh, các nhóm sản phẩm khách chưa mua, kế hoạch mở rộng mà khách chia sẻ. Có thể dùng thang đánh giá đơn giản và yêu cầu ghi lý do.
+
+      ## Bước 3: Lập ma trận và đặt tên nhóm
+
+      Kết hợp hai trục cho ra bốn nhóm dễ hành động:
+
+      | Nhóm | Giá trị hiện tại | Tiềm năng | Chiến lược chính |
+      |---|---|---|---|
+      | Trọng điểm | Cao | Cao | Đầu tư quan hệ, kế hoạch tài khoản riêng, lãnh đạo tham gia |
+      | Duy trì | Cao | Thấp | Giữ chất lượng dịch vụ, tối ưu chi phí phục vụ |
+      | Phát triển | Thấp | Cao | Tìm hiểu nhu cầu, giới thiệu thêm dòng sản phẩm |
+      | Phục vụ hiệu quả | Thấp | Thấp | Kênh tự động, bảng giá chuẩn, tránh chiết khấu sâu |
+
+      Đặt tên nhóm bằng ngôn ngữ đội kinh doanh dùng hằng ngày, thay vì ký hiệu khó nhớ. Tên nhóm phải là một trường trong hồ sơ khách hàng, có thể lọc, báo cáo và dùng để phân công.
+
+      ### Ví dụ minh họa
+
+      Giả sử một nhà phân phối vật tư công nghiệp có vài trăm khách hàng doanh nghiệp. Sau khi lập ma trận, họ nhận ra một số nhà máy lớn chỉ mua một dòng sản phẩm nhưng có nhu cầu ở nhiều dòng khác, đó là nhóm phát triển. Trong khi đó, nhiều khách nhỏ mua lẻ đang được nhân viên chăm sóc trực tiếp và hưởng chiết khấu không kém khách lớn. Chỉ riêng việc chuyển nhóm nhỏ sang kênh đặt hàng chuẩn và dành thời gian đó cho nhóm phát triển đã thay đổi cách đội kinh doanh phân bổ thời gian.
+
+      ## Bước 4: Gắn hành động cho từng phân khúc
+
+      Phân khúc chỉ có giá trị khi thay đổi cách làm việc. Với mỗi nhóm, hãy định nghĩa:
+
+      - **Người phụ trách**: nhóm trọng điểm có người quản lý tài khoản riêng, nhóm phục vụ hiệu quả có thể do bộ phận bán hàng nội bộ đảm nhận.
+      - **Nhịp liên hệ**: tần suất gọi, gặp, rà soát.
+      - **Kênh**: gặp trực tiếp, điện thoại, email, ứng dụng nhắn tin.
+      - **Chính sách thương mại**: mức chiết khấu tối đa, điều kiện thanh toán.
+      - **Sản phẩm ưu tiên giới thiệu** dựa trên những gì khách tương tự đã mua.
+
+      CRM nên tự động sinh công việc theo nhịp liên hệ của từng nhóm và cảnh báo khi một khách hàng trọng điểm quá lâu không có tương tác. Cách vận hành chăm sóc theo phân hạng được trình bày chi tiết trong bài [chăm sóc khách hàng sau bán](/vi/kien-thuc/cham-soc-khach-hang-sau-ban).
+
+      ## Bước 5: Đo lường và làm mới phân khúc
+
+      - **Làm mới định kỳ**: tính lại điểm giá trị theo quý hoặc nửa năm, ghi lại lịch sử chuyển nhóm.
+      - **Theo dõi chuyển dịch**: bao nhiêu khách chuyển từ phát triển lên trọng điểm, bao nhiêu khách trọng điểm đang suy giảm.
+      - **So sánh kết quả theo nhóm**: doanh thu, tỷ lệ chốt báo giá, chi phí phục vụ.
+      - **Rà soát chính sách**: nếu nhóm phục vụ hiệu quả vẫn nhận chiết khấu sâu, chính sách chưa được thực thi.
+
+      Khi dữ liệu đủ dài, doanh nghiệp có thể dùng thêm mô hình dự báo để phát hiện khách có nguy cơ giảm mua. Cách tiếp cận này được bàn trong bài [dự báo doanh số bằng AI](/vi/kien-thuc/du-bao-doanh-so-bang-ai).
+
+      ## Câu hỏi thường gặp
+
+      ### Phân khúc khách hàng khác gì chấm điểm lead?
+
+      Chấm điểm lead ưu tiên khách hàng tiềm năng chưa mua dựa trên mức độ phù hợp và tương tác. Phân khúc khách hàng chia tập khách hiện có để quyết định cách phục vụ và phát triển từng nhóm. Xem thêm bài [chấm điểm lead B2B](/vi/kien-thuc/cham-diem-lead-b2b).
+
+      ### Cần bao nhiêu dữ liệu để bắt đầu?
+
+      Chỉ cần danh sách khách hàng sạch và dữ liệu doanh thu trong một đến hai năm gần nhất là đủ để lập ma trận ban đầu. Các tiêu chí khác bổ sung dần.
+
+      ### Bao lâu nên cập nhật phân khúc một lần?
+
+      Với phần lớn doanh nghiệp B2B, theo quý là hợp lý. Cập nhật quá thường xuyên khiến nhân viên không kịp thay đổi cách tiếp cận; quá thưa thì phân khúc mất tính thời sự.
+
+      ## Bước tiếp theo
+
+      Hãy xuất danh sách khách hàng và doanh thu năm gần nhất, thử xếp họ vào ma trận bốn nhóm ở trên. Chỉ riêng bài tập này thường đã làm lộ ra những khách hàng lớn đang bị bỏ quên. Nếu bạn cần một CRM có sẵn trường phân khúc, lịch chăm sóc và báo cáo theo nhóm, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: customer-segmentation
+    title: "Customer segmentation from CRM data for focused selling"
+    seoTitle: "Customer segmentation from CRM data"
+    seoDescription: "Customer segmentation from CRM data: choose B2B criteria, clean the data, build a value and potential matrix, and attach clear sales actions to each segment."
+    summary: "A practical guide to segmenting customers using data already in your CRM: which criteria fit, what to clean first, how to build the matrix and how to turn segments into sales actions."
+    tags: "Customer segmentation, CRM, Customer data, Sales strategy"
+    figure:
+      type: steps
+      title: "Five steps to segment customers from CRM data"
+      alt: "Diagram of five steps to segment customers from CRM data: clean data, choose criteria, group, attach actions, measure and refine"
+      caption: "Segments create value only when each group gets its own approach and results are reviewed regularly."
+      items:
+        - { title: "Clean the data", text: "Merge duplicates, standardise industry, size, region, attach revenue" }
+        - { title: "Choose criteria", text: "Firm profile, transaction value, needs and relationship stage" }
+        - { title: "Group customers", text: "Build a value and potential matrix with clear segment names" }
+        - { title: "Attach actions", text: "Care rhythm, channel, offer and owner for each segment" }
+        - { title: "Measure and refine", text: "Track revenue and win rate per segment, refresh regularly" }
+    body: |
+      Every sales team has limited time. When all customers are treated the same, salespeople tend to spend effort on the customers who are easiest to call, not those who bring the most value. **Customer segmentation from CRM data** splits your customer base into groups with similar characteristics and needs, so you can decide where to invest time, offers and resources.
+
+      This article focuses on B2B and B2B2C companies that already hold data in a CRM or sales system. Unlike lead scoring, which prioritises new prospects, segmentation here applies mainly to existing customers and accounts with some history.
+
+      ![Diagram of five steps to segment customers from CRM data: clean data, choose criteria, group, attach actions and measure](/images/blog/customer-segmentation-en.webp)
+
+      ## Why segmentation often fails
+
+      Many companies have tried labelling customers A, B and C, only to see the labels ignored within months. Common causes:
+
+      - **Segments live on a slide**, not as a field on the customer record in the CRM.
+      - **Too many criteria**, producing dozens of tiny segments with no specific action.
+      - **Bad input data**: free-text industries, one customer appearing three times under three names.
+      - **No refresh**: customers have changed but their labels date from last year.
+
+      Good segmentation is simple, built into the data, tied to actions and refreshed on a schedule. It should also be owned by someone, usually sales operations or the sales director, who answers for keeping it accurate.
+
+      ## Step 1: Clean the data before grouping
+
+      Segmenting dirty data produces wrong conclusions. Start by:
+
+      - **Merging duplicates** using tax ID, phone, email and normalised names.
+      - **Standardising lists**: industry, size and region chosen from fixed values, not typed freely.
+      - **Attaching transaction data**: revenue, order count, last purchase date, receivables. If this lives in accounting or ERP, integrate it or import it regularly.
+      - **Mapping parent and subsidiary relationships**, so a large group is not undervalued because each subsidiary buys little.
+
+      A unified customer view is the foundation; see [Customer 360](/en/insights/customer-360-profile).
+
+      ## Step 2: Choose criteria that fit
+
+      Four families of criteria are common in B2B:
+
+      | Criteria family | Examples | Question answered |
+      |---|---|---|
+      | Firm profile | Industry, headcount, region, legal type | Who is the customer? |
+      | Transaction value | Revenue, purchase frequency, recency, margin | What do they contribute? |
+      | Needs and behaviour | Product interests, preferred channel, price sensitivity | What do they need? |
+      | Relationship stage | New, growing, stable, declining, lapsed | Where is the relationship? |
+
+      Start with **two axes**: current value and growth potential. Use the other criteria to fine-tune the approach inside each segment, not to create more segments.
+
+      ### Measuring current value
+
+      A simple, explainable method combines three factors: how recently the customer bought, how often, and how much over a period. Score each factor in a few bands and add them up. If margins differ widely between product lines, use gross profit instead of revenue.
+
+      ### Estimating potential
+
+      Potential is harder to measure and usually combines salesperson judgement with data: company size, number of sites, product groups not yet purchased, expansion plans the customer has shared. Use a simple scale and require a short justification.
+
+      ## Step 3: Build the matrix and name the segments
+
+      Two axes give four actionable segments:
+
+      | Segment | Current value | Potential | Main strategy |
+      |---|---|---|---|
+      | Focus | High | High | Invest in the relationship, account plans, executive involvement |
+      | Retain | High | Low | Protect service quality, optimise cost to serve |
+      | Grow | Low | High | Understand needs, introduce more product lines |
+      | Serve efficiently | Low | Low | Automated channels, standard pricing, avoid deep discounts |
+
+      Name segments in the language your sales team uses daily rather than cryptic codes. The segment must be a field on the customer record that can be filtered, reported and used for assignment.
+
+      ### A hypothetical example
+
+      Imagine an industrial supplies distributor with a few hundred business customers. Once the matrix is built, it becomes clear that several large factories buy only one product line while clearly needing others: a classic grow segment. At the same time, many small occasional buyers are served in person by field salespeople and receive discounts as generous as those given to major accounts. Simply moving the small buyers to a standard ordering channel, and redirecting that time to the grow segment, changes how the whole sales team spends its week without adding headcount.
+
+      ## Step 4: Attach actions to each segment
+
+      Segmentation matters only if it changes how people work. For each segment define:
+
+      - **Owner**: focus accounts get a dedicated account manager; efficiently served accounts can be handled by inside sales.
+      - **Contact rhythm**: how often to call, visit and review.
+      - **Channel**: face to face, phone, email or chat apps.
+      - **Commercial policy**: maximum discount and payment terms.
+      - **Products to propose**, based on what similar customers already buy.
+
+      The CRM should generate tasks that follow each segment's rhythm and alert when a focus account has gone quiet for too long. Running care by tier is covered in [after-sales customer care](/en/insights/after-sales-customer-care).
+
+      ## Step 5: Measure and refresh
+
+      - **Refresh on a schedule**: recalculate value scores quarterly or half-yearly and keep a history of segment moves.
+      - **Track movement**: how many customers moved from grow to focus, how many focus accounts are declining.
+      - **Compare outcomes by segment**: revenue, quote win rate, cost to serve.
+      - **Review policy compliance**: if efficiently served customers still receive deep discounts, the policy is not being applied.
+
+      With enough history, you can add predictive models to spot customers likely to reduce purchases. See [AI sales forecasting](/en/insights/ai-sales-forecasting).
+
+      ## Frequently asked questions
+
+      ### How is segmentation different from lead scoring?
+
+      Lead scoring prioritises prospects who have not bought yet, based on fit and engagement. Segmentation groups existing customers to decide how to serve and grow each group. See [lead scoring for B2B](/en/insights/lead-scoring-for-b2b).
+
+      ### How much data do we need to start?
+
+      A clean customer list and one to two years of revenue data are enough for the initial matrix. Add other criteria over time.
+
+      ### How often should segments be updated?
+
+      Quarterly suits most B2B companies. Updating too often leaves no time to change the approach; updating too rarely makes segments stale.
+
+      ## Next steps
+
+      Export your customer list with last year's revenue and try placing each account in the four-segment matrix above. This exercise alone often reveals large customers who are being neglected. If you need a CRM with built-in segment fields, care schedules and segment reports, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-sales-kpi-and-commission
+  category: crm
+  date: "2026-02-20"
+  sort: 166
+  cover: /images/blog/sales-kpi-and-commission.webp
+  coverIcon: Coins
+  vi:
+    slug: kpi-va-hoa-hong-kinh-doanh
+    title: "Thiết kế KPI và hoa hồng cho đội kinh doanh minh bạch, công bằng"
+    seoTitle: "Thiết kế KPI và hoa hồng kinh doanh minh bạch"
+    seoDescription: "Thiết kế KPI và hoa hồng kinh doanh minh bạch: cân bằng chỉ số kết quả và dẫn dắt, chọn cơ chế hoa hồng, xử lý tình huống khó, tự động hóa trên hệ thống."
+    summary: "Khung thiết kế KPI và chính sách hoa hồng cho đội kinh doanh: chọn chỉ số, các cơ chế hoa hồng phổ biến, quy tắc cho tình huống khó như hàng trả lại, công nợ, đơn chia sẻ, và cách minh bạch hóa trên hệ thống."
+    tags: "KPI kinh doanh, Hoa hồng bán hàng, Quản lý đội sales, CRM, Chính sách lương thưởng"
+    figure:
+      type: steps
+      title: "Quy trình thiết kế KPI và hoa hồng kinh doanh"
+      alt: "Sơ đồ các bước thiết kế KPI và hoa hồng kinh doanh: mục tiêu công ty, chọn chỉ số, cơ chế hoa hồng, quy tắc tình huống, tính tự động và rà soát"
+      caption: "KPI và hoa hồng nên được thiết kế cùng nhau, từ mục tiêu công ty xuống đến dữ liệu giao dịch trên hệ thống."
+      items:
+        - { title: "Từ mục tiêu công ty", text: "Doanh thu, lợi nhuận, khách hàng mới, thu tiền: ưu tiên năm nay là gì" }
+        - { title: "Chọn bộ chỉ số", text: "Vài chỉ số kết quả và chỉ số dẫn dắt, có trọng số rõ ràng" }
+        - { title: "Chọn cơ chế hoa hồng", text: "Tỷ lệ cố định, bậc thang, theo lợi nhuận gộp hoặc kết hợp" }
+        - { title: "Quy tắc tình huống khó", text: "Hàng trả lại, chưa thu tiền, đơn chia sẻ, chuyển giao khách" }
+        - { title: "Tính tự động, công khai", text: "Dữ liệu từ CRM, kế toán; nhân viên tự xem kết quả hằng ngày" }
+        - { title: "Rà soát định kỳ", text: "Đánh giá tác động, điều chỉnh vào đầu kỳ, không sửa giữa kỳ" }
+    body: |
+      Chính sách hoa hồng là thông điệp mạnh nhất mà doanh nghiệp gửi tới đội kinh doanh: nó cho nhân viên biết công ty thực sự coi trọng điều gì. Một cơ chế thiết kế vội có thể khiến nhân viên chạy doanh số bằng mọi giá, chiết khấu sâu, bán cho khách không có khả năng thanh toán, hoặc tranh giành khách của nhau. **Thiết kế KPI và hoa hồng kinh doanh** minh bạch, công bằng giúp hướng nỗ lực của đội sales vào đúng mục tiêu, đồng thời giảm tranh cãi cuối tháng.
+
+      Bài viết đưa ra một khung thiết kế theo từng bước, các cơ chế hoa hồng phổ biến cùng ưu nhược điểm, và những quy tắc cần chốt cho các tình huống dễ phát sinh tranh chấp.
+
+      ![Sơ đồ các bước thiết kế KPI và hoa hồng kinh doanh từ mục tiêu công ty, chọn chỉ số, cơ chế hoa hồng đến tính tự động và rà soát](/images/blog/sales-kpi-and-commission-vi.webp)
+
+      ## Nguyên tắc nền tảng
+
+      - **Đơn giản đủ để nhân viên tự tính được.** Nếu nhân viên không hiểu cách tính, họ sẽ không thay đổi hành vi theo chính sách, mà chỉ chờ cuối tháng xem được bao nhiêu.
+      - **Gắn với mục tiêu của doanh nghiệp năm nay.** Năm cần mở rộng thị phần khác năm cần bảo vệ lợi nhuận và dòng tiền.
+      - **Thưởng cho điều nhân viên kiểm soát được.** Không nên phạt nhân viên vì chậm giao hàng do kho, nhưng nên gắn trách nhiệm thu tiền với người bán.
+      - **Ổn định trong kỳ.** Thay đổi chính sách giữa kỳ làm mất niềm tin nhanh nhất.
+      - **Dữ liệu là nguồn duy nhất.** Kết quả tính từ hệ thống, không từ file tự khai.
+
+      ## Bước 1: Chọn bộ KPI cân bằng
+
+      KPI kinh doanh nên kết hợp hai loại chỉ số:
+
+      - **Chỉ số kết quả**: doanh thu, lợi nhuận gộp, số khách hàng mới, doanh thu thu được tiền.
+      - **Chỉ số dẫn dắt**: số cuộc gặp, số cơ hội mới, số báo giá gửi đi, tỷ lệ cập nhật CRM.
+
+      Chỉ số dẫn dắt giúp quản lý can thiệp sớm khi kết quả có nguy cơ không đạt, nhưng không nên chiếm trọng số quá lớn vì dễ bị "làm đẹp". Ví dụ giả định về một bộ KPI cho nhân viên kinh doanh B2B:
+
+      | Chỉ số | Loại | Vai trò |
+      |---|---|---|
+      | Lợi nhuận gộp đã thu tiền | Kết quả | Trọng số lớn nhất, gắn trực tiếp với hoa hồng |
+      | Số khách hàng mới có đơn hàng đầu tiên | Kết quả | Khuyến khích mở rộng |
+      | Giá trị pipeline đủ điều kiện | Dẫn dắt | Đảm bảo doanh số các kỳ sau |
+      | Mức độ cập nhật CRM đúng hạn | Kỷ luật | Điều kiện để nhận thưởng đầy đủ |
+
+      Giữ số lượng chỉ số ít, thường từ ba đến năm. Quá nhiều chỉ số khiến mỗi chỉ số có trọng số nhỏ và không còn tác dụng định hướng. Để chỉ số pipeline đáng tin, các giai đoạn và tiêu chí chuyển bước cần rõ ràng như trong bài [quản lý pipeline bán hàng](/vi/kien-thuc/quan-ly-pipeline-ban-hang).
+
+      ## Bước 2: Chọn cơ chế hoa hồng
+
+      | Cơ chế | Cách hoạt động | Ưu điểm | Lưu ý |
+      |---|---|---|---|
+      | Tỷ lệ cố định trên doanh thu | Một tỷ lệ cho mọi doanh thu | Dễ hiểu, dễ tính | Khuyến khích chiết khấu sâu để chốt nhanh |
+      | Bậc thang theo mức hoàn thành | Tỷ lệ tăng khi vượt các mốc chỉ tiêu | Tạo động lực vượt chỉ tiêu | Dễ dồn đơn vào cuối kỳ hoặc giữ đơn sang kỳ sau |
+      | Theo lợi nhuận gộp | Hoa hồng tính trên lợi nhuận thay vì doanh thu | Bảo vệ biên lợi nhuận | Cần dữ liệu giá vốn tin cậy |
+      | Theo nhóm sản phẩm | Tỷ lệ khác nhau cho từng dòng | Đẩy dòng sản phẩm chiến lược | Phức tạp nếu quá nhiều dòng |
+      | Thưởng đội kết hợp cá nhân | Một phần theo kết quả đội | Khuyến khích hợp tác | Cần cơ chế tránh "ăn theo" |
+
+      Trên thực tế, nhiều doanh nghiệp kết hợp: hoa hồng cá nhân tính theo lợi nhuận gộp, kèm thưởng bậc thang khi vượt chỉ tiêu và một phần thưởng theo đội. Điều quan trọng là mô phỏng chính sách trên dữ liệu kỳ trước để thấy tổng chi phí hoa hồng và phân bố thu nhập trước khi ban hành.
+
+      ## Bước 3: Viết rõ quy tắc cho tình huống khó
+
+      Phần lớn tranh cãi về hoa hồng không đến từ công thức, mà từ những tình huống chưa được quy định. Hãy viết rõ:
+
+      - **Hàng trả lại, giảm giá sau bán**: hoa hồng đã chi có bị trừ lại ở kỳ sau không.
+      - **Doanh thu chưa thu tiền**: hoa hồng tính khi xuất hóa đơn hay khi thu tiền; công nợ quá hạn bao lâu thì bị trừ.
+      - **Đơn hàng chia sẻ**: hai nhân viên cùng tham gia, tỷ lệ chia được xác định khi nào và ai duyệt.
+      - **Chuyển giao khách hàng**: khi nhân viên nghỉ việc hoặc khách được chuyển sang người khác, doanh thu các đơn đang dở thuộc về ai.
+      - **Khách hàng nhà**: đơn hàng từ khách công ty tự đến, không qua nỗ lực của nhân viên, có tính hoa hồng không.
+      - **Nhân viên nghỉ việc giữa kỳ**: hoa hồng của các đơn chưa thu tiền được xử lý ra sao.
+
+      Các quy tắc này nên nằm trong quy chế lương thưởng được ban hành chính thức. Với các nội dung liên quan đến hợp đồng lao động và quy chế lương, nên tham khảo bộ phận pháp chế hoặc nhân sự để đảm bảo phù hợp với quy định hiện hành.
+
+      ## Bước 4: Tính tự động và công khai trên hệ thống
+
+      Minh bạch không có nghĩa là công khai thu nhập của mọi người, mà là mỗi nhân viên thấy được chính xác kết quả của mình được tính từ đâu.
+
+      - **Dữ liệu đầu vào** lấy từ CRM (đơn hàng, người phụ trách, tỷ lệ chia) và kế toán (hóa đơn, thu tiền, hàng trả lại).
+      - **Bảng theo dõi cá nhân** cập nhật hằng ngày: đã đạt bao nhiêu, còn thiếu bao nhiêu để lên bậc tiếp theo, hoa hồng tạm tính.
+      - **Chi tiết đến từng đơn hàng**: nhân viên có thể kiểm tra từng dòng tạo nên con số cuối cùng.
+      - **Quy trình khiếu nại**: nhân viên gửi thắc mắc trên hệ thống trong thời hạn quy định, có người xử lý và phản hồi.
+      - **Chuyển kết quả sang bảng lương** mà không nhập tay lại.
+
+      Khi hoa hồng được chuyển tự động vào bảng lương, sai sót và thời gian đối chiếu giảm đáng kể. Quy trình tính lương tự động được trình bày trong bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong), và có thể vận hành trên [HrOnline](/vi/san-pham/hronline) khi kết nối với dữ liệu bán hàng.
+
+      Với ngành bất động sản, hoa hồng còn liên quan đến sàn, đại lý và nhiều cấp môi giới, xem thêm bài [quản lý hoa hồng môi giới](/vi/kien-thuc/quan-ly-hoa-hong-moi-gioi).
+
+      ## Bước 5: Rà soát định kỳ
+
+      Cuối mỗi kỳ, hãy đánh giá chính sách có tạo ra hành vi mong muốn không:
+
+      - Biên lợi nhuận có bị bào mòn bởi chiết khấu không.
+      - Có hiện tượng dồn đơn cuối kỳ hoặc giữ đơn sang kỳ sau không.
+      - Thu nhập có tập trung quá mức vào vài người do phân bổ khách hàng không đều không.
+      - Tổng chi phí hoa hồng so với lợi nhuận gộp có hợp lý không.
+
+      Các điều chỉnh nên được công bố trước khi kỳ mới bắt đầu, kèm giải thích lý do.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên tính hoa hồng theo doanh thu hay theo lợi nhuận?
+
+      Nếu biên lợi nhuận giữa các sản phẩm và giữa các đơn hàng chênh lệch nhiều, tính theo lợi nhuận gộp giúp bảo vệ lợi nhuận. Điều kiện là dữ liệu giá vốn phải đủ tin cậy.
+
+      ### Có nên trả hoa hồng khi chưa thu được tiền?
+
+      Nhiều doanh nghiệp chọn trả khi đã thu tiền hoặc tạm ứng một phần khi xuất hóa đơn và quyết toán khi thu đủ. Cách này gắn trách nhiệm thu hồi công nợ với người bán.
+
+      ### Bao lâu nên thay đổi chính sách hoa hồng?
+
+      Thường theo năm, cùng với kế hoạch kinh doanh. Thay đổi quá thường xuyên khiến nhân viên mất niềm tin và khó lập kế hoạch thu nhập.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê những lần tranh cãi về hoa hồng trong năm qua và xem có bao nhiêu lần đến từ tình huống chưa được quy định. Đó là danh sách quy tắc cần bổ sung đầu tiên. Nếu bạn muốn tính KPI và hoa hồng tự động từ dữ liệu CRM và kế toán, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: sales-kpi-and-commission
+    title: "Designing fair, transparent sales KPIs and commissions"
+    seoTitle: "Designing fair sales KPIs and commissions"
+    seoDescription: "Design fair, transparent sales KPIs and commissions: balance outcome and leading indicators, pick a commission model, settle edge cases, automate the maths."
+    summary: "A framework for sales KPIs and commission policy: choosing metrics, common commission models, rules for edge cases such as returns, unpaid invoices and shared deals, and how to make it transparent in the system."
+    tags: "Sales KPIs, Sales commission, Sales team management, CRM, Compensation policy"
+    figure:
+      type: steps
+      title: "Designing sales KPIs and commissions"
+      alt: "Diagram of steps to design sales KPIs and commissions: company goals, metric selection, commission model, edge-case rules, automated calculation and review"
+      caption: "Design KPIs and commissions together, from company goals down to the transaction data in your systems."
+      items:
+        - { title: "Start from company goals", text: "Revenue, profit, new logos or cash collection: what matters this year" }
+        - { title: "Pick the metrics", text: "A few outcome and leading indicators with clear weights" }
+        - { title: "Choose the model", text: "Flat rate, tiered, gross-margin based, or a combination" }
+        - { title: "Settle edge cases", text: "Returns, unpaid invoices, shared deals, account transfers" }
+        - { title: "Automate and publish", text: "Data from CRM and accounting; reps see results daily" }
+        - { title: "Review each period", text: "Assess the effect, adjust before a new period, not mid-way" }
+    body: |
+      A commission plan is the loudest message a company sends to its sales team: it tells people what the business truly values. A plan designed in a hurry can push reps to chase revenue at any cost, give away deep discounts, sell to customers who cannot pay, or fight over accounts. **Fair, transparent sales KPIs and commissions** focus the team's effort on the right goals and cut the end-of-month arguments.
+
+      This article offers a step-by-step design framework, the common commission models with their trade-offs, and the rules you need for situations that typically cause disputes.
+
+      ![Diagram of the steps to design sales KPIs and commissions from company goals and metric selection through commission model to automated calculation and review](/images/blog/sales-kpi-and-commission-en.webp)
+
+      ## Ground rules
+
+      - **Simple enough for reps to calculate themselves.** If they cannot follow the maths, they will not change behaviour; they will just wait to see what lands at month end.
+      - **Tied to this year's business goals.** A year focused on market share needs a different plan from one focused on margin and cash.
+      - **Reward what reps can control.** Do not penalise them for warehouse delays, but do tie cash collection to the seller.
+      - **Stable within the period.** Mid-period changes destroy trust faster than anything else.
+      - **One source of truth.** Results are calculated from the system, not from self-reported spreadsheets.
+
+      ## Step 1: A balanced set of KPIs
+
+      Sales KPIs should combine two kinds of metric:
+
+      - **Outcome metrics**: revenue, gross profit, new customers, collected revenue.
+      - **Leading metrics**: meetings held, new opportunities, quotes sent, CRM hygiene.
+
+      Leading metrics let managers intervene early, but they should not carry too much weight because they are easy to inflate. A hypothetical KPI set for a B2B salesperson:
+
+      | Metric | Type | Role |
+      |---|---|---|
+      | Collected gross profit | Outcome | Largest weight, directly drives commission |
+      | New customers with a first order | Outcome | Encourages expansion |
+      | Qualified pipeline value | Leading | Protects future periods |
+      | Timely CRM updates | Discipline | Gate for receiving the full bonus |
+
+      Keep the list short, usually three to five metrics, and publish the weights. With too many, each carries a tiny weight and stops steering behaviour. For pipeline metrics to be trustworthy, stages and exit criteria must be clear, as described in [sales pipeline management](/en/insights/sales-pipeline-management).
+
+      ## Step 2: Choose a commission model
+
+      | Model | How it works | Strength | Watch out for |
+      |---|---|---|---|
+      | Flat rate on revenue | One rate on all revenue | Easy to understand | Encourages discounting to close fast |
+      | Tiered by attainment | Rate rises as targets are passed | Motivates overachievement | Deal hoarding or pushing deals into next period |
+      | Gross-margin based | Commission on profit, not revenue | Protects margin | Needs reliable cost data |
+      | By product line | Different rates per line | Pushes strategic products | Complex if there are many lines |
+      | Team plus individual | Part paid on team results | Encourages collaboration | Needs safeguards against free riding |
+
+      Many companies combine models: individual commission on gross profit, a tiered accelerator above target and a team component. Whatever you choose, simulate the plan on last period's data to see total cost and how earnings would be distributed before you publish it.
+
+      ## Step 3: Write rules for the hard cases
+
+      Most commission disputes come not from the formula but from situations nobody defined. Spell out:
+
+      - **Returns and post-sale credits**: is commission already paid clawed back next period?
+      - **Unpaid revenue**: is commission earned at invoicing or at collection, and when do overdue receivables trigger a deduction?
+      - **Shared deals**: when two reps contribute, when is the split agreed and who approves it?
+      - **Account transfers**: when a rep leaves or an account moves, who gets credit for deals in progress?
+      - **House accounts**: do inbound orders from company-owned relationships earn commission?
+      - **Leavers mid-period**: how are commissions on uncollected deals handled?
+
+      Put these rules in a formally issued compensation policy. For anything touching employment contracts and pay regulations, involve HR or legal to make sure it complies with current rules.
+
+      ## Step 4: Automate and publish in the system
+
+      Transparency does not mean publishing everyone's pay. It means each rep can see exactly where their own figures come from.
+
+      - **Inputs** come from the CRM (orders, owner, split ratios) and accounting (invoices, collections, returns).
+      - **A personal dashboard** updated daily: attainment so far, the gap to the next tier, estimated commission.
+      - **Drill-down to each order**, so reps can check every line behind the total.
+      - **A dispute process**: reps raise questions in the system within a set window, and someone owns the response.
+      - **Results flow into payroll** without re-keying.
+
+      When commission flows straight into payroll, errors and reconciliation time drop sharply. See [payroll automation](/en/insights/payroll-automation); this can run on [HrOnline](/en/products/hronline) when connected to sales data.
+
+      Real estate adds agencies and multi-level brokers to the picture; see [real estate commission management](/en/insights/real-estate-commission-management).
+
+      ## Step 5: Review every period
+
+      At the end of each period, check whether the plan produced the behaviour you wanted:
+
+      - Has discounting eroded margin?
+      - Are deals being pulled into or pushed out of the period?
+      - Are earnings overly concentrated because accounts were assigned unevenly?
+      - Is total commission cost reasonable relative to gross profit?
+
+      Announce adjustments before the new period starts, with the reasons. Where possible, show each rep how the change would have affected their own earnings last period. People accept a new plan far more readily when they can see the effect on themselves, rather than reading a general announcement and assuming the worst.
+
+      ## Frequently asked questions
+
+      ### Should commission be based on revenue or profit?
+
+      If margins vary widely across products and deals, gross-profit commission protects profitability. It requires reliable cost data.
+
+      ### Should commission be paid before cash is collected?
+
+      Many companies pay on collection, or advance part at invoicing and settle once paid in full. This ties collection responsibility to the seller.
+
+      ### How often should the plan change?
+
+      Usually once a year, alongside the business plan. Frequent changes erode trust and make it hard for reps to plan their income.
+
+      ## Next steps
+
+      List last year's commission disputes and count how many came from situations the policy never covered. That is your first list of rules to add. If you want KPIs and commissions calculated automatically from CRM and accounting data, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-omnichannel-customer-data
+  category: crm
+  date: "2026-02-23"
+  sort: 167
+  cover: /images/blog/omnichannel-customer-data.webp
+  coverIcon: MessageSquare
+  vi:
+    slug: hop-nhat-du-lieu-khach-hang-da-kenh
+    title: "Hợp nhất dữ liệu khách hàng đa kênh: website, Zalo, hotline, email"
+    seoTitle: "Hợp nhất dữ liệu khách hàng đa kênh vào CRM"
+    seoDescription: "Hợp nhất dữ liệu khách hàng đa kênh từ website, Zalo, hotline, email vào CRM: cách kết nối từng kênh, quy tắc định danh, chống trùng và quản lý sự đồng ý."
+    summary: "Hướng dẫn kỹ thuật và vận hành để gom dữ liệu khách hàng từ website, Zalo, hotline và email về một CRM: kết nối từng kênh, quy tắc nhận diện khách, xử lý trùng lặp và phân công."
+    tags: "Dữ liệu đa kênh, CRM, Zalo, Tổng đài, Tích hợp hệ thống"
+    figure:
+      type: layers
+      title: "Kiến trúc hợp nhất dữ liệu khách hàng đa kênh"
+      alt: "Sơ đồ các lớp hợp nhất dữ liệu khách hàng đa kênh: kênh tiếp nhận, lớp kết nối, định danh và chống trùng, hồ sơ hợp nhất, phân công và báo cáo"
+      caption: "Mỗi kênh đi qua lớp kết nối và quy tắc định danh trước khi ghi vào một hồ sơ khách hàng duy nhất."
+      items:
+        - { title: "Kênh tiếp nhận", text: "Form website, Zalo OA, hotline, email, mạng xã hội, cửa hàng" }
+        - { title: "Lớp kết nối", text: "API, webhook, tích hợp tổng đài, hộp thư dùng chung" }
+        - { title: "Định danh và chống trùng", text: "Chuẩn hóa số điện thoại, email; quy tắc gộp và hàng chờ duyệt" }
+        - { title: "Hồ sơ hợp nhất", text: "Một khách hàng, toàn bộ lịch sử tương tác và giao dịch" }
+        - { title: "Phân công và báo cáo", text: "Chia việc theo quy tắc, đo hiệu quả theo kênh và nguồn" }
+    body: |
+      Một khách hàng có thể để lại số điện thoại trên form website buổi sáng, nhắn tin qua Zalo buổi trưa, rồi gọi hotline buổi chiều. Nếu ba lần tiếp xúc đó nằm ở ba công cụ khác nhau, doanh nghiệp sẽ có ba "khách hàng", ba nhân viên cùng liên hệ, và không ai thấy toàn bộ câu chuyện. **Hợp nhất dữ liệu khách hàng đa kênh** là việc đưa mọi tương tác từ website, Zalo, hotline, email về một hồ sơ khách hàng duy nhất trong CRM.
+
+      Bài [hồ sơ khách hàng 360 độ](/vi/kien-thuc/ho-so-khach-hang-360) đã bàn về tầm nhìn và giá trị của một hồ sơ khách hàng thống nhất. Bài này đi vào phần thực thi: kết nối từng kênh như thế nào, nhận diện khách hàng ra sao, xử lý trùng lặp và những lưu ý về dữ liệu cá nhân.
+
+      ![Sơ đồ kiến trúc hợp nhất dữ liệu khách hàng đa kênh từ website, Zalo, hotline, email qua lớp kết nối và định danh về hồ sơ hợp nhất trong CRM](/images/blog/omnichannel-customer-data-vi.webp)
+
+      ## Kết nối từng kênh: cần lấy dữ liệu gì
+
+      Mỗi kênh có cách kết nối và loại dữ liệu khác nhau. Bảng dưới đây tóm tắt những điểm cần chú ý:
+
+      | Kênh | Cách kết nối thường dùng | Dữ liệu cần ghi nhận | Định danh chính |
+      |---|---|---|---|
+      | Form website, trang đích | Gửi thẳng vào CRM qua API hoặc webhook | Thông tin form, trang nguồn, chiến dịch, thời điểm | Số điện thoại, email |
+      | Zalo OA và ứng dụng nhắn tin | Tích hợp qua API của nền tảng hoặc công cụ hộp thư hợp nhất | Nội dung hội thoại, người theo dõi, thời điểm | Mã người dùng trên nền tảng, số điện thoại khi khách chia sẻ |
+      | Hotline, tổng đài | Tích hợp tổng đài với CRM: hiện hồ sơ khi có cuộc gọi, ghi nhận cuộc gọi | Số gọi, thời lượng, ghi âm nếu có, kết quả cuộc gọi | Số điện thoại |
+      | Email | Hộp thư dùng chung kết nối CRM, tự tạo phiếu hoặc ghi nhận hoạt động | Người gửi, tiêu đề, nội dung, tệp đính kèm | Địa chỉ email, tên miền doanh nghiệp |
+      | Cửa hàng, sự kiện | Nhập trên ứng dụng di động hoặc quét mã | Thông tin khách, sản phẩm quan tâm | Số điện thoại |
+
+      Một vài nguyên tắc chung:
+
+      - **Ghi nhận nguồn và chiến dịch** ngay từ lần tiếp xúc đầu tiên, để sau này đo được hiệu quả từng kênh.
+      - **Ghi vào CRM theo thời gian thực** hoặc gần thời gian thực. Dữ liệu nhập lại cuối ngày thường mất ngữ cảnh và chậm phản hồi khách.
+      - **Không bắt nhân viên sao chép thủ công** từ công cụ này sang công cụ khác. Đó là nguồn gốc của sai sót và trùng lặp.
+
+      Về mặt kỹ thuật, các nguyên tắc thiết kế tích hợp được trình bày trong bài [tích hợp hệ thống doanh nghiệp qua API](/vi/kien-thuc/tich-hop-he-thong-qua-api).
+
+      ## Quy tắc định danh: nhận ra cùng một khách hàng
+
+      Đây là phần khó nhất. Mỗi kênh cung cấp một loại định danh khác nhau, và không phải lúc nào cũng có số điện thoại hay email.
+
+      ### Chuẩn hóa trước khi so khớp
+
+      - **Số điện thoại**: bỏ khoảng trắng, dấu chấm, quy về một định dạng thống nhất cho mã vùng quốc gia và đầu số.
+      - **Email**: chuyển về chữ thường, loại khoảng trắng.
+      - **Tên doanh nghiệp**: bỏ các tiền tố như "Công ty TNHH", "Công ty Cổ phần" khi so khớp, và ưu tiên dùng mã số thuế nếu có.
+
+      ### Thứ tự ưu tiên khi so khớp
+
+      1. **Định danh mạnh**: mã số thuế với khách doanh nghiệp, số điện thoại hoặc email đã xác thực với cá nhân. Trùng là gộp tự động.
+      2. **Định danh nền tảng**: mã người dùng trên ứng dụng nhắn tin đã từng liên kết với một hồ sơ. Gộp tự động vào hồ sơ đã liên kết.
+      3. **Định danh yếu**: trùng tên và khu vực, hoặc trùng tên miền email công ty. Không gộp tự động mà đưa vào **hàng chờ để người kiểm tra**.
+
+      Hồ sơ hợp nhất nên lưu tất cả định danh đã biết của khách, kèm nguồn và thời điểm ghi nhận. Khi khách nhắn tin lần đầu qua Zalo chưa có số điện thoại, hệ thống tạo hồ sơ tạm; khi khách cung cấp số điện thoại, hồ sơ tạm được liên kết vào hồ sơ chính.
+
+      ### B2B: phân biệt người liên hệ và tổ chức
+
+      Với khách hàng doanh nghiệp, cần hai lớp: **tổ chức** (công ty khách hàng) và **người liên hệ** (từng cá nhân). Một người liên hệ có thể chuyển công ty; một công ty có nhiều người liên hệ qua nhiều kênh. Quy tắc định danh áp dụng riêng cho từng lớp.
+
+      ## Xử lý trùng lặp đang có
+
+      Hầu hết doanh nghiệp đã có sẵn dữ liệu trùng trước khi hợp nhất. Cách làm thực tế:
+
+      - Chạy quy tắc so khớp trên toàn bộ dữ liệu, xuất danh sách cặp nghi trùng theo mức độ tin cậy.
+      - Gộp tự động nhóm tin cậy cao; nhóm còn lại giao cho người phụ trách dữ liệu duyệt.
+      - Khi gộp, giữ toàn bộ lịch sử tương tác và giao dịch, chọn giá trị "đúng nhất" cho từng trường theo quy tắc: mới nhất, đã xác thực, hoặc từ nguồn tin cậy hơn.
+      - Ghi lại nhật ký gộp để có thể tách lại nếu gộp nhầm.
+
+      Sau đợt làm sạch ban đầu, cần có người chịu trách nhiệm duyệt hàng chờ thường xuyên, nếu không dữ liệu sẽ trùng trở lại.
+
+      ## Phân công và phản hồi trên hồ sơ hợp nhất
+
+      Khi mọi tương tác đã về một chỗ, quy tắc phân công trở nên rõ ràng hơn:
+
+      - **Khách đã có người phụ trách**: mọi tin nhắn, cuộc gọi mới đều báo cho người đó, bất kể kênh nào.
+      - **Khách mới**: phân theo khu vực, sản phẩm quan tâm hoặc vòng xoay giữa các nhân viên.
+      - **Ngoài giờ**: tự động phản hồi xác nhận và tạo việc cho ca làm việc tiếp theo.
+      - **Đặt thời hạn phản hồi** theo kênh, vì khách nhắn tin thường kỳ vọng phản hồi nhanh hơn khách gửi email.
+
+      Các kỹ thuật phân loại yêu cầu và gợi ý trả lời bằng AI có thể đặt lên trên lớp dữ liệu này, như trong bài [AI trong chăm sóc khách hàng](/vi/kien-thuc/ai-trong-cham-soc-khach-hang).
+
+      ## Dữ liệu cá nhân và sự đồng ý
+
+      Gom dữ liệu từ nhiều kênh đồng nghĩa với việc doanh nghiệp đang xử lý nhiều dữ liệu cá nhân hơn. Cần tuân thủ quy định hiện hành về bảo vệ dữ liệu cá nhân, và nên làm việc với bộ phận pháp chế. Một số thực hành tốt:
+
+      - **Thông báo rõ mục đích** thu thập trên form, trong tin nhắn chào và trong lời chào tổng đài nếu có ghi âm.
+      - **Lưu trạng thái đồng ý** theo từng mục đích và từng kênh, kèm thời điểm và nguồn.
+      - **Tôn trọng yêu cầu từ chối nhận tin** trên mọi kênh, không chỉ kênh khách đã từ chối.
+      - **Phân quyền xem dữ liệu** theo vai trò; ghi âm và nội dung hội thoại chỉ người cần mới được xem.
+      - **Đặt thời hạn lưu trữ** cho ghi âm và hội thoại.
+
+      ## Lộ trình triển khai
+
+      1. Kết nối hai kênh có nhiều khách hàng mới nhất trước, thường là form website và ứng dụng nhắn tin.
+      2. Chốt quy tắc định danh và chạy làm sạch dữ liệu hiện có.
+      3. Tích hợp tổng đài để hiện hồ sơ khi có cuộc gọi.
+      4. Kết nối email và các kênh còn lại.
+      5. Xây báo cáo hiệu quả theo kênh và nguồn.
+
+      ## Câu hỏi thường gặp
+
+      ### Có cần một nền tảng dữ liệu khách hàng riêng bên cạnh CRM không?
+
+      Với phần lớn doanh nghiệp B2B và doanh nghiệp vừa, CRM có khả năng tích hợp tốt là đủ. Nền tảng dữ liệu khách hàng riêng thường phù hợp hơn khi có lượng khách cá nhân rất lớn và nhiều kênh tiếp thị số.
+
+      ### Khách nhắn tin không để lại số điện thoại thì sao?
+
+      Tạo hồ sơ tạm theo định danh của nền tảng nhắn tin, khuyến khích khách chia sẻ số điện thoại khi có lý do chính đáng, như xác nhận đơn hàng hay đặt lịch, rồi liên kết vào hồ sơ chính.
+
+      ### Ai nên chịu trách nhiệm chất lượng dữ liệu khách hàng?
+
+      Nên có một người hoặc nhóm phụ trách dữ liệu, thường thuộc bộ phận vận hành kinh doanh, duyệt hàng chờ gộp và theo dõi chất lượng dữ liệu định kỳ.
+
+      ## Bước tiếp theo
+
+      Hãy chọn ngẫu nhiên mười khách hàng gần đây và kiểm tra: họ có bao nhiêu bản ghi, ở bao nhiêu công cụ? Kết quả sẽ cho thấy mức độ phân mảnh hiện tại. Với doanh nghiệp logistics, [CrmLogistics](/vi/san-pham/crmlogistics) gom khách hàng, báo giá và đơn hàng về một nơi. Để thiết kế kiến trúc hợp nhất phù hợp với hệ thống bạn đang có, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: omnichannel-customer-data
+    title: "Unifying omnichannel customer data: website, chat apps, hotline and email"
+    seoTitle: "Unifying omnichannel customer data in your CRM"
+    seoDescription: "Unify omnichannel customer data from website, chat apps, hotline and email in your CRM: connect each channel, match identities, remove duplicates, log consent."
+    summary: "A technical and operational guide to bringing customer data from website forms, chat apps, hotline and email into one CRM: channel connections, identity rules, deduplication and routing."
+    tags: "Omnichannel data, CRM, Chat apps, Contact centre, System integration"
+    figure:
+      type: layers
+      title: "Architecture for unifying omnichannel customer data"
+      alt: "Diagram of the layers for unifying omnichannel customer data: channels, connectors, identity matching and deduplication, unified profile, routing and reporting"
+      caption: "Every channel passes through a connector and identity rules before writing to a single customer record."
+      items:
+        - { title: "Channels", text: "Web forms, chat apps such as Zalo, hotline, email, social, stores" }
+        - { title: "Connectors", text: "APIs, webhooks, telephony integration, shared inboxes" }
+        - { title: "Identity and dedup", text: "Normalise phone and email; merge rules and a review queue" }
+        - { title: "Unified profile", text: "One customer, full history of interactions and transactions" }
+        - { title: "Routing and reporting", text: "Rule-based assignment, performance by channel and source" }
+    body: |
+      A customer might leave a phone number on a website form in the morning, message you on a chat app at lunchtime and call the hotline in the afternoon. If those three touches land in three different tools, you end up with three "customers", three staff members calling the same person, and nobody seeing the whole story. **Unifying omnichannel customer data** means bringing every interaction from website, chat apps, hotline and email into one customer record in the CRM.
+
+      Our article on [Customer 360](/en/insights/customer-360-profile) covers the vision and value of a single customer view. This one is about execution: how to connect each channel, how to recognise the same customer, how to deal with duplicates, and what to watch for with personal data.
+
+      ![Diagram of the architecture for unifying omnichannel customer data from website, chat apps, hotline and email through connectors and identity matching into one CRM profile](/images/blog/omnichannel-customer-data-en.webp)
+
+      ## Connecting each channel: what to capture
+
+      Each channel connects differently and yields different data:
+
+      | Channel | Typical connection | Data to capture | Main identifier |
+      |---|---|---|---|
+      | Web forms, landing pages | Post directly to the CRM via API or webhook | Form fields, source page, campaign, timestamp | Phone, email |
+      | Chat apps such as Zalo | Platform API or a unified inbox tool | Conversation, follower status, timestamp | Platform user ID, phone once shared |
+      | Hotline, contact centre | Telephony integration: screen pop and call logging | Caller number, duration, recording if any, outcome | Phone |
+      | Email | Shared inbox connected to the CRM, creating tickets or activities | Sender, subject, body, attachments | Email address, company domain |
+      | Stores, events | Mobile app entry or QR scan | Customer details, products of interest | Phone |
+
+      General principles:
+
+      - **Record source and campaign** at the very first touch, so channel performance can be measured later.
+      - **Write to the CRM in real time** or close to it. Data re-entered at the end of the day loses context and delays replies.
+      - **Never make staff copy data by hand** from one tool to another. That is where errors and duplicates come from.
+
+      Design principles for the technical side are covered in [enterprise system integration with APIs](/en/insights/system-integration-with-apis).
+
+      ## Identity rules: recognising the same customer
+
+      This is the hardest part. Each channel offers a different identifier, and you will not always have a phone number or email.
+
+      ### Normalise before matching
+
+      - **Phone numbers**: strip spaces and dots, and store one consistent format for country code and prefix.
+      - **Email**: lowercase and trim.
+      - **Company names**: ignore legal suffixes when matching, and prefer the tax ID where available.
+
+      ### Matching priority
+
+      1. **Strong identifiers**: tax ID for businesses, verified phone or email for individuals. A match merges automatically.
+      2. **Platform identifiers**: a chat app user ID already linked to a record merges into that record.
+      3. **Weak identifiers**: same name and region, or same company email domain. Do not merge automatically; send to a **review queue**.
+
+      The unified record should keep every known identifier with its source and timestamp. When someone first messages on a chat app without a phone number, create a provisional record; once they share a number, link it to the main record.
+
+      ### B2B: people versus organisations
+
+      For business customers you need two layers: the **organisation** and the **contacts**. A contact can change employer; an organisation has many contacts across many channels. Apply identity rules to each layer separately.
+
+      ## Cleaning up existing duplicates
+
+      Most companies already have duplicates before they start. A practical approach:
+
+      - Run the matching rules across all data and export suspected pairs by confidence level.
+      - Auto-merge high-confidence pairs; send the rest to a data owner for review.
+      - Keep all interaction and transaction history when merging, and choose the best value per field by rule: most recent, verified, or from the more trusted source.
+      - Log every merge so a wrong merge can be undone.
+
+      After the initial clean-up, someone must review the queue regularly or duplicates will return.
+
+      ## Routing and response on the unified record
+
+      Once every interaction is in one place, routing becomes clearer:
+
+      - **Customers with an owner**: every new message or call notifies that owner, whatever the channel.
+      - **New customers**: assign by region, product interest or round robin.
+      - **Out of hours**: send an automatic acknowledgement and create a task for the next shift.
+      - **Response targets by channel**, since chat users usually expect faster replies than email senders.
+
+      AI-based triage and suggested replies can sit on top of this data layer; see [AI in customer service](/en/insights/ai-in-customer-service).
+
+      ## Personal data and consent
+
+      Pulling data from many channels means processing more personal data. Comply with current personal data protection regulations and involve your legal team. Good practices:
+
+      - **State the purpose clearly** on forms, in chat greetings and in the hotline greeting if calls are recorded.
+      - **Store consent status** per purpose and per channel, with timestamp and source.
+      - **Honour opt-outs on every channel**, not only the one where the customer opted out.
+      - **Restrict access by role**; recordings and conversations visible only to those who need them.
+      - **Set retention periods** for recordings and chat logs.
+
+      ## Rollout path
+
+      1. Connect the two channels bringing the most new customers first, usually web forms and chat apps.
+      2. Agree identity rules and clean existing data.
+      3. Integrate the telephony system for screen pops.
+      4. Connect email and the remaining channels.
+      5. Build performance reports by channel and source.
+
+      ## Frequently asked questions
+
+      ### Do we need a customer data platform alongside the CRM?
+
+      For most B2B and mid-sized companies, a CRM with strong integration capabilities is enough. A separate customer data platform tends to fit businesses with very large consumer bases and many digital marketing channels.
+
+      ### What if a chat user never shares a phone number?
+
+      Keep a provisional record keyed on the platform ID, encourage the customer to share a number when there is a genuine reason such as an order confirmation or booking, then link it to the main record.
+
+      ### Who owns customer data quality?
+
+      Assign a person or small team, often in sales operations, to review the merge queue and monitor data quality regularly.
+
+      ## Next steps
+
+      Pick ten recent customers at random and check how many records each has, in how many tools. The answer shows how fragmented your data is today. For logistics companies, [CrmLogistics](/en/products/crmlogistics) brings customers, quotes and orders together in one place. To design a unification architecture that fits your current systems, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-multi-branch-timekeeping
+  category: hrm
+  date: "2026-02-26"
+  sort: 168
+  cover: /images/blog/multi-branch-timekeeping.webp
+  coverIcon: UserCheck
+  vi:
+    slug: cham-cong-da-chi-nhanh
+    title: "Chấm công đa chi nhánh: GPS, nhận diện khuôn mặt và máy chấm công"
+    seoTitle: "Chấm công đa chi nhánh: GPS, khuôn mặt, máy chấm công"
+    seoDescription: "Chấm công đa chi nhánh: so sánh GPS, nhận diện khuôn mặt và máy chấm công, chọn phương thức theo loại địa điểm, chống gian lận và tổng hợp công tập trung."
+    summary: "Cách tổ chức chấm công cho doanh nghiệp nhiều chi nhánh: so sánh các phương thức, chọn theo từng loại địa điểm, chống gian lận, xử lý giải trình và chuyển dữ liệu sang tính lương."
+    tags: "Chấm công, Đa chi nhánh, Nhận diện khuôn mặt, Chấm công GPS, Quản trị nhân sự"
+    figure:
+      type: steps
+      title: "Luồng dữ liệu chấm công đa chi nhánh"
+      alt: "Sơ đồ luồng dữ liệu chấm công đa chi nhánh: ghi nhận tại điểm, đồng bộ trung tâm, áp ca và quy tắc, giải trình ngoại lệ, chốt công chuyển lương"
+      caption: "Dù dùng phương thức nào tại từng địa điểm, dữ liệu phải về một nơi và đi qua cùng một bộ quy tắc."
+      items:
+        - { title: "Ghi nhận tại điểm", text: "GPS trên điện thoại, máy nhận diện khuôn mặt, máy vân tay, thẻ" }
+        - { title: "Đồng bộ về trung tâm", text: "Dữ liệu từ mọi chi nhánh về một hệ thống, gần thời gian thực" }
+        - { title: "Áp ca và quy tắc", text: "Đối chiếu lịch ca, tính đi muộn, về sớm, tăng ca, vắng mặt" }
+        - { title: "Giải trình ngoại lệ", text: "Nhân viên giải trình, quản lý duyệt trên điện thoại" }
+        - { title: "Chốt công, chuyển lương", text: "Khóa bảng công theo kỳ, chuyển sang tính lương tự động" }
+    body: |
+      Với doanh nghiệp chỉ có một văn phòng, chấm công là chuyện đơn giản: một máy chấm công ở cửa và một người tổng hợp cuối tháng. Khi có hàng chục chi nhánh, cửa hàng, nhà máy, công trường và nhân viên thường xuyên đi thị trường, bài toán thay đổi hoàn toàn. Mỗi nơi một loại máy, mỗi nơi một file Excel, và phòng nhân sự mất nhiều ngày chỉ để gom dữ liệu. **Chấm công đa chi nhánh** hiệu quả cần kết hợp đúng phương thức cho từng loại địa điểm, nhưng đưa tất cả về một hệ thống và một bộ quy tắc.
+
+      Bài viết so sánh ba nhóm phương thức chấm công phổ biến, gợi ý cách chọn theo loại địa điểm, cùng các biện pháp chống gian lận và quy trình xử lý ngoại lệ.
+
+      ![Sơ đồ luồng dữ liệu chấm công đa chi nhánh từ ghi nhận tại điểm bằng GPS, nhận diện khuôn mặt, máy chấm công về hệ thống trung tâm và chuyển sang tính lương](/images/blog/multi-branch-timekeeping-vi.webp)
+
+      ## So sánh các phương thức chấm công
+
+      | Tiêu chí | Chấm công GPS trên điện thoại | Máy nhận diện khuôn mặt | Máy vân tay hoặc thẻ |
+      |---|---|---|---|
+      | Phù hợp với | Nhân viên đi thị trường, công trường, điểm bán nhỏ | Văn phòng, nhà máy, cửa hàng có lượng nhân viên vừa và lớn | Địa điểm cố định, môi trường ổn định |
+      | Thiết bị | Điện thoại của nhân viên | Thiết bị tại chỗ, cần mạng để đồng bộ | Thiết bị tại chỗ |
+      | Xác thực người | Trung bình, nên kết hợp chụp ảnh | Cao nếu có chống giả mạo | Vân tay cao; thẻ thấp vì có thể chấm hộ |
+      | Rủi ro gian lận chính | Giả lập vị trí, chấm hộ bằng máy người khác | Ảnh hoặc video giả nếu thiếu chống giả mạo | Chấm hộ bằng thẻ |
+      | Vận hành | Không cần lắp đặt, phụ thuộc điện thoại nhân viên | Cần lắp đặt, bảo trì, xử lý khi mất kết nối | Cần lắp đặt; vân tay kém ở môi trường bụi, ẩm |
+      | Dữ liệu cá nhân | Vị trí, ảnh | Dữ liệu sinh trắc học khuôn mặt | Dữ liệu sinh trắc học vân tay |
+
+      Không có phương thức nào tốt nhất cho mọi nơi. Doanh nghiệp đa chi nhánh thường dùng kết hợp, miễn là dữ liệu về chung một hệ thống.
+
+      ## Chọn phương thức theo loại địa điểm
+
+      - **Văn phòng và trụ sở**: máy nhận diện khuôn mặt hoặc kết hợp xác thực qua mạng Wi-Fi nội bộ trên điện thoại.
+      - **Nhà máy, kho**: máy nhận diện khuôn mặt tại cổng, đặt đủ số máy để tránh xếp hàng lúc đổi ca. Môi trường bụi, nhân viên đeo găng tay khiến vân tay kém hiệu quả.
+      - **Chuỗi cửa hàng**: thiết bị nhỏ tại cửa hàng hoặc điện thoại kết hợp vùng địa lý cho phép quanh cửa hàng, có chụp ảnh khi chấm.
+      - **Công trường**: chấm công GPS kèm ảnh, vùng địa lý theo từng công trình; với công trường lớn có cổng kiểm soát, có thể đặt máy nhận diện tại cổng.
+      - **Nhân viên kinh doanh, kỹ thuật lưu động**: chấm công GPS theo điểm ghé thăm khách hàng thay vì theo một địa điểm cố định.
+
+      Cách tổ chức ứng dụng di động cho các nhóm này được bàn thêm trong bài [ứng dụng di động cho nhân viên hiện trường](/vi/kien-thuc/ung-dung-di-dong-cho-nhan-vien-hien-truong).
+
+      ## Chống gian lận mà không làm khó nhân viên
+
+      Mục tiêu là giảm gian lận ở mức hợp lý, không biến chấm công thành rào cản hằng ngày.
+
+      - **Vùng địa lý cho phép** theo từng chi nhánh, bán kính đủ rộng để tránh sai số GPS trong tòa nhà.
+      - **Phát hiện giả lập vị trí** trên ứng dụng, cảnh báo khi điện thoại dùng ứng dụng giả vị trí.
+      - **Gắn tài khoản với thiết bị**: mỗi nhân viên đăng ký một điện thoại, đổi máy phải được duyệt.
+      - **Chụp ảnh khi chấm công GPS**, so khớp khuôn mặt với ảnh hồ sơ hoặc để quản lý kiểm tra ngẫu nhiên.
+      - **Chống giả mạo trên máy nhận diện khuôn mặt**: chọn thiết bị có khả năng phân biệt người thật với ảnh hoặc màn hình.
+      - **Báo cáo bất thường**: nhiều nhân viên chấm cùng một thiết bị, vị trí nhảy bất thường, giờ chấm luôn trùng khít.
+
+      ## Quy tắc tính công thống nhất
+
+      Dữ liệu chấm công chỉ là giờ vào và giờ ra. Để thành ngày công, cần áp quy tắc:
+
+      - **Lịch ca** của từng nhân viên: ca hành chính, ca xoay, ca đêm. Xem thêm bài [xếp ca làm việc](/vi/kien-thuc/xep-ca-lam-viec).
+      - **Ngưỡng đi muộn, về sớm** và cách làm tròn.
+      - **Quy tắc tăng ca**: cần đăng ký và duyệt trước hay được tính tự động.
+      - **Nghỉ phép, công tác, làm việc từ xa** được đăng ký trên hệ thống để không bị tính là vắng mặt.
+      - **Ngày lễ, ngày nghỉ** theo quy định hiện hành và quy chế nội bộ.
+
+      Điểm quan trọng với doanh nghiệp đa chi nhánh là **quy tắc nên được định nghĩa ở cấp trung tâm**, chỉ cho phép chi nhánh khác biệt ở những điểm được duyệt, ví dụ giờ mở cửa của cửa hàng. Nếu mỗi chi nhánh tự đặt quy tắc, việc so sánh và kiểm soát sẽ rất khó.
+
+      ## Giải trình và duyệt ngoại lệ
+
+      Ngoại lệ luôn xảy ra: quên chấm, điện thoại hết pin, máy mất kết nối, đi gặp khách hàng trước khi đến văn phòng. Quy trình nên:
+
+      1. Hệ thống tự phát hiện thiếu dữ liệu chấm công và nhắc nhân viên trong ngày.
+      2. Nhân viên gửi giải trình trên điện thoại, chọn lý do và đính kèm bằng chứng nếu có.
+      3. Quản lý trực tiếp duyệt; quá hạn thì tự chuyển cấp trên hoặc ghi nhận thiếu công.
+      4. Giới hạn số lần giải trình trong một kỳ, vượt quá thì cần nhân sự xem xét.
+
+      Cổng thông tin nhân viên tự phục vụ giúp nhân viên tự xem bảng công và gửi giải trình mà không cần qua phòng nhân sự, xem thêm bài [cổng nhân viên tự phục vụ](/vi/kien-thuc/cong-nhan-vien-tu-phuc-vu).
+
+      ## Dữ liệu sinh trắc học và quyền riêng tư
+
+      Khuôn mặt, vân tay và vị trí là dữ liệu cá nhân, trong đó dữ liệu sinh trắc học thường được xếp vào nhóm nhạy cảm theo quy định hiện hành về bảo vệ dữ liệu cá nhân. Doanh nghiệp nên:
+
+      - Thông báo rõ mục đích và lấy sự đồng ý của nhân viên theo đúng quy định, phối hợp với pháp chế.
+      - Chỉ thu thập vị trí khi nhân viên thực hiện chấm công, không theo dõi liên tục ngoài mục đích đã thông báo.
+      - Giới hạn người được truy cập dữ liệu sinh trắc học và ảnh chấm công.
+      - Xóa dữ liệu khi nhân viên nghỉ việc theo chính sách lưu trữ.
+
+      ## Từ chấm công đến tính lương
+
+      Giá trị lớn nhất của việc tập trung dữ liệu là bảng công được chốt nhanh và chuyển thẳng sang tính lương. Quy trình gợi ý: dữ liệu cập nhật hằng ngày, nhân viên và quản lý xem bảng công trong kỳ, khóa bảng công vào ngày cố định, rồi chuyển sang tính lương. Chi tiết được trình bày trong bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong). Trên [HrOnline](/vi/san-pham/hronline), dữ liệu từ các phương thức chấm công khác nhau có thể được tổng hợp về cùng một bảng công.
+
+      ## Câu hỏi thường gặp
+
+      ### Có thể giữ lại máy chấm công cũ khi chuyển sang hệ thống mới không?
+
+      Thường có thể, nếu máy hỗ trợ xuất dữ liệu hoặc kết nối. Cần kiểm tra khả năng đồng bộ tự động; nếu phải tải dữ liệu thủ công, nên lên kế hoạch thay dần.
+
+      ### Chấm công bằng điện thoại có đáng tin cậy không?
+
+      Đủ tin cậy khi kết hợp vùng địa lý, phát hiện giả lập vị trí, gắn thiết bị và chụp ảnh. Với nhân viên lưu động, đây thường là lựa chọn thực tế nhất.
+
+      ### Nên chốt bảng công vào thời điểm nào?
+
+      Nên chốt vào một ngày cố định sau khi kết thúc kỳ, để đủ thời gian giải trình nhưng không làm chậm kỳ trả lương. Sau khi khóa, mọi điều chỉnh đi qua quy trình riêng có phê duyệt.
+
+      ## Bước tiếp theo
+
+      Hãy lập danh sách tất cả địa điểm làm việc, số nhân viên và cách chấm công hiện tại ở từng nơi. Danh sách đó là đầu vào để chọn phương thức và lộ trình chuyển đổi. Nếu bạn cần thống nhất chấm công nhiều chi nhánh về một hệ thống, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: multi-branch-timekeeping
+    title: "Multi-branch timekeeping: GPS, face recognition and attendance devices"
+    seoTitle: "Multi-branch timekeeping: GPS, face ID and devices"
+    seoDescription: "Multi-branch timekeeping: compare GPS, face recognition and attendance devices, choose by site type, prevent fraud and consolidate attendance in one system."
+    summary: "How to organise attendance across many branches: comparing methods, choosing by site type, preventing fraud, handling exceptions and feeding clean data into payroll."
+    tags: "Timekeeping, Multi-branch, Face recognition, GPS attendance, HR management"
+    figure:
+      type: steps
+      title: "Attendance data flow across branches"
+      alt: "Diagram of multi-branch timekeeping data flow: capture on site, sync to the centre, apply shifts and rules, resolve exceptions, close and send to payroll"
+      caption: "Whatever method each site uses, the data must reach one system and pass through one set of rules."
+      items:
+        - { title: "Capture on site", text: "Phone GPS, face recognition terminals, fingerprint or card readers" }
+        - { title: "Sync to the centre", text: "Data from every branch reaches one system in near real time" }
+        - { title: "Apply shifts and rules", text: "Match rosters; calculate lateness, early leave, overtime, absence" }
+        - { title: "Resolve exceptions", text: "Employees explain gaps, managers approve on mobile" }
+        - { title: "Close and pay", text: "Lock the timesheet for the period and pass it to payroll" }
+    body: |
+      With a single office, timekeeping is simple: one terminal at the door and someone to compile the data at month end. With dozens of branches, stores, factories, construction sites and staff who are always on the road, the problem changes completely. Each site has its own device and its own spreadsheet, and HR spends days just gathering data. Effective **multi-branch timekeeping** uses the right method for each type of site while bringing everything into one system and one rule set.
+
+      This article compares the three common groups of methods, suggests how to choose by site type, and covers fraud prevention and exception handling.
+
+      ![Diagram of multi-branch timekeeping data flow from on-site capture by GPS, face recognition and attendance devices to a central system and payroll](/images/blog/multi-branch-timekeeping-en.webp)
+
+      ## Comparing timekeeping methods
+
+      | Criterion | Phone GPS check-in | Face recognition terminal | Fingerprint or card reader |
+      |---|---|---|---|
+      | Best for | Field staff, construction sites, small outlets | Offices, factories, stores with medium to large teams | Fixed sites in stable conditions |
+      | Hardware | Employee's phone | On-site device, needs network to sync | On-site device |
+      | Identity assurance | Moderate, best combined with a photo | High with anti-spoofing | Fingerprint high; cards low as they can be shared |
+      | Main fraud risk | Location spoofing, checking in on someone else's phone | Photo or video spoofing without liveness checks | Buddy punching with cards |
+      | Operations | No installation, depends on staff phones | Installation, maintenance, offline handling | Installation; fingerprints struggle with dust and moisture |
+      | Personal data | Location, photos | Facial biometric data | Fingerprint biometric data |
+
+      No single method is best everywhere. Multi-branch businesses usually combine them, provided the data ends up in one system. Before buying hardware, check that each device can push data automatically to your HR platform, handle short network outages by storing records locally, and report its own status so a dead terminal is noticed the same day, not at month end.
+
+      ## Choosing by site type
+
+      - **Offices and headquarters**: face recognition terminals, or phone check-in verified against the office Wi-Fi network.
+      - **Factories and warehouses**: face recognition at the gate, with enough terminals to avoid queues at shift change. Dust and gloves make fingerprints unreliable.
+      - **Retail chains**: a small in-store device, or phone check-in with a geofence around the store and a photo at check-in.
+      - **Construction sites**: GPS with photo and a geofence per project; large sites with controlled gates can add a face terminal.
+      - **Mobile sales and technicians**: GPS check-in at each customer visit rather than at a fixed location.
+
+      Mobile app design for these groups is discussed in [mobile apps for field staff](/en/insights/mobile-apps-for-field-staff).
+
+      ## Preventing fraud without frustrating staff
+
+      The goal is to reduce fraud to a reasonable level without turning attendance into a daily obstacle.
+
+      - **Geofences per branch**, wide enough to absorb GPS drift inside buildings.
+      - **Detect mock-location apps** and flag phones using them.
+      - **Bind accounts to devices**: one registered phone per employee, with approval needed to change.
+      - **Photo at GPS check-in**, matched against the profile photo or spot-checked by managers.
+      - **Anti-spoofing on face terminals**: choose devices that tell a live person from a photo or screen.
+      - **Anomaly reports**: many employees on one device, impossible location jumps, check-in times that always match to the second.
+
+      ## One set of attendance rules
+
+      Raw data is only clock-in and clock-out times. Turning it into worked days requires rules:
+
+      - **Rosters** per employee: office hours, rotating shifts, night shifts. See [shift scheduling](/en/insights/shift-scheduling).
+      - **Lateness and early-leave thresholds** and rounding.
+      - **Overtime rules**: pre-approved or calculated automatically.
+      - **Leave, business travel and remote work** registered in the system so they are not counted as absence.
+      - **Public holidays and rest days** under current regulations and internal policy.
+
+      For multi-branch businesses the key point is that **rules are defined centrally**, with branches allowed to differ only where approved, such as store opening hours. If every branch sets its own rules, comparison and control become very difficult.
+
+      ## Explaining and approving exceptions
+
+      Exceptions always happen: forgotten check-ins, flat batteries, offline terminals, visiting a customer before coming to the office. The process should:
+
+      1. Detect missing records automatically and remind the employee the same day.
+      2. Let the employee submit an explanation on their phone, with a reason and evidence if available.
+      3. Route it to the line manager; if overdue, escalate or record it as missing time.
+      4. Cap the number of explanations per period, with HR review beyond that.
+
+      An employee self-service portal lets staff view timesheets and submit explanations without going through HR; see [employee self-service portal](/en/insights/employee-self-service-portal).
+
+      ## Biometric data and privacy
+
+      Faces, fingerprints and location are personal data, and biometric data is usually treated as sensitive under current personal data protection regulations. Companies should:
+
+      - Explain the purpose and obtain employee consent as required, working with legal counsel.
+      - Collect location only at check-in, not continuously beyond the stated purpose.
+      - Limit who can access biometric data and check-in photos.
+      - Delete data when employees leave, in line with the retention policy.
+
+      ## From attendance to payroll
+
+      The biggest payoff from central data is a timesheet that closes quickly and flows straight into payroll. A suggested routine: data updates daily, employees and managers review timesheets during the period, timesheets lock on a fixed date, then payroll runs. See [payroll automation](/en/insights/payroll-automation). In [HrOnline](/en/products/hronline), data from different attendance methods can be combined into one timesheet.
+
+      ## Frequently asked questions
+
+      ### Can we keep our existing attendance devices?
+
+      Usually, if they can export data or connect to the new system. Check whether sync can be automated; if data must be downloaded manually, plan to replace them gradually.
+
+      ### Is phone-based check-in reliable?
+
+      Reliable enough when combined with geofences, mock-location detection, device binding and photos. For mobile staff it is usually the most practical option.
+
+      ### When should timesheets be locked?
+
+      On a fixed date after the period ends, leaving time for explanations without delaying payday. After locking, any change goes through a separate approval process.
+
+      ## Next steps
+
+      List every work location, the number of employees there and how attendance is recorded today. That list is the input for choosing methods and planning the switch. If you need to bring timekeeping across all branches into one system, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-shift-scheduling
+  category: hrm
+  date: "2026-03-01"
+  sort: 169
+  cover: /images/blog/shift-scheduling.webp
+  coverIcon: CalendarCheck
+  vi:
+    slug: xep-ca-lam-viec
+    title: "Xếp ca làm việc cho chuỗi cửa hàng, nhà máy và doanh nghiệp dịch vụ"
+    seoTitle: "Xếp ca làm việc cho chuỗi cửa hàng và nhà máy"
+    seoDescription: "Xếp ca làm việc trên phần mềm cho chuỗi cửa hàng, nhà máy, dịch vụ: dự báo nhu cầu, ràng buộc kỹ năng và giờ nghỉ, đổi ca linh hoạt, đối chiếu chấm công."
+    summary: "Hướng dẫn xếp ca làm việc theo nhu cầu thực tế: dự báo nhân lực, mẫu ca, ràng buộc cần tuân thủ, công bố lịch, đổi ca và khác biệt giữa bán lẻ, sản xuất và dịch vụ."
+    tags: "Xếp ca làm việc, Quản lý ca, Chuỗi cửa hàng, Nhà máy, Quản trị nhân sự"
+    figure:
+      type: cycle
+      title: "Vòng xếp ca làm việc theo nhu cầu"
+      alt: "Sơ đồ vòng xếp ca làm việc: dự báo nhu cầu, lập lịch theo ràng buộc, công bố và xác nhận, đổi ca bù ca, đối chiếu chấm công, rút kinh nghiệm"
+      caption: "Xếp ca là vòng lặp theo tuần hoặc theo tháng; dữ liệu thực tế của kỳ trước giúp lịch kỳ sau sát nhu cầu hơn."
+      items:
+        - { title: "Dự báo nhu cầu", text: "Số người cần theo khung giờ, dựa trên lượng khách, sản lượng, lịch hẹn" }
+        - { title: "Lập lịch theo ràng buộc", text: "Kỹ năng, giờ nghỉ, giới hạn giờ làm, nguyện vọng nhân viên" }
+        - { title: "Công bố và xác nhận", text: "Gửi lịch qua ứng dụng, nhân viên xác nhận đã nhận ca" }
+        - { title: "Đổi ca, bù ca", text: "Nhân viên đổi ca có duyệt, ca trống được mở cho người phù hợp" }
+        - { title: "Đối chiếu chấm công", text: "So ca đã xếp với giờ làm thực tế, phát hiện chênh lệch" }
+        - { title: "Rút kinh nghiệm", text: "Thiếu người, thừa người ở khung giờ nào, điều chỉnh kỳ sau" }
+    body: |
+      Ở chuỗi cửa hàng, nhà máy hay nhà hàng, chi phí nhân sự là một trong những khoản lớn nhất, và cách xếp ca quyết định phần lớn khoản chi đó có hiệu quả hay không. Xếp thừa người vào giờ vắng khách là lãng phí; xếp thiếu người vào giờ cao điểm là mất doanh thu và nhân viên kiệt sức. Trong khi đó, nhiều nơi vẫn xếp ca trên bảng tính, gửi qua nhóm chat và sửa liên tục. **Xếp ca làm việc** trên hệ thống giúp lịch ca bám sát nhu cầu thực tế, tuân thủ các ràng buộc và minh bạch với nhân viên.
+
+      Bài viết đi qua quy trình xếp ca theo nhu cầu, các ràng buộc cần đưa vào hệ thống, khác biệt giữa ba nhóm ngành phổ biến, và cách kết nối lịch ca với chấm công, tính lương.
+
+      ![Sơ đồ vòng xếp ca làm việc theo nhu cầu cho chuỗi cửa hàng, nhà máy và dịch vụ gồm dự báo, lập lịch, công bố, đổi ca, đối chiếu chấm công](/images/blog/shift-scheduling-vi.webp)
+
+      ## Bước 1: Dự báo nhu cầu nhân lực theo khung giờ
+
+      Xếp ca tốt bắt đầu từ câu hỏi "cần bao nhiêu người, với kỹ năng gì, vào khung giờ nào", không phải từ danh sách nhân viên đang có. Dữ liệu đầu vào tùy ngành:
+
+      - **Bán lẻ, nhà hàng**: số giao dịch hoặc lượng khách theo giờ, theo ngày trong tuần, các dịp khuyến mãi và ngày lễ.
+      - **Sản xuất**: kế hoạch sản xuất, số dây chuyền chạy, định mức người trên mỗi máy hoặc mỗi chuyền.
+      - **Dịch vụ theo lịch hẹn**: số lịch hẹn đã đặt, thời lượng dịch vụ, tỷ lệ khách đến không hẹn trước theo kinh nghiệm.
+
+      Từ đó quy đổi thành **định mức nhân lực**: ví dụ giả định, một cửa hàng cần hai thu ngân và một nhân viên kho vào buổi sáng ngày thường, nhưng cần thêm hai nhân viên bán hàng vào tối cuối tuần. Định mức này nên được xem lại định kỳ dựa trên dữ liệu thực tế. Kế hoạch sản xuất là đầu vào quan trọng cho nhà máy, xem thêm bài [lập kế hoạch sản xuất trên hệ thống](/vi/kien-thuc/lap-ke-hoach-san-xuat).
+
+      ## Bước 2: Thiết kế mẫu ca và ràng buộc
+
+      ### Mẫu ca
+
+      Hãy chuẩn hóa một số mẫu ca dùng chung thay vì để mỗi quản lý tự đặt giờ: ca sáng, ca chiều, ca tối, ca gãy, ca đêm, ca 12 giờ với nhà máy chạy liên tục. Mỗi mẫu ca có giờ bắt đầu, kết thúc, thời gian nghỉ giữa ca và hệ số tính lương nếu có.
+
+      ### Ràng buộc cần đưa vào hệ thống
+
+      | Nhóm ràng buộc | Ví dụ | Vì sao quan trọng |
+      |---|---|---|
+      | Pháp lý | Giới hạn giờ làm, giờ nghỉ giữa hai ca, làm thêm giờ, làm đêm | Tuân thủ quy định lao động hiện hành |
+      | Kỹ năng và chứng chỉ | Thu ngân, vận hành máy, an toàn thực phẩm, sơ cứu | Mỗi ca phải có đủ người đủ điều kiện |
+      | Hợp đồng | Toàn thời gian, bán thời gian, số giờ tối thiểu và tối đa | Tránh xếp vượt hoặc thiếu giờ cam kết |
+      | Nguyện vọng | Ngày không thể làm, khung giờ ưu tiên | Giữ chân nhân viên, đặc biệt nhân viên bán thời gian |
+      | Công bằng | Chia đều ca cuối tuần, ca đêm, ca lễ | Giảm bất mãn và nghỉ việc |
+
+      Các ngưỡng cụ thể về giờ làm, giờ nghỉ và làm thêm cần căn cứ quy định hiện hành của pháp luật lao động và nội quy, thỏa ước của doanh nghiệp; nên để bộ phận nhân sự hoặc pháp chế xác nhận trước khi cấu hình. Hệ thống nên **cảnh báo hoặc chặn** khi lịch vi phạm ràng buộc, thay vì để quản lý tự nhớ.
+
+      ## Bước 3: Lập lịch, công bố và xác nhận
+
+      Phần mềm có thể gợi ý lịch tự động dựa trên định mức và ràng buộc, quản lý điều chỉnh rồi công bố. Một số thực hành tốt:
+
+      - **Công bố sớm và cố định thời điểm**: ví dụ lịch tuần sau được công bố vào một ngày cố định trong tuần này. Nhân viên cần biết trước để sắp xếp cuộc sống.
+      - **Gửi qua ứng dụng di động**, nhân viên xác nhận đã nhận ca.
+      - **Hạn chế sửa lịch sát giờ**; mọi thay đổi sau khi công bố đều thông báo cho người bị ảnh hưởng và được ghi lại.
+      - **Hiển thị chi phí dự kiến** của lịch cho quản lý cửa hàng hoặc quản đốc, để cân nhắc trước khi công bố.
+
+      Nhân viên xem lịch, đăng ký nguyện vọng và xin đổi ca qua cổng tự phục vụ, xem bài [cổng nhân viên tự phục vụ](/vi/kien-thuc/cong-nhan-vien-tu-phuc-vu).
+
+      ## Bước 4: Đổi ca, ca trống và điều động giữa chi nhánh
+
+      Lịch ca luôn thay đổi: nhân viên ốm, việc gia đình, cao điểm bất ngờ. Quy trình nên rõ ràng:
+
+      - **Đổi ca giữa hai nhân viên**: cả hai đồng ý trên ứng dụng, hệ thống kiểm tra ràng buộc, quản lý duyệt.
+      - **Ca trống**: mở cho nhân viên đủ điều kiện đăng ký, ưu tiên người chưa đủ giờ hoặc theo thứ tự công bằng.
+      - **Điều động giữa chi nhánh**: với chuỗi cửa hàng gần nhau, cho phép mượn nhân viên từ chi nhánh khác, ghi nhận chi phí về chi nhánh sử dụng.
+      - **Nhân viên dự phòng**: một nhóm nhân viên linh hoạt có thể làm ở nhiều điểm.
+
+      ## Khác biệt theo ngành
+
+      | Ngành | Đặc điểm xếp ca | Điểm cần chú ý |
+      |---|---|---|
+      | Chuỗi bán lẻ, F&B | Nhu cầu dao động mạnh theo giờ và ngày; nhiều nhân viên bán thời gian | Dự báo theo giờ, ca gãy, nguyện vọng nhân viên, điều động giữa cửa hàng |
+      | Nhà máy | Ca cố định theo kế hoạch sản xuất; có thể chạy liên tục | Xoay ca, ca đêm, kỹ năng vận hành, bàn giao ca, đủ người mỗi chuyền |
+      | Dịch vụ: bệnh viện, khách sạn, vận hành tòa nhà | Phục vụ liên tục, nhiều vai trò chuyên môn | Chứng chỉ, trực đêm, trực lễ, công bằng trong phân ca khó |
+
+      Với chuỗi cửa hàng, xếp ca là một phần của vận hành chuỗi; bạn có thể đọc thêm bài [vận hành chuỗi cửa hàng](/vi/kien-thuc/van-hanh-chuoi-cua-hang).
+
+      ## Bước 5: Đối chiếu với chấm công và tính lương
+
+      Lịch ca chỉ là kế hoạch. Đối chiếu với dữ liệu chấm công cho thấy thực tế:
+
+      - Nhân viên đi muộn, về sớm, vắng mặt so với ca đã xếp.
+      - Làm thêm ngoài ca không được đăng ký.
+      - Chênh lệch giữa giờ xếp và giờ làm thực tế theo từng chi nhánh.
+
+      Dữ liệu này đi thẳng vào bảng công và tính lương, bao gồm phụ cấp ca đêm, ca lễ nếu có. Cách tổ chức chấm công nhiều địa điểm được trình bày trong bài [chấm công đa chi nhánh](/vi/kien-thuc/cham-cong-da-chi-nhanh). Trên [HrOnline](/vi/san-pham/hronline), lịch ca, chấm công và bảng lương dùng chung một nguồn dữ liệu.
+
+      ## Rút kinh nghiệm sau mỗi kỳ
+
+      - Khung giờ nào thường xuyên thiếu hoặc thừa người?
+      - Chi phí nhân sự so với doanh thu hoặc sản lượng của từng chi nhánh thay đổi ra sao?
+      - Ai thường xuyên bị xếp ca khó, ai xin đổi ca nhiều?
+      - Định mức nhân lực có cần cập nhật?
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên để phần mềm tự xếp ca hoàn toàn?
+
+      Nên để phần mềm đề xuất lịch dựa trên định mức và ràng buộc, còn quản lý duyệt và điều chỉnh. Quản lý hiểu những yếu tố mà dữ liệu chưa phản ánh, như nhân viên mới cần đi kèm người có kinh nghiệm.
+
+      ### Làm sao xếp ca công bằng?
+
+      Theo dõi số ca khó của từng người trong một khoảng thời gian và dùng làm tiêu chí khi xếp lịch. Công khai nguyên tắc phân ca cũng giúp giảm cảm giác thiên vị.
+
+      ### Bao lâu nên công bố lịch ca một lần?
+
+      Phổ biến là theo tuần với bán lẻ, F&B và theo tháng với nhà máy có kế hoạch ổn định. Quan trọng là công bố đủ sớm và đúng lịch đã cam kết.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một chi nhánh hoặc một phân xưởng, so sánh lịch ca của tháng trước với lượng khách hoặc sản lượng theo khung giờ. Những khoảng chênh lệch sẽ cho thấy cơ hội cải thiện. Nếu bạn muốn xếp ca, chấm công và tính lương trên cùng một hệ thống, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: shift-scheduling
+    title: "Shift scheduling for retail chains, factories and service businesses"
+    seoTitle: "Shift scheduling for retail, factories and services"
+    seoDescription: "Shift scheduling software for retail chains, factories and services: forecast demand, respect skills and rest rules, allow controlled swaps, match attendance."
+    summary: "A guide to demand-based shift scheduling: forecasting staffing needs, shift templates, constraints to enforce, publishing rosters, swaps, and the differences between retail, manufacturing and services."
+    tags: "Shift scheduling, Rostering, Retail chains, Manufacturing, HR management"
+    figure:
+      type: cycle
+      title: "The demand-based scheduling cycle"
+      alt: "Diagram of the shift scheduling cycle: forecast demand, build roster within constraints, publish and confirm, swaps and open shifts, match attendance, review"
+      caption: "Scheduling is a weekly or monthly loop; actual data from the last period makes the next roster fit demand better."
+      items:
+        - { title: "Forecast demand", text: "Headcount needed per time slot from traffic, output or bookings" }
+        - { title: "Build within constraints", text: "Skills, rest periods, hour limits and employee preferences" }
+        - { title: "Publish and confirm", text: "Send the roster by app; employees confirm their shifts" }
+        - { title: "Swaps and open shifts", text: "Approved swaps; open shifts offered to eligible staff" }
+        - { title: "Match attendance", text: "Compare scheduled shifts with actual hours worked" }
+        - { title: "Review and adjust", text: "Find over- and under-staffed slots, tune the next period" }
+    body: |
+      In retail chains, factories and restaurants, labour is one of the largest costs, and the way shifts are scheduled largely decides whether that money is well spent. Overstaffing quiet hours is waste; understaffing peak hours costs sales and burns people out. Yet many businesses still build rosters in spreadsheets, share them in chat groups and change them constantly. **Shift scheduling** in a proper system keeps rosters close to real demand, enforces constraints and keeps employees informed.
+
+      This article covers demand-based scheduling, the constraints to build into the system, the differences between three common sectors, and how rosters connect to attendance and payroll.
+
+      ![Diagram of the demand-based shift scheduling cycle for retail chains, factories and service businesses: forecast, build, publish, swap, match attendance](/images/blog/shift-scheduling-en.webp)
+
+      ## Step 1: Forecast staffing needs by time slot
+
+      Good scheduling starts from "how many people, with which skills, at what times", not from the list of available staff. Inputs vary by sector:
+
+      - **Retail and food service**: transactions or footfall by hour and weekday, promotions and public holidays.
+      - **Manufacturing**: the production plan, number of lines running, crew size per machine or line.
+      - **Appointment-based services**: bookings, service duration and the usual share of walk-ins.
+
+      Convert these into **staffing standards**. As a hypothetical example, a store might need two cashiers and one stockroom assistant on weekday mornings, plus two extra sales staff on weekend evenings. Review the standards regularly against actual data. For factories the production plan is the key input; see [production planning in software](/en/insights/production-planning-for-manufacturers).
+
+      ## Step 2: Shift templates and constraints
+
+      ### Shift templates
+
+      Standardise a set of shared shift templates rather than letting each manager invent hours: morning, afternoon, evening, split, night, and 12-hour shifts for continuous operations. Each template has start and end times, break time and a pay multiplier where relevant.
+
+      ### Constraints to build in
+
+      | Constraint group | Examples | Why it matters |
+      |---|---|---|
+      | Legal | Working-hour limits, rest between shifts, overtime, night work | Compliance with current labour regulations |
+      | Skills and certificates | Cashier, machine operation, food safety, first aid | Every shift needs enough qualified people |
+      | Contract | Full-time, part-time, minimum and maximum hours | Avoid scheduling above or below contracted hours |
+      | Preferences | Unavailable days, preferred time slots | Retains staff, especially part-timers |
+      | Fairness | Even spread of weekend, night and holiday shifts | Reduces resentment and turnover |
+
+      Specific limits on hours, rest and overtime must follow current labour law and your internal rules or collective agreements; have HR or legal confirm them before configuration. The system should **warn or block** when a roster breaks a constraint, rather than relying on managers' memory.
+
+      ## Step 3: Build, publish and confirm
+
+      Software can propose a roster from standards and constraints; managers adjust and publish. Good practice:
+
+      - **Publish early, on a fixed day**: for example, next week's roster always goes out on the same weekday. People need notice to plan their lives.
+      - **Deliver by mobile app** and ask employees to confirm their shifts.
+      - **Limit last-minute edits**; every post-publication change notifies those affected and is logged.
+      - **Show projected labour cost** to store or shift managers before they publish.
+
+      Employees can view rosters, register preferences and request swaps through a self-service portal; see [employee self-service portal](/en/insights/employee-self-service-portal).
+
+      ## Step 4: Swaps, open shifts and cross-branch cover
+
+      Rosters always change: sickness, family matters, unexpected peaks. Make the process clear:
+
+      - **Swaps between two employees**: both agree in the app, the system checks constraints, the manager approves.
+      - **Open shifts**: offered to eligible staff, prioritising those below their hours or by a fair rotation.
+      - **Cross-branch cover**: nearby stores can borrow staff, with the cost booked to the branch that uses them.
+      - **A flexible pool**: a group of employees trained to work at several sites.
+
+      ## Differences by sector
+
+      | Sector | Scheduling profile | Watch points |
+      |---|---|---|
+      | Retail chains, food and beverage | Demand swings by hour and day; many part-timers | Hourly forecasting, split shifts, preferences, cross-store cover |
+      | Factories | Fixed shifts driven by the production plan; may run around the clock | Rotation, night shifts, operator skills, shift handover, full crews per line |
+      | Services: hospitals, hotels, facilities | Continuous service, many specialist roles | Certifications, night and holiday duty, fair allocation of hard shifts |
+
+      For retail chains, scheduling is part of wider store operations; see [retail chain store operations](/en/insights/retail-chain-store-operations).
+
+      ## Step 5: Match to attendance and payroll
+
+      A roster is only a plan. Matching it with attendance data shows what really happened:
+
+      - Lateness, early leave and absence against scheduled shifts.
+      - Unregistered work outside scheduled shifts.
+      - Gaps between scheduled and actual hours per branch.
+
+      This data flows into timesheets and payroll, including night and holiday allowances where applicable. Attendance across many sites is covered in [multi-branch timekeeping](/en/insights/multi-branch-timekeeping). In [HrOnline](/en/products/hronline), rosters, attendance and payroll share one data source.
+
+      ## Common pitfalls
+
+      - **Scheduling around people instead of demand.** Copying last month's roster forward hides the fact that traffic patterns have shifted.
+      - **Letting every manager keep a private spreadsheet.** Head office then cannot see labour cost by branch until payroll is already run.
+      - **Ignoring the human side.** A roster that is technically optimal but changes every few days drives good part-time staff to competitors.
+
+      ## Review after every period
+
+      - Which time slots are regularly short or over-staffed?
+      - How has labour cost changed relative to sales or output per branch?
+      - Who keeps getting the hard shifts, and who requests the most swaps?
+      - Do the staffing standards need updating?
+
+      ## Frequently asked questions
+
+      ### Should software build the roster on its own?
+
+      Let the software propose a roster from standards and constraints, and let managers review and adjust. Managers know things the data does not yet capture, such as new starters needing an experienced colleague on shift.
+
+      ### How do we keep scheduling fair?
+
+      Track each person's count of hard shifts over a rolling period and use it as a scheduling criterion. Publishing the allocation rules also reduces the perception of favouritism.
+
+      ### How often should rosters be published?
+
+      Weekly is common in retail and food service, monthly in factories with stable plans. What matters is publishing early enough and on the promised schedule.
+
+      ## Next steps
+
+      Pick one branch or workshop and compare last month's roster with traffic or output by time slot. The gaps reveal where scheduling can improve. If you want scheduling, attendance and payroll in one system, [book a consultation with xFlow AI](/en/consultation?product=hronline).

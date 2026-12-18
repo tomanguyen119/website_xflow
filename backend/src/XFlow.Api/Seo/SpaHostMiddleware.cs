@@ -108,6 +108,10 @@ public sealed class SpaHostMiddleware(RequestDelegate next, IWebHostEnvironment 
             sb.AppendLine($"<meta property=\"og:image\" content=\"{Enc(s.OgImage)}\">");
             sb.AppendLine($"<meta name=\"twitter:image\" content=\"{Enc(s.OgImage)}\">");
         }
+        // Article covers are the LCP element but are rendered client-side; preloading them from
+        // the server HTML lets the browser fetch the image in parallel with the JS bundle.
+        if (page.Item.Type == ContentTypes.Post && !string.IsNullOrEmpty(page.Item.CoverImage) && page.Item.CoverImage.StartsWith('/'))
+            sb.AppendLine($"<link rel=\"preload\" as=\"image\" href=\"{Enc(page.Item.CoverImage)}\" fetchpriority=\"high\">");
         sb.AppendLine("<meta name=\"twitter:card\" content=\"summary_large_image\">");
         sb.AppendLine($"<meta name=\"twitter:title\" content=\"{Enc(s.Title)}\">");
         sb.AppendLine($"<meta name=\"twitter:description\" content=\"{Enc(s.Description)}\">");

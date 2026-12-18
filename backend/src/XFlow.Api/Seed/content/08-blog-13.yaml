@@ -1,0 +1,1302 @@
+- type: post
+  postKind: knowledge
+  key: blog-contract-management-system
+  category: business-management
+  date: "2026-02-02"
+  sort: 160
+  cover: /images/blog/contract-management-system.webp
+  coverIcon: Handshake
+  vi:
+    slug: phan-mem-quan-ly-hop-dong
+    title: "Quản lý hợp đồng tập trung: vòng đời, hạn mức và cảnh báo tự động"
+    seoTitle: "Quản lý hợp đồng tập trung: vòng đời và cảnh báo"
+    seoDescription: "Quản lý hợp đồng tập trung trên phần mềm: chuẩn hóa vòng đời, kiểm soát hạn mức giá trị, thanh toán và cảnh báo hết hạn, gia hạn, bảo lãnh đúng lúc."
+    summary: "Cách đưa toàn bộ hợp đồng mua, bán, dịch vụ về một nơi: chuẩn hóa vòng đời, gắn hạn mức thanh toán với giá trị hợp đồng và thiết lập cảnh báo trước khi rủi ro xảy ra."
+    tags: "Quản lý hợp đồng, Kiểm soát nội bộ, Quy trình phê duyệt, Quản trị doanh nghiệp"
+    figure:
+      type: cycle
+      title: "Vòng đời hợp đồng trên hệ thống"
+      alt: "Sơ đồ vòng đời hợp đồng gồm đề xuất, rà soát phê duyệt, ký kết lưu trữ, thực hiện thanh toán và gia hạn hoặc thanh lý"
+      caption: "Mỗi hợp đồng đi qua cùng một vòng đời; dữ liệu của giai đoạn trước là đầu vào kiểm soát cho giai đoạn sau."
+      items:
+        - { title: "Đề xuất và soạn thảo", text: "Chọn mẫu chuẩn, gắn đối tác, dự án, ngân sách và người phụ trách" }
+        - { title: "Rà soát và phê duyệt", text: "Pháp chế, tài chính, chuyên môn duyệt theo hạn mức giá trị" }
+        - { title: "Ký kết và lưu trữ", text: "Lưu bản ký, phụ lục, số hợp đồng và ngày hiệu lực" }
+        - { title: "Thực hiện và thanh toán", text: "Theo dõi mốc giao hàng, nghiệm thu, đề nghị thanh toán" }
+        - { title: "Gia hạn hoặc thanh lý", text: "Cảnh báo trước hạn, quyết định gia hạn, thanh lý, đóng hồ sơ" }
+    body: |
+      Ở nhiều doanh nghiệp, hợp đồng nằm rải rác trong tủ hồ sơ của phòng mua hàng, email của trưởng phòng kinh doanh và thư mục chung không ai dọn. Khi cần biết "còn bao nhiêu tiền phải trả cho nhà cung cấp này" hay "hợp đồng thuê kho nào sắp hết hạn", người ta phải hỏi vòng quanh. **Quản lý hợp đồng tập trung** giải quyết đúng vấn đề đó: mọi hợp đồng có một hồ sơ duy nhất, đi qua cùng một vòng đời, gắn với hạn mức và tự động cảnh báo khi đến mốc quan trọng.
+
+      Bài viết này tập trung vào phần vận hành và kiểm soát: cách thiết kế vòng đời hợp đồng, cách đặt hạn mức để chặn chi vượt, và những cảnh báo nên có. Phần rà soát nội dung điều khoản bằng AI được bàn riêng trong bài [AI rà soát hợp đồng](/vi/kien-thuc/ai-ra-soat-hop-dong).
+
+      ![Sơ đồ vòng đời hợp đồng trên phần mềm quản lý hợp đồng tập trung: đề xuất, phê duyệt, ký kết, thực hiện, gia hạn hoặc thanh lý](/images/blog/contract-management-system-vi.webp)
+
+      ## Vì sao hợp đồng cần một nơi quản lý tập trung
+
+      Hợp đồng là nơi doanh nghiệp cam kết tiền, thời gian và trách nhiệm pháp lý. Khi thông tin hợp đồng phân tán, các rủi ro sau thường xuất hiện:
+
+      - **Thanh toán vượt giá trị hợp đồng** vì kế toán không thấy tổng đã chi cho các đợt trước.
+      - **Bỏ lỡ hạn gia hạn hoặc hạn báo chấm dứt**, khiến hợp đồng tự động kéo dài với điều kiện bất lợi.
+      - **Bảo lãnh thực hiện hoặc bảo lãnh tạm ứng hết hiệu lực** mà không ai phát hiện.
+      - **Ký nhiều hợp đồng nhỏ để lách hạn mức phê duyệt**, vì không có cái nhìn tổng theo đối tác.
+      - **Mất phụ lục**: bản gốc một nơi, phụ lục điều chỉnh giá một nơi khác.
+
+      Một hệ thống tập trung không chỉ là kho lưu file. Giá trị thật nằm ở việc dữ liệu hợp đồng được cấu trúc hóa: số hợp đồng, đối tác, giá trị, đồng tiền, điều khoản thanh toán, các mốc, người phụ trách. Có dữ liệu cấu trúc thì mới đặt được hạn mức và cảnh báo.
+
+      ## Thiết kế vòng đời hợp đồng
+
+      Vòng đời nên được định nghĩa thành các trạng thái rõ ràng, mỗi trạng thái có điều kiện vào và ra.
+
+      | Trạng thái | Điều kiện để chuyển sang bước tiếp | Người chịu trách nhiệm |
+      |---|---|---|
+      | Dự thảo | Đủ thông tin bắt buộc, dùng mẫu được phê duyệt hoặc có giải trình khi dùng mẫu của đối tác | Người đề xuất |
+      | Đang phê duyệt | Đủ các cấp duyệt theo ma trận hạn mức | Pháp chế, tài chính, lãnh đạo |
+      | Đã ký | Có bản ký đầy đủ, ngày hiệu lực, số hợp đồng | Thư ký hoặc hành chính |
+      | Đang thực hiện | Các mốc giao hàng, nghiệm thu, thanh toán được theo dõi | Người phụ trách hợp đồng |
+      | Chờ thanh lý | Đã hoàn thành nghĩa vụ, đối chiếu công nợ bằng không | Kế toán, người phụ trách |
+      | Đã đóng | Có biên bản thanh lý hoặc quyết định chấm dứt | Hành chính |
+
+      Hai nguyên tắc quan trọng khi thiết kế:
+
+      1. **Phụ lục là một phần của hợp đồng, không phải hồ sơ riêng.** Mỗi phụ lục thay đổi giá trị hoặc thời hạn phải cập nhật lại các trường tương ứng và đi qua phê duyệt như hợp đồng gốc nếu vượt ngưỡng.
+      2. **Hợp đồng khung và đơn hàng con phải liên kết.** Với hợp đồng nguyên tắc ký một lần rồi đặt hàng nhiều lần, hệ thống cần cộng dồn giá trị các đơn hàng con để so với giá trị khung.
+
+      ## Hạn mức: chặn rủi ro trước khi tiền ra khỏi tài khoản
+
+      Hạn mức là phần thường bị bỏ qua nhưng mang lại giá trị kiểm soát lớn nhất. Có ba loại hạn mức nên cấu hình:
+
+      ### Hạn mức phê duyệt theo giá trị
+
+      Ma trận phê duyệt quy định ai được duyệt hợp đồng ở mức giá trị nào, theo từng loại hợp đồng. Ví dụ, một doanh nghiệp giả định có thể quy định trưởng phòng duyệt hợp đồng dịch vụ dưới một ngưỡng nhất định, giám đốc khối duyệt mức tiếp theo, còn tổng giám đốc duyệt phần còn lại. Hệ thống nên cộng dồn giá trị theo đối tác trong một khoảng thời gian để phát hiện việc chia nhỏ hợp đồng.
+
+      ### Hạn mức thanh toán theo hợp đồng
+
+      Mỗi đề nghị thanh toán phải tham chiếu đến hợp đồng. Hệ thống tính lũy kế đã thanh toán, đã tạm ứng, đã nghiệm thu và chặn hoặc cảnh báo khi đề nghị mới làm tổng vượt giá trị hợp đồng hoặc vượt khối lượng đã nghiệm thu. Đây là cơ chế đặc biệt quan trọng với hợp đồng thi công và hợp đồng dịch vụ dài hạn.
+
+      ### Hạn mức theo ngân sách
+
+      Hợp đồng mua sắm nên gắn với dòng ngân sách hoặc dự án. Khi ký hợp đồng, phần giá trị được "giữ chỗ" trong ngân sách để các bộ phận khác không tiêu trùng. Bạn có thể tham khảo cách làm này trong bài [lập và kiểm soát ngân sách doanh nghiệp](/vi/kien-thuc/lap-va-kiem-soat-ngan-sach).
+
+      ## Cảnh báo tự động: những mốc không được bỏ lỡ
+
+      Cảnh báo hữu ích khi đến đúng người, đúng lúc và đủ sớm để còn hành động. Danh sách cảnh báo nên có:
+
+      - **Sắp hết hạn hợp đồng**: báo cho người phụ trách và trưởng bộ phận trước một khoảng thời gian đủ để đàm phán lại.
+      - **Hạn báo chấm dứt hoặc không gia hạn**: nhiều hợp đồng tự gia hạn nếu không thông báo trước một thời hạn nhất định.
+      - **Bảo lãnh sắp hết hiệu lực**: bảo lãnh thực hiện, bảo lãnh bảo hành, bảo lãnh tạm ứng.
+      - **Mốc giao hàng hoặc nghiệm thu bị trễ** so với kế hoạch trong hợp đồng.
+      - **Lũy kế thanh toán tiến gần giá trị hợp đồng**.
+      - **Hợp đồng ký xong nhưng chưa tải bản ký lên** sau một số ngày nhất định.
+
+      Mẹo vận hành: thay vì gửi từng email lẻ, hãy gom cảnh báo thành bản tin hằng tuần cho mỗi người phụ trách, cộng với cảnh báo tức thời cho các mốc khẩn cấp. Người nhận quá nhiều thông báo sẽ bỏ qua tất cả.
+
+      ## Phân quyền và nhật ký: ai được xem hợp đồng nào
+
+      Hợp đồng chứa thông tin nhạy cảm như giá mua, điều khoản đặc biệt, thông tin cá nhân của đối tác. Nên phân quyền theo ba lớp:
+
+      - **Theo đơn vị**: công ty con, chi nhánh chỉ thấy hợp đồng của mình; tập đoàn thấy tổng hợp.
+      - **Theo loại hợp đồng**: hợp đồng lao động cấp cao, hợp đồng M&A có nhóm xem riêng.
+      - **Theo hành động**: xem, sửa dự thảo, duyệt, tải bản ký, xuất dữ liệu là các quyền khác nhau.
+
+      Mọi thao tác xem, sửa, duyệt, tải về nên được ghi nhật ký để phục vụ kiểm tra sau này. Phần này liên quan chặt chẽ đến [kiểm soát nội bộ trên hệ thống phần mềm](/vi/kien-thuc/kiem-soat-noi-bo-tren-he-thong).
+
+      ## Lộ trình triển khai thực tế
+
+      1. **Kiểm kê hợp đồng đang hiệu lực**: bắt đầu từ hợp đồng còn nghĩa vụ thanh toán hoặc còn bảo lãnh, chưa cần số hóa hợp đồng đã đóng.
+      2. **Chuẩn hóa danh mục**: loại hợp đồng, đối tác, đơn vị, dự án, đồng tiền. Danh mục đối tác phải dùng chung với kế toán và mua hàng.
+      3. **Chốt ma trận phê duyệt và hạn mức** cùng ban điều hành.
+      4. **Cấu hình mẫu hợp đồng chuẩn** cho các loại phổ biến nhất.
+      5. **Kết nối với thanh toán**: đề nghị thanh toán bắt buộc chọn hợp đồng.
+      6. **Bật cảnh báo theo từng nhóm**, theo dõi phản hồi rồi mới mở rộng.
+
+      Với doanh nghiệp đã có hoặc đang triển khai ERP, phân hệ hợp đồng nên dùng chung dữ liệu đối tác, ngân sách và công nợ thay vì là công cụ đứng riêng. Đây là một trong các phần thường được thiết kế trong [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep). Hợp đồng thi công có đặc thù khối lượng và nghiệm thu, nên được quản lý sát với dự án như trong [ConBase](/vi/san-pham/conbase).
+
+      ## Câu hỏi thường gặp
+
+      ### Có cần số hóa toàn bộ hợp đồng cũ không?
+
+      Không nhất thiết. Hãy ưu tiên hợp đồng còn hiệu lực, còn công nợ hoặc còn bảo lãnh. Hợp đồng đã đóng có thể lưu bản quét kèm vài trường tra cứu cơ bản, làm dần khi có nhu cầu.
+
+      ### Quản lý hợp đồng khác gì so với lưu trữ văn bản?
+
+      Lưu trữ văn bản quan tâm đến file và việc tìm lại file. Quản lý hợp đồng quan tâm đến dữ liệu bên trong: giá trị, mốc, nghĩa vụ, thanh toán, và dùng dữ liệu đó để kiểm soát và cảnh báo.
+
+      ### Hợp đồng ký bằng chữ ký số có cần quy trình khác?
+
+      Quy trình phê duyệt giữ nguyên, chỉ khác bước ký và lưu bản ký. Cần kiểm tra loại hợp đồng nào được phép ký điện tử theo quy định hiện hành và thỏa thuận với đối tác.
+
+      ### Doanh nghiệp nhỏ có cần hệ thống riêng cho hợp đồng?
+
+      Khi số hợp đồng còn ít, một quy trình chuẩn và danh sách theo dõi tốt là đủ. Khi có nhiều đơn vị, nhiều hợp đồng thanh toán nhiều đợt, hệ thống tập trung bắt đầu phát huy giá trị.
+
+      ## Bước tiếp theo
+
+      Hãy thử liệt kê mười hợp đồng có giá trị lớn nhất đang hiệu lực và trả lời: đã thanh toán bao nhiêu, bảo lãnh còn hạn đến khi nào, ai đang phụ trách. Nếu mất hơn vài phút để có câu trả lời, đã đến lúc tập trung hóa. Để được tư vấn mô hình quản lý hợp đồng phù hợp với cơ cấu doanh nghiệp, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: contract-management-system
+    title: "Centralised contract management: lifecycle, limits and automatic alerts"
+    seoTitle: "Centralised contract management: lifecycle and alerts"
+    seoDescription: "Centralised contract management in software: standardise the lifecycle, enforce value and payment limits, and get timely alerts on renewals and guarantees."
+    summary: "How to bring purchase, sales and service contracts into one place: a standard lifecycle, payment limits tied to contract value, and alerts that fire before risk turns into loss."
+    tags: "Contract management, Internal control, Approval workflow, Business management"
+    figure:
+      type: cycle
+      title: "The contract lifecycle in a central system"
+      alt: "Diagram of the contract lifecycle: request and drafting, review and approval, signing and filing, execution and payment, renewal or close-out"
+      caption: "Every contract follows the same lifecycle; data captured in one stage becomes the control input for the next."
+      items:
+        - { title: "Request and draft", text: "Pick an approved template, link partner, project, budget and owner" }
+        - { title: "Review and approve", text: "Legal, finance and business approve based on value thresholds" }
+        - { title: "Sign and file", text: "Store the signed copy, annexes, contract number and start date" }
+        - { title: "Execute and pay", text: "Track delivery, acceptance and payment milestones" }
+        - { title: "Renew or close", text: "Alerts before expiry, decide renewal or termination, close file" }
+    body: |
+      In many companies, contracts live in the purchasing team's filing cabinet, the sales director's inbox and a shared folder nobody maintains. Questions like "how much do we still owe this supplier?" or "which warehouse leases expire this quarter?" require a round of phone calls. **Centralised contract management** solves exactly that: each contract has one record, follows one lifecycle, is tied to limits and raises alerts automatically when an important date approaches.
+
+      This article focuses on operations and control: how to design the contract lifecycle, how to set limits that stop overspending, and which alerts actually matter. Reviewing clause content with AI is covered separately in [AI contract review](/en/insights/ai-contract-review).
+
+      ![Diagram of the contract lifecycle in a centralised contract management system: request, approval, signing, execution, renewal or close-out](/images/blog/contract-management-system-en.webp)
+
+      ## Why contracts need one central home
+
+      Contracts are where a business commits money, time and legal responsibility. When contract information is scattered, the same risks keep appearing:
+
+      - **Payments exceed the contract value** because accounts payable cannot see what earlier instalments added up to.
+      - **Renewal or notice deadlines are missed**, so a contract rolls over on unfavourable terms.
+      - **Performance or advance payment guarantees expire** without anyone noticing.
+      - **Large purchases are split into small contracts** to stay under approval thresholds.
+      - **Annexes go missing**: the original in one place, the price amendment somewhere else.
+
+      A central system is more than a file store. The value comes from structured data: contract number, counterparty, value, currency, payment terms, milestones and owner. Without structured data you cannot enforce limits or trigger alerts.
+
+      ## Designing the contract lifecycle
+
+      Define the lifecycle as clear states, each with entry and exit conditions.
+
+      | State | Condition to move on | Accountable |
+      |---|---|---|
+      | Draft | Mandatory fields complete, approved template used or deviation justified | Requester |
+      | In approval | All approval levels in the threshold matrix completed | Legal, finance, management |
+      | Signed | Fully signed copy, effective date and contract number recorded | Admin or secretary |
+      | In execution | Delivery, acceptance and payment milestones tracked | Contract owner |
+      | Pending close-out | Obligations fulfilled, balance reconciled to zero | Accounting, owner |
+      | Closed | Close-out record or termination decision filed | Admin |
+
+      Two design principles matter most:
+
+      1. **An annex belongs to its contract, not to a separate file.** Any annex that changes value or term updates the contract fields and goes through approval again if it crosses a threshold.
+      2. **Framework agreements and call-off orders must be linked.** The system should add up the call-off orders and compare them with the framework value.
+
+      ## Limits: stop the risk before money leaves the account
+
+      Limits are often skipped, yet they deliver the most control value. Configure three kinds.
+
+      ### Approval limits by value
+
+      An approval matrix defines who may approve which contract value, by contract type. For example, a hypothetical company might let department heads approve service contracts below one threshold, division directors the next band and the CEO everything above. The system should also total contract value per counterparty over a period to detect contract splitting.
+
+      ### Payment limits per contract
+
+      Every payment request must reference a contract. The system calculates cumulative payments, advances and accepted work, and blocks or flags a request that would push the total above the contract value or above accepted quantities. This matters most for construction and long-term service contracts.
+
+      ### Budget limits
+
+      Purchase contracts should be linked to a budget line or project. When signed, their value is reserved against the budget so other teams cannot spend the same money twice. See [budget planning and control in an integrated system](/en/insights/budget-planning-and-control).
+
+      ## Automatic alerts: dates you cannot miss
+
+      Alerts help only when they reach the right person, at the right time, early enough to act. A practical list:
+
+      - **Contract expiry approaching**, sent to the owner and their manager with enough time to renegotiate.
+      - **Notice deadline for non-renewal**, since many contracts renew automatically unless notice is given.
+      - **Guarantees about to expire**: performance, warranty and advance payment guarantees.
+      - **Delivery or acceptance milestones running late** against the contract schedule.
+      - **Cumulative payments nearing the contract value**.
+      - **Signed contract not yet uploaded** after a set number of days.
+
+      Operational tip: bundle routine alerts into a weekly digest per owner and reserve instant alerts for urgent dates. People who receive too many notifications ignore all of them.
+
+      ## Access rights and audit trail
+
+      Contracts hold sensitive information: purchase prices, special terms, personal data of counterparties. Apply access in three layers:
+
+      - **By entity**: subsidiaries and branches see their own contracts; group management sees the consolidated view.
+      - **By contract type**: senior employment contracts or M&A agreements have a restricted group.
+      - **By action**: viewing, editing drafts, approving, downloading signed copies and exporting are separate rights.
+
+      Log every view, edit, approval and download. This ties directly into [internal control in business systems](/en/insights/internal-control-in-systems).
+
+      ## A realistic rollout path
+
+      1. **Inventory live contracts**, starting with those that still carry payment obligations or guarantees.
+      2. **Standardise master data**: contract types, counterparties, entities, projects, currencies, shared with accounting and purchasing.
+      3. **Agree the approval matrix and limits** with the leadership team.
+      4. **Configure standard templates** for the most common contract types.
+      5. **Connect to payments** so every payment request must select a contract.
+      6. **Switch on alerts group by group**, gather feedback, then expand.
+
+      If you run or are implementing an ERP, the contract module should share counterparty, budget and payables data rather than stand alone, a common element of an [enterprise ERP solution](/en/solutions/enterprise-erp). Construction contracts, with their quantities and progress claims, are best managed close to the project, as in [ConBase](/en/products/conbase).
+
+      ## Frequently asked questions
+
+      ### Do we need to digitise every old contract?
+
+      No. Prioritise contracts that are still active, still have balances or still carry guarantees. Closed contracts can be stored as scans with a few search fields and handled gradually.
+
+      ### How is contract management different from document storage?
+
+      Document storage is about files and finding them again. Contract management is about the data inside, such as value, milestones, obligations and payments, and using it for control and alerts.
+
+      ### Do e-signed contracts need a different process?
+
+      Approval stays the same; only signing and filing change. Check which contract types may be signed electronically under current regulations and what your counterparties accept.
+
+      ### Is a dedicated system worth it for a smaller company?
+
+      With few contracts, a standard process and a well-kept register are enough. Once you have several entities and many multi-instalment contracts, a central system starts to pay off.
+
+      ## Next steps
+
+      List your ten largest active contracts and answer three questions: how much has been paid, when does each guarantee expire, and who owns it. If that takes more than a few minutes, it is time to centralise. To discuss a contract management model that fits your structure, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-fixed-asset-and-equipment-management
+  category: business-management
+  date: "2026-02-05"
+  sort: 161
+  cover: /images/blog/fixed-asset-and-equipment-management.webp
+  coverIcon: ScanText
+  vi:
+    slug: quan-ly-tai-san-thiet-bi
+    title: "Quản lý tài sản, thiết bị doanh nghiệp bằng mã QR và phần mềm"
+    seoTitle: "Quản lý tài sản, thiết bị bằng mã QR và phần mềm"
+    seoDescription: "Quản lý tài sản, thiết bị doanh nghiệp bằng mã QR: lập danh mục, gắn nhãn, cấp phát, bảo trì, kiểm kê bằng điện thoại và thanh lý minh bạch, đúng sổ sách."
+    summary: "Hướng dẫn xây dựng hệ thống quản lý tài sản và thiết bị bằng mã QR: từ mã hóa, dán nhãn, bàn giao cho người dùng đến bảo trì, kiểm kê nhanh và thanh lý."
+    tags: "Quản lý tài sản, Mã QR, Kiểm kê, Bảo trì thiết bị, Quản trị doanh nghiệp"
+    figure:
+      type: steps
+      title: "Vòng quản lý tài sản bằng mã QR"
+      alt: "Sơ đồ các bước quản lý tài sản thiết bị bằng mã QR: lập danh mục, dán nhãn, cấp phát, bảo trì, kiểm kê và thanh lý"
+      caption: "Mỗi tài sản có một mã duy nhất; mọi lần bàn giao, sửa chữa, kiểm kê đều ghi nhận vào cùng một hồ sơ."
+      items:
+        - { title: "Lập danh mục và mã hóa", text: "Phân nhóm tài sản, quy tắc mã, thông tin bắt buộc cho từng nhóm" }
+        - { title: "Dán nhãn QR", text: "In nhãn bền, dán vị trí dễ quét, liên kết mã với hồ sơ tài sản" }
+        - { title: "Cấp phát và bàn giao", text: "Giao cho người hoặc bộ phận, ký nhận điện tử, lưu tình trạng" }
+        - { title: "Bảo trì và sửa chữa", text: "Lịch bảo trì định kỳ, báo hỏng bằng quét mã, lưu chi phí" }
+        - { title: "Kiểm kê bằng điện thoại", text: "Quét mã tại chỗ, so với sổ sách, xử lý thừa thiếu" }
+        - { title: "Thu hồi và thanh lý", text: "Thu hồi khi nghỉ việc, đề xuất thanh lý, cập nhật kế toán" }
+    body: |
+      Một doanh nghiệp có vài trăm nhân viên thường sở hữu hàng nghìn tài sản: máy tính, điện thoại, bàn ghế, máy chiếu, xe, máy móc sản xuất, dụng cụ đo. Sổ tài sản trên Excel thường lệch với thực tế chỉ sau vài tháng, vì tài sản di chuyển giữa phòng ban, được cho mượn, hỏng rồi để trong kho mà không ai cập nhật. **Quản lý tài sản, thiết bị bằng mã QR và phần mềm** giúp mỗi tài sản có một "danh tính" có thể quét được, và mọi thay đổi đều được ghi lại tại đúng thời điểm nó xảy ra.
+
+      Bài viết đi qua từng bước của vòng quản lý tài sản, kèm những quyết định thiết kế cần chốt sớm để hệ thống không trở thành một sổ Excel khác.
+
+      ![Sơ đồ các bước quản lý tài sản thiết bị doanh nghiệp bằng mã QR từ lập danh mục, dán nhãn, cấp phát, bảo trì, kiểm kê đến thanh lý](/images/blog/fixed-asset-and-equipment-management-vi.webp)
+
+      ## Phân biệt tài sản cố định, công cụ dụng cụ và thiết bị quản lý
+
+      Nhầm lẫn đầu tiên là nghĩ rằng quản lý tài sản chỉ dành cho tài sản cố định trên sổ kế toán. Thực tế có ba nhóm cần quản lý với mức độ khác nhau:
+
+      | Nhóm | Ví dụ | Mục đích quản lý chính |
+      |---|---|---|
+      | Tài sản cố định | Xe, máy móc, hệ thống điều hòa trung tâm | Khấu hao, vị trí, bảo trì, thanh lý theo quy định |
+      | Công cụ dụng cụ | Máy tính xách tay, máy chiếu, bàn ghế | Người giữ, tình trạng, phân bổ chi phí |
+      | Thiết bị cần theo dõi | Dụng cụ đo, thiết bị an toàn, thẻ ra vào | Người mượn, hạn kiểm định, thu hồi |
+
+      Tiêu chí ghi nhận tài sản cố định và cách phân bổ chi phí công cụ dụng cụ tuân theo chuẩn mực và quy định kế toán hiện hành, nên phòng kế toán cần tham gia ngay từ bước phân nhóm. Hệ thống quản lý vận hành có thể theo dõi chi tiết hơn sổ kế toán, nhưng mã tài sản và nguyên giá phải khớp nhau.
+
+      ## Bước 1: Lập danh mục và quy tắc mã hóa
+
+      Quy tắc mã nên ngắn, không mang quá nhiều ý nghĩa và không thay đổi khi tài sản di chuyển. Một sai lầm phổ biến là nhúng mã phòng ban vào mã tài sản, để rồi phải đổi nhãn mỗi lần điều chuyển.
+
+      Thông tin tối thiểu cho mỗi tài sản:
+
+      - Mã tài sản, tên, nhóm, model, số serial.
+      - Ngày mua, nhà cung cấp, nguyên giá, chứng từ mua.
+      - Đơn vị sở hữu, vị trí hiện tại, người đang giữ.
+      - Tình trạng: đang dùng, trong kho, đang sửa, chờ thanh lý.
+      - Thời hạn bảo hành, hạn kiểm định nếu có.
+
+      Danh mục tài sản là một loại dữ liệu danh mục dùng chung, cần có người chịu trách nhiệm như các danh mục khác. Xem thêm nguyên tắc trong bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc).
+
+      ## Bước 2: Dán nhãn QR đúng cách
+
+      Mã QR rẻ và quét được bằng điện thoại thông thường, nên phù hợp với hầu hết doanh nghiệp. Một vài lưu ý thực tế:
+
+      - **Chọn chất liệu nhãn theo môi trường**: nhãn giấy cho văn phòng, nhãn chống nước, chống trầy cho nhà xưởng và công trường.
+      - **Dán ở vị trí dễ quét nhưng ít bị cọ xát**, thống nhất vị trí cho từng loại tài sản.
+      - **In kèm mã dạng chữ** bên dưới QR để nhập tay khi nhãn bị mờ.
+      - **QR chỉ chứa mã hoặc đường dẫn**, không chứa thông tin nhạy cảm. Người quét phải đăng nhập mới xem được chi tiết.
+
+      Với tài sản đã có sẵn, hãy dán nhãn theo từng khu vực trong một đợt kiểm kê đầu kỳ, kết hợp đối chiếu với sổ sách. Đây cũng là lúc phát hiện tài sản "có trên sổ nhưng không thấy" và ngược lại.
+
+      ## Bước 3: Cấp phát, điều chuyển và thu hồi
+
+      Mọi lần tài sản đổi người giữ hoặc đổi vị trí đều nên là một giao dịch có người giao, người nhận và xác nhận:
+
+      1. Người quản lý tài sản quét mã, chọn người nhận.
+      2. Người nhận xác nhận trên điện thoại, kèm ảnh tình trạng nếu cần.
+      3. Hệ thống cập nhật người giữ, vị trí và lịch sử.
+
+      Khi nhân viên nghỉ việc, danh sách tài sản đang giữ nên tự động xuất hiện trong quy trình bàn giao. Nếu doanh nghiệp dùng phần mềm nhân sự như [HrOnline](/vi/san-pham/hronline), việc liên kết hồ sơ nhân viên với tài sản giúp không bỏ sót bước thu hồi.
+
+      ## Bước 4: Bảo trì, sửa chữa và chi phí vòng đời
+
+      Phần bảo trì biến hệ thống từ "sổ ghi danh" thành công cụ quản trị chi phí:
+
+      - **Bảo trì định kỳ** theo thời gian hoặc theo giờ chạy, hệ thống tự nhắc trước hạn.
+      - **Báo hỏng bằng quét mã**: người dùng quét QR, chụp ảnh, mô tả lỗi; yêu cầu được chuyển đến đúng bộ phận.
+      - **Ghi nhận chi phí sửa chữa** theo từng tài sản để biết khi nào sửa tiếp không còn kinh tế bằng thay mới.
+      - **Hạn kiểm định** cho thiết bị đo, thiết bị nâng, thiết bị an toàn.
+
+      Với máy móc thi công có nhiều đặc thù hơn như điều động giữa công trình, nhật ký ca máy, nhiên liệu, hãy đọc thêm bài [quản lý máy móc thiết bị thi công](/vi/kien-thuc/quan-ly-may-moc-thiet-bi-thi-cong).
+
+      ## Bước 5: Kiểm kê bằng điện thoại
+
+      Kiểm kê thủ công thường mất nhiều ngày và kết quả khó tin cậy. Với mã QR, quy trình đơn giản hơn nhiều:
+
+      - Tạo đợt kiểm kê theo khu vực, giao cho từng nhóm.
+      - Nhân viên đi quét, ứng dụng hiển thị ngay tài sản đã quét, còn thiếu, hoặc xuất hiện sai vị trí.
+      - Ghi chú tình trạng, chụp ảnh tài sản hỏng.
+      - Hệ thống tổng hợp chênh lệch thừa, thiếu, sai vị trí để xử lý và lập biên bản.
+
+      Nên cho phép kiểm kê ngoại tuyến ở khu vực sóng yếu, dữ liệu đồng bộ khi có mạng. Ứng dụng di động cho nhân viên hiện trường có nhiều điểm chung, xem thêm [ứng dụng di động cho nhân viên hiện trường](/vi/kien-thuc/ung-dung-di-dong-cho-nhan-vien-hien-truong).
+
+      ## Bước 6: Thanh lý và đồng bộ với kế toán
+
+      Thanh lý cần đi qua phê duyệt, có hồ sơ đánh giá tình trạng và giá trị thu hồi. Sau khi duyệt, trạng thái tài sản chuyển sang đã thanh lý, kế toán ghi giảm tài sản theo quy định. Hai hệ thống phải dùng chung mã tài sản, hoặc tích hợp để mỗi biến động bên vận hành được phản ánh sang sổ kế toán.
+
+      ## Báo cáo nên có để ra quyết định
+
+      - **Tài sản theo người giữ và theo đơn vị**: dùng khi nhân viên nghỉ việc, điều chuyển hoặc tái cơ cấu.
+      - **Tài sản nhàn rỗi trong kho**: trước khi mua mới, hãy xem có thể điều chuyển từ nơi khác không.
+      - **Chi phí sửa chữa lũy kế theo tài sản và theo model**: phát hiện dòng thiết bị hay hỏng để đổi nhà cung cấp.
+      - **Tài sản sắp hết bảo hành, sắp đến hạn kiểm định**: tránh trả tiền sửa cho lỗi lẽ ra được bảo hành.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên dùng mã QR, mã vạch hay RFID?
+
+      QR phù hợp với đa số doanh nghiệp vì rẻ và quét bằng điện thoại. RFID cho phép quét hàng loạt không cần nhìn thấy nhãn, phù hợp kho lớn hoặc tài sản giá trị cao, nhưng chi phí thiết bị và nhãn cao hơn.
+
+      ### Bao lâu nên kiểm kê một lần?
+
+      Tùy loại tài sản và yêu cầu nội bộ. Nhiều doanh nghiệp kiểm kê toàn bộ vào cuối năm và kiểm kê xoay vòng từng khu vực trong năm; tài sản giá trị cao có thể kiểm tra thường xuyên hơn.
+
+      ### Ai nên chịu trách nhiệm quản lý tài sản?
+
+      Thường là hành chính cho tài sản văn phòng, IT cho thiết bị công nghệ, bộ phận kỹ thuật cho máy móc, còn kế toán giữ sổ giá trị. Cần một đầu mối điều phối chung.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một khu vực nhỏ, như một tầng văn phòng hoặc một xưởng, để làm thí điểm: mã hóa, dán nhãn và kiểm kê bằng điện thoại. Kết quả thí điểm sẽ cho thấy rõ quy trình nào cần điều chỉnh trước khi mở rộng. Nếu bạn muốn xây dựng phân hệ quản lý tài sản kết nối với nhân sự và kế toán, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: fixed-asset-and-equipment-management
+    title: "Managing company assets and equipment with QR codes and software"
+    seoTitle: "Asset and equipment management with QR codes"
+    seoDescription: "Manage company assets and equipment with QR codes: build the register, label items, assign them, schedule maintenance, count stock by phone and dispose cleanly."
+    summary: "A practical guide to QR-based asset and equipment management: coding, labelling, assigning to staff, maintenance, fast mobile stock counts and controlled disposal."
+    tags: "Asset management, QR codes, Stock count, Equipment maintenance, Business management"
+    figure:
+      type: steps
+      title: "QR-based asset management cycle"
+      alt: "Diagram of QR-based asset and equipment management steps: register, label, assign, maintain, count and dispose"
+      caption: "Each asset has one unique code; every handover, repair and count is recorded on the same asset record."
+      items:
+        - { title: "Register and code", text: "Group assets, set code rules and mandatory fields per group" }
+        - { title: "Apply QR labels", text: "Durable labels in easy-to-scan spots, linked to the asset record" }
+        - { title: "Assign and hand over", text: "Assign to a person or team, e-confirm receipt, record condition" }
+        - { title: "Maintain and repair", text: "Scheduled maintenance, scan-to-report faults, log costs" }
+        - { title: "Count by phone", text: "Scan on site, compare with the register, resolve gaps" }
+        - { title: "Recover and dispose", text: "Recover on exit, approve disposal, update accounting" }
+    body: |
+      A company with a few hundred employees typically owns thousands of items: laptops, phones, furniture, projectors, vehicles, production machines and measuring tools. A spreadsheet register drifts away from reality within months, because assets move between teams, get lent out, or break and sit in a storeroom unrecorded. **Managing company assets and equipment with QR codes and software** gives every item a scannable identity and records each change at the moment it happens.
+
+      This guide walks through each step of the asset cycle and the design decisions to settle early, so the system does not become just another spreadsheet.
+
+      ![Diagram of QR-based asset and equipment management from registration and labelling through assignment, maintenance and counting to disposal](/images/blog/fixed-asset-and-equipment-management-en.webp)
+
+      ## Fixed assets, small tools and tracked equipment
+
+      The first mistake is assuming asset management only covers fixed assets on the balance sheet. In practice there are three groups, each managed differently:
+
+      | Group | Examples | Main purpose of tracking |
+      |---|---|---|
+      | Fixed assets | Vehicles, machines, central air conditioning | Depreciation, location, maintenance, regulated disposal |
+      | Tools and small equipment | Laptops, projectors, furniture | Custodian, condition, cost allocation |
+      | Tracked items | Measuring tools, safety gear, access cards | Borrower, calibration date, recovery |
+
+      Recognition rules for fixed assets and the allocation of tool costs follow current accounting standards and regulations, so finance must be involved from the grouping step. The operational system can track more detail than the ledger, but asset codes and original cost must match.
+
+      ## Step 1: Build the register and coding rules
+
+      Codes should be short, carry little meaning and never change when the asset moves. A common error is embedding the department code in the asset code, which forces relabelling at every transfer.
+
+      Minimum data per asset:
+
+      - Code, name, group, model, serial number.
+      - Purchase date, supplier, original cost, purchase document.
+      - Owning entity, current location, current custodian.
+      - Status: in use, in store, under repair, pending disposal.
+      - Warranty end and calibration due date where relevant.
+
+      The asset register is master data and needs an owner like any other master list. See the principles in [master data governance](/en/insights/master-data-governance).
+
+      ## Step 2: Label with QR codes properly
+
+      QR codes are cheap and readable by any smartphone, which suits most companies. A few practical points:
+
+      - **Match the label material to the environment**: paper labels for offices, waterproof and scratch-resistant labels for factories and sites.
+      - **Place labels where they are easy to scan but rarely rubbed**, consistently per asset type.
+      - **Print the code as text** under the QR for manual entry when a label fades.
+      - **Encode only an ID or link**, never sensitive data. Users must sign in to see details.
+
+      For existing assets, label area by area during an opening stock count and reconcile with the books at the same time. This is when you find items that exist on paper but not on the floor, and vice versa.
+
+      ## Step 3: Assign, transfer and recover
+
+      Every change of custodian or location should be a transaction with a giver, a receiver and a confirmation:
+
+      1. The asset administrator scans the code and selects the recipient.
+      2. The recipient confirms on their phone, with a condition photo if needed.
+      3. The system updates custodian, location and history.
+
+      When an employee leaves, the assets they hold should appear automatically in the exit checklist. Linking employee records in an HR system such as [HrOnline](/en/products/hronline) to assets helps ensure nothing is left unreturned.
+
+      ## Step 4: Maintenance, repairs and lifecycle cost
+
+      Maintenance turns the system from a list into a cost management tool:
+
+      - **Scheduled maintenance** by calendar or running hours, with reminders before the due date.
+      - **Scan-to-report faults**: users scan, photograph and describe the problem, and the request is routed to the right team.
+      - **Repair costs per asset**, so you can see when repairing is no longer cheaper than replacing.
+      - **Calibration and inspection dates** for measuring, lifting and safety equipment.
+
+      Construction machinery has its own needs, such as moves between sites, machine-shift logs and fuel. See [construction equipment management](/en/insights/construction-equipment-management).
+
+      ## Step 5: Stock counts by phone
+
+      Manual counts take days and the results are hard to trust. With QR codes the process is simpler:
+
+      - Create a count by area and assign it to teams.
+      - Staff scan as they walk; the app shows what has been scanned, what is missing and what is in the wrong place.
+      - Record condition notes and photos of damaged items.
+      - The system summarises surpluses, shortages and misplacements for resolution and sign-off.
+
+      Allow offline counting in areas with weak signal and sync later. Mobile apps for field staff share many of these needs; see [mobile apps for field staff](/en/insights/mobile-apps-for-field-staff).
+
+      ## Step 6: Disposal and accounting sync
+
+      Disposal should go through approval, with a condition assessment and expected recovery value. Once approved, the asset status changes and accounting derecognises the asset under current rules. Both systems must share the asset code, or be integrated so every operational movement is reflected in the ledger.
+
+      ## Reports that support decisions
+
+      - **Assets by custodian and by entity**, used for exits, transfers and restructuring.
+      - **Idle assets in storage**: before buying new equipment, check whether an existing item can be transferred from another site.
+      - **Cumulative repair cost by asset and by model**, to spot unreliable product lines and change suppliers.
+      - **Warranty and calibration due dates**, so you stop paying for repairs that should have been covered under warranty.
+
+      ## Frequently asked questions
+
+      ### QR codes, barcodes or RFID?
+
+      QR suits most companies because it is cheap and phone-readable. RFID allows bulk scanning without line of sight, which helps in large warehouses or for high-value items, but tags and readers cost more.
+
+      ### How often should we count assets?
+
+      It depends on asset type and internal policy. Many companies run a full year-end count plus rolling counts by area during the year, and check high-value items more often.
+
+      ### Who should own asset management?
+
+      Typically administration for office assets, IT for technology, engineering for machines, with finance holding the value records. You still need one coordinating owner.
+
+      ## Next steps
+
+      Pick a small area, such as one office floor or one workshop, as a pilot: code, label and count by phone. The pilot will show which steps need adjusting before you scale. If you want an asset module connected to HR and accounting, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-document-management-and-e-signature
+  category: business-management
+  date: "2026-02-08"
+  sort: 162
+  cover: /images/blog/document-management-and-e-signature.webp
+  coverIcon: FileText
+  vi:
+    slug: quan-ly-van-ban-va-chu-ky-so
+    title: "Quản lý văn bản, trình ký và chữ ký số trong doanh nghiệp"
+    seoTitle: "Quản lý văn bản, trình ký và chữ ký số doanh nghiệp"
+    seoDescription: "Quản lý văn bản và trình ký điện tử với chữ ký số: chuẩn hóa văn bản đến, đi, nội bộ, rút ngắn vòng ký duyệt, lưu trữ an toàn và tra cứu nhanh khi cần."
+    summary: "Cách số hóa văn bản đến, văn bản đi và hồ sơ trình ký nội bộ: luồng ký duyệt nhiều cấp, chọn loại chữ ký phù hợp, cấp số, lưu trữ và phân quyền tra cứu."
+    tags: "Quản lý văn bản, Trình ký điện tử, Chữ ký số, Văn phòng số"
+    figure:
+      type: steps
+      title: "Luồng văn bản và trình ký điện tử"
+      alt: "Sơ đồ luồng quản lý văn bản và trình ký điện tử: soạn thảo, trình duyệt nhiều cấp, ký số, cấp số phát hành, lưu trữ tra cứu"
+      caption: "Văn bản đi theo một luồng duy nhất; mỗi bước ghi nhận người xử lý, thời điểm và phiên bản."
+      items:
+        - { title: "Soạn thảo theo mẫu", text: "Dùng mẫu chuẩn, đính kèm tài liệu liên quan, chọn loại văn bản" }
+        - { title: "Trình duyệt nhiều cấp", text: "Góp ý, chỉnh sửa, duyệt tuần tự hoặc song song theo quy định" }
+        - { title: "Ký số", text: "Người có thẩm quyền ký bằng chữ ký số hoặc chữ ký điện tử phù hợp" }
+        - { title: "Cấp số và phát hành", text: "Hệ thống cấp số, gửi nơi nhận nội bộ và bên ngoài" }
+        - { title: "Lưu trữ và tra cứu", text: "Lưu theo hồ sơ, phân quyền xem, tìm theo nội dung và thuộc tính" }
+    body: |
+      Một tờ trình đề xuất mua thiết bị có thể mất cả tuần chỉ để đi qua bốn chữ ký, vì một người đi công tác, một người để quên trên bàn, và bản giấy bị sửa tay ở giữa. **Quản lý văn bản, trình ký và chữ ký số** trên hệ thống giúp doanh nghiệp rút ngắn thời gian đó, đồng thời biết chính xác văn bản đang nằm ở đâu, ai đã sửa gì và bản nào là bản cuối cùng.
+
+      Bài viết dành cho lãnh đạo, hành chính và IT đang muốn chuyển từ trình ký giấy sang trình ký điện tử: các loại văn bản cần quản lý, cách thiết kế luồng ký, cách chọn loại chữ ký, cùng các nguyên tắc lưu trữ và bảo mật.
+
+      ![Sơ đồ luồng quản lý văn bản và trình ký điện tử với chữ ký số từ soạn thảo, trình duyệt, ký số, cấp số đến lưu trữ](/images/blog/document-management-and-e-signature-vi.webp)
+
+      ## Ba nhóm văn bản cần quản lý
+
+      Trước khi chọn công cụ, hãy phân nhóm văn bản vì mỗi nhóm có luồng xử lý khác nhau:
+
+      - **Văn bản đến**: công văn, thông báo từ cơ quan nhà nước, đối tác, khách hàng. Cần tiếp nhận, vào sổ, phân công xử lý và theo dõi hạn trả lời.
+      - **Văn bản đi**: công văn, thông báo, quyết định gửi ra ngoài. Cần soạn thảo, duyệt, ký, cấp số và phát hành.
+      - **Văn bản nội bộ và tờ trình**: đề xuất, tờ trình, quyết định nội bộ, quy chế. Đây thường là nhóm có số lượng lớn nhất và gây ách tắc nhiều nhất.
+
+      Hợp đồng là một loại văn bản đặc thù với giá trị, mốc thanh toán và nghĩa vụ, nên thường được quản lý ở phân hệ riêng. Xem thêm bài [quản lý hợp đồng tập trung](/vi/kien-thuc/phan-mem-quan-ly-hop-dong).
+
+      ## Thiết kế luồng trình ký điện tử
+
+      Luồng trình ký tốt phản ánh đúng quy chế phân cấp, phân quyền của doanh nghiệp, không phức tạp hơn bản giấy.
+
+      ### Duyệt tuần tự và duyệt song song
+
+      - **Tuần tự**: người sau chỉ nhận khi người trước đã duyệt. Phù hợp khi cấp trên cần thấy ý kiến của cấp dưới.
+      - **Song song**: nhiều phòng ban góp ý cùng lúc, ví dụ pháp chế và tài chính cùng xem một tờ trình. Rút ngắn đáng kể thời gian chờ.
+
+      ### Luồng theo điều kiện
+
+      Luồng nên rẽ nhánh theo loại văn bản, giá trị hoặc đơn vị. Ví dụ giả định: tờ trình mua sắm dưới một ngưỡng chỉ cần trưởng phòng và kế toán trưởng, trên ngưỡng thì thêm giám đốc tài chính và tổng giám đốc. Logic này giống với các quy trình phê duyệt khác, bạn có thể tham khảo thêm bài [tự động hóa quy trình phê duyệt nội bộ](/vi/kien-thuc/tu-dong-hoa-quy-trinh-phe-duyet).
+
+      ### Quy tắc khi vắng mặt
+
+      - Ủy quyền ký trong khoảng thời gian xác định, có ghi nhận trên hệ thống.
+      - Nhắc tự động khi văn bản nằm quá lâu ở một bước.
+      - Cho phép ký trên điện thoại để không phụ thuộc vào việc có mặt ở văn phòng.
+
+      ### Kiểm soát phiên bản
+
+      Mọi chỉnh sửa trong quá trình duyệt được lưu thành phiên bản. Người ký cuối cùng ký trên đúng bản đã được các cấp duyệt, không phải một bản được sửa sau đó. Đây là điểm mà trình ký giấy rất khó đảm bảo.
+
+      ## Chọn loại chữ ký phù hợp cho từng loại văn bản
+
+      Không phải văn bản nào cũng cần cùng một loại chữ ký. Bảng dưới đây là cách phân loại thường dùng, mang tính tham khảo:
+
+      | Loại xác nhận | Đặc điểm | Thường dùng cho |
+      |---|---|---|
+      | Phê duyệt trên hệ thống | Xác thực bằng tài khoản đăng nhập, ghi nhật ký | Tờ trình, đề xuất, phê duyệt nội bộ |
+      | Chữ ký điện tử có xác thực bổ sung | Thêm mã OTP hoặc xác thực hai lớp khi ký | Văn bản nội bộ quan trọng, xác nhận của nhân viên |
+      | Chữ ký số dùng chứng thư số | Do tổ chức cung cấp dịch vụ chứng thực cấp, gắn với cá nhân hoặc tổ chức | Văn bản đi, hợp đồng, hồ sơ gửi cơ quan nhà nước |
+
+      Giá trị pháp lý của từng hình thức, cũng như việc loại văn bản nào bắt buộc dùng chữ ký số, được quy định trong pháp luật hiện hành về giao dịch điện tử và các văn bản hướng dẫn. Doanh nghiệp nên làm việc với bộ phận pháp chế hoặc luật sư để lập danh mục "loại văn bản – hình thức ký" trước khi triển khai, thay vì áp dụng một hình thức cho tất cả.
+
+      Một vài lưu ý thực tế khi dùng chữ ký số:
+
+      - Quản lý danh sách chứng thư số của doanh nghiệp và của người có thẩm quyền, kèm hạn hiệu lực.
+      - Thu hồi hoặc khóa quyền ký ngay khi nhân sự thay đổi vị trí.
+      - Kiểm tra định dạng file sau ký: văn bản đã ký số không được chỉnh sửa, mọi thay đổi phải tạo phiên bản mới và ký lại.
+
+      ## Cấp số, phát hành và lưu trữ
+
+      Sau khi ký, hệ thống tự cấp số theo sổ văn bản của từng loại và từng đơn vị, tránh trùng hoặc nhảy số. Văn bản được gửi tới nơi nhận nội bộ ngay trên hệ thống, còn nơi nhận bên ngoài nhận qua email hoặc kênh điện tử phù hợp.
+
+      Lưu trữ nên tổ chức theo **hồ sơ công việc** thay vì theo thư mục cá nhân. Ví dụ, toàn bộ tờ trình, quyết định, công văn liên quan đến một dự án đầu tư nằm trong cùng một hồ sơ. Các thuộc tính nên có để tra cứu: số, ngày, loại, đơn vị ban hành, người ký, trích yếu, từ khóa. Với văn bản quét, nhận dạng ký tự giúp tìm theo nội dung.
+
+      Thời hạn lưu trữ từng loại văn bản cần tuân theo quy định hiện hành về lưu trữ và quy chế nội bộ. Hệ thống nên hỗ trợ gắn thời hạn và cảnh báo khi đến hạn xem xét hủy.
+
+      ## Bảo mật và phân quyền
+
+      Văn bản điện tử dễ chia sẻ hơn văn bản giấy, nên cũng dễ lộ hơn nếu phân quyền lỏng lẻo:
+
+      - **Phân quyền theo vai trò và theo mức mật**: văn bản thông thường, hạn chế, mật.
+      - **Không cho tải về hoặc in** với văn bản mật, hoặc gắn dấu chìm theo người xem.
+      - **Nhật ký truy cập** đầy đủ: ai xem, ai tải, lúc nào.
+      - **Sao lưu định kỳ** và kiểm tra khả năng khôi phục.
+
+      Các nguyên tắc chung được trình bày chi tiết hơn trong bài [phân quyền theo vai trò (RBAC)](/vi/kien-thuc/phan-quyen-theo-vai-tro).
+
+      ## Lộ trình chuyển đổi từ giấy sang điện tử
+
+      1. **Chọn một loại văn bản có số lượng lớn** như tờ trình nội bộ để làm trước.
+      2. **Chuẩn hóa mẫu và luồng duyệt** cùng các trưởng bộ phận.
+      3. **Cấp chữ ký số** cho những người có thẩm quyền ký văn bản đi.
+      4. **Chạy song song một thời gian ngắn**, sau đó ban hành quy định chỉ nhận tờ trình điện tử.
+      5. **Mở rộng** sang văn bản đến, văn bản đi và các biểu mẫu khác.
+
+      Bước 4 là bước quyết định. Nếu lãnh đạo vẫn nhận bản giấy "cho nhanh", nhân viên sẽ không bao giờ chuyển hẳn.
+
+      ## Câu hỏi thường gặp
+
+      ### Trình ký điện tử có thay thế hoàn toàn được bản giấy không?
+
+      Với phần lớn văn bản nội bộ thì có. Với một số văn bản gửi cơ quan nhà nước hoặc đối tác, cần kiểm tra yêu cầu cụ thể về hình thức và chữ ký theo quy định hiện hành.
+
+      ### Có cần mua chữ ký số cho tất cả nhân viên không?
+
+      Không. Phần lớn nhân viên chỉ cần phê duyệt trên hệ thống. Chữ ký số thường dành cho người có thẩm quyền ký văn bản đi, hợp đồng và hồ sơ pháp lý.
+
+      ### Làm sao lưu trữ văn bản giấy cũ?
+
+      Ưu tiên quét các văn bản còn giá trị sử dụng thường xuyên, gắn thuộc tính tra cứu và đưa vào hồ sơ tương ứng. Bản gốc giấy vẫn lưu theo quy định.
+
+      ## Bước tiếp theo
+
+      Hãy đếm số tờ trình nội bộ trong một tháng và thời gian trung bình để một tờ trình được ký xong. Con số đó cho biết lợi ích của trình ký điện tử với chính doanh nghiệp bạn. Nếu cần một hệ thống văn bản và trình ký tích hợp với quy trình nghiệp vụ, xem [giải pháp phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau) hoặc [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: document-management-and-e-signature
+    title: "Document management, digital approvals and e-signatures in the enterprise"
+    seoTitle: "Document management, approvals and e-signatures"
+    seoDescription: "Document management with digital approvals and e-signatures: standardise inbound, outbound and internal documents, speed up sign-off and archive securely."
+    summary: "How to digitise inbound and outbound correspondence and internal approval memos: multi-level signing flows, choosing the right signature type, numbering, archiving and access."
+    tags: "Document management, Digital approvals, E-signature, Digital office"
+    figure:
+      type: steps
+      title: "Document and digital signing flow"
+      alt: "Diagram of the document management and digital signing flow: drafting, multi-level review, digital signature, numbering and release, archive and search"
+      caption: "Documents follow one flow; each step records who acted, when, and on which version."
+      items:
+        - { title: "Draft from template", text: "Use a standard template, attach supporting files, choose the type" }
+        - { title: "Multi-level review", text: "Comment, edit, approve sequentially or in parallel per policy" }
+        - { title: "Sign", text: "The authorised signer applies a digital or electronic signature" }
+        - { title: "Number and release", text: "The system assigns a number and sends to recipients" }
+        - { title: "Archive and search", text: "File by case, control access, search by content and metadata" }
+    body: |
+      A memo requesting new equipment can take a week to collect four signatures: one approver is travelling, another leaves it on a desk, and the paper copy gets amended by hand along the way. **Document management with digital approvals and e-signatures** shortens that cycle and tells you exactly where a document is, who changed what, and which version is final.
+
+      This guide is for leaders, administration and IT teams moving from paper sign-off to digital: which document types to manage, how to design the signing flow, how to choose the signature type, and how to archive and secure the result.
+
+      ![Diagram of the document management and digital signing flow from drafting and review through e-signature and numbering to archive](/images/blog/document-management-and-e-signature-en.webp)
+
+      ## Three groups of documents
+
+      Group your documents before choosing tools, because each group flows differently:
+
+      - **Inbound correspondence**: letters and notices from authorities, partners and customers. They must be logged, assigned and tracked against reply deadlines.
+      - **Outbound correspondence**: letters, notices and decisions sent outside. They must be drafted, approved, signed, numbered and released.
+      - **Internal documents and memos**: proposals, approval memos, internal decisions and policies. This is usually the largest group and the biggest bottleneck.
+
+      Contracts are a special type with values, payment milestones and obligations, so they are often handled in a separate module. See [centralised contract management](/en/insights/contract-management-system).
+
+      ## Designing the digital signing flow
+
+      A good flow mirrors your delegation of authority and is no more complex than the paper version.
+
+      ### Sequential and parallel review
+
+      - **Sequential**: the next person receives the document only after the previous one approves. Useful when seniors need to see their team's opinion.
+      - **Parallel**: several departments review at once, for example legal and finance on the same memo. This removes a lot of waiting time.
+
+      ### Conditional routing
+
+      Route by document type, value or entity. As a hypothetical example, purchase memos below a threshold need only the department head and chief accountant, while larger ones add the CFO and CEO. The logic is the same as other approval processes; see [automating internal approval workflows](/en/insights/approval-workflow-automation).
+
+      ### Absence rules
+
+      - Time-bound delegation of signing authority, recorded in the system.
+      - Automatic reminders when a document sits too long at one step.
+      - Mobile signing so approvals do not depend on being in the office.
+
+      ### Version control
+
+      Every edit during review is saved as a version. The final signer signs exactly the version the reviewers approved, not one changed afterwards. Paper processes struggle to guarantee this.
+
+      ## Choosing the right signature for each document type
+
+      Not every document needs the same kind of signature. The table below is a common, indicative classification:
+
+      | Type of confirmation | Characteristics | Typical use |
+      |---|---|---|
+      | In-system approval | Authenticated by user login, fully logged | Memos, requests, internal approvals |
+      | Electronic signature with extra verification | OTP or two-factor check at signing | Important internal documents, employee acknowledgements |
+      | Certificate-based digital signature | Issued by a certification service provider to a person or organisation | Outbound letters, contracts, filings with authorities |
+
+      The legal standing of each form, and which documents must carry a certificate-based digital signature, are set by current regulations on electronic transactions and their guidance. Work with your legal team or counsel to build a "document type to signature type" list before rollout, rather than applying one form to everything.
+
+      Practical points for digital signatures:
+
+      - Keep a register of company and signatory certificates with their expiry dates.
+      - Revoke or suspend signing rights as soon as someone changes role.
+      - Signed files must not be edited; any change creates a new version that is signed again.
+
+      ## Numbering, release and archiving
+
+      After signing, the system assigns a number from the correct register per document type and entity, avoiding duplicates and gaps. Internal recipients receive the document in the system; external recipients receive it by email or another suitable electronic channel.
+
+      Archive by **case file** rather than personal folders. For example, every memo, decision and letter about one investment project sits in one file. Useful search attributes: number, date, type, issuing unit, signer, subject and keywords. For scanned documents, text recognition enables full-text search.
+
+      Retention periods should follow current archiving rules and internal policy. The system should store a retention date and flag documents due for review or destruction.
+
+      ## Security and access control
+
+      Digital documents are easier to share than paper, and therefore easier to leak if access is loose:
+
+      - **Role-based access with classification levels**: normal, restricted, confidential.
+      - **Block download or printing** of confidential documents, or watermark them per viewer.
+      - **Full access logs**: who viewed, who downloaded, when.
+      - **Regular backups** with tested restores.
+
+      The general principles are covered in [role-based access control](/en/insights/role-based-access-control).
+
+      ## Moving from paper to digital
+
+      1. **Start with one high-volume document type**, such as internal memos.
+      2. **Standardise templates and routing** with department heads.
+      3. **Issue digital certificates** to those who sign outbound documents.
+      4. **Run in parallel briefly**, then announce that only digital memos are accepted.
+      5. **Expand** to inbound and outbound correspondence and other forms.
+
+      Step 4 is decisive. If leaders keep accepting paper "because it is faster", staff will never fully switch.
+
+      Watch for three other pitfalls. First, copying every paper step into the digital flow, including approvals that existed only because paper had to be physically carried. Second, letting each department design its own templates, which makes search and reporting impossible later. Third, forgetting inbound documents: if incoming letters are still logged in a notebook, deadlines for replies will keep slipping.
+
+      ## Frequently asked questions
+
+      ### Can digital sign-off fully replace paper?
+
+      For most internal documents, yes. For some filings with authorities or partners, check the specific format and signature requirements under current regulations.
+
+      ### Does every employee need a digital certificate?
+
+      No. Most staff only need in-system approval. Certificates are usually for those who sign outbound documents, contracts and legal filings.
+
+      ### What about old paper archives?
+
+      Scan the documents still used often, tag them with search attributes and attach them to the right case files. Keep paper originals as required.
+
+      ## Next steps
+
+      Count the internal memos raised in a month and the average time each takes to be fully signed. That figure shows what digital sign-off is worth to your business. For a document and signing system integrated with your business processes, see [custom enterprise software](/en/solutions/custom-enterprise-software) or [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-after-sales-customer-care
+  category: crm
+  date: "2026-02-11"
+  sort: 163
+  cover: /images/blog/after-sales-customer-care.webp
+  coverIcon: Headset
+  vi:
+    slug: cham-soc-khach-hang-sau-ban
+    title: "Chăm sóc khách hàng sau bán: quy trình và công cụ cho doanh nghiệp B2B"
+    seoTitle: "Chăm sóc khách hàng sau bán cho doanh nghiệp B2B"
+    seoDescription: "Chăm sóc khách hàng sau bán cho doanh nghiệp B2B: quy trình bàn giao, xử lý yêu cầu theo SLA, chăm sóc định kỳ, theo dõi sức khỏe khách hàng và gia hạn."
+    summary: "Khung quy trình chăm sóc khách hàng sau bán cho doanh nghiệp B2B, từ bàn giao sau ký hợp đồng, xử lý yêu cầu theo SLA đến chăm sóc định kỳ và gia hạn, kèm công cụ CRM cần có."
+    tags: "Chăm sóc khách hàng, CRM, B2B, SLA, Giữ chân khách hàng"
+    figure:
+      type: cycle
+      title: "Vòng chăm sóc khách hàng B2B sau bán"
+      alt: "Sơ đồ vòng chăm sóc khách hàng sau bán B2B: bàn giao, tiếp nhận yêu cầu, xử lý theo SLA, chăm sóc định kỳ, đánh giá sức khỏe, gia hạn mở rộng"
+      caption: "Chăm sóc sau bán là một vòng lặp liên tục; dữ liệu từ mỗi lần tương tác giúp dự báo gia hạn và rủi ro rời bỏ."
+      items:
+        - { title: "Bàn giao và hướng dẫn", text: "Chuyển thông tin từ sales sang đội chăm sóc, hướng dẫn sử dụng ban đầu" }
+        - { title: "Tiếp nhận yêu cầu", text: "Một đầu mối cho mọi kênh, phân loại và gán mức ưu tiên" }
+        - { title: "Xử lý theo SLA", text: "Thời hạn phản hồi, xử lý theo mức độ; leo thang khi trễ" }
+        - { title: "Chăm sóc định kỳ", text: "Gọi điện, gặp mặt, rà soát định kỳ theo phân hạng khách hàng" }
+        - { title: "Đánh giá sức khỏe", text: "Theo dõi tần suất sự cố, mức sử dụng, thanh toán, góp ý" }
+        - { title: "Gia hạn và mở rộng", text: "Chuẩn bị gia hạn sớm, đề xuất bán thêm dựa trên nhu cầu thật" }
+    body: |
+      Trong kinh doanh B2B, hợp đồng đầu tiên thường chỉ là điểm bắt đầu. Doanh thu bền vững đến từ việc khách hàng gia hạn, đặt hàng lại và giới thiệu thêm. Thế nhưng ở nhiều doanh nghiệp, sau khi ký xong, khách hàng gần như "biến mất" khỏi tầm nhìn của đội kinh doanh, và chỉ xuất hiện trở lại khi có khiếu nại. **Chăm sóc khách hàng sau bán** có quy trình và công cụ rõ ràng giúp doanh nghiệp B2B giữ được khách, phát hiện rủi ro sớm và tìm thấy cơ hội bán thêm một cách tự nhiên.
+
+      Bài viết trình bày một khung quy trình sáu bước và những gì cần cấu hình trên CRM để quy trình đó chạy được hằng ngày. Phần ứng dụng AI vào tổng đài và chatbot được bàn trong bài [AI trong chăm sóc khách hàng](/vi/kien-thuc/ai-trong-cham-soc-khach-hang).
+
+      ![Sơ đồ vòng chăm sóc khách hàng sau bán cho doanh nghiệp B2B gồm bàn giao, tiếp nhận, xử lý theo SLA, chăm sóc định kỳ, đánh giá sức khỏe và gia hạn](/images/blog/after-sales-customer-care-vi.webp)
+
+      ## Chăm sóc sau bán B2B khác gì B2C
+
+      - **Một khách hàng có nhiều người liên hệ**: người ký hợp đồng, người sử dụng, kế toán thanh toán. Mỗi người có nhu cầu khác nhau.
+      - **Giá trị mỗi khách hàng lớn**, nên mất một khách là mất một phần doanh thu đáng kể.
+      - **Có cam kết dịch vụ trong hợp đồng**: thời gian phản hồi, thời gian khắc phục, bảo hành.
+      - **Chu kỳ gia hạn dài**: tín hiệu rủi ro xuất hiện nhiều tháng trước khi khách quyết định không gia hạn.
+
+      Vì vậy chăm sóc sau bán B2B cần quản lý theo **tài khoản khách hàng**, không chỉ theo từng cuộc gọi hay từng phiếu yêu cầu.
+
+      ## Bước 1: Bàn giao từ kinh doanh sang chăm sóc
+
+      Điểm gãy phổ biến nhất là lúc chuyển giao. Nhân viên kinh doanh biết khách hàng mua vì lý do gì, ai là người quyết định, đã hứa những gì, nhưng các thông tin đó nằm trong đầu họ. Một biểu mẫu bàn giao chuẩn trên CRM nên có:
+
+      - Mục tiêu của khách khi mua và tiêu chí "thành công" theo cách khách hiểu.
+      - Danh sách người liên hệ và vai trò.
+      - Các cam kết đặc biệt đã đưa ra trong quá trình bán.
+      - Lịch giao hàng, triển khai, nghiệm thu.
+      - Người phụ trách chăm sóc và kênh liên hệ chính.
+
+      Sau bàn giao, nên có một cuộc gọi hoặc buổi gặp giới thiệu đầu mối chăm sóc, hướng dẫn cách gửi yêu cầu và xác nhận lại kỳ vọng.
+
+      ## Bước 2 và 3: Tiếp nhận và xử lý yêu cầu theo SLA
+
+      Khách hàng B2B có thể liên hệ qua điện thoại, email, ứng dụng nhắn tin, hoặc gọi thẳng cho nhân viên kinh doanh cũ. Nguyên tắc là mọi yêu cầu đều phải thành một **phiếu yêu cầu** trên hệ thống, gắn với tài khoản khách hàng, dù đến từ kênh nào. Cách hợp nhất các kênh này được trình bày chi tiết trong bài [hợp nhất dữ liệu khách hàng đa kênh](/vi/kien-thuc/hop-nhat-du-lieu-khach-hang-da-kenh).
+
+      Mỗi phiếu được phân loại và gán mức ưu tiên, từ đó áp thời hạn SLA tương ứng:
+
+      | Mức độ | Ví dụ giả định | Mục tiêu phản hồi | Mục tiêu xử lý |
+      |---|---|---|---|
+      | Khẩn cấp | Hàng giao sai làm dừng dây chuyền của khách | Trong thời gian rất ngắn, kể cả ngoài giờ | Có phương án tạm thời trong ngày |
+      | Cao | Chậm giao một lô hàng quan trọng | Trong giờ làm việc | Theo cam kết hợp đồng |
+      | Trung bình | Sai thông tin trên hóa đơn | Trong ngày làm việc | Vài ngày làm việc |
+      | Thấp | Yêu cầu tài liệu, câu hỏi hướng dẫn | Trong ngày làm việc | Theo lịch |
+
+      Các con số cụ thể phụ thuộc vào cam kết hợp đồng và năng lực đội ngũ. Điều quan trọng là hệ thống phải:
+
+      - Tính thời gian còn lại của từng phiếu và hiển thị rõ phiếu sắp trễ.
+      - **Leo thang tự động** khi quá hạn: báo trưởng nhóm, rồi quản lý cấp cao hơn.
+      - Ghi nhận nguyên nhân gốc khi đóng phiếu để phân tích sau này.
+      - Gửi thông báo trạng thái cho khách mà không cần nhân viên nhắn thủ công.
+
+      ## Bước 4: Chăm sóc định kỳ theo phân hạng
+
+      Không thể chăm sóc mọi khách hàng như nhau. Hãy phân hạng theo giá trị và tiềm năng, rồi gán nhịp chăm sóc:
+
+      - **Nhóm chiến lược**: có người phụ trách riêng, rà soát định kỳ hằng quý với lãnh đạo hai bên, kế hoạch tài khoản bằng văn bản.
+      - **Nhóm quan trọng**: gọi điện hoặc gặp định kỳ, gửi báo cáo tình hình sử dụng dịch vụ.
+      - **Nhóm phổ thông**: chăm sóc qua email, bản tin, nhắc nhở tự động; chuyển lên nhóm cao hơn khi có tín hiệu tăng trưởng.
+
+      CRM nên tự sinh công việc chăm sóc theo lịch cho từng người phụ trách, để việc chăm sóc không phụ thuộc vào trí nhớ. Cách phân nhóm khách hàng từ dữ liệu được bàn thêm trong bài [phân khúc khách hàng từ dữ liệu CRM](/vi/kien-thuc/phan-khuc-khach-hang).
+
+      ## Bước 5: Theo dõi sức khỏe khách hàng
+
+      "Sức khỏe khách hàng" là một chỉ số tổng hợp giúp phát hiện sớm khách có nguy cơ rời bỏ. Doanh nghiệp tự chọn tín hiệu phù hợp, ví dụ:
+
+      - Số yêu cầu, đặc biệt là yêu cầu khẩn cấp, trong thời gian gần đây.
+      - Số phiếu bị trễ SLA.
+      - Khối lượng đặt hàng hoặc mức sử dụng dịch vụ so với cùng kỳ.
+      - Tình trạng thanh toán, công nợ quá hạn.
+      - Thay đổi người liên hệ chính phía khách hàng.
+      - Điểm đánh giá sau mỗi lần xử lý yêu cầu và góp ý trong các buổi rà soát.
+
+      Mỗi tín hiệu được gán trọng số đơn giản và quy về ba mức xanh, vàng, đỏ. Khách chuyển sang vàng hoặc đỏ sẽ tạo công việc cho người phụ trách và quản lý của họ. Đừng cố làm mô hình phức tạp ngay từ đầu; quan trọng là có hành động khi tín hiệu xấu đi.
+
+      ## Bước 6: Gia hạn và mở rộng
+
+      - Bắt đầu chuẩn bị gia hạn từ sớm, trước ngày hết hạn đủ lâu để xử lý các vấn đề tồn đọng.
+      - Tổng hợp giá trị khách đã nhận được trong kỳ: số yêu cầu đã xử lý, cải tiến đã thực hiện.
+      - Đề xuất bán thêm dựa trên nhu cầu thực tế thấy được từ dữ liệu sử dụng và yêu cầu hỗ trợ, không phải theo chỉ tiêu bán hàng.
+
+      ## Bộ công cụ cần có trên CRM
+
+      | Chức năng | Mục đích |
+      |---|---|
+      | Hồ sơ tài khoản khách hàng | Nhiều người liên hệ, lịch sử giao dịch, hợp đồng, công nợ |
+      | Quản lý phiếu yêu cầu và SLA | Phân loại, ưu tiên, thời hạn, leo thang |
+      | Lịch chăm sóc tự động | Sinh công việc theo phân hạng |
+      | Chỉ số sức khỏe khách hàng | Cảnh báo sớm rủi ro rời bỏ |
+      | Cổng thông tin khách hàng | Khách tự gửi yêu cầu, xem trạng thái đơn hàng, tài liệu |
+      | Báo cáo quản trị | Thời gian xử lý, nguyên nhân sự cố, tỷ lệ gia hạn theo nhóm |
+
+      Với doanh nghiệp logistics, các chức năng này cần gắn chặt với đơn hàng và trạng thái vận chuyển, như trong [CrmLogistics](/vi/san-pham/crmlogistics).
+
+      ## Câu hỏi thường gặp
+
+      ### Ai nên phụ trách chăm sóc sau bán: sales hay bộ phận riêng?
+
+      Với khách chiến lược, nhân viên kinh doanh có thể tiếp tục giữ quan hệ, nhưng xử lý yêu cầu nên do bộ phận chăm sóc đảm nhận để có quy trình và SLA thống nhất.
+
+      ### Có cần đo mức độ hài lòng sau mỗi yêu cầu không?
+
+      Nên có một câu hỏi đánh giá ngắn sau khi đóng phiếu. Giữ thật ngắn để khách sẵn lòng trả lời, và đọc kỹ các góp ý bằng chữ thay vì chỉ nhìn điểm số.
+
+      ### Bắt đầu từ đâu nếu hiện chưa có quy trình nào?
+
+      Bắt đầu bằng việc gom mọi yêu cầu về một đầu mối và một hệ thống phiếu. Khi đã có dữ liệu vài tháng, việc đặt SLA và phân hạng sẽ có cơ sở hơn nhiều.
+
+      ## Bước tiếp theo
+
+      Hãy xem lại mười khách hàng lớn nhất: ai đang phụ trách, lần liên hệ gần nhất là khi nào, có yêu cầu nào đang trễ không. Câu trả lời sẽ cho thấy khoảng trống trong chăm sóc sau bán. Để thiết kế quy trình và công cụ CRM phù hợp, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: after-sales-customer-care
+    title: "After-sales customer care: process and tools for B2B companies"
+    seoTitle: "After-sales customer care for B2B companies"
+    seoDescription: "After-sales customer care for B2B: structured handover, SLA-based request handling, scheduled account reviews, customer health tracking and renewals."
+    summary: "A process framework for B2B after-sales care, from handover after contract signing and SLA-based request handling to account reviews and renewals, plus the CRM tools you need."
+    tags: "Customer care, CRM, B2B, SLA, Customer retention"
+    figure:
+      type: cycle
+      title: "The B2B after-sales care cycle"
+      alt: "Diagram of the B2B after-sales care cycle: handover, request intake, SLA handling, scheduled reviews, health scoring, renewal and expansion"
+      caption: "After-sales care is a continuous loop; data from every interaction helps predict renewals and churn risk."
+      items:
+        - { title: "Handover and onboarding", text: "Move context from sales to the care team, guide initial use" }
+        - { title: "Request intake", text: "One entry point for all channels, categorise and prioritise" }
+        - { title: "SLA-based handling", text: "Response and resolution targets by severity, escalate if late" }
+        - { title: "Scheduled reviews", text: "Calls, visits and reviews at a rhythm set by account tier" }
+        - { title: "Health scoring", text: "Track incidents, usage, payments and customer feedback" }
+        - { title: "Renew and expand", text: "Prepare renewals early, propose upsell based on real needs" }
+    body: |
+      In B2B, the first contract is usually just the beginning. Sustainable revenue comes from renewals, repeat orders and referrals. Yet in many companies, once the deal is signed the customer practically disappears from the sales team's view, only to reappear with a complaint. **After-sales customer care** with a clear process and the right tools helps B2B companies keep customers, spot risk early and find upsell opportunities naturally.
+
+      This article sets out a six-step framework and what to configure in your CRM so it runs day to day. Using AI for contact centres and chatbots is covered in [AI in customer service](/en/insights/ai-in-customer-service).
+
+      ![Diagram of the B2B after-sales customer care cycle covering handover, request intake, SLA handling, scheduled reviews, health scoring and renewal](/images/blog/after-sales-customer-care-en.webp)
+
+      ## How B2B after-sales care differs from B2C
+
+      - **One customer, many contacts**: the signer, the daily users, the accounts payable clerk, each with different needs.
+      - **High value per account**, so losing one customer means losing a significant share of revenue.
+      - **Service commitments in the contract**: response times, fix times, warranty.
+      - **Long renewal cycles**: warning signs appear months before a customer decides not to renew.
+
+      B2B after-sales care must therefore be managed by **account**, not only by individual calls or tickets.
+
+      ## Step 1: Handover from sales to care
+
+      The most common break point is the handover. The salesperson knows why the customer bought, who decides and what was promised, but it is all in their head. A standard handover form in the CRM should capture:
+
+      - The customer's goals and what "success" means to them.
+      - Contacts and their roles.
+      - Any special commitments made during the sale.
+      - Delivery, implementation and acceptance dates.
+      - The care owner and the main contact channel.
+
+      Follow the handover with an introduction call or meeting to present the care contact, explain how to raise requests and confirm expectations.
+
+      ## Steps 2 and 3: Request intake and SLA handling
+
+      B2B customers reach out by phone, email, chat apps or by calling their former salesperson directly. The rule is that every request becomes a **ticket** linked to the account, whatever the channel. Bringing channels together is covered in [unifying omnichannel customer data](/en/insights/omnichannel-customer-data).
+
+      Each ticket is categorised and prioritised, which sets its SLA:
+
+      | Severity | Hypothetical example | Response target | Resolution target |
+      |---|---|---|---|
+      | Critical | Wrong delivery stops the customer's production line | Very short, including out of hours | Workaround the same day |
+      | High | Delay on an important shipment | Within business hours | As per contract |
+      | Medium | Error on an invoice | Same business day | A few business days |
+      | Low | Document request, how-to question | Same business day | Scheduled |
+
+      Exact targets depend on contract terms and team capacity. What matters is that the system:
+
+      - Shows the time remaining on each ticket and highlights those about to breach.
+      - **Escalates automatically** when overdue: team lead first, then senior management.
+      - Captures the root cause at closure for later analysis.
+      - Sends status updates to the customer without manual messages.
+
+      ## Step 4: Scheduled care by account tier
+
+      You cannot treat every account the same. Tier accounts by value and potential, then set a care rhythm:
+
+      - **Strategic**: a dedicated owner, quarterly reviews with leaders on both sides, a written account plan.
+      - **Key**: regular calls or visits and periodic service reports.
+      - **Standard**: email, newsletters and automated reminders, moved up a tier when growth signals appear.
+
+      The CRM should generate care tasks on schedule for each owner so care never depends on memory. Building tiers from data is discussed in [customer segmentation from CRM data](/en/insights/customer-segmentation).
+
+      ## Step 5: Customer health tracking
+
+      A customer health score is a composite indicator that flags accounts at risk early. Choose signals that fit your business, for example:
+
+      - Number of requests, especially critical ones, in recent weeks.
+      - Number of tickets that breached SLA.
+      - Order volume or service usage compared with the same period last year.
+      - Payment behaviour and overdue balances.
+      - A change of main contact on the customer side.
+      - Ratings after each resolved ticket and feedback from reviews.
+
+      Give each signal a simple weight and map the result to green, amber and red. Amber or red creates a task for the owner and their manager. Do not over-engineer the model at first; what matters is acting when the signal worsens.
+
+      ## Step 6: Renewal and expansion
+
+      - Start renewal preparation well before the expiry date, leaving time to resolve open issues.
+      - Summarise the value the customer received: requests handled, improvements delivered.
+      - Propose additional products based on needs visible in usage and support data, not on sales quotas.
+
+      ## Common mistakes to avoid
+
+      - **Measuring only speed.** Closing tickets fast while the same problem returns every month is not good care. Track repeat issues per account.
+      - **Hiding SLA breaches.** If staff can edit timestamps or reclassify severity after the fact, the reports lose all meaning. Lock these fields and log changes.
+      - **Leaving finance out.** Overdue invoices are often the first visible sign of dissatisfaction. Share receivables status with the care owner.
+
+      ## The CRM toolkit you need
+
+      | Capability | Purpose |
+      |---|---|
+      | Account record | Multiple contacts, transaction history, contracts, receivables |
+      | Ticketing and SLA | Categories, priorities, deadlines, escalation |
+      | Automated care schedule | Tasks generated by account tier |
+      | Health score | Early warning of churn risk |
+      | Customer portal | Self-service requests, order status, documents |
+      | Management reports | Handling time, incident causes, renewals by segment |
+
+      For logistics companies these capabilities must be tied closely to orders and shipment status, as in [CrmLogistics](/en/products/crmlogistics).
+
+      ## Frequently asked questions
+
+      ### Should sales or a separate team own after-sales care?
+
+      For strategic accounts the salesperson can keep the relationship, but request handling is best owned by a care team with a consistent process and SLA.
+
+      ### Should we ask for a rating after every ticket?
+
+      A single short rating question after closure works well. Keep it brief so customers answer, and read written comments rather than only the scores.
+
+      ### Where do we start if we have no process today?
+
+      Start by routing every request to one entry point and one ticketing system. After a few months of data, setting SLAs and tiers becomes far better informed.
+
+      ## Next steps
+
+      Review your ten largest customers: who owns each, when was the last contact, and is any request overdue? The answers reveal your after-sales gaps. To design the process and CRM tools that fit, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-b2b-quotation-management
+  category: crm
+  date: "2026-02-14"
+  sort: 164
+  cover: /images/blog/b2b-quotation-management.webp
+  coverIcon: Receipt
+  vi:
+    slug: quan-ly-bao-gia-b2b
+    title: "Quản lý báo giá B2B: chuẩn hóa, phê duyệt giá và theo dõi chuyển đổi"
+    seoTitle: "Quản lý báo giá B2B: chuẩn hóa và phê duyệt giá"
+    seoDescription: "Quản lý báo giá B2B trên hệ thống: bảng giá chuẩn, mẫu báo giá, phân quyền chiết khấu, phê duyệt giá, quản lý phiên bản và đo tỷ lệ chốt đơn rõ ràng."
+    summary: "Cách chuẩn hóa quy trình báo giá B2B: từ bảng giá và mẫu báo giá, ma trận quyền chiết khấu, phê duyệt giá đến quản lý phiên bản và phân tích báo giá thắng, thua."
+    tags: "Báo giá B2B, CRM, Chính sách giá, Phê duyệt chiết khấu, Bán hàng"
+    figure:
+      type: steps
+      title: "Quy trình báo giá B2B chuẩn hóa"
+      alt: "Sơ đồ quy trình quản lý báo giá B2B: tiếp nhận yêu cầu, lập báo giá từ bảng giá, phê duyệt giá, gửi và theo dõi phiên bản, chốt đơn hoặc ghi lý do thua"
+      caption: "Báo giá đi qua cùng một quy trình; mọi chiết khấu vượt quyền đều có người duyệt và lý do được lưu lại."
+      items:
+        - { title: "Tiếp nhận yêu cầu", text: "Gắn với khách hàng và cơ hội bán hàng, ghi rõ phạm vi cần báo" }
+        - { title: "Lập từ bảng giá chuẩn", text: "Chọn sản phẩm, giá niêm yết, điều kiện theo nhóm khách" }
+        - { title: "Phê duyệt giá", text: "Chiết khấu vượt quyền tự chuyển cấp duyệt, kèm biên lợi nhuận" }
+        - { title: "Gửi và theo dõi phiên bản", text: "Xuất theo mẫu, lưu từng phiên bản, nhắc khi gần hết hiệu lực" }
+        - { title: "Chốt hoặc ghi lý do thua", text: "Chuyển thành đơn hàng hoặc ghi nhận lý do để phân tích" }
+    body: |
+      Trong bán hàng B2B, báo giá là tài liệu khách hàng dùng để so sánh và ra quyết định. Nhưng ở nhiều doanh nghiệp, mỗi nhân viên kinh doanh tự làm báo giá trên file riêng, mỗi người một mẫu, chiết khấu theo cảm nhận, và không ai biết tuần trước công ty đã gửi bao nhiêu báo giá, chốt được bao nhiêu. **Quản lý báo giá B2B** trên hệ thống giúp chuẩn hóa hình thức, kiểm soát giá và biên lợi nhuận, đồng thời biến dữ liệu báo giá thành thông tin để cải thiện tỷ lệ chốt đơn.
+
+      Bài viết đi qua các thành phần của một quy trình báo giá chuẩn: bảng giá, mẫu báo giá, quyền chiết khấu, phê duyệt, quản lý phiên bản và phân tích chuyển đổi.
+
+      ![Sơ đồ quy trình quản lý báo giá B2B gồm tiếp nhận yêu cầu, lập báo giá từ bảng giá chuẩn, phê duyệt giá, theo dõi phiên bản và chốt đơn](/images/blog/b2b-quotation-management-vi.webp)
+
+      ## Dấu hiệu quy trình báo giá đang có vấn đề
+
+      - Khách hàng nhận được hai báo giá khác nhau cho cùng một sản phẩm từ hai nhân viên.
+      - Lãnh đạo chỉ biết mức chiết khấu thực tế khi nhìn thấy hóa đơn.
+      - Báo giá mất nhiều ngày vì phải hỏi giá vốn, hỏi tồn kho, hỏi người duyệt qua điện thoại.
+      - Không ai trả lời được câu hỏi "vì sao tháng này mất nhiều đơn".
+      - Báo giá đã hết hiệu lực nhưng vẫn được khách dùng để yêu cầu giá cũ.
+
+      Nếu doanh nghiệp gặp từ hai dấu hiệu trở lên, chuẩn hóa báo giá nên là ưu tiên.
+
+      ## Nền móng: bảng giá và điều kiện thương mại
+
+      Báo giá chỉ chuẩn khi đầu vào chuẩn. Trước khi nói đến phần mềm, cần thống nhất:
+
+      - **Bảng giá niêm yết** cho từng sản phẩm, dịch vụ, có ngày hiệu lực và người chịu trách nhiệm cập nhật.
+      - **Bảng giá theo nhóm khách hàng**: đại lý, khách dự án, khách lẻ có thể có giá cơ sở khác nhau.
+      - **Điều kiện thương mại chuẩn**: thời hạn thanh toán, điều kiện giao hàng, bảo hành, hiệu lực báo giá.
+      - **Giá vốn tham chiếu** để hệ thống tính biên lợi nhuận dự kiến, chỉ hiển thị cho người có quyền.
+
+      Với sản phẩm cấu hình phức tạp, như thiết bị có nhiều tùy chọn hay dịch vụ tính theo khối lượng, nên xây dựng quy tắc cấu hình để nhân viên chọn tùy chọn và hệ thống tự tính giá, tránh nhập tay.
+
+      ## Mẫu báo giá và nội dung bắt buộc
+
+      Một mẫu báo giá chuẩn giúp khách dễ so sánh và giúp doanh nghiệp tránh tranh chấp sau này. Nội dung tối thiểu:
+
+      - Thông tin pháp nhân hai bên, người liên hệ.
+      - Danh sách hạng mục, đơn vị tính, số lượng, đơn giá, thành tiền, thuế.
+      - Điều kiện thanh toán, giao hàng, bảo hành.
+      - **Thời hạn hiệu lực** của báo giá.
+      - Số báo giá và số phiên bản.
+
+      Hệ thống xuất báo giá theo mẫu có nhận diện thương hiệu, gửi trực tiếp từ CRM để lưu lại lịch sử gửi.
+
+      ## Ma trận quyền chiết khấu và phê duyệt giá
+
+      Đây là phần giúp lãnh đạo kiểm soát biên lợi nhuận mà không phải duyệt từng báo giá. Một ma trận tham khảo:
+
+      | Vai trò | Quyền tự quyết | Khi vượt quyền |
+      |---|---|---|
+      | Nhân viên kinh doanh | Giá trong bảng giá nhóm khách, chiết khấu trong ngưỡng cơ bản | Chuyển trưởng nhóm duyệt |
+      | Trưởng nhóm kinh doanh | Chiết khấu đến ngưỡng thứ hai | Chuyển giám đốc kinh doanh |
+      | Giám đốc kinh doanh | Chiết khấu đến ngưỡng thứ ba hoặc biên lợi nhuận tối thiểu | Chuyển tổng giám đốc hoặc hội đồng giá |
+      | Tài chính | Duyệt điều kiện thanh toán khác chuẩn | Theo quy chế tài chính |
+
+      Các ngưỡng cụ thể do mỗi doanh nghiệp tự đặt dựa trên cấu trúc chi phí. Một vài nguyên tắc thiết kế:
+
+      - **Duyệt theo biên lợi nhuận, không chỉ theo mức chiết khấu.** Cùng một mức giảm giá nhưng trên sản phẩm có biên khác nhau sẽ cho kết quả rất khác.
+      - **Bắt buộc ghi lý do** khi xin chiết khấu đặc biệt: đối thủ, khối lượng lớn, khách chiến lược.
+      - **Điều kiện thanh toán cũng là giá.** Kéo dài thời hạn thanh toán có chi phí vốn, cần đi qua tài chính.
+      - **Phê duyệt trên di động** để không làm chậm báo giá.
+
+      Cơ chế phê duyệt nhiều cấp này tương tự các quy trình khác trong doanh nghiệp, tham khảo thêm bài [tự động hóa quy trình phê duyệt nội bộ](/vi/kien-thuc/tu-dong-hoa-quy-trinh-phe-duyet).
+
+      ## Quản lý phiên bản và hiệu lực báo giá
+
+      Đàm phán B2B thường qua nhiều vòng. Mỗi lần điều chỉnh nên tạo một phiên bản mới thay vì sửa đè:
+
+      - Lưu đầy đủ lịch sử phiên bản, ai sửa, sửa gì, phiên bản nào đã gửi khách.
+      - Chỉ một phiên bản được đánh dấu là hiện hành.
+      - Nhắc nhân viên khi báo giá sắp hết hiệu lực để chủ động liên hệ khách.
+      - Khi chốt đơn, hệ thống chuyển đúng phiên bản hiện hành thành đơn hàng hoặc hợp đồng, không nhập lại.
+
+      Bước chuyển từ báo giá sang hợp đồng cần giữ nguyên các điều kiện đã duyệt. Phần quản lý hợp đồng sau đó được trình bày trong bài [quản lý hợp đồng tập trung](/vi/kien-thuc/phan-mem-quan-ly-hop-dong).
+
+      ## Theo dõi chuyển đổi và lý do thắng, thua
+
+      Dữ liệu báo giá là mỏ vàng thường bị bỏ quên. Khi mọi báo giá nằm trên hệ thống, doanh nghiệp có thể theo dõi:
+
+      - **Số báo giá gửi đi và số được chốt** theo nhân viên, nhóm sản phẩm, nhóm khách hàng.
+      - **Thời gian từ yêu cầu đến khi gửi báo giá**: báo giá chậm thường là báo giá thua.
+      - **Mức chiết khấu thực tế** so với bảng giá, theo từng nhân viên.
+      - **Lý do thua**: giá, thời gian giao hàng, thông số kỹ thuật, quan hệ, khách hoãn nhu cầu.
+
+      Lý do thua nên là danh sách chọn cố định kèm ghi chú, để có thể tổng hợp. Báo giá cũng là một giai đoạn trong pipeline bán hàng; cách gắn báo giá với giai đoạn và dự báo được bàn trong bài [quản lý pipeline bán hàng](/vi/kien-thuc/quan-ly-pipeline-ban-hang).
+
+      Với doanh nghiệp vận tải, báo giá cước có nhiều đặc thù về tuyến, loại xe và phụ phí, xem thêm bài [quản lý báo giá cước vận chuyển](/vi/kien-thuc/quan-ly-bao-gia-cuoc-van-chuyen).
+
+      ## Lộ trình triển khai gợi ý
+
+      1. **Thu thập báo giá hiện có** trong vài tháng gần nhất để hiểu thực trạng mẫu, mức chiết khấu và thời gian lập báo giá.
+      2. **Chốt bảng giá và điều kiện thương mại chuẩn** cùng kinh doanh và tài chính, chỉ định người cập nhật giá.
+      3. **Thống nhất ma trận quyền chiết khấu** với ban điều hành, ban hành thành quy định nội bộ.
+      4. **Cấu hình mẫu báo giá, luồng duyệt và danh sách lý do thua** trên CRM.
+      5. **Áp dụng cho một nhóm sản phẩm hoặc một đội kinh doanh trước**, đo thời gian lập báo giá và tỷ lệ chốt trước và sau.
+      6. **Mở rộng và rà soát định kỳ** các ngưỡng chiết khấu dựa trên dữ liệu thực tế.
+
+      Điều kiện để thành công là quy định "không có trên hệ thống thì không phải báo giá chính thức". Nếu nhân viên vẫn được gửi báo giá từ file riêng, dữ liệu sẽ không bao giờ đầy đủ để phân tích.
+
+      ## Câu hỏi thường gặp
+
+      ### Chuẩn hóa báo giá có làm mất sự linh hoạt của nhân viên kinh doanh không?
+
+      Không, nếu ma trận quyền được thiết kế hợp lý. Nhân viên vẫn tự quyết trong phạm vi của mình và chỉ cần xin duyệt cho trường hợp đặc biệt, với quy trình nhanh hơn gọi điện xin ý kiến.
+
+      ### Có nên cho nhân viên kinh doanh xem giá vốn?
+
+      Tùy chính sách. Nhiều doanh nghiệp chỉ hiển thị biên lợi nhuận dưới dạng mức xanh, vàng, đỏ thay vì giá vốn cụ thể, vừa định hướng được nhân viên vừa bảo mật thông tin.
+
+      ### Báo giá nên có hiệu lực bao lâu?
+
+      Phụ thuộc vào biến động giá đầu vào của ngành. Ngành có giá nguyên vật liệu biến động mạnh nên đặt hiệu lực ngắn và ghi rõ điều kiện điều chỉnh giá.
+
+      ## Bước tiếp theo
+
+      Hãy lấy mười báo giá gần nhất của công ty và so sánh: có cùng mẫu không, chiết khấu bao nhiêu, ai duyệt, kết quả ra sao. Bức tranh đó sẽ cho biết nên chuẩn hóa từ đâu. Nếu bạn muốn xây dựng quy trình báo giá gắn với CRM và hợp đồng, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: b2b-quotation-management
+    title: "B2B quotation management: standard pricing, approvals and conversion tracking"
+    seoTitle: "B2B quotation management: pricing and approvals"
+    seoDescription: "B2B quotation management in your CRM: price lists, quote templates, discount authority, price approvals, version control and clear win-rate tracking."
+    summary: "How to standardise B2B quoting: price lists and templates, a discount authority matrix, price approvals, version control and analysis of won and lost quotes."
+    tags: "B2B quotations, CRM, Pricing policy, Discount approval, Sales"
+    figure:
+      type: steps
+      title: "A standardised B2B quotation process"
+      alt: "Diagram of the B2B quotation process: request intake, quote from standard price list, price approval, send and track versions, win or record loss reason"
+      caption: "Every quote follows the same process; any discount above authority has an approver and a recorded reason."
+      items:
+        - { title: "Capture the request", text: "Link to the account and opportunity, define the scope to quote" }
+        - { title: "Build from price list", text: "Select items, list prices and terms for the customer group" }
+        - { title: "Approve pricing", text: "Discounts above authority route for approval with margin shown" }
+        - { title: "Send and track versions", text: "Output from template, keep versions, remind before expiry" }
+        - { title: "Win or log the loss", text: "Convert to an order or record the reason for analysis" }
+    body: |
+      In B2B sales, the quotation is the document customers use to compare suppliers and decide. Yet in many companies each salesperson builds quotes in their own spreadsheet, with their own layout and discounts based on gut feel, and nobody knows how many quotes went out last week or how many were won. **B2B quotation management** in a system standardises the format, protects price and margin, and turns quote data into insight that improves win rates.
+
+      This article covers the building blocks of a standard quoting process: price lists, templates, discount authority, approvals, version control and conversion analysis.
+
+      ![Diagram of the B2B quotation management process from request intake and price-list quoting through price approval and version tracking to won or lost](/images/blog/b2b-quotation-management-en.webp)
+
+      ## Signs your quoting process needs work
+
+      - A customer receives two different prices for the same item from two salespeople.
+      - Leadership learns the real discount level only when invoices go out.
+      - Quotes take days because staff must chase cost prices, stock and approvers by phone.
+      - Nobody can explain why more deals were lost this month.
+      - Expired quotes are still used by customers to demand old prices.
+
+      If two or more of these sound familiar, standardising quotes should be a priority.
+
+      ## Foundations: price lists and commercial terms
+
+      Quotes are only as consistent as their inputs. Before choosing software, agree on:
+
+      - **List prices** per product and service, with effective dates and an owner who maintains them.
+      - **Price lists by customer group**: distributors, project customers and one-off buyers may have different base prices.
+      - **Standard commercial terms**: payment terms, delivery terms, warranty and quote validity.
+      - **Reference cost** so the system can calculate expected margin, visible only to authorised roles.
+
+      For configurable products, such as equipment with many options or services priced by volume, build configuration rules so salespeople pick options and the system calculates the price, rather than typing numbers in.
+
+      ## Templates and mandatory content
+
+      A standard template makes quotes easy to compare and prevents later disputes. Minimum content:
+
+      - Legal entity details for both parties and contact people.
+      - Line items, unit, quantity, unit price, amount and tax.
+      - Payment, delivery and warranty terms.
+      - **Validity period** of the quote.
+      - Quote number and version number.
+
+      The system outputs branded quotes and sends them from the CRM so the send history is kept.
+
+      ## Discount authority and price approvals
+
+      This is how leadership protects margin without approving every quote. An indicative matrix:
+
+      | Role | Can decide alone | Above authority |
+      |---|---|---|
+      | Salesperson | Customer-group prices, discounts within the basic band | Routed to team lead |
+      | Sales team lead | Discounts up to the second band | Routed to sales director |
+      | Sales director | Up to the third band or a minimum margin floor | Routed to CEO or pricing committee |
+      | Finance | Non-standard payment terms | Per finance policy |
+
+      Each company sets its own bands based on its cost structure. Design principles:
+
+      - **Approve on margin, not only on discount.** The same discount on products with different margins has very different effects.
+      - **Require a reason** for special discounts: competitor pressure, large volume, strategic account.
+      - **Payment terms are price too.** Longer terms carry a cost of capital and should involve finance.
+      - **Mobile approvals** so pricing decisions do not slow the quote.
+
+      The multi-level mechanics are the same as other approval processes; see [automating internal approval workflows](/en/insights/approval-workflow-automation).
+
+      ## Version control and validity
+
+      B2B negotiations go through several rounds. Each change should create a new version rather than overwrite the old one:
+
+      - Keep the full version history: who changed what, and which version was sent.
+      - Mark only one version as current.
+      - Remind the salesperson before a quote expires so they can follow up.
+      - On winning, convert the current version into an order or contract without re-keying.
+
+      The move from quote to contract must preserve the approved terms. What happens next is covered in [centralised contract management](/en/insights/contract-management-system).
+
+      ## Tracking conversion and win or loss reasons
+
+      Quote data is a goldmine that is often ignored. With every quote in the system you can track:
+
+      - **Quotes sent and quotes won** by salesperson, product group and customer group.
+      - **Time from request to quote**: slow quotes tend to be lost quotes.
+      - **Actual discount versus list price**, per salesperson.
+      - **Loss reasons**: price, lead time, specifications, relationship, project postponed.
+
+      Make loss reasons a fixed pick list plus a free-text note so they can be aggregated. Quotes are also a stage in the sales pipeline; linking them to stages and forecasts is discussed in [sales pipeline management](/en/insights/sales-pipeline-management).
+
+      Transport companies have extra complexity in lanes, vehicle types and surcharges; see [freight quotation management](/en/insights/freight-quotation-management).
+
+      ## A suggested rollout path
+
+      1. **Collect recent quotes** from the last few months to understand current templates, discount levels and turnaround times.
+      2. **Agree standard price lists and commercial terms** with sales and finance, and name an owner for price updates.
+      3. **Agree the discount authority matrix** with leadership and publish it as internal policy.
+      4. **Configure templates, approval routing and the loss-reason list** in the CRM.
+      5. **Pilot with one product group or one sales team**, measuring quote turnaround and win rate before and after.
+      6. **Expand and review discount bands regularly** based on real data.
+
+      One rule makes or breaks the effort: if it is not in the system, it is not an official quote. As long as salespeople can still send quotes from personal spreadsheets, the data will never be complete enough to analyse, and leadership will keep discovering real discounts only on the invoice.
+
+      ## Frequently asked questions
+
+      ### Does standardisation take flexibility away from salespeople?
+
+      Not if the authority matrix is well designed. Salespeople still decide within their range and only request approval for special cases, through a process faster than phoning around.
+
+      ### Should salespeople see cost prices?
+
+      It depends on policy. Many companies show margin only as a green, amber or red indicator rather than the actual cost, which guides behaviour while protecting sensitive data.
+
+      ### How long should a quote remain valid?
+
+      It depends on how volatile your input costs are. Industries with fast-moving material prices should use short validity periods and state price adjustment conditions clearly.
+
+      ## Next steps
+
+      Take your ten most recent quotes and compare them: same template, what discount, who approved, what outcome. That picture shows where to start standardising. To build a quoting process connected to your CRM and contracts, [book a consultation with xFlow AI](/en/consultation).

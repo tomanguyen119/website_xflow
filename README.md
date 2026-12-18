@@ -116,7 +116,7 @@ Bộ E2E kiểm tra:
 
 ## 5. Bài viết kiến thức (blog)
 
-Có 56 bài song ngữ VI/EN. Trong đó có 50 bài chuẩn SEO, mỗi bài gồm:
+Có 106 bài song ngữ VI/EN. Trong đó có 100 bài chuẩn SEO, mỗi bài gồm:
 - seoTitle, meta description;
 - cấu trúc H2/H3, bảng, FAQ (sinh structured data FAQPage);
 - link nội bộ;

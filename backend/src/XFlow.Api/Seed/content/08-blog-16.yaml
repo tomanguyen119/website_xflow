@@ -1,0 +1,1301 @@
+- type: post
+  postKind: knowledge
+  key: blog-construction-bidding-management
+  category: construction-technology
+  date: "2026-03-19"
+  sort: 175
+  cover: /images/blog/construction-bidding-management.webp
+  coverIcon: ClipboardCheck
+  vi:
+    slug: quan-ly-dau-thau-xay-dung
+    title: "Quản lý hồ sơ đấu thầu xây dựng trên hệ thống"
+    seoTitle: "Quản lý hồ sơ đấu thầu xây dựng trên hệ thống"
+    seoDescription: "Quản lý hồ sơ đấu thầu xây dựng trên hệ thống: theo dõi gói thầu, quyết định tham gia, phân công hồ sơ, lấy báo giá thầu phụ, duyệt giá và rút kinh nghiệm."
+    summary: "Cách nhà thầu đưa toàn bộ quy trình đấu thầu lên một hệ thống: từ sàng lọc gói thầu, checklist hồ sơ, phối hợp dự toán, báo giá nhà cung cấp, duyệt giá chào đến phân tích thắng thua."
+    tags: "Đấu thầu xây dựng, Hồ sơ dự thầu, Quản lý dự án xây dựng, ConBase"
+    figure:
+      type: steps
+      title: "Quy trình quản lý đấu thầu xây dựng của nhà thầu"
+      alt: "Sơ đồ quy trình quản lý hồ sơ đấu thầu xây dựng: sàng lọc gói thầu, quyết định tham gia, lập hồ sơ, duyệt giá, nộp thầu và phân tích sau thầu"
+      caption: "Mỗi bước có người chịu trách nhiệm và đầu ra rõ ràng; dữ liệu sau thầu quay lại giúp sàng lọc tốt hơn ở lần sau."
+      items:
+        - { title: "Sàng lọc cơ hội", text: "Ghi nhận gói thầu, chủ đầu tư, quy mô, hạn nộp và nguồn thông tin" }
+        - { title: "Quyết định tham gia", text: "Đánh giá năng lực, rủi ro, khả năng thắng và nguồn lực lập hồ sơ" }
+        - { title: "Lập hồ sơ", text: "Phân công phần kỹ thuật, tài chính, pháp lý theo checklist" }
+        - { title: "Duyệt giá chào", text: "Dự toán, báo giá thầu phụ, chiến lược giá và cấp phê duyệt" }
+        - { title: "Nộp và theo dõi", text: "Kiểm tra lần cuối, nộp đúng hạn, trả lời làm rõ" }
+        - { title: "Phân tích sau thầu", text: "Lý do thắng thua, so sánh giá, cập nhật thư viện" }
+    body: |
+      Với nhiều nhà thầu, mùa cao điểm đấu thầu đồng nghĩa với những đêm làm việc muộn: phòng dự toán chạy số, phòng kỹ thuật viết biện pháp, phòng hành chính đi xin bản sao chứng chỉ, và đến sát giờ nộp mới phát hiện thiếu một giấy tờ. **Quản lý hồ sơ đấu thầu xây dựng trên hệ thống** giúp biến quy trình phụ thuộc vào trí nhớ của vài người thành một quy trình có checklist, có phân công và có dữ liệu để học hỏi.
+
+      Bài viết này nhìn từ góc độ nhà thầu: làm thế nào để sàng lọc gói thầu, quyết định có tham gia hay không, phối hợp lập hồ sơ giữa các phòng ban, duyệt giá chào và rút kinh nghiệm sau mỗi lần thắng hoặc trượt thầu.
+
+      ![Sơ đồ quy trình quản lý hồ sơ đấu thầu xây dựng của nhà thầu từ sàng lọc cơ hội đến phân tích sau thầu](/images/blog/construction-bidding-management-vi.webp)
+
+      ## Vì sao quản lý đấu thầu bằng email và thư mục chung không còn đủ
+
+      Khi doanh nghiệp tham gia vài gói thầu mỗi năm, một thư mục chung và một nhóm chat có thể đủ dùng. Khi số gói thầu tăng lên, các vấn đề bắt đầu xuất hiện:
+
+      - Không ai có danh sách đầy đủ các gói thầu đang theo dõi, đang lập hồ sơ và đã nộp.
+      - Hồ sơ năng lực, chứng chỉ nhân sự, hợp đồng tương tự bị lưu nhiều phiên bản, có bản đã hết hạn.
+      - Báo giá của thầu phụ và nhà cung cấp nằm trong email cá nhân của từng người.
+      - Giá chào được duyệt qua điện thoại, không lưu lại lý do giảm giá.
+      - Sau khi trượt thầu, không ai ghi lại vì sao, nên lần sau mắc lại lỗi cũ.
+
+      ## Bước 1: Sàng lọc cơ hội và quyết định tham gia
+
+      Không phải gói thầu nào cũng nên tham gia. Mỗi bộ hồ sơ tiêu tốn đáng kể thời gian của những người giỏi nhất. Một bảng chấm điểm "go/no-go" đơn giản giúp quyết định nhất quán hơn:
+
+      | Tiêu chí | Câu hỏi gợi ý | Cách chấm |
+      |---|---|---|
+      | Phù hợp chiến lược | Loại công trình, khu vực có nằm trong định hướng? | Cao / Trung bình / Thấp |
+      | Năng lực đáp ứng | Có đủ kinh nghiệm, nhân sự, tài chính theo yêu cầu? | Đạt / Cần liên danh / Không đạt |
+      | Quan hệ chủ đầu tư | Đã từng làm việc, hiểu yêu cầu của chủ đầu tư? | Tốt / Mới / Có rủi ro |
+      | Rủi ro hợp đồng | Điều kiện thanh toán, bảo lãnh, phạt tiến độ có chấp nhận được? | Thấp / Trung bình / Cao |
+      | Nguồn lực lập hồ sơ | Đội dự toán, kỹ thuật có đủ thời gian trước hạn nộp? | Đủ / Căng / Không đủ |
+
+      Quyết định tham gia cần được ghi lại kèm người duyệt. Những gói thầu bị từ chối cũng nên được lưu, vì chúng cho biết thị trường đang có gì và doanh nghiệp đang thiếu năng lực ở đâu.
+
+      ## Bước 2: Phân công lập hồ sơ theo checklist
+
+      Một bộ hồ sơ dự thầu thường gồm ba khối: hành chính pháp lý, kỹ thuật và tài chính. Khi đưa lên hệ thống, mỗi khối được tách thành các đầu việc có người phụ trách và hạn hoàn thành nội bộ, sớm hơn hạn nộp vài ngày.
+
+      - **Hành chính pháp lý:** giấy đăng ký kinh doanh, năng lực hoạt động xây dựng, báo cáo tài chính, bảo lãnh dự thầu, thỏa thuận liên danh nếu có.
+      - **Kỹ thuật:** biện pháp thi công, tiến độ, sơ đồ tổ chức công trường, danh sách nhân sự chủ chốt, thiết bị huy động, hợp đồng tương tự.
+      - **Tài chính:** bảng khối lượng, đơn giá, tổng hợp giá dự thầu, các thư giảm giá nếu có.
+
+      Yêu cầu cụ thể của từng gói thầu khác nhau và phải tuân theo hồ sơ mời thầu cũng như quy định hiện hành về đấu thầu. Checklist trên hệ thống nên được tạo từ một mẫu chuẩn, sau đó điều chỉnh theo hồ sơ mời thầu của từng gói.
+
+      ## Bước 3: Thư viện hồ sơ năng lực dùng chung
+
+      Phần lớn thời gian lập hồ sơ bị lãng phí vào việc tìm lại giấy tờ. Một thư viện năng lực được quản lý tốt gồm:
+
+      - Hồ sơ pháp lý của doanh nghiệp, có ngày hết hạn và cảnh báo trước khi hết hạn.
+      - Hồ sơ nhân sự chủ chốt: bằng cấp, chứng chỉ hành nghề, kinh nghiệm theo từng công trình.
+      - Danh sách thiết bị thuộc sở hữu hoặc có hợp đồng thuê, kèm giấy tờ chứng minh.
+      - Hợp đồng và biên bản nghiệm thu của các công trình tương tự, phân loại theo loại công trình và quy mô.
+      - Các bản biện pháp thi công mẫu đã được duyệt.
+
+      Thư viện này liên quan chặt chẽ đến quản lý văn bản; xem thêm bài [quản lý văn bản và chữ ký số](/vi/kien-thuc/quan-ly-van-ban-va-chu-ky-so).
+
+      ## Bước 4: Dự toán, báo giá thầu phụ và duyệt giá chào
+
+      Giá dự thầu là kết quả phối hợp giữa phòng dự toán, phòng mua hàng và ban giám đốc. Trên hệ thống, quy trình nên như sau:
+
+      1. Phòng dự toán bóc khối lượng và lập dự toán theo cấu trúc mã chi phí của doanh nghiệp, như mô tả trong bài [lập dự toán và kiểm soát chi phí dự án](/vi/kien-thuc/du-toan-va-kiem-soat-chi-phi-du-an).
+      2. Gửi yêu cầu báo giá cho các thầu phụ và nhà cung cấp trong danh sách đã đánh giá, theo cùng một mẫu để dễ so sánh.
+      3. Tổng hợp bảng so sánh báo giá, chọn mức giá đưa vào dự toán và ghi lý do.
+      4. Ban giám đốc duyệt giá chào cuối cùng, gồm mức lợi nhuận kỳ vọng, dự phòng rủi ro và mức giảm giá nếu có. Mọi điều chỉnh được lưu lại cùng người quyết định.
+
+      Danh sách thầu phụ đã được đánh giá qua các công trình trước là tài sản quý; bài [quản lý thầu phụ](/vi/kien-thuc/quan-ly-thau-phu) trình bày cách xây dựng danh sách này.
+
+      ## Bước 5: Nộp thầu, làm rõ và chuyển giao khi trúng thầu
+
+      - Kiểm tra lần cuối theo checklist: chữ ký, con dấu hoặc chữ ký số, thời hạn hiệu lực của hồ sơ và bảo lãnh.
+      - Nộp theo hình thức yêu cầu, bao gồm nộp qua hệ thống đấu thầu điện tử khi gói thầu áp dụng.
+      - Ghi nhận các yêu cầu làm rõ từ bên mời thầu và câu trả lời đã gửi.
+      - Khi trúng thầu, chuyển dự toán dự thầu thành dữ liệu đầu vào cho ngân sách thi công, không để đội dự án lập lại từ đầu.
+
+      ## Bước 6: Phân tích sau thầu để thắng nhiều hơn
+
+      Dù thắng hay trượt, mỗi gói thầu nên kết thúc bằng một bản ghi ngắn:
+
+      - Kết quả và giá của các nhà thầu khác nếu được công bố.
+      - Lý do chính dẫn đến kết quả: giá, kỹ thuật, năng lực, tiến độ.
+      - Bài học cho lần sau: hạng mục định giá quá cao hoặc quá thấp, giấy tờ suýt thiếu, thầu phụ báo giá chậm.
+
+      Sau một thời gian, dữ liệu này giúp ban giám đốc trả lời những câu hỏi chiến lược: doanh nghiệp thường thắng ở loại công trình nào, chủ đầu tư nào, khoảng giá nào. Phần mềm ERP xây dựng như [ConBase](/vi/san-pham/conbase) có phân hệ đấu thầu liên kết với dự toán, thầu phụ và hợp đồng, nên dữ liệu đi liền mạch từ lúc theo dõi gói thầu đến khi thi công.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhỏ có cần hệ thống quản lý đấu thầu?
+
+      Nếu số gói thầu ít, một checklist chuẩn và thư mục có cấu trúc có thể đủ. Khi số gói thầu song song tăng hoặc nhiều phòng ban cùng tham gia, hệ thống giúp tránh sót việc và giữ lại dữ liệu.
+
+      ### Ai nên làm chủ quy trình đấu thầu?
+
+      Thường là phòng kế hoạch đấu thầu hoặc phòng dự toán. Ban giám đốc giữ quyền quyết định tham gia và duyệt giá chào.
+
+      ### Có nên lưu cả những gói thầu đã từ chối?
+
+      Có. Dữ liệu này cho biết thị trường, đối thủ và những năng lực doanh nghiệp cần bổ sung để mở rộng cơ hội.
+
+      ### Hệ thống có thay thế được việc nộp thầu điện tử theo quy định?
+
+      Không. Hệ thống nội bộ quản lý quá trình chuẩn bị; việc nộp hồ sơ phải tuân theo hình thức mà hồ sơ mời thầu và quy định hiện hành yêu cầu.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê các gói thầu doanh nghiệp tham gia trong năm qua, kết quả và lý do thắng thua. Nếu danh sách này khó lập, đó là nơi nên bắt đầu số hóa. Để được tư vấn cách đưa quy trình đấu thầu lên hệ thống, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-bidding-management
+    title: "Managing construction bids in one system"
+    seoTitle: "Construction bid management in one system"
+    seoDescription: "Manage construction bids in one system: track tenders, make go/no-go calls, assign bid tasks, collect quotes, approve prices and learn from every result."
+    summary: "How contractors bring the whole bidding process into one system: opportunity screening, document checklists, estimating, supplier quotes, price approval and win-loss analysis."
+    tags: "Construction bidding, Tender management, Construction project management, ConBase"
+    figure:
+      type: steps
+      title: "A contractor's construction bid management process"
+      alt: "Diagram of the construction bid management process: screen opportunities, go/no-go, prepare documents, approve price, submit and review results"
+      caption: "Each step has an owner and a clear output; post-bid data feeds back into better screening next time."
+      items:
+        - { title: "Screen opportunities", text: "Record tender, client, size, deadline and source" }
+        - { title: "Go/no-go decision", text: "Assess capability, risk, chance of winning and bid resources" }
+        - { title: "Prepare documents", text: "Assign technical, commercial and legal parts by checklist" }
+        - { title: "Approve the price", text: "Estimate, subcontractor quotes, pricing strategy, sign-off" }
+        - { title: "Submit and follow up", text: "Final check, on-time submission, clarification replies" }
+        - { title: "Post-bid review", text: "Win-loss reasons, price comparison, library updates" }
+    body: |
+      For many contractors, peak tender season means late nights: estimators running numbers, engineers writing method statements, admin staff chasing certificate copies, and a missing document discovered an hour before the deadline. **Managing construction bids in one system** turns a process that depends on a few people's memory into one with checklists, clear assignments and data to learn from.
+
+      This article takes the contractor's point of view: how to screen tenders, decide whether to bid, coordinate documents across departments, approve the tender price and learn from every win and loss.
+
+      ![Diagram of a contractor's construction bid management process from opportunity screening to post-bid review](/images/blog/construction-bidding-management-en.webp)
+
+      ## Why email and shared folders stop being enough
+
+      With a handful of tenders a year, a shared folder and a chat group may cope. As volume grows, problems appear:
+
+      - Nobody holds a complete list of tenders being tracked, in preparation and submitted.
+      - Company credentials, staff certificates and reference contracts exist in several versions, some expired.
+      - Subcontractor and supplier quotes sit in individual mailboxes.
+      - Tender prices are approved by phone, with no record of why a discount was given.
+      - After a lost bid, nobody records why, so the same mistakes repeat.
+
+      ## Step 1: Screen opportunities and decide go or no-go
+
+      Not every tender is worth pursuing. Each bid consumes significant time from your best people. A simple go/no-go scorecard makes decisions more consistent:
+
+      | Criterion | Guiding question | Scoring |
+      |---|---|---|
+      | Strategic fit | Is the project type and location within our focus? | High / Medium / Low |
+      | Capability | Do we meet experience, staffing and financial requirements? | Yes / Joint venture needed / No |
+      | Client relationship | Have we worked with this client and understood their needs? | Good / New / Risky |
+      | Contract risk | Are payment terms, bonds and delay penalties acceptable? | Low / Medium / High |
+      | Bid resources | Do estimating and technical teams have time before the deadline? | Enough / Tight / Not enough |
+
+      Record each decision with its approver. Keep the declined tenders too: they show what the market offers and where your capabilities fall short.
+
+      ## Step 2: Assign bid preparation by checklist
+
+      A tender submission usually has three blocks: administrative and legal, technical, and commercial. In a system, each block becomes tasks with an owner and an internal deadline a few days before the official one.
+
+      - **Administrative and legal:** business registration, construction capability credentials, financial statements, bid bond, joint venture agreement where relevant.
+      - **Technical:** method statement, schedule, site organization chart, key personnel, equipment, reference projects.
+      - **Commercial:** bill of quantities, unit rates, price summary and any discount letters.
+
+      Requirements differ for every tender and must follow the tender documents and current procurement regulations. Build each checklist from a standard template, then adjust it to the specific tender.
+
+      ## Step 3: A shared credentials library
+
+      Much bid preparation time is wasted hunting for documents. A well-managed library holds:
+
+      - Company legal documents with expiry dates and advance alerts.
+      - Key personnel profiles: degrees, practicing certificates and project experience.
+      - Owned or contracted equipment with supporting papers.
+      - Contracts and completion records of similar projects, tagged by type and size.
+      - Approved method statement templates.
+
+      This library is closely linked to document control; see [document management and e-signatures](/en/insights/document-management-and-e-signature).
+
+      ## Step 4: Estimating, subcontractor quotes and price approval
+
+      The tender price comes from estimating, purchasing and leadership working together. In a system, the flow looks like this:
+
+      1. Estimators take off quantities and build the estimate on the company's cost code structure, as described in [construction cost estimation and control](/en/insights/construction-cost-estimation-control).
+      2. Requests for quotation go to pre-qualified subcontractors and suppliers on a common template for easy comparison.
+      3. A quote comparison is prepared, the rate used in the estimate is selected and the reason is recorded.
+      4. Leadership approves the final price, including target margin, risk contingency and any discount. Every change is logged with the decision maker.
+
+      A list of subcontractors evaluated on previous projects is a valuable asset; see [subcontractor management](/en/insights/subcontractor-management).
+
+      ## Step 5: Submit, clarify and hand over on award
+
+      - Run a final check: signatures, seals or digital signatures, validity periods of the bid and bond.
+      - Submit in the required form, including e-procurement platforms where the tender uses one.
+      - Log clarification requests and the answers sent.
+      - On award, turn the bid estimate into the input for the execution budget so the project team does not start again from scratch.
+
+      ## Roles in the bid process
+
+      | Role | Responsibility |
+      |---|---|
+      | Leadership | Go/no-go decision, final price approval, joint venture decisions |
+      | Tendering lead | Owns the tender calendar, checklist and submission |
+      | Estimators | Quantities, unit rates, quote comparison and price build-up |
+      | Technical team | Method statement, schedule, site organization and key staff |
+      | Purchasing | Requests for quotation and supplier and subcontractor follow-up |
+      | Admin and legal | Company credentials, bonds and formal documents |
+
+      ## Step 6: Post-bid review to win more often
+
+      Win or lose, close every tender with a short record:
+
+      - The result and competitor prices where published.
+      - The main reasons: price, technical approach, credentials or schedule.
+      - Lessons: items priced too high or too low, documents nearly missed, slow subcontractor quotes.
+
+      Over time this data answers strategic questions: which project types, clients and price ranges you tend to win. A construction ERP such as [ConBase](/en/products/conbase) includes a bidding module linked to estimates, subcontractors and contracts, so data flows from tender tracking straight into execution.
+
+      ## Frequently asked questions
+
+      ### Does a smaller contractor need a bid management system?
+
+      With few tenders, a standard checklist and a structured folder may be enough. Once several bids run in parallel and many departments are involved, a system prevents missed tasks and retains the data.
+
+      ### Who should own the bidding process?
+
+      Usually the tendering or estimating department. Leadership keeps the go/no-go decision and price approval.
+
+      ### Should we record tenders we declined?
+
+      Yes. They reveal the market, competitors and capabilities you need to build.
+
+      ### Does an internal system replace official e-procurement submission?
+
+      No. The internal system manages preparation; submission must follow the method required by the tender documents and current regulations.
+
+      ## Next steps
+
+      List the tenders you joined last year, the results and the reasons. If that list is hard to produce, that is where to start digitizing. To discuss bringing your bidding process into one system, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-construction-project-cash-flow
+  category: construction-technology
+  date: "2026-03-22"
+  sort: 176
+  cover: /images/blog/construction-project-cash-flow.webp
+  coverIcon: Wallet
+  vi:
+    slug: dong-tien-du-an-xay-dung
+    title: "Quản lý dòng tiền dự án xây dựng: thu, chi và tạm ứng"
+    seoTitle: "Quản lý dòng tiền dự án xây dựng: thu, chi, tạm ứng"
+    seoDescription: "Quản lý dòng tiền dự án xây dựng theo từng công trình: kế hoạch thu từ chủ đầu tư, kế hoạch chi cho thầu phụ, nhà cung cấp, kiểm soát tạm ứng và tiền giữ lại."
+    summary: "Khung quản lý dòng tiền theo từng công trình: lập kế hoạch thu chi, theo dõi tạm ứng và thu hồi tạm ứng, tiền giữ lại bảo hành, bảo lãnh và dự báo dòng tiền để tránh thiếu vốn giữa chừng."
+    tags: "Dòng tiền dự án, Tài chính xây dựng, Tạm ứng, Quản lý dự án xây dựng, ConBase"
+    figure:
+      type: cycle
+      title: "Vòng quay dòng tiền của một công trình"
+      alt: "Sơ đồ vòng quay quản lý dòng tiền dự án xây dựng: tạm ứng, thi công, nghiệm thu, thanh toán thầu phụ, thu tiền chủ đầu tư và cập nhật dự báo"
+      caption: "Khoảng cách giữa lúc chi tiền cho thi công và lúc thu tiền từ chủ đầu tư quyết định nhu cầu vốn của công trình."
+      items:
+        - { title: "Nhận tạm ứng", text: "Tạm ứng hợp đồng từ chủ đầu tư, thường kèm bảo lãnh tạm ứng" }
+        - { title: "Chi cho thi công", text: "Tạm ứng thầu phụ, mua vật tư, nhân công, máy, chi phí công trường" }
+        - { title: "Nghiệm thu khối lượng", text: "Xác nhận khối lượng với chủ đầu tư và với thầu phụ" }
+        - { title: "Thu tiền thanh toán", text: "Thu theo đợt, trừ thu hồi tạm ứng và tiền giữ lại" }
+        - { title: "Cập nhật dự báo", text: "Điều chỉnh kế hoạch thu chi các tháng tới theo thực tế" }
+    body: |
+      Một công trình có thể lãi trên sổ sách nhưng vẫn khiến doanh nghiệp thiếu tiền giữa chừng. Lý do nằm ở thời điểm: nhà thầu phải chi trước cho vật tư, nhân công, thầu phụ, trong khi tiền từ chủ đầu tư chỉ về sau khi nghiệm thu, sau khi hồ sơ thanh toán được duyệt, và còn bị giữ lại một phần cho đến khi hết bảo hành. **Quản lý dòng tiền dự án xây dựng** là việc nhìn thấy trước những khoảng trống này theo từng công trình, thay vì chỉ nhìn tổng số dư ngân hàng của công ty.
+
+      Bài viết này trình bày cách lập kế hoạch thu, kế hoạch chi, quản lý các loại tạm ứng, tiền giữ lại, bảo lãnh và cách dự báo dòng tiền để ban giám đốc và kế toán trưởng biết công trình nào đang "ăn" vốn của công ty.
+
+      ![Sơ đồ vòng quay dòng tiền dự án xây dựng từ nhận tạm ứng, chi thi công, nghiệm thu đến thu tiền và cập nhật dự báo](/images/blog/construction-project-cash-flow-vi.webp)
+
+      ## Vì sao cần quản lý dòng tiền theo từng công trình
+
+      Nhiều doanh nghiệp xây dựng theo dõi dòng tiền ở cấp công ty: hôm nay có bao nhiêu tiền, tuần này phải trả bao nhiêu. Cách này không trả lời được những câu hỏi quan trọng:
+
+      - Công trình nào đang thu ít hơn chi và cần công ty bù vốn?
+      - Công trình nào chủ đầu tư thanh toán chậm so với hợp đồng?
+      - Khoản tạm ứng nào cho thầu phụ chưa được thu hồi qua các đợt thanh toán?
+      - Tổng tiền giữ lại bảo hành đang nằm ở chủ đầu tư là bao nhiêu và khi nào được thu?
+
+      Khi mỗi khoản thu chi đều gắn với một mã công trình, các câu hỏi này có câu trả lời ngay. Đây cũng là nền tảng để quản trị dòng tiền toàn doanh nghiệp, như trình bày trong bài [quản trị dòng tiền doanh nghiệp](/vi/kien-thuc/quan-tri-dong-tien-doanh-nghiep).
+
+      ## Kế hoạch thu: bám theo hợp đồng và tiến độ nghiệm thu
+
+      Kế hoạch thu của một công trình được xây dựng từ các điều khoản thanh toán trong hợp đồng với chủ đầu tư:
+
+      - **Tạm ứng hợp đồng:** số tiền, điều kiện nhận (thường cần bảo lãnh tạm ứng) và cách thu hồi qua các đợt thanh toán.
+      - **Thanh toán theo đợt:** theo khối lượng nghiệm thu hoặc theo mốc tiến độ, kèm thời hạn chủ đầu tư phải thanh toán sau khi nhận hồ sơ.
+      - **Tiền giữ lại:** phần giữ lại mỗi đợt hoặc giữ lại bảo hành, kèm điều kiện hoàn trả.
+      - **Quyết toán:** phần còn lại sau khi quyết toán hợp đồng.
+
+      Kế hoạch thu phải gắn với tiến độ thi công. Nếu tiến độ trễ, nghiệm thu trễ, kéo theo tiền về trễ. Quy trình nghiệm thu và lập hồ sơ thanh toán được trình bày chi tiết trong bài [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong).
+
+      ## Kế hoạch chi: từ ngân sách đến lịch thanh toán
+
+      Kế hoạch chi được lập từ ngân sách thi công và các cam kết đã ký:
+
+      - **Thầu phụ:** tạm ứng, thanh toán theo khối lượng nghiệm thu, tiền giữ lại theo hợp đồng thầu phụ.
+      - **Nhà cung cấp vật tư:** theo điều khoản công nợ, ví dụ thanh toán sau một khoảng thời gian kể từ khi giao hàng.
+      - **Nhân công, máy thi công:** theo chu kỳ trả lương, hợp đồng thuê máy.
+      - **Chi phí công trường:** lán trại, điện nước, vận chuyển, chi phí ban chỉ huy.
+
+      Một nguyên tắc quan trọng là cố gắng "khớp" điều khoản thanh toán cho thầu phụ với điều khoản thu từ chủ đầu tư. Ví dụ, nếu chủ đầu tư giữ lại một phần mỗi đợt, hợp đồng thầu phụ cũng nên có cơ chế giữ lại tương ứng, để rủi ro không dồn hết về nhà thầu chính.
+
+      ## Quản lý tạm ứng: ba dòng phải tách bạch
+
+      Tạm ứng là khu vực dễ thất thoát nhất vì tiền đã ra nhưng chứng từ chưa về. Có ba dòng tạm ứng cần theo dõi riêng:
+
+      | Loại tạm ứng | Chiều tiền | Rủi ro chính | Cách kiểm soát |
+      |---|---|---|---|
+      | Tạm ứng từ chủ đầu tư | Tiền vào | Quên tính phần thu hồi khi dự báo các đợt sau | Lập lịch thu hồi theo hợp đồng, trừ tự động khi lập hồ sơ thanh toán |
+      | Tạm ứng cho thầu phụ, nhà cung cấp | Tiền ra | Thầu phụ bỏ dở khi chưa thu hồi hết tạm ứng | Yêu cầu bảo lãnh khi cần, thu hồi qua từng đợt nghiệm thu |
+      | Tạm ứng nội bộ cho công trường | Tiền ra | Tạm ứng chồng tạm ứng, chậm hoàn ứng | Hạn mức theo người, hạn hoàn ứng, chặn tạm ứng mới khi còn nợ quá hạn |
+
+      Với tạm ứng nội bộ, nên quy định rõ: mỗi người được tạm ứng tối đa bao nhiêu, phải hoàn ứng trong bao lâu, và không được tạm ứng đợt mới khi đợt cũ chưa quyết toán. Hệ thống nên tự cảnh báo khi tạm ứng quá hạn.
+
+      ## Tiền giữ lại và bảo lãnh: những khoản dễ bị lãng quên
+
+      Tiền giữ lại bảo hành có thể nằm ở chủ đầu tư trong thời gian dài sau khi bàn giao. Nếu không có danh sách theo dõi, doanh nghiệp có thể quên làm thủ tục thu hồi khi hết hạn. Tương tự, các bảo lãnh dự thầu, bảo lãnh thực hiện hợp đồng, bảo lãnh tạm ứng, bảo lãnh bảo hành đều có ngày hết hạn và chi phí duy trì.
+
+      Danh sách nên có:
+
+      - Công trình, loại khoản giữ lại hoặc bảo lãnh, giá trị, ngân hàng phát hành.
+      - Ngày hiệu lực, ngày hết hạn, điều kiện giải tỏa.
+      - Người phụ trách làm thủ tục và cảnh báo trước khi đến hạn.
+
+      ## Dự báo dòng tiền theo từng công trình
+
+      Dự báo dòng tiền kết hợp kế hoạch thu, kế hoạch chi và tình hình thực tế để trả lời: trong các tháng tới, mỗi công trình cần thêm hay trả lại bao nhiêu tiền cho công ty.
+
+      Các bước gợi ý:
+
+      1. Lấy tiến độ thi công cập nhật làm cơ sở, ước tính khối lượng sẽ nghiệm thu từng tháng.
+      2. Từ khối lượng nghiệm thu, tính số tiền thu dự kiến sau khi trừ thu hồi tạm ứng và tiền giữ lại, có tính đến thời gian chủ đầu tư thường thanh toán thực tế.
+      3. Từ ngân sách và cam kết, tính lịch chi dự kiến cho thầu phụ, nhà cung cấp và chi phí khác.
+      4. Tính chênh lệch thu chi từng tháng và lũy kế để thấy tháng nào công trình âm vốn nhiều nhất.
+      5. Tổng hợp tất cả công trình để lập kế hoạch vốn và hạn mức tín dụng cho toàn công ty.
+
+      Dự báo nên được cập nhật hằng tháng, sau mỗi kỳ nghiệm thu. Điều quan trọng là dùng thời gian thanh toán thực tế của từng chủ đầu tư, không chỉ dùng thời hạn ghi trong hợp đồng.
+
+      ## Những dấu hiệu cảnh báo cần hành động sớm
+
+      - Khối lượng đã thi công nhưng chưa nghiệm thu tăng dần qua các tháng.
+      - Hồ sơ thanh toán đã nộp nhưng quá hạn chưa được duyệt.
+      - Tổng tạm ứng cho thầu phụ lớn hơn giá trị khối lượng thầu phụ đã thực hiện.
+      - Dư nợ tạm ứng nội bộ quá hạn tăng tại một công trình.
+      - Bảo lãnh sắp hết hạn nhưng công trình chưa hoàn thành nghĩa vụ liên quan.
+
+      Phần mềm ERP xây dựng như [ConBase](/vi/san-pham/conbase) quản lý hợp đồng, nghiệm thu, tạm ứng, thanh toán và tài chính dự án trên cùng dữ liệu, nên dòng tiền từng công trình được cập nhật mà không phải tổng hợp thủ công.
+
+      ## Câu hỏi thường gặp
+
+      ### Dòng tiền dự án khác gì lãi lỗ dự án?
+
+      Lãi lỗ phản ánh doanh thu và chi phí đã ghi nhận; dòng tiền phản ánh thời điểm tiền thực sự vào ra. Một công trình có thể có lãi nhưng âm dòng tiền trong thời gian dài.
+
+      ### Ai chịu trách nhiệm dự báo dòng tiền công trình?
+
+      Ban chỉ huy cung cấp tiến độ và khối lượng dự kiến; kế toán dự án tính toán thu chi; kế toán trưởng hoặc giám đốc tài chính tổng hợp cho toàn công ty.
+
+      ### Có nên khớp điều khoản thanh toán thầu phụ với chủ đầu tư?
+
+      Nên cân nhắc trong phạm vi hợp lý và thỏa thuận được. Việc này giúp chia sẻ rủi ro chậm thanh toán, nhưng cần tuân thủ quy định hiện hành và giữ quan hệ công bằng với thầu phụ.
+
+      ### Bao lâu nên cập nhật dự báo dòng tiền?
+
+      Tối thiểu hằng tháng sau kỳ nghiệm thu. Ở giai đoạn căng thẳng về vốn, nhiều doanh nghiệp theo dõi kế hoạch chi theo tuần.
+
+      ## Bước tiếp theo
+
+      Chọn công trình lớn nhất đang thi công và lập bảng thu chi dự kiến sáu tháng tới, tách riêng tạm ứng, tiền giữ lại và bảo lãnh. Bảng này sẽ cho thấy ngay tháng nào cần chuẩn bị vốn. Để được tư vấn giải pháp quản lý dòng tiền theo công trình, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-project-cash-flow
+    title: "Construction project cash flow: receipts, payments and advances"
+    seoTitle: "Construction project cash flow: receipts and advances"
+    seoDescription: "Manage construction project cash flow per site: plan client receipts, schedule subcontractor payments, and control advances, retention and guarantees."
+    summary: "A project-level cash flow framework: plan receipts and payments, track advances and their recovery, retention and guarantees, and forecast cash so a project never runs out of money midway."
+    tags: "Project cash flow, Construction finance, Advances, Construction project management, ConBase"
+    figure:
+      type: cycle
+      title: "The cash cycle of a construction project"
+      alt: "Cycle diagram of construction project cash flow: client advance, spend on works, measurement, subcontractor payment, client receipt and forecast update"
+      caption: "The gap between paying for the works and being paid by the client determines how much working capital a project needs."
+      items:
+        - { title: "Receive advance", text: "Contract advance from the client, often against an advance guarantee" }
+        - { title: "Spend on works", text: "Subcontractor advances, materials, labor, equipment, site costs" }
+        - { title: "Measure work", text: "Certify quantities with the client and with subcontractors" }
+        - { title: "Collect payment", text: "Interim payments less advance recovery and retention" }
+        - { title: "Update forecast", text: "Adjust coming months' receipts and payments to reality" }
+    body: |
+      A project can be profitable on paper and still leave a contractor short of cash. The reason is timing: the contractor pays for materials, labor and subcontractors first, while client money arrives only after measurement, after the payment application is approved, and with part of it retained until the defects period ends. **Construction project cash flow** management means seeing these gaps in advance, project by project, rather than watching only the company's bank balance.
+
+      This article covers planning receipts and payments, managing the different kinds of advances, retention and guarantees, and forecasting cash so directors and chief accountants know which projects are consuming company capital.
+
+      ![Cycle diagram of construction project cash flow from receiving an advance and spending on works to measurement, collection and forecast updates](/images/blog/construction-project-cash-flow-en.webp)
+
+      ## Why manage cash flow per project
+
+      Many contractors track cash at company level: how much is in the bank today and what is due this week. That cannot answer the questions that matter:
+
+      - Which projects are spending more than they collect and need funding from the company?
+      - Which clients pay later than their contracts say?
+      - Which subcontractor advances have not been recovered through interim payments?
+      - How much retention is held by clients, and when can it be collected?
+
+      When every receipt and payment carries a project code, these answers are immediate. It is also the foundation for company-wide treasury, as covered in [cash flow management with integrated systems](/en/insights/cash-flow-management-integrated-systems).
+
+      ## Receipts plan: follow the contract and the measurement schedule
+
+      A project's receipts plan comes from the payment terms of the client contract:
+
+      - **Contract advance:** amount, conditions (often an advance guarantee) and how it is recovered through interim payments.
+      - **Interim payments:** by measured quantities or milestones, with the period the client has to pay after receiving the application.
+      - **Retention:** amounts withheld from each payment or for the defects period, with release conditions.
+      - **Final account:** the balance after contract settlement.
+
+      The receipts plan must follow the construction schedule. Late progress means late measurement and late cash. The measurement and payment application process is covered in [progress measurement and payment](/en/insights/construction-progress-payment).
+
+      ## Payments plan: from budget to payment calendar
+
+      The payments plan comes from the execution budget and signed commitments:
+
+      - **Subcontractors:** advances, payments on certified quantities, retention under the subcontract.
+      - **Material suppliers:** on agreed credit terms, for example payment a set period after delivery.
+      - **Labor and equipment:** on payroll cycles and hire contract terms.
+      - **Site costs:** temporary facilities, utilities, transport, site management.
+
+      A key principle is to align subcontractor payment terms with client terms where reasonable. If the client retains part of each payment, subcontracts should carry a matching mechanism so the main contractor does not absorb all the risk.
+
+      ## Managing advances: three streams to keep apart
+
+      Advances are where money most easily leaks, because cash has gone out before documents come back. Track three streams separately:
+
+      | Advance type | Direction | Main risk | Control |
+      |---|---|---|---|
+      | Client advance | Inflow | Forgetting recovery deductions when forecasting later payments | Recovery schedule per contract, deducted automatically in each application |
+      | Advance to subcontractors and suppliers | Outflow | Subcontractor walks away before the advance is recovered | Guarantees where needed, recovery through each certified payment |
+      | Internal site advances | Outflow | Stacked advances, late settlement | Limits per person, settlement deadlines, block new advances while overdue |
+
+      For internal advances, set clear rules: a maximum per person, a settlement deadline and no new advance while an old one is open. The system should flag overdue advances automatically.
+
+      ## Retention and guarantees: easy to forget
+
+      Retention can sit with a client long after handover. Without a tracking list, a contractor may forget to claim it when due. Bid bonds, performance bonds, advance guarantees and warranty guarantees all have expiry dates and carrying costs.
+
+      Track for each item:
+
+      - Project, type, amount and issuing bank.
+      - Start date, expiry date and release conditions.
+      - The person responsible and an alert before the due date.
+
+      ## Forecasting cash per project
+
+      A cash forecast combines the receipts plan, the payments plan and actuals to answer: in the coming months, how much will each project need from, or return to, the company?
+
+      Suggested steps:
+
+      1. Start from the updated construction schedule and estimate the quantities to be certified each month.
+      2. Convert certified quantities into expected receipts after advance recovery and retention, using each client's real payment behavior.
+      3. From the budget and commitments, schedule payments to subcontractors, suppliers and other costs.
+      4. Calculate the monthly and cumulative net cash to see when the project is most negative.
+      5. Roll up all projects to plan company funding and credit lines.
+
+      Update the forecast monthly after each measurement cycle, and use actual client payment times rather than contractual ones.
+
+      ## A simple monthly cash review per project
+
+      Hold a short monthly review for each major project with the project director, project accountant and finance. Look at three things: last month's planned against actual receipts and payments, the forecast for the next three to six months, and the list of overdue items such as uncertified work, unpaid applications and unsettled advances. Agree one owner and one date for every overdue item. This turns cash flow from an accounting report into a project management habit.
+
+      ## Warning signs that need early action
+
+      - Work done but not yet certified keeps growing month after month.
+      - Payment applications submitted but overdue for approval.
+      - Total advances to a subcontractor exceed the value of work they have completed.
+      - Overdue internal advances building up on one site.
+      - Guarantees nearing expiry while the related obligations are still open.
+
+      A construction ERP such as [ConBase](/en/products/conbase) manages contracts, measurement, advances, payments and project finance on one data set, so each project's cash position updates without manual consolidation.
+
+      ## Frequently asked questions
+
+      ### How is project cash flow different from project profit?
+
+      Profit reflects recognized revenue and cost; cash flow reflects when money actually moves. A project can be profitable yet cash-negative for a long time.
+
+      ### Who owns the project cash forecast?
+
+      The site team provides schedule and expected quantities, the project accountant calculates receipts and payments, and the chief accountant or CFO consolidates for the company.
+
+      ### Should subcontract payment terms mirror the client contract?
+
+      Where reasonable and agreed, yes. It shares the risk of late payment, but must comply with current regulations and remain fair to subcontractors.
+
+      ### How often should the forecast be updated?
+
+      At least monthly after measurement. When cash is tight, many contractors also track planned payments weekly.
+
+      ## Next steps
+
+      Pick your largest live project and build a six-month receipts and payments plan, with advances, retention and guarantees shown separately. It will show at once which months need funding. To discuss project-level cash management, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-construction-quality-and-safety
+  category: construction-technology
+  date: "2026-03-25"
+  sort: 177
+  cover: /images/blog/construction-quality-and-safety.webp
+  coverIcon: ShieldCheck
+  vi:
+    slug: quan-ly-chat-luong-an-toan-cong-trinh
+    title: "Quản lý chất lượng và an toàn công trình bằng ứng dụng di động"
+    seoTitle: "Quản lý chất lượng, an toàn công trình trên di động"
+    seoDescription: "Quản lý chất lượng và an toàn công trình bằng ứng dụng di động: checklist kiểm tra, ảnh hiện trường, phiếu không phù hợp, sự cố, hành động khắc phục và báo cáo."
+    summary: "Cách đưa kiểm tra chất lượng và an toàn lao động lên điện thoại: kế hoạch kiểm tra, checklist theo công tác, ghi nhận lỗi bằng ảnh, xử lý không phù hợp, báo cáo sự cố và theo dõi khắc phục."
+    tags: "Quản lý chất lượng, An toàn lao động, Công trường số, Ứng dụng di động, ConBase"
+    figure:
+      type: cycle
+      title: "Vòng kiểm soát chất lượng và an toàn tại công trường"
+      alt: "Sơ đồ vòng quản lý chất lượng và an toàn công trình bằng ứng dụng di động: lập kế hoạch kiểm tra, kiểm tra tại hiện trường, ghi nhận lỗi, khắc phục và đánh giá"
+      caption: "Mỗi lỗi được ghi nhận trên điện thoại đều có người xử lý, hạn khắc phục và bằng chứng đóng lỗi."
+      items:
+        - { title: "Kế hoạch kiểm tra", text: "Danh mục điểm kiểm tra theo công tác, tần suất kiểm tra an toàn" }
+        - { title: "Kiểm tra hiện trường", text: "Checklist trên điện thoại, ảnh có thời gian và vị trí" }
+        - { title: "Ghi nhận lỗi", text: "Phiếu không phù hợp, mối nguy, sự cố và suýt sự cố" }
+        - { title: "Khắc phục", text: "Giao người xử lý, hạn hoàn thành, ảnh sau khắc phục" }
+        - { title: "Đánh giá xu hướng", text: "Lỗi lặp lại, thầu phụ, khu vực rủi ro để phòng ngừa" }
+    body: |
+      Trên nhiều công trường, việc kiểm tra chất lượng và an toàn vẫn diễn ra theo cách quen thuộc: cán bộ kỹ thuật đi kiểm tra với cuốn sổ, chụp ảnh bằng điện thoại cá nhân, rồi nhắn vào nhóm chat. Lỗi được nhắc, nhưng không ai chắc lỗi đã được sửa hay chưa. Đến khi chủ đầu tư hoặc tư vấn giám sát hỏi lại, việc tìm ảnh và biên bản mất cả buổi. **Quản lý chất lượng và an toàn công trình bằng ứng dụng di động** thay đổi điều này bằng cách biến mỗi lần kiểm tra thành một bản ghi có cấu trúc, có người chịu trách nhiệm và có trạng thái.
+
+      Bài viết này hướng dẫn cách thiết kế quy trình kiểm tra chất lượng và an toàn trên điện thoại, những dữ liệu cần ghi nhận, cách xử lý lỗi đến khi đóng và cách dùng dữ liệu để phòng ngừa thay vì chỉ chữa cháy.
+
+      ![Sơ đồ vòng quản lý chất lượng và an toàn công trình bằng ứng dụng di động từ kế hoạch kiểm tra đến khắc phục và đánh giá xu hướng](/images/blog/construction-quality-and-safety-vi.webp)
+
+      ## Những vấn đề của cách làm giấy và nhóm chat
+
+      - **Không có trạng thái:** một lỗi được nhắn trong nhóm chat sẽ trôi đi sau vài chục tin nhắn khác.
+      - **Bằng chứng rời rạc:** ảnh nằm trong điện thoại cá nhân, không gắn với vị trí, hạng mục hay ngày kiểm tra.
+      - **Khó truy trách nhiệm:** không rõ lỗi thuộc thầu phụ nào, ai được giao sửa, hạn sửa khi nào.
+      - **Không học được từ dữ liệu:** không biết loại lỗi nào lặp lại nhiều, khu vực nào rủi ro cao.
+
+      ## Quản lý chất lượng: từ kế hoạch kiểm tra đến nghiệm thu nội bộ
+
+      ### Kế hoạch kiểm tra theo công tác
+
+      Trước khi thi công một hạng mục, cần xác định các điểm kiểm tra: kiểm tra gì, theo tiêu chí nào, ai kiểm tra và ai cần chứng kiến. Ví dụ với công tác bê tông, các điểm kiểm tra có thể gồm cốp pha, cốt thép, vật liệu đầu vào, quá trình đổ và bảo dưỡng. Tiêu chí cụ thể phải theo hồ sơ thiết kế, chỉ dẫn kỹ thuật và tiêu chuẩn áp dụng của dự án.
+
+      ### Checklist trên điện thoại
+
+      Mỗi điểm kiểm tra được chuyển thành một checklist ngắn trên ứng dụng. Khi kiểm tra, cán bộ kỹ thuật:
+
+      - Chọn hạng mục, vị trí (tầng, trục, khu vực) từ danh mục có sẵn thay vì gõ tự do.
+      - Đánh dấu đạt hoặc không đạt cho từng tiêu chí.
+      - Chụp ảnh ngay trong ứng dụng; ảnh tự gắn thời gian, người chụp và vị trí.
+      - Ký xác nhận hoặc mời các bên liên quan xác nhận.
+
+      ### Phiếu không phù hợp
+
+      Khi một tiêu chí không đạt, ứng dụng tạo phiếu không phù hợp gồm mô tả, ảnh, mức độ nghiêm trọng, đơn vị chịu trách nhiệm, người xử lý và hạn khắc phục. Phiếu chỉ được đóng khi có ảnh sau khắc phục và người kiểm tra xác nhận lại. Kết quả kiểm tra nội bộ đầy đủ giúp quá trình nghiệm thu với chủ đầu tư nhanh hơn; xem bài [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong).
+
+      ## Quản lý an toàn: phòng ngừa trước, xử lý sau
+
+      An toàn lao động phải tuân thủ quy định hiện hành và các yêu cầu riêng của dự án. Ứng dụng di động hỗ trợ ở các điểm sau:
+
+      - **Kiểm tra an toàn định kỳ:** checklist hằng ngày hoặc hằng tuần cho giàn giáo, lan can, điện công trường, thiết bị nâng, phòng cháy chữa cháy.
+      - **Huấn luyện đầu ca:** ghi nhận nội dung nhắc nhở an toàn đầu ca và danh sách người tham gia.
+      - **Giấy phép làm việc:** với công việc rủi ro cao như làm việc trên cao, hàn cắt, không gian hạn chế, quy trình xin và duyệt phép thực hiện ngay trên điện thoại trước khi bắt đầu.
+      - **Báo cáo mối nguy và suýt sự cố:** bất kỳ ai trên công trường đều có thể báo cáo nhanh kèm ảnh. Báo cáo suýt sự cố là nguồn dữ liệu phòng ngừa quý nhất.
+      - **Báo cáo sự cố:** ghi nhận diễn biến, người liên quan, biện pháp xử lý ban đầu và điều tra nguyên nhân. Việc khai báo với cơ quan chức năng phải thực hiện theo quy định hiện hành.
+
+      ## Dữ liệu cần thiết kế từ đầu
+
+      Để báo cáo có ý nghĩa, danh mục dùng chung phải được thống nhất trước khi đưa ứng dụng ra công trường:
+
+      | Danh mục | Ví dụ | Vì sao quan trọng |
+      |---|---|---|
+      | Vị trí | Khối, tầng, trục, khu vực | Biết lỗi tập trung ở đâu |
+      | Hạng mục, công tác | Kết cấu, hoàn thiện, cơ điện | Liên kết với tiến độ và chi phí |
+      | Loại lỗi | Sai kích thước, thiếu lớp bảo vệ, rò rỉ | Phân tích lỗi lặp lại |
+      | Loại mối nguy | Ngã cao, điện giật, vật rơi, cháy nổ | Ưu tiên biện pháp phòng ngừa |
+      | Đơn vị thực hiện | Đội tự làm, từng thầu phụ | Đánh giá thầu phụ |
+      | Mức độ | Nhẹ, trung bình, nghiêm trọng | Quyết định hạn khắc phục và cấp báo cáo |
+
+      Nếu để cán bộ gõ tự do, sau vài tháng sẽ có hàng chục cách viết khác nhau cho cùng một loại lỗi và không thể tổng hợp.
+
+      ## Dùng dữ liệu để phòng ngừa
+
+      Khi mọi lần kiểm tra đều được ghi nhận, ban chỉ huy và phòng quản lý chất lượng có thể trả lời:
+
+      - Loại lỗi nào lặp lại nhiều nhất trong tháng và ở công tác nào?
+      - Thầu phụ nào có nhiều phiếu không phù hợp và thời gian khắc phục dài?
+      - Khu vực nào có nhiều báo cáo mối nguy và cần tăng cường kiểm tra?
+      - Bao nhiêu lỗi đang quá hạn khắc phục?
+
+      Dữ liệu chất lượng và an toàn nên được đưa vào đánh giá thầu phụ định kỳ; bài [quản lý thầu phụ](/vi/kien-thuc/quan-ly-thau-phu) trình bày cách xây dựng tiêu chí đánh giá.
+
+      ## Triển khai ứng dụng tại công trường: những điều cần lưu ý
+
+      - **Bắt đầu với vài checklist quan trọng nhất**, không số hóa toàn bộ biểu mẫu cùng lúc.
+      - **Thiết kế cho điều kiện công trường:** nút lớn, ít thao tác, có thể làm việc khi mạng yếu và đồng bộ lại sau.
+      - **Kết nối với nhật ký công trường** để không phải ghi một nội dung hai lần; xem bài [nhật ký công trường số](/vi/kien-thuc/nhat-ky-cong-truong-so).
+      - **Đưa thầu phụ vào hệ thống** ở mức phù hợp: nhận phiếu lỗi, cập nhật khắc phục, gửi ảnh.
+      - **Ban chỉ huy làm gương:** chỉ huy trưởng xem và xử lý lỗi trên ứng dụng, không yêu cầu báo cáo giấy song song.
+
+      Phân hệ hiện trường trong [ConBase](/vi/san-pham/conbase) cho phép kiểm tra, ghi nhận lỗi và theo dõi khắc phục trên di động, liên kết với hạng mục, tiến độ và thầu phụ của dự án.
+
+      ## Câu hỏi thường gặp
+
+      ### Ứng dụng di động có thay thế được biên bản nghiệm thu chính thức?
+
+      Không hoàn toàn. Ứng dụng giúp chuẩn bị và lưu bằng chứng; hình thức biên bản nghiệm thu với chủ đầu tư phải theo hợp đồng và quy định hiện hành.
+
+      ### Công trường mạng yếu thì sao?
+
+      Nên chọn ứng dụng có chế độ làm việc ngoại tuyến, lưu dữ liệu trên máy và tự đồng bộ khi có kết nối.
+
+      ### Có nên cho công nhân báo cáo mối nguy?
+
+      Nên. Báo cáo nhanh bằng ảnh, không cần điền nhiều thông tin, và không trừng phạt người báo cáo sẽ giúp phát hiện rủi ro sớm hơn.
+
+      ### Bắt đầu từ chất lượng hay an toàn trước?
+
+      Tùy ưu tiên của dự án. Nhiều nhà thầu bắt đầu với kiểm tra an toàn hằng ngày vì tần suất cao, dễ tạo thói quen dùng ứng dụng, sau đó mở rộng sang kiểm tra chất lượng.
+
+      ## Bước tiếp theo
+
+      Chọn ba checklist chất lượng và một checklist an toàn được dùng nhiều nhất trên công trường, chuẩn hóa chúng và thử trên điện thoại trong một tháng. Nếu muốn đưa quản lý chất lượng, an toàn và tiến độ lên cùng một nền tảng, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-quality-and-safety
+    title: "Managing site quality and safety with mobile apps"
+    seoTitle: "Construction quality and safety with mobile apps"
+    seoDescription: "Manage site quality and safety with mobile apps: inspection checklists, site photos, non-conformance reports, incidents, corrective actions and trend reports."
+    summary: "How to move quality inspections and site safety onto phones: inspection plans, checklists per activity, photo-based defect capture, non-conformance handling, incident reporting and corrective action tracking."
+    tags: "Quality management, Site safety, Digital construction site, Mobile apps, ConBase"
+    figure:
+      type: cycle
+      title: "The quality and safety control loop on site"
+      alt: "Cycle diagram of managing site quality and safety with mobile apps: plan inspections, inspect on site, log issues, correct and review trends"
+      caption: "Every issue logged on a phone has an owner, a due date and evidence of closure."
+      items:
+        - { title: "Inspection plan", text: "Inspection points per activity and safety inspection frequency" }
+        - { title: "Inspect on site", text: "Checklists on the phone, photos with time and location" }
+        - { title: "Log issues", text: "Non-conformances, hazards, incidents and near misses" }
+        - { title: "Correct", text: "Assign an owner, a due date and an after photo" }
+        - { title: "Review trends", text: "Repeat defects, subcontractors and risk areas for prevention" }
+    body: |
+      On many sites, quality and safety inspections still follow the old routine: an engineer walks the site with a notebook, takes photos on a personal phone and posts them in a chat group. Issues get mentioned, but nobody is sure they were fixed. When the client or supervising consultant asks later, finding the photos and records takes half a day. **Managing site quality and safety with mobile apps** changes this by turning every inspection into a structured record with an owner and a status.
+
+      This article explains how to design quality and safety inspections on a phone, what data to capture, how to drive issues to closure and how to use the data for prevention rather than firefighting.
+
+      ![Cycle diagram of managing site quality and safety with mobile apps from inspection planning to correction and trend review](/images/blog/construction-quality-and-safety-en.webp)
+
+      ## The problems with paper and chat groups
+
+      - **No status:** an issue posted in a chat group disappears under dozens of new messages.
+      - **Scattered evidence:** photos stay on personal phones, unlinked to location, work item or date.
+      - **Unclear accountability:** which subcontractor caused it, who must fix it and by when?
+      - **No learning:** nobody knows which defects recur or which areas carry the most risk.
+
+      ## Quality management: from inspection plan to internal sign-off
+
+      ### Inspection plans per activity
+
+      Before a work item starts, define its inspection points: what to check, against which criteria, who inspects and who must witness. For concrete works, points might include formwork, reinforcement, incoming materials, pouring and curing. Criteria must follow the project's design, specifications and applicable standards.
+
+      ### Checklists on the phone
+
+      Each inspection point becomes a short checklist in the app. During an inspection the engineer:
+
+      - Picks the work item and location (block, level, grid, zone) from predefined lists instead of free text.
+      - Marks each criterion as pass or fail.
+      - Takes photos inside the app, automatically stamped with time, author and location.
+      - Signs off or invites other parties to confirm.
+
+      ### Non-conformance reports
+
+      When a criterion fails, the app raises a non-conformance report with description, photos, severity, responsible party, assignee and due date. It closes only with an after photo and re-inspection. Complete internal inspection records also speed up client sign-off; see [progress measurement and payment](/en/insights/construction-progress-payment).
+
+      ## Safety management: prevent first, respond second
+
+      Site safety must comply with current regulations and project-specific requirements. A mobile app helps in several ways:
+
+      - **Routine safety inspections:** daily or weekly checklists for scaffolding, edge protection, temporary electrics, lifting equipment and fire safety.
+      - **Toolbox talks:** record the topic of each pre-shift briefing and who attended.
+      - **Permits to work:** for high-risk tasks such as work at height, hot work or confined spaces, request and approve permits on the phone before work starts.
+      - **Hazard and near-miss reporting:** anyone on site can report quickly with a photo. Near-miss reports are the most valuable prevention data you have.
+      - **Incident reporting:** record what happened, who was involved, immediate actions and root cause investigation. Notification to authorities must follow current regulations.
+
+      ## Data to design up front
+
+      For reports to mean anything, shared lists must be agreed before the app goes to site:
+
+      | List | Examples | Why it matters |
+      |---|---|---|
+      | Location | Block, level, grid, zone | Shows where issues cluster |
+      | Work item | Structure, finishes, MEP | Links to schedule and cost |
+      | Defect type | Wrong dimensions, insufficient cover, leaks | Analyzes repeat defects |
+      | Hazard type | Falls, electrocution, falling objects, fire | Prioritizes prevention |
+      | Responsible party | Own crew, each subcontractor | Feeds subcontractor evaluation |
+      | Severity | Minor, moderate, serious | Sets correction deadlines and escalation |
+
+      With free text, within months you will have dozens of spellings for the same defect and nothing you can aggregate.
+
+      ## Using the data for prevention
+
+      Once every inspection is recorded, the site team and quality department can answer:
+
+      - Which defect types recurred most this month, and in which activities?
+      - Which subcontractors have the most non-conformances and the slowest fixes?
+      - Which areas generate the most hazard reports and need more inspections?
+      - How many issues are overdue?
+
+      Quality and safety data should feed periodic subcontractor evaluations; see [subcontractor management](/en/insights/subcontractor-management) for building evaluation criteria.
+
+      ## A sample daily routine with the app
+
+      For example, a site engineer's day might look like this:
+
+      1. Before work starts, run the daily safety checklist for the zones under their control and record the toolbox talk.
+      2. Approve permits to work for high-risk tasks planned that day.
+      3. During the day, inspect the activities due for checking, logging non-conformances with photos as they are found.
+      4. Before leaving, review open issues assigned to subcontractors and re-inspect those marked as corrected.
+
+      The site manager sees the same issues on a dashboard and focuses on serious or overdue items.
+
+      ## Rolling the app out on site
+
+      - **Start with the few most important checklists**, not every form at once.
+      - **Design for site conditions:** large buttons, few taps and offline capture that syncs later.
+      - **Connect to the site diary** so nothing is recorded twice; see [digital site diary](/en/insights/digital-site-diary).
+      - **Bring subcontractors in** at the right level: receive issues, update corrections, upload photos.
+      - **Lead by example:** the site manager reviews and acts on issues in the app and does not ask for parallel paper reports.
+
+      The field module in [ConBase](/en/products/conbase) supports inspections, issue logging and correction tracking on mobile, linked to the project's work items, schedule and subcontractors.
+
+      ## Frequently asked questions
+
+      ### Can a mobile app replace formal acceptance records?
+
+      Not entirely. The app prepares and stores evidence; the form of acceptance records with the client must follow the contract and current regulations.
+
+      ### What about sites with poor connectivity?
+
+      Choose an app with offline mode that stores data on the device and syncs when a connection returns.
+
+      ### Should workers report hazards too?
+
+      Yes. Quick photo reports with minimal fields, and no punishment for reporting, surface risks much earlier.
+
+      ### Should we start with quality or safety?
+
+      It depends on project priorities. Many contractors start with daily safety checks because they are frequent and build the app habit quickly, then extend to quality inspections.
+
+      ## Next steps
+
+      Pick the three quality checklists and one safety checklist used most on your sites, standardize them and trial them on phones for a month. To bring quality, safety and progress onto one platform, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-construction-equipment-management
+  category: construction-technology
+  date: "2026-03-28"
+  sort: 178
+  cover: /images/blog/construction-equipment-management.webp
+  coverIcon: Settings2
+  vi:
+    slug: quan-ly-may-moc-thiet-bi-thi-cong
+    title: "Quản lý máy móc, thiết bị thi công: điều phối, bảo dưỡng, chi phí"
+    seoTitle: "Quản lý máy móc thiết bị thi công: điều phối, chi phí"
+    seoDescription: "Quản lý máy móc, thiết bị thi công: điều phối giữa các công trình, nhật trình ca máy, nhiên liệu, bảo dưỡng theo giờ chạy và phân bổ chi phí cho dự án."
+    summary: "Khung quản lý máy móc, thiết bị thi công cho nhà thầu nhiều công trình: hồ sơ thiết bị, điều phối và điều chuyển, nhật trình ca máy, nhiên liệu, bảo dưỡng phòng ngừa, đơn giá ca máy nội bộ và quyết định mua hay thuê."
+    tags: "Máy thi công, Quản lý thiết bị, Bảo dưỡng, Chi phí dự án, ConBase"
+    figure:
+      type: cycle
+      title: "Vòng đời vận hành máy móc thiết bị thi công"
+      alt: "Sơ đồ vòng quản lý máy móc thiết bị thi công: yêu cầu điều động, điều phối, vận hành và nhật trình, bảo dưỡng, tính chi phí và đánh giá hiệu suất"
+      caption: "Dữ liệu nhật trình ca máy là đầu vào chung cho bảo dưỡng, phân bổ chi phí và quyết định đầu tư thiết bị."
+      items:
+        - { title: "Yêu cầu điều động", text: "Công trường đề xuất loại máy, thời gian, khối lượng công việc" }
+        - { title: "Điều phối", text: "Phòng thiết bị chọn máy sẵn có, điều chuyển hoặc thuê ngoài" }
+        - { title: "Vận hành và nhật trình", text: "Giờ chạy, giờ chờ, nhiên liệu, người vận hành mỗi ca" }
+        - { title: "Bảo dưỡng", text: "Bảo dưỡng theo giờ chạy, kiểm định, sửa chữa có kế hoạch" }
+        - { title: "Chi phí và đánh giá", text: "Phân bổ chi phí cho công trình, đánh giá hiệu suất từng máy" }
+    body: |
+      Với nhà thầu có nhiều công trình, máy móc thiết bị vừa là tài sản lớn vừa là nguồn chi phí khó kiểm soát. Cùng một tuần, công trình này thiếu máy đào phải thuê ngoài, trong khi công trình khác có máy nằm chờ. Máy hỏng giữa ca vì lỡ lịch bảo dưỡng. Nhiên liệu tiêu hao bất thường nhưng không ai phát hiện. **Quản lý máy móc, thiết bị thi công** bài bản giúp trả lời ba câu hỏi: máy đang ở đâu và làm gì, máy có sẵn sàng hoạt động không, và mỗi máy thực sự tốn bao nhiêu cho từng công trình.
+
+      Bài viết này tập trung vào thiết bị thi công như máy đào, cẩu, máy lu, xe vận chuyển, máy phát điện, giàn giáo, cốp pha luân chuyển. Khía cạnh kế toán tài sản cố định được trình bày riêng trong bài [quản lý tài sản thiết bị](/vi/kien-thuc/quan-ly-tai-san-thiet-bi).
+
+      ![Sơ đồ vòng quản lý máy móc thiết bị thi công từ yêu cầu điều động, điều phối, nhật trình, bảo dưỡng đến tính chi phí](/images/blog/construction-equipment-management-vi.webp)
+
+      ## Hồ sơ thiết bị: nền tảng của mọi việc
+
+      Mỗi thiết bị cần một hồ sơ điện tử duy nhất, gồm:
+
+      - Mã thiết bị, loại, hãng, model, số khung, số máy, năm sản xuất.
+      - Hình thức sở hữu: tự có, thuê tài chính, thuê ngắn hạn.
+      - Thông số kỹ thuật chính: công suất, tải trọng, định mức nhiên liệu tham khảo.
+      - Giấy tờ pháp lý: đăng ký, kiểm định an toàn, bảo hiểm, kèm ngày hết hạn và cảnh báo.
+      - Lịch sử điều chuyển, bảo dưỡng, sửa chữa, người vận hành.
+
+      Với thiết bị nhỏ, số lượng nhiều như giàn giáo, cốp pha, có thể quản lý theo bộ hoặc theo lô, nhưng vẫn cần biết đang nằm ở công trình nào và số lượng bao nhiêu.
+
+      ## Điều phối và điều chuyển giữa các công trình
+
+      Điều phối hiệu quả bắt đầu bằng việc tách vai trò: công trường đề xuất nhu cầu, phòng thiết bị quyết định nguồn đáp ứng.
+
+      1. **Yêu cầu điều động:** công trường đề xuất loại máy, thời gian cần, khối lượng công việc dự kiến, gắn với tiến độ thi công.
+      2. **Kiểm tra sẵn có:** phòng thiết bị xem lịch sử dụng của toàn bộ đội máy, máy nào sắp rảnh, máy nào đang chờ ở công trình khác.
+      3. **Quyết định nguồn:** điều chuyển máy nội bộ, thuê ngoài hoặc điều chỉnh lịch thi công.
+      4. **Biên bản giao nhận:** ghi nhận tình trạng máy, chỉ số giờ chạy, nhiên liệu khi giao và khi trả, kèm ảnh.
+
+      Một bảng lịch điều phối dạng biểu đồ thời gian theo từng máy giúp phát hiện chồng chéo hoặc khoảng trống. Khi lịch này liên kết với tiến độ công trình, việc điều động máy có thể được lên kế hoạch trước thay vì gọi điện gấp; xem thêm bài [quản lý tiến độ công trình](/vi/kien-thuc/quan-ly-tien-do-cong-trinh).
+
+      ## Nhật trình ca máy: dữ liệu quan trọng nhất
+
+      Nhật trình ghi nhận mỗi ca máy làm việc như thế nào. Thông tin tối thiểu:
+
+      - Ngày, ca, công trình, hạng mục công việc.
+      - Người vận hành.
+      - Chỉ số đồng hồ giờ chạy hoặc số km đầu và cuối ca.
+      - Giờ làm việc thực tế và giờ chờ, kèm lý do chờ (chờ mặt bằng, chờ vật tư, hỏng hóc, thời tiết).
+      - Nhiên liệu cấp trong ca.
+
+      Nhật trình trên điện thoại, có xác nhận của cán bộ kỹ thuật công trường, đáng tin cậy hơn nhiều so với sổ giấy điền bù cuối tuần. Với máy có thiết bị định vị hoặc giám sát hành trình, dữ liệu giờ chạy và vị trí có thể được lấy tự động để đối chiếu.
+
+      ## Kiểm soát nhiên liệu
+
+      Nhiên liệu thường là khoản chi phí vận hành lớn và dễ thất thoát. Một số điểm kiểm soát:
+
+      - Mỗi lần cấp nhiên liệu đều ghi nhận máy, số lượng, chỉ số giờ chạy tại thời điểm cấp và người cấp.
+      - So sánh tiêu hao thực tế trên mỗi giờ chạy với định mức tham khảo của từng loại máy.
+      - Cảnh báo khi một máy tiêu hao vượt ngưỡng nhiều kỳ liên tiếp, để kiểm tra kỹ thuật hoặc quy trình cấp phát.
+
+      ## Bảo dưỡng phòng ngừa thay vì sửa khi hỏng
+
+      Máy hỏng giữa chừng không chỉ tốn chi phí sửa chữa mà còn làm chậm tiến độ và kéo theo chi phí thuê máy thay thế. Bảo dưỡng phòng ngừa dựa trên dữ liệu nhật trình:
+
+      | Loại bảo dưỡng | Căn cứ kích hoạt | Ví dụ |
+      |---|---|---|
+      | Theo giờ chạy | Đạt mốc giờ máy theo khuyến cáo nhà sản xuất | Thay dầu, lọc, kiểm tra hệ thống thủy lực |
+      | Theo thời gian | Đến hạn định kỳ dù ít sử dụng | Kiểm tra ắc quy, bôi trơn |
+      | Kiểm định bắt buộc | Theo quy định hiện hành cho thiết bị có yêu cầu nghiêm ngặt về an toàn | Kiểm định thiết bị nâng |
+      | Sửa chữa đột xuất | Báo hỏng từ người vận hành | Ghi nhận nguyên nhân, thời gian dừng máy |
+
+      Hệ thống nên tự nhắc khi máy sắp đến mốc bảo dưỡng, dựa trên chỉ số giờ chạy cập nhật từ nhật trình. Thời gian dừng máy do hỏng cần được ghi lại để đánh giá độ tin cậy của từng thiết bị.
+
+      ## Đơn giá ca máy nội bộ và phân bổ chi phí cho công trình
+
+      Nếu máy của công ty được dùng "miễn phí" cho công trình, chi phí thật của công trình sẽ bị thấp đi và việc so sánh với thuê ngoài trở nên vô nghĩa. Giải pháp là xây dựng **đơn giá ca máy nội bộ** cho từng loại máy, gồm:
+
+      - Khấu hao hoặc chi phí thuê tài chính.
+      - Chi phí bảo dưỡng, sửa chữa bình quân.
+      - Bảo hiểm, kiểm định, chi phí quản lý đội máy.
+      - Lương người vận hành nếu không tính riêng.
+
+      Nhiên liệu thường được tính theo thực tế. Mỗi ca máy trong nhật trình được nhân với đơn giá nội bộ để ghi vào chi phí máy thi công của công trình, theo đúng mã chi phí trong ngân sách; xem bài [lập dự toán và kiểm soát chi phí dự án](/vi/kien-thuc/du-toan-va-kiem-soat-chi-phi-du-an).
+
+      ## Mua hay thuê: quyết định dựa trên dữ liệu
+
+      Khi có dữ liệu hiệu suất sử dụng và chi phí thực tế của từng máy, ban giám đốc có cơ sở để quyết định:
+
+      - Loại máy nào được sử dụng thường xuyên và nên đầu tư thêm.
+      - Loại máy nào nằm chờ nhiều, nên thanh lý hoặc chuyển sang thuê khi cần.
+      - Máy nào có chi phí sửa chữa tăng nhanh và đến thời điểm thay thế.
+
+      Phần mềm ERP xây dựng như [ConBase](/vi/san-pham/conbase) quản lý thiết bị, điều chuyển, nhật trình, bảo dưỡng và phân bổ chi phí máy cho từng công trình trên cùng dữ liệu dự án.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên quản lý thiết bị tập trung hay giao cho từng công trường?
+
+      Mô hình phổ biến là phòng thiết bị quản lý tập trung về hồ sơ, điều phối và bảo dưỡng; công trường chịu trách nhiệm vận hành và ghi nhật trình hằng ngày.
+
+      ### Có cần thiết bị định vị cho mọi máy?
+
+      Không bắt buộc. Nên ưu tiên cho máy giá trị lớn hoặc hay điều chuyển. Với máy khác, nhật trình điện tử có xác nhận là đủ để bắt đầu.
+
+      ### Đơn giá ca máy nội bộ có nên cao hơn giá thuê ngoài?
+
+      Đơn giá nội bộ nên phản ánh chi phí thật. Nếu cao hơn giá thuê ngoài một cách thường xuyên, đó là tín hiệu cần xem lại hiệu suất sử dụng hoặc quyết định sở hữu loại máy đó.
+
+      ### Thiết bị thuê ngoài có cần quản lý trên hệ thống không?
+
+      Có. Máy thuê cũng cần nhật trình, biên bản giao nhận và đối chiếu ca máy với hóa đơn của đơn vị cho thuê.
+
+      ## Bước tiếp theo
+
+      Lập danh sách toàn bộ máy móc chính, vị trí hiện tại và tình trạng của từng máy. Nếu mất hơn một ngày để có danh sách này, đó là dấu hiệu cần số hóa. Để trao đổi về giải pháp quản lý thiết bị gắn với chi phí công trình, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-equipment-management
+    title: "Construction equipment management: allocation, maintenance and cost"
+    seoTitle: "Construction equipment management: allocation and cost"
+    seoDescription: "Construction equipment management: allocate machines across sites, keep machine logs, control fuel, plan maintenance by hours and charge cost to projects."
+    summary: "An equipment management framework for multi-site contractors: equipment records, allocation and transfers, machine logs, fuel control, preventive maintenance, internal hire rates and buy-or-rent decisions."
+    tags: "Construction equipment, Fleet management, Maintenance, Project cost, ConBase"
+    figure:
+      type: cycle
+      title: "The operating cycle of construction equipment"
+      alt: "Cycle diagram of construction equipment management: request, allocation, operation and logs, maintenance, cost charging and performance review"
+      caption: "Machine log data is the shared input for maintenance, cost allocation and investment decisions."
+      items:
+        - { title: "Request", text: "Site requests machine type, dates and expected workload" }
+        - { title: "Allocate", text: "Equipment team assigns an available unit, transfers or hires" }
+        - { title: "Operate and log", text: "Working hours, idle hours, fuel and operator per shift" }
+        - { title: "Maintain", text: "Service by hours, inspections and planned repairs" }
+        - { title: "Cost and review", text: "Charge cost to projects, review each unit's performance" }
+    body: |
+      For contractors running several projects, equipment is both a major asset and a hard-to-control cost. In the same week one site hires an excavator because none is free, while another has a machine standing idle. A machine breaks down mid-shift because a service was missed. Fuel consumption spikes and nobody notices. Proper **construction equipment management** answers three questions: where is each machine and what is it doing, is it ready to work, and what does it really cost each project?
+
+      This article focuses on site equipment such as excavators, cranes, rollers, trucks, generators, and reusable scaffolding and formwork. Fixed asset accounting is covered separately in [fixed asset and equipment management](/en/insights/fixed-asset-and-equipment-management).
+
+      ![Cycle diagram of construction equipment management from requests and allocation to machine logs, maintenance and cost charging](/images/blog/construction-equipment-management-en.webp)
+
+      ## Equipment records: the foundation
+
+      Each unit needs one digital record containing:
+
+      - Equipment code, type, make, model, serial numbers and year.
+      - Ownership: owned, finance lease or short-term hire.
+      - Key specifications: capacity, load and reference fuel consumption.
+      - Legal papers: registration, safety inspection and insurance, with expiry dates and alerts.
+      - History of transfers, maintenance, repairs and operators.
+
+      Small, high-volume items such as scaffolding and formwork can be managed by set or batch, but you still need to know which site holds how many.
+
+      ## Allocation and transfers between sites
+
+      Good allocation starts by separating roles: sites raise demand, the equipment team decides how to meet it.
+
+      1. **Request:** the site specifies machine type, dates and expected workload, linked to the construction schedule.
+      2. **Availability check:** the equipment team reviews the whole fleet's calendar to see which units are about to free up or are idle elsewhere.
+      3. **Sourcing decision:** transfer internally, hire externally or adjust the work sequence.
+      4. **Handover record:** condition, hour meter and fuel level at handover and return, with photos.
+
+      A timeline view per machine reveals overlaps and gaps. When it is linked to project schedules, moves can be planned ahead instead of arranged by urgent phone calls; see [construction schedule tracking](/en/insights/construction-schedule-tracking).
+
+      ## Machine logs: the most important data
+
+      The machine log records how each unit worked in each shift. At minimum:
+
+      - Date, shift, project and work item.
+      - Operator.
+      - Hour meter or odometer at start and end of shift.
+      - Productive hours and idle hours, with idle reasons (no work front, waiting for materials, breakdown, weather).
+      - Fuel issued during the shift.
+
+      For example, if an excavator logs eight hours on site but only three productive hours for several days in a row, the idle reasons show whether the site lacks a work front, materials are late or the machine was sent too early. Each answer points to a different fix.
+
+      A mobile log confirmed by the site engineer is far more reliable than a paper book filled in at the end of the week. For machines with GPS or telematics, running hours and location can be captured automatically for cross-checking.
+
+      ## Fuel control
+
+      Fuel is often a large operating cost and easy to lose. Key controls:
+
+      - Record every refuel with the machine, quantity, hour meter reading and the person issuing it.
+      - Compare actual consumption per running hour with the reference rate for each machine type.
+      - Flag units that exceed the threshold for several periods in a row for a technical or process check.
+
+      ## Preventive maintenance, not run-to-failure
+
+      A breakdown costs more than the repair: it delays work and often means hiring a replacement. Preventive maintenance driven by log data:
+
+      | Maintenance type | Trigger | Examples |
+      |---|---|---|
+      | Hour-based | Running-hour milestones recommended by the manufacturer | Oil and filter changes, hydraulic checks |
+      | Time-based | Calendar interval regardless of use | Battery checks, lubrication |
+      | Statutory inspection | Under current regulations for equipment with strict safety requirements | Lifting equipment inspection |
+      | Breakdown repair | Operator fault report | Record cause and downtime |
+
+      The system should remind the team when a unit approaches a service milestone, based on hour readings from the log. Record downtime from breakdowns to judge each machine's reliability.
+
+      ## Internal hire rates and charging cost to projects
+
+      If company equipment is used "for free", project costs are understated and comparison with external hire is meaningless. The fix is an **internal hire rate** per machine type, covering:
+
+      - Depreciation or lease cost.
+      - Average maintenance and repair cost.
+      - Insurance, inspections and fleet management overhead.
+      - Operator wages, if not charged separately.
+
+      Fuel is usually charged at actual cost. Each logged shift is multiplied by the internal rate and posted to the project's equipment cost code; see [construction cost estimation and control](/en/insights/construction-cost-estimation-control).
+
+      ## Metrics for the equipment team
+
+      - **Utilization:** productive hours against available hours for each machine and machine type.
+      - **Idle time by reason:** shows whether the problem is planning, materials or breakdowns.
+      - **Downtime from breakdowns** and average repair time.
+      - **Fuel per running hour** against the reference rate.
+      - **Overdue services and inspections.**
+      - **External hire cost** for machine types the company already owns.
+
+      ## Buy or rent: decide with data
+
+      With utilization and actual cost data per machine, leadership can decide:
+
+      - Which machine types are used constantly and justify more investment.
+      - Which stand idle and should be sold or hired only when needed.
+      - Which units have rising repair costs and are due for replacement.
+
+      A construction ERP such as [ConBase](/en/products/conbase) manages equipment, transfers, logs, maintenance and cost allocation to each project on the same project data.
+
+      ## Frequently asked questions
+
+      ### Should equipment be managed centrally or by each site?
+
+      A common model is central management of records, allocation and maintenance by the equipment team, with sites responsible for daily operation and logs.
+
+      ### Does every machine need GPS tracking?
+
+      No. Prioritize high-value or frequently moved units. For the rest, a confirmed digital log is enough to start.
+
+      ### Should internal hire rates be higher than market rental?
+
+      They should reflect true cost. If they are regularly above market rates, review utilization or whether owning that machine type makes sense.
+
+      ### Do hired-in machines need tracking in the system?
+
+      Yes. Hired machines also need logs and handover records, and logged shifts should be reconciled against the rental company's invoices.
+
+      ## Next steps
+
+      List all major equipment with its current location and condition. If producing that list takes more than a day, it is time to digitize. To discuss equipment management tied to project cost, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-booking-process
+  category: real-estate-technology
+  date: "2026-03-31"
+  sort: 179
+  cover: /images/blog/real-estate-booking-process.webp
+  coverIcon: Key
+  vi:
+    slug: quy-trinh-booking-bat-dong-san
+    title: "Quy trình booking, giữ chỗ bất động sản minh bạch trên hệ thống"
+    seoTitle: "Quy trình booking, giữ chỗ bất động sản minh bạch"
+    seoDescription: "Thiết kế quy trình booking, giữ chỗ bất động sản minh bạch trên hệ thống: khóa căn, hàng chờ ưu tiên, xác nhận tiền, hết hạn, hoàn tiền và chuyển sang hợp đồng."
+    summary: "Cách chủ đầu tư và đơn vị phân phối vận hành booking, giữ chỗ trên một hệ thống: trạng thái căn theo thời gian thực, quy tắc ưu tiên rõ ràng, xác nhận tiền, hết hạn tự động, hoàn tiền và nhật ký kiểm soát."
+    tags: "Booking bất động sản, Giữ chỗ, Quản lý bán hàng bất động sản, LandBase"
+    figure:
+      type: steps
+      title: "Quy trình booking bất động sản trên hệ thống"
+      alt: "Sơ đồ quy trình booking giữ chỗ bất động sản: chọn căn, khóa tạm, gửi yêu cầu, xác nhận tiền, duyệt booking và chuyển sang đặt cọc hoặc hợp đồng"
+      caption: "Mỗi bước thay đổi trạng thái căn trên giỏ hàng chung, có thời hạn và người chịu trách nhiệm rõ ràng."
+      items:
+        - { title: "Chọn căn", text: "Sale xem giỏ hàng thời gian thực, chỉ thấy căn đang mở bán" }
+        - { title: "Khóa tạm", text: "Căn bị khóa trong thời gian ngắn để hoàn tất yêu cầu" }
+        - { title: "Gửi yêu cầu", text: "Thông tin khách, chính sách áp dụng, chứng từ thanh toán" }
+        - { title: "Xác nhận tiền", text: "Kế toán đối chiếu tiền về tài khoản trước khi duyệt" }
+        - { title: "Duyệt booking", text: "Ghi nhận thứ tự ưu tiên, gửi xác nhận cho khách" }
+        - { title: "Chuyển tiếp", text: "Chuyển sang đặt cọc, hợp đồng hoặc hết hạn và giải phóng căn" }
+    body: |
+      Trong một đợt mở bán, hàng chục nhân viên kinh doanh từ nhiều sàn phân phối cùng tư vấn cho khách về cùng một giỏ hàng. Nếu việc giữ chỗ vẫn dựa vào tin nhắn, file Excel và cuộc gọi cho bộ phận điều phối, chuyện hai khách cùng được báo "đã giữ" một căn là điều khó tránh. Hậu quả không chỉ là tranh chấp giữa các sàn mà còn là mất niềm tin của khách hàng. **Quy trình booking, giữ chỗ bất động sản minh bạch trên hệ thống** giải quyết vấn đề này bằng một giỏ hàng chung, quy tắc rõ ràng và nhật ký đầy đủ.
+
+      Bài viết này mô tả cách thiết kế quy trình booking từ lúc nhân viên chọn căn đến khi khách chuyển sang đặt cọc hoặc ký hợp đồng, cùng các quy tắc cần chốt trước mỗi đợt mở bán.
+
+      ![Sơ đồ quy trình booking giữ chỗ bất động sản trên hệ thống từ chọn căn, khóa tạm, xác nhận tiền đến chuyển sang hợp đồng](/images/blog/real-estate-booking-process-vi.webp)
+
+      ## Lưu ý pháp lý trước khi thiết kế quy trình
+
+      Việc thu tiền giữ chỗ, đặt cọc và ký hợp đồng mua bán phải tuân thủ quy định hiện hành về kinh doanh bất động sản, bao gồm điều kiện dự án được phép huy động vốn hoặc được bán, hình thức thỏa thuận và cách quản lý khoản tiền nhận từ khách. Các điều kiện này có thể thay đổi theo từng thời kỳ. Doanh nghiệp nên để bộ phận pháp chế hoặc luật sư xác nhận mô hình booking của từng dự án trước khi cấu hình hệ thống. Phần dưới đây tập trung vào khía cạnh vận hành và kiểm soát.
+
+      ## Vì sao booking thủ công dễ phát sinh tranh chấp
+
+      - **Trạng thái căn không đồng bộ:** điều phối cập nhật file, nhưng sale đang cầm bản cũ.
+      - **Không có thời hạn rõ ràng:** căn được "giữ miệng" nhiều ngày, khách khác muốn mua cũng không được.
+      - **Thứ tự ưu tiên không minh bạch:** khi hai yêu cầu đến gần nhau, quyết định dựa vào cảm tính hoặc quan hệ.
+      - **Tiền và trạng thái tách rời:** khách nói đã chuyển khoản, nhưng kế toán chưa thấy tiền về.
+      - **Không có lịch sử:** khi tranh chấp, không ai chứng minh được ai gửi yêu cầu trước.
+
+      ## Các trạng thái của một căn trong quy trình booking
+
+      Nền tảng của quy trình là một bộ trạng thái rõ ràng, áp dụng thống nhất cho mọi sàn. Đây là phần mở rộng của bài [quản lý giỏ hàng bất động sản](/vi/kien-thuc/quan-ly-gio-hang-bat-dong-san).
+
+      | Trạng thái | Ý nghĩa | Ai được chuyển trạng thái | Thời hạn gợi ý |
+      |---|---|---|---|
+      | Chưa mở bán | Căn chưa được đưa vào đợt bán | Phòng kinh doanh chủ đầu tư | Không áp dụng |
+      | Đang mở bán | Sale có thể chọn để tư vấn | Hệ thống, theo quyết định mở bán | Không áp dụng |
+      | Khóa tạm | Một sale đang hoàn tất yêu cầu booking | Sale gửi yêu cầu | Ngắn, ví dụ vài chục phút |
+      | Chờ xác nhận | Đã gửi yêu cầu, chờ đối chiếu tiền | Kế toán hoặc điều phối | Theo quy định đợt bán |
+      | Đã booking | Booking hợp lệ, có thứ tự ưu tiên | Điều phối | Đến hạn chuyển đặt cọc |
+      | Đã đặt cọc hoặc ký hợp đồng | Chuyển sang giai đoạn giao dịch | Pháp lý, kế toán | Theo hợp đồng |
+
+      Mọi thay đổi trạng thái phải đi qua hệ thống, có thời điểm chính xác và người thực hiện.
+
+      ## Quy tắc cần chốt trước mỗi đợt mở bán
+
+      ### Thời hạn và tự động giải phóng
+
+      Mỗi trạng thái tạm thời cần có thời hạn. Khi hết hạn mà không có bước tiếp theo, hệ thống tự giải phóng căn về trạng thái "đang mở bán" và thông báo cho sale liên quan. Không ai được giữ căn bằng lời nói.
+
+      ### Giới hạn số căn giữ cùng lúc
+
+      Để tránh một sàn hoặc một nhân viên "ôm" nhiều căn đẹp, đặt giới hạn số căn được khóa tạm hoặc booking cùng lúc theo nhân viên và theo sàn.
+
+      ### Quy tắc ưu tiên
+
+      Nếu dự án cho phép nhiều booking xếp hàng trên một căn, cần quy định rõ: thứ tự xác định theo thời điểm gửi yêu cầu hợp lệ hay thời điểm tiền về, booking thứ hai được thông báo thế nào khi booking thứ nhất hết hạn. Quy tắc phải được công bố cho tất cả các sàn trước khi mở bán.
+
+      ### Chính sách áp dụng
+
+      Mỗi booking gắn với chính sách bán hàng đang hiệu lực tại thời điểm gửi yêu cầu: chiết khấu, phương thức thanh toán, quà tặng. Cách quản lý phiên bản chính sách được trình bày trong bài [quản lý chính sách bán hàng bất động sản](/vi/kien-thuc/quan-ly-chinh-sach-ban-hang-bat-dong-san).
+
+      ## Xác nhận tiền: điểm kiểm soát quan trọng nhất
+
+      Booking chỉ được duyệt khi kế toán xác nhận tiền đã về đúng tài khoản quy định, không dựa vào ảnh chụp màn hình chuyển khoản. Các nguyên tắc nên áp dụng:
+
+      - Mỗi booking có mã tham chiếu riêng để khách ghi trong nội dung chuyển khoản, giúp đối chiếu nhanh.
+      - Kế toán đối chiếu sao kê, xác nhận trên hệ thống; trạng thái căn chỉ chuyển sang "đã booking" sau bước này.
+      - Khoản tiền nhận được theo dõi theo khách hàng, theo căn và theo đợt bán để thuận tiện khi chuyển sang đặt cọc hoặc hoàn trả.
+      - Mọi trường hợp ngoại lệ, ví dụ tiền về trễ vài phút sau thời hạn, phải được người có thẩm quyền duyệt và ghi lý do.
+
+      ## Hết hạn, hủy và hoàn tiền
+
+      Không phải booking nào cũng thành giao dịch. Quy trình cần xử lý rõ ràng:
+
+      1. Khách hủy hoặc booking hết hạn: căn được giải phóng, sale và sàn được thông báo.
+      2. Yêu cầu hoàn tiền được tạo tự động, đi qua luồng duyệt và chi theo điều kiện đã thỏa thuận với khách.
+      3. Trạng thái hoàn tiền được theo dõi đến khi hoàn tất, tránh khiếu nại kéo dài.
+
+      ## Minh bạch với sàn phân phối và khách hàng
+
+      Khi các sàn cùng nhìn thấy giỏ hàng thời gian thực và cùng tuân theo một bộ quy tắc, dư địa cho tranh chấp sẽ thu hẹp rất nhiều. Một số tính năng hỗ trợ:
+
+      - Cổng hoặc ứng dụng cho sale của sàn, chỉ hiển thị thông tin được phép.
+      - Thông báo tức thì khi căn đổi trạng thái.
+      - Nhật ký đầy đủ để giải quyết khiếu nại dựa trên dữ liệu thay vì lời kể.
+      - Xác nhận booking gửi cho khách qua kênh chính thức của chủ đầu tư.
+
+      Cách phân quyền và đánh giá các sàn được trình bày thêm trong bài [quản lý sàn, đại lý phân phối](/vi/kien-thuc/quan-ly-san-dai-ly-phan-phoi). Phần mềm quản lý kinh doanh bất động sản như [LandBase](/vi/san-pham/landbase) quản lý giỏ hàng, booking, chính sách, thanh toán và hoa hồng trên cùng một hệ thống, giúp quy trình này vận hành nhất quán.
+
+      ## Câu hỏi thường gặp
+
+      ### Thời gian khóa tạm nên là bao lâu?
+
+      Đủ để sale hoàn tất thông tin và khách chuyển tiền, nhưng không quá dài để chiếm căn. Doanh nghiệp nên thử nghiệm và điều chỉnh theo từng đợt bán.
+
+      ### Có nên cho nhiều booking trên cùng một căn?
+
+      Tùy chiến lược bán hàng và mô hình pháp lý của dự án. Nếu cho phép, quy tắc ưu tiên và cách thông báo phải rất rõ ràng.
+
+      ### Sàn phân phối có được tự duyệt booking không?
+
+      Không nên. Sàn gửi yêu cầu, còn xác nhận tiền và duyệt booking nên do chủ đầu tư hoặc đơn vị điều phối được ủy quyền thực hiện.
+
+      ### Booking có phải là hợp đồng đặt cọc không?
+
+      Bản chất pháp lý của từng loại thỏa thuận cần được bộ phận pháp chế xác định theo quy định hiện hành. Hệ thống chỉ quản lý trạng thái và dòng tiền theo mô hình đã được duyệt.
+
+      ## Bước tiếp theo
+
+      Trước đợt mở bán tới, hãy viết ra bộ trạng thái căn, thời hạn của từng trạng thái, quy tắc ưu tiên và quy trình hoàn tiền, rồi gửi cho tất cả các sàn. Nếu muốn vận hành toàn bộ quy trình này trên một hệ thống thời gian thực, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-booking-process
+    title: "A transparent real estate booking and reservation process"
+    seoTitle: "Transparent real estate booking and reservation process"
+    seoDescription: "Design a transparent real estate booking process in one system: unit holds, priority rules, payment confirmation, expiry, refunds and conversion to contract."
+    summary: "How developers and agencies run bookings and reservations on one system: real-time unit status, clear priority rules, payment confirmation, automatic expiry, refunds and a complete audit trail."
+    tags: "Real estate booking, Reservations, Property sales management, LandBase"
+    figure:
+      type: steps
+      title: "A real estate booking process in one system"
+      alt: "Diagram of a real estate booking process: choose a unit, temporary hold, submit request, confirm payment, approve booking and convert to deposit or contract"
+      caption: "Each step changes the unit's status in the shared inventory, with a time limit and a clear owner."
+      items:
+        - { title: "Choose a unit", text: "Sales see live inventory and only units open for sale" }
+        - { title: "Temporary hold", text: "The unit is locked briefly while the request is completed" }
+        - { title: "Submit request", text: "Customer details, applicable policy, payment reference" }
+        - { title: "Confirm payment", text: "Accounting matches funds received before approval" }
+        - { title: "Approve booking", text: "Priority recorded and confirmation sent to the customer" }
+        - { title: "Move on", text: "Convert to deposit or contract, or expire and release" }
+    body: |
+      During a sales launch, dozens of agents from several agencies advise customers on the same inventory at the same time. If reservations still run on chat messages, spreadsheets and calls to a coordinator, two customers being told the same unit is "held for you" is almost inevitable. The result is disputes between agencies and lost customer trust. A **transparent real estate booking process** run on one system solves this with shared inventory, clear rules and a complete log.
+
+      This article describes how to design the booking process from the moment an agent picks a unit to the point where the customer moves on to a deposit or contract, and the rules to settle before every launch.
+
+      ![Diagram of a real estate booking process in one system from choosing a unit and holding it to confirming payment and converting to a contract](/images/blog/real-estate-booking-process-en.webp)
+
+      ## Legal note before you design the process
+
+      Collecting booking money, deposits and signing sale contracts must comply with current real estate business regulations, including when a project may raise funds or sell, the form of each agreement and how customer money is handled. These conditions can change over time. Have your legal team or counsel confirm the booking model for each project before configuring any system. The rest of this article focuses on operations and control.
+
+      ## Why manual booking breeds disputes
+
+      - **Unit status out of sync:** the coordinator updates a file while agents work from an old copy.
+      - **No clear time limits:** units are "verbally held" for days, blocking other buyers.
+      - **Opaque priority:** when two requests arrive close together, the decision rests on judgment or relationships.
+      - **Money and status disconnected:** the customer says they transferred, but accounting has not seen the funds.
+      - **No history:** in a dispute, nobody can prove who requested first.
+
+      ## Unit statuses in the booking process
+
+      The foundation is one clear set of statuses applied to every agency. It extends the ideas in [real estate inventory management](/en/insights/real-estate-inventory-management).
+
+      | Status | Meaning | Who can change it | Suggested limit |
+      |---|---|---|---|
+      | Not released | Unit not yet in a sales wave | Developer sales team | None |
+      | Open | Agents can select it | System, per release decision | None |
+      | Temporary hold | An agent is completing a booking request | Requesting agent | Short, for example tens of minutes |
+      | Pending confirmation | Request submitted, awaiting payment check | Accounting or coordinator | Per launch rules |
+      | Booked | Valid booking with a priority position | Coordinator | Until deposit deadline |
+      | Deposit or contract | Moved into the transaction stage | Legal, accounting | Per contract |
+
+      Every status change must go through the system, with an exact timestamp and the person responsible.
+
+      ## Rules to settle before every launch
+
+      ### Time limits and automatic release
+
+      Every temporary status needs a time limit. When it expires without the next step, the system releases the unit back to "open" and notifies the agents involved. Nobody holds a unit by word of mouth.
+
+      ### Limits on simultaneous holds
+
+      To stop one agency or agent from sitting on the best units, cap the number of holds or bookings per agent and per agency.
+
+      ### Priority rules
+
+      If a project allows several bookings queued on one unit, define whether priority follows the time of a valid request or the time funds arrive, and how the second booking is notified if the first expires. Publish these rules to all agencies before launch.
+
+      ### Applicable policy
+
+      Each booking is tied to the sales policy in force when the request was made: discounts, payment plan and incentives. Policy versioning is covered in [real estate sales policy management](/en/insights/real-estate-sales-policy-management).
+
+      ## Payment confirmation: the key control
+
+      A booking is approved only when accounting confirms funds have reached the designated account, never on the strength of a transfer screenshot. Principles to apply:
+
+      - Each booking has a unique reference for the customer to quote in the transfer, making matching quick.
+      - Accounting matches the bank statement and confirms in the system; the unit becomes "booked" only after this step.
+      - Funds are tracked by customer, unit and sales wave, ready for conversion to a deposit or a refund.
+      - Exceptions, such as funds arriving minutes after the deadline, require approval by an authorized person with a recorded reason.
+
+      ## Expiry, cancellation and refunds
+
+      Not every booking becomes a sale. Handle the exits clearly:
+
+      1. Customer cancels or the booking expires: the unit is released and the agent and agency are notified.
+      2. A refund request is created automatically, goes through approval and is paid under the terms agreed with the customer.
+      3. Refund status is tracked to completion to avoid drawn-out complaints.
+
+      ## Preparing for launch day
+
+      Launch day is when the system is tested hardest. A short readiness checklist:
+
+      - Inventory, prices and policies loaded and checked by sales and finance.
+      - Agency accounts created with the right permissions, and a short training held.
+      - Hold limits, time limits and priority rules configured and published.
+      - Accounting staffed to confirm payments quickly during peak hours.
+      - A dry run with a few test bookings the day before.
+
+      ## Transparency for agencies and customers
+
+      When every agency sees the same live inventory and follows the same rules, there is far less room for disputes. Supporting features:
+
+      - A portal or app for agency staff showing only what they are allowed to see.
+      - Instant notifications when a unit changes status.
+      - A full audit trail so complaints are settled with data rather than recollection.
+      - Booking confirmations sent to customers through the developer's official channel.
+
+      Agency permissions and evaluation are covered in [real estate agency network management](/en/insights/real-estate-agency-network-management). Property sales software such as [LandBase](/en/products/landbase) manages inventory, bookings, policies, payments and commissions in one system, so this process runs consistently.
+
+      ## Frequently asked questions
+
+      ### How long should a temporary hold last?
+
+      Long enough for the agent to complete details and the customer to transfer funds, but not so long that it blocks the unit. Test and adjust from launch to launch.
+
+      ### Should several bookings be allowed on one unit?
+
+      It depends on the sales strategy and the project's legal model. If allowed, priority rules and notifications must be very clear.
+
+      ### Can agencies approve bookings themselves?
+
+      They should not. Agencies submit requests; payment confirmation and approval belong to the developer or an authorized coordinator.
+
+      ### Is a booking the same as a deposit agreement?
+
+      The legal nature of each agreement must be determined by your legal team under current regulations. The system manages statuses and money flows in line with the approved model.
+
+      ## Next steps
+
+      Before your next launch, write down the unit statuses, the time limit for each, the priority rules and the refund process, and share them with every agency. To run the whole process on one real-time system, [book a consultation with xFlow AI](/en/consultation?product=landbase).

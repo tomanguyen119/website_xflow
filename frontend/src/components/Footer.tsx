@@ -30,7 +30,7 @@ export function Footer() {
       <Container className="relative">
         <div className="grid gap-10 py-14 lg:grid-cols-[1.3fr_repeat(3,1fr)]">
           <div>
-            <Link to={`/${lang}`} aria-label="xFlow AI">
+            <Link to={`/${lang}`}>
               <Logo variant="light" src={setting('logo_light_url') || undefined} className="h-9" />
             </Link>
             <p className="mt-2 text-[11px] font-semibold tracking-[0.35em] text-cyan-300">{t('footer.tagline')}</p>

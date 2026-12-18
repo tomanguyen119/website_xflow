@@ -68,7 +68,7 @@ public static class LeadAdminEndpoints
             static string Csv(object? v)
             {
                 var s = v?.ToString() ?? "";
-                if (s.Length > 0 && "=+-@".Contains(s[0])) s = "'" + s; // CSV/Excel formula injection guard
+                if (s.Length > 0 && "=+-@\t\r".Contains(s[0])) s = "'" + s; // CSV/Excel formula injection guard
                 return "\"" + s.Replace("\"", "\"\"") + "\"";
             }
             foreach (var l in rows)

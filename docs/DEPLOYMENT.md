@@ -20,7 +20,8 @@
    - `MSSQL_SA_PASSWORD`: tối thiểu 8 ký tự, gồm chữ hoa, chữ thường, số và ký tự đặc biệt;
    - `SITE_BASE_URL`;
    - `ADMIN_EMAIL` / `ADMIN_PASSWORD`: tối thiểu 10 ký tự, gồm chữ hoa, chữ thường và số;
-   - `SMTP_*`.
+   - `SMTP_*`;
+   - `TRUSTED_PROXY_NETWORKS`: dải IP (CIDR, cách nhau dấu phẩy) của reverse proxy được phép gửi `X-Forwarded-For`. Mặc định `172.16.0.0/12` khớp mạng bridge của Docker khi Nginx chạy trên host. Nếu proxy nằm ở máy khác (load balancer, Cloudflare Tunnel…), khai báo đúng dải IP của proxy đó; không đặt `0.0.0.0/0`, vì khi đó ai cũng giả được IP để né rate limit.
 3. Build và chạy:
    ```bash
    docker compose up -d --build

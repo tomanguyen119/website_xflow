@@ -100,8 +100,16 @@ builder.Services.Configure<BrotliCompressionProviderOptions>(o => o.Level = Comp
 builder.Services.Configure<ForwardedHeadersOptions>(o =>
 {
     o.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto;
-    o.KnownNetworks.Clear();
-    o.KnownProxies.Clear();
+    // Only trust X-Forwarded-* from the reverse proxy. Trusting every sender would let anyone spoof their IP
+    // and bypass the per-IP rate limits on login and forms. Loopback is trusted by default; add the proxy's
+    // address or network (e.g. the Docker bridge) with ReverseProxy:KnownProxies / ReverseProxy:KnownNetworks.
+    foreach (var ip in (config["ReverseProxy:KnownProxies"] ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+        o.KnownProxies.Add(System.Net.IPAddress.Parse(ip));
+    foreach (var cidr in (config["ReverseProxy:KnownNetworks"] ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+    {
+        var parts = cidr.Split('/');
+        o.KnownNetworks.Add(new Microsoft.AspNetCore.HttpOverrides.IPNetwork(System.Net.IPAddress.Parse(parts[0]), int.Parse(parts[1])));
+    }
 });
 builder.Services.AddProblemDetails();
 builder.Services.AddDataProtection()

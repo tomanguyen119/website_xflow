@@ -1,0 +1,1326 @@
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-commission-management
+  category: real-estate-technology
+  date: "2026-04-03"
+  sort: 180
+  cover: /images/blog/real-estate-commission-management.webp
+  coverIcon: Coins
+  vi:
+    slug: quan-ly-hoa-hong-moi-gioi
+    title: "Quản lý hoa hồng môi giới bất động sản: chính sách, đối soát và chi trả minh bạch"
+    seoTitle: "Quản lý hoa hồng môi giới bất động sản minh bạch"
+    seoDescription: "Quản lý hoa hồng môi giới bất động sản theo mốc giao dịch: thiết kế chính sách, tính tự động, đối soát với đại lý, duyệt chi và xử lý thu hồi khi hủy cọc."
+    summary: "Cách chủ đầu tư và sàn phân phối thiết kế chính sách hoa hồng, ghi nhận theo mốc giao dịch, đối soát với đại lý và chi trả đúng hạn mà không phải cãi nhau bằng file Excel."
+    tags: "Hoa hồng môi giới, Bất động sản, Đại lý phân phối, Đối soát, LandBase"
+    figure:
+      type: steps
+      title: "Vòng đời một khoản hoa hồng môi giới"
+      alt: "Sơ đồ 6 bước quản lý hoa hồng môi giới bất động sản: chính sách, ghi nhận giao dịch, tính theo mốc, đối soát, duyệt chi, điều chỉnh"
+      caption: "Mỗi khoản hoa hồng nên truy ngược được về chính sách áp dụng, giao dịch gốc và mốc thanh toán đã đạt."
+      items:
+        - { title: "Ban hành chính sách", text: "Tỷ lệ, mốc hưởng, điều kiện, hiệu lực theo dự án và đợt bán" }
+        - { title: "Ghi nhận giao dịch", text: "Gắn căn, khách hàng, đại lý, nhân viên môi giới ngay từ booking" }
+        - { title: "Tính theo mốc", text: "Hệ thống tự tính phần được hưởng khi giao dịch đạt từng mốc" }
+        - { title: "Đối soát với đại lý", text: "Gửi bảng kê, nhận phản hồi, xử lý chênh lệch có lý do" }
+        - { title: "Duyệt và chi trả", text: "Phê duyệt nhiều cấp, đối chiếu hóa đơn, lập lệnh chi" }
+        - { title: "Điều chỉnh, thu hồi", text: "Xử lý hủy cọc, đổi căn, chuyển nhượng theo điều khoản đã ký" }
+    body: |
+      Với một dự án bán qua nhiều đại lý, hoa hồng là khoản chi lớn và nhạy cảm nhất trong quan hệ giữa chủ đầu tư và kênh phân phối. Chỉ cần chậm vài tuần hoặc tính sai một căn, niềm tin của sàn đối với dự án đã giảm rõ rệt. **Quản lý hoa hồng môi giới bất động sản** vì thế không chỉ là việc của kế toán, mà là một quy trình liên phòng ban gồm kinh doanh, pháp lý, kế toán và ban lãnh đạo.
+
+      Bài viết này đi qua toàn bộ vòng đời một khoản hoa hồng: thiết kế chính sách sao cho tính được, ghi nhận theo mốc giao dịch, đối soát với đại lý, duyệt chi và xử lý các tình huống khó như hủy cọc, đổi căn hay chuyển nhượng.
+
+      ![Sơ đồ 6 bước quản lý hoa hồng môi giới bất động sản từ ban hành chính sách đến chi trả và thu hồi](/images/blog/real-estate-commission-management-vi.webp)
+
+      ## Vì sao hoa hồng môi giới hay phát sinh tranh chấp
+
+      Phần lớn tranh chấp không đến từ con số tỷ lệ, mà đến từ những điểm mơ hồ trong cách áp dụng. Các nguồn gây vướng mắc thường gặp:
+
+      - **Chính sách thay đổi giữa chừng**: đợt bán mới có tỷ lệ khác, nhưng không rõ giao dịch nào áp dụng chính sách cũ hay mới.
+      - **Không rõ ai là người mang khách**: cùng một khách hàng được hai đại lý giới thiệu, hoặc khách quay lại mua trực tiếp.
+      - **Mốc hưởng không khớp mốc thu tiền**: chính sách ghi "hưởng khi ký hợp đồng mua bán" nhưng khách chậm ký vì thủ tục.
+      - **Cơ sở tính khác nhau**: giá trước hay sau chiết khấu, có hay không gồm thuế, phí bảo trì, nội thất.
+      - **Thu hồi khi giao dịch hủy**: đã chi một phần nhưng khách thanh lý, không có điều khoản hoặc không ai theo dõi để trừ.
+
+      Khi các quy tắc này chỉ nằm trong công văn và file Excel của từng người, mỗi kỳ đối soát lại là một đợt tranh luận.
+
+      ## Thiết kế chính sách hoa hồng để hệ thống tính được
+
+      Một chính sách tốt phải đủ rõ để máy tính áp dụng mà không cần người diễn giải. Khi soạn chính sách, hãy trả lời đủ các câu hỏi sau:
+
+      | Thành phần | Câu hỏi cần trả lời | Ví dụ cách ghi |
+      |---|---|---|
+      | Phạm vi | Áp dụng cho dự án, phân khu, loại sản phẩm nào? | Tòa A và B, căn hộ hai phòng ngủ trở lên |
+      | Hiệu lực | Tính theo ngày booking, ngày đặt cọc hay ngày ký? | Giao dịch đặt cọc trong đợt bán thứ hai |
+      | Cơ sở tính | Giá trị nào làm căn cứ? | Giá bán sau chiết khấu, chưa gồm phí bảo trì |
+      | Mốc hưởng | Hưởng bao nhiêu phần ở mốc nào? | Một phần khi ký thỏa thuận cọc, phần còn lại khi ký hợp đồng |
+      | Thưởng thêm | Có thưởng theo sản lượng, căn khó bán không? | Thưởng cố định cho mỗi căn thuộc danh sách ưu tiên |
+      | Thu hồi | Hủy, đổi căn, chuyển nhượng thì xử lý thế nào? | Trừ vào kỳ chi trả kế tiếp của cùng đại lý |
+
+      Mỗi chính sách nên có mã, phiên bản và ngày hiệu lực. Khi điều chỉnh, tạo phiên bản mới thay vì sửa đè, để giao dịch cũ vẫn tính theo đúng phiên bản đã cam kết.
+
+      ## Ghi nhận giao dịch và gắn kênh từ đầu
+
+      Hoa hồng chỉ chính xác khi dữ liệu giao dịch chính xác. Điểm then chốt là xác định kênh bán ngay ở bước giữ chỗ, không phải đến lúc tính tiền mới đi hỏi.
+
+      - Mỗi booking gắn với **căn cụ thể, khách hàng, đại lý và nhân viên môi giới** của đại lý đó.
+      - Quy tắc chống trùng khách: kiểm tra số giấy tờ tùy thân hoặc số điện thoại, ghi nhận đại lý giới thiệu trước trong một khoảng thời gian bảo vệ do chủ đầu tư quy định.
+      - Mọi thay đổi đại lý trên giao dịch phải có lý do và người duyệt, lưu vết lịch sử.
+
+      Quy trình giữ chỗ được trình bày chi tiết hơn trong bài [quy trình booking bất động sản](/vi/kien-thuc/quy-trinh-booking-bat-dong-san). Khi booking đã chuẩn, việc tính hoa hồng trở thành bước tự động thay vì một dự án nhỏ mỗi tháng.
+
+      ## Tính hoa hồng theo mốc giao dịch
+
+      Thay vì tính một lần, hãy để hệ thống theo dõi từng mốc của giao dịch và tự sinh "khoản phải trả" khi mốc đạt. Ví dụ, một chính sách giả định chia hoa hồng làm hai phần: phần đầu khi khách ký thỏa thuận đặt cọc và đóng đủ tiền cọc, phần còn lại khi ký hợp đồng mua bán và thanh toán đợt một.
+
+      Khi đó trạng thái của mỗi khoản hoa hồng sẽ là:
+
+      1. **Dự kiến**: giao dịch đã booking, chưa đạt mốc nào.
+      2. **Đủ điều kiện**: đã đạt mốc, được đưa vào kỳ đối soát kế tiếp.
+      3. **Đã đối soát**: đại lý xác nhận bảng kê.
+      4. **Đã duyệt chi**: qua phê duyệt nội bộ, chờ hóa đơn hoặc chứng từ.
+      5. **Đã chi**: có lệnh chi và chứng từ thanh toán.
+      6. **Tạm giữ hoặc thu hồi**: giao dịch có biến động cần xử lý.
+
+      Cách làm này giúp bộ phận tài chính dự báo được dòng tiền chi hoa hồng cho các tháng tới, đồng thời liên kết chặt với [lịch thanh toán của người mua](/vi/kien-thuc/quan-ly-tien-do-thanh-toan-khach-mua).
+
+      ## Đối soát với đại lý: biến tranh luận thành quy trình
+
+      Đối soát nên diễn ra theo kỳ cố định, ví dụ hai lần mỗi tháng, với một bảng kê chuẩn:
+
+      - Danh sách giao dịch đủ điều kiện trong kỳ, kèm mã căn, tên khách viết tắt, mốc đạt, cơ sở tính và số tiền.
+      - Các khoản điều chỉnh, thu hồi từ kỳ trước.
+      - Hạn phản hồi rõ ràng; quá hạn không phản hồi được coi là đồng ý theo thỏa thuận hợp tác.
+
+      Khi đại lý có cổng thông tin riêng để xem bảng kê, tra cứu trạng thái từng giao dịch và gửi khiếu nại có đính kèm chứng cứ, phần lớn câu hỏi qua điện thoại sẽ biến mất. Nội dung quản lý mạng lưới đại lý rộng hơn được bàn trong bài [quản lý đại lý và mạng lưới phân phối bất động sản](/vi/kien-thuc/quan-ly-san-dai-ly-phan-phoi).
+
+      ## Duyệt chi, hóa đơn và nghĩa vụ thuế
+
+      Sau đối soát, khoản hoa hồng đi qua luồng phê duyệt nội bộ. Một ma trận duyệt điển hình:
+
+      | Bước | Người thực hiện | Kiểm tra chính |
+      |---|---|---|
+      | Lập đề nghị chi | Kế toán bán hàng | Khớp bảng kê đã đối soát |
+      | Xác nhận kinh doanh | Giám đốc kinh doanh dự án | Đúng chính sách, đúng kênh |
+      | Kiểm soát tài chính | Kế toán trưởng | Hóa đơn, chứng từ, nghĩa vụ khấu trừ |
+      | Phê duyệt | Người có thẩm quyền theo hạn mức | Tổng chi trong ngân sách bán hàng |
+
+      Với đại lý là doanh nghiệp, cần đối chiếu hóa đơn trước khi chi. Với cá nhân môi giới hưởng trực tiếp, doanh nghiệp có thể phải khấu trừ thuế thu nhập cá nhân theo quy định hiện hành. Mức và cách khấu trừ nên được xác nhận với bộ phận thuế hoặc chuyên gia tư vấn, rồi cấu hình thành quy tắc trong hệ thống thay vì tính tay.
+
+      ## Xử lý hủy cọc, đổi căn và chuyển nhượng
+
+      Đây là nhóm tình huống dễ thất thoát nhất. Hãy quy định sẵn trong chính sách và hợp đồng đại lý:
+
+      - **Hủy trước mốc đầu tiên**: không phát sinh hoa hồng.
+      - **Hủy sau khi đã chi một phần**: ghi nhận khoản thu hồi, tự động trừ vào kỳ chi tiếp theo của cùng đại lý; nếu đại lý không còn giao dịch, chuyển sang công nợ phải thu.
+      - **Đổi căn**: giao dịch mới kế thừa kênh bán; chênh lệch hoa hồng tính lại theo giá trị căn mới.
+      - **Chuyển nhượng hợp đồng**: thường không phát sinh hoa hồng mới cho đại lý cũ, trừ khi chính sách có điều khoản riêng.
+
+      Mỗi điều chỉnh cần có người đề xuất, người duyệt và lý do, để khi kiểm toán hoặc khi đại lý thắc mắc, mọi thứ đều truy được.
+
+      ## Báo cáo cần có cho ban lãnh đạo
+
+      Một bộ báo cáo hoa hồng hữu ích thường gồm: hoa hồng dự kiến, đủ điều kiện và đã chi theo dự án; chi phí bán hàng trên mỗi căn theo từng kênh; đại lý có nhiều khoản tạm giữ hoặc thu hồi; tuổi nợ các khoản đã duyệt nhưng chưa chi. Những con số này cho phép so sánh hiệu quả từng kênh và điều chỉnh chính sách cho đợt bán sau dựa trên dữ liệu thật.
+
+      Phân hệ hoa hồng trong [LandBase](/vi/san-pham/landbase) được thiết kế để nối liền booking, hợp đồng, lịch thanh toán và chi trả hoa hồng trên cùng một dữ liệu giao dịch, giảm đáng kể việc đối chiếu thủ công giữa các phòng ban.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên trả hoa hồng ngay khi khách đặt cọc không?
+
+      Tùy chiến lược bán hàng. Trả một phần sớm giúp đại lý có động lực, nhưng làm tăng rủi ro thu hồi khi khách hủy. Cách cân bằng phổ biến là chia hoa hồng theo nhiều mốc gắn với tiến độ thanh toán.
+
+      ### Làm sao xử lý khi hai đại lý cùng nhận một khách?
+
+      Đặt quy tắc ghi nhận khách theo thời điểm đăng ký và thời gian bảo vệ ngay từ đầu, kiểm tra trùng tự động bằng giấy tờ tùy thân hoặc số điện thoại, và có một người có thẩm quyền phân xử các trường hợp ngoại lệ.
+
+      ### Hoa hồng cho nhân viên kinh doanh nội bộ có quản lý chung được không?
+
+      Được, nhưng nên tách chính sách vì cơ chế khác nhau: nhân viên nội bộ gắn với lương và KPI, đại lý gắn với hợp đồng hợp tác và hóa đơn. Xem thêm bài [KPI và hoa hồng kinh doanh](/vi/kien-thuc/kpi-va-hoa-hong-kinh-doanh).
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc viết lại chính sách hoa hồng hiện tại theo bảng thành phần ở trên và liệt kê mọi tình huống ngoại lệ đã gặp. Nếu bạn muốn xem cách số hóa toàn bộ quy trình này cùng hệ thống bán hàng dự án, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-commission-management
+    title: "Real estate commission management: policies, reconciliation and payouts"
+    seoTitle: "Real estate commission management made transparent"
+    seoDescription: "Manage real estate agency commissions by deal milestone: clear policies, automatic calculation, agency reconciliation, approvals and clawbacks on cancellations."
+    summary: "How developers and distributors design commission policies, accrue them by deal milestone, reconcile with agencies and pay on time without spreadsheet disputes."
+    tags: "Real estate commission, Property sales, Agency network, Reconciliation, LandBase"
+    figure:
+      type: steps
+      title: "The lifecycle of a brokerage commission"
+      alt: "Six-step diagram of real estate commission management: policy, deal capture, milestone accrual, reconciliation, approval and payout, adjustments"
+      caption: "Every commission line should trace back to the policy version, the original deal and the payment milestone reached."
+      items:
+        - { title: "Publish the policy", text: "Rates, milestones, conditions and validity per project and sales phase" }
+        - { title: "Capture the deal", text: "Link unit, buyer, agency and broker from the moment of booking" }
+        - { title: "Accrue by milestone", text: "The system calculates the earned portion as each milestone is reached" }
+        - { title: "Reconcile", text: "Send statements, collect feedback, resolve differences with reasons" }
+        - { title: "Approve and pay", text: "Multi-level approval, invoice check, payment order" }
+        - { title: "Adjust or claw back", text: "Handle cancellations, unit swaps and transfers per the signed terms" }
+    body: |
+      When a project is sold through several agencies, commission is the largest and most sensitive cost in the relationship between developer and distribution channel. Pay a few weeks late or get one unit wrong and an agency's confidence in the project drops quickly. **Real estate commission management** is therefore not just an accounting task; it is a cross-functional process spanning sales, legal, finance and leadership.
+
+      This article walks through the full lifecycle of a commission: writing a policy a system can calculate, accruing by deal milestone, reconciling with agencies, approving payouts and handling the hard cases such as cancellations, unit swaps and contract transfers.
+
+      ![Six-step diagram of real estate commission management from policy to payout and clawback](/images/blog/real-estate-commission-management-en.webp)
+
+      ## Why commissions cause disputes
+
+      Most disputes are not about the rate itself but about ambiguity in how it applies:
+
+      - **Policies change mid-launch**, and nobody is sure which deals fall under the old or new terms.
+      - **Unclear source of the buyer**: two agencies introduce the same person, or the buyer returns directly.
+      - **Earning milestones that do not match collection milestones**, for example "earned at contract signing" while signing is delayed by paperwork.
+      - **Different calculation bases**: price before or after discount, with or without tax, maintenance fees or furniture packages.
+      - **No clawback tracking** when a deal is cancelled after part of the commission has been paid.
+
+      When these rules live in memos and personal spreadsheets, every settlement cycle turns into a negotiation.
+
+      ## Writing a policy a system can calculate
+
+      A good policy is precise enough for software to apply without interpretation. Cover each of these components:
+
+      | Component | Question to answer | Example wording |
+      |---|---|---|
+      | Scope | Which project, zone, product type? | Towers A and B, two-bedroom units and larger |
+      | Validity | Based on booking, deposit or signing date? | Deposits made during sales phase two |
+      | Base | Which amount is the base? | Net price after discount, excluding maintenance fee |
+      | Milestones | How much is earned at which point? | Part at deposit agreement, the rest at sale contract |
+      | Bonuses | Volume or slow-moving unit bonuses? | Fixed bonus per unit on the priority list |
+      | Clawback | What happens on cancellation, swap or transfer? | Deducted from the agency's next payout |
+
+      Give every policy a code, a version and an effective date. When terms change, create a new version rather than editing the old one, so earlier deals keep the terms that were promised.
+
+      ## Capture the channel at the start of the deal
+
+      Commission accuracy depends on deal data accuracy. The key is to fix the sales channel at booking, not to ask around when payment is due.
+
+      - Each booking is linked to a **specific unit, buyer, agency and the agency's broker**.
+      - A duplicate-buyer rule checks ID number or phone and protects the first registering agency for a period the developer defines.
+      - Any change of agency on a deal requires a reason and an approver, with full history.
+
+      The reservation step itself is covered in more depth in our guide to the [real estate booking process](/en/insights/real-estate-booking-process).
+
+      ## Accruing commission by milestone
+
+      Instead of calculating once, let the system follow each deal and create a payable line whenever a milestone is reached. Consider a hypothetical policy that splits commission in two: one part when the buyer signs the deposit agreement and pays the full deposit, the rest when the sale contract is signed and the first instalment is paid.
+
+      Each commission line then moves through clear states:
+
+      1. **Expected**: booked, no milestone reached.
+      2. **Eligible**: milestone reached, included in the next settlement cycle.
+      3. **Reconciled**: the agency has confirmed the statement.
+      4. **Approved**: internal approval done, awaiting invoice or documents.
+      5. **Paid**: payment order and proof recorded.
+      6. **On hold or clawed back**: the deal changed and needs handling.
+
+      Finance can then forecast commission outflows for the coming months, tied directly to the [buyer payment schedule](/en/insights/property-buyer-payment-schedule).
+
+      ## Reconciliation: turning arguments into a process
+
+      Run reconciliation on a fixed rhythm, for example twice a month, with a standard statement listing eligible deals (unit code, abbreviated buyer name, milestone, base and amount), adjustments carried from previous cycles, and a clear response deadline. Silence after the deadline counts as acceptance, as agreed in the cooperation contract.
+
+      An agency portal where partners view statements, check each deal's status and raise disputes with evidence removes most of the phone calls. Broader agency management is discussed in [managing real estate agencies and distribution networks](/en/insights/real-estate-agency-network-management).
+
+      ## Approval, invoices and tax obligations
+
+      | Step | Owner | Main check |
+      |---|---|---|
+      | Payment request | Sales accountant | Matches the reconciled statement |
+      | Business confirmation | Project sales director | Right policy, right channel |
+      | Financial control | Chief accountant | Invoices, documents, withholding |
+      | Approval | Authorised signatory by limit | Within the sales budget |
+
+      For corporate agencies, match the invoice before paying. For individual brokers paid directly, the company may need to withhold personal income tax under current regulations. Confirm the treatment with your tax team or adviser, then configure it as a system rule rather than calculating by hand.
+
+      ## Cancellations, unit swaps and transfers
+
+      This is where money leaks. Define the treatment upfront:
+
+      - **Cancelled before the first milestone**: no commission.
+      - **Cancelled after partial payment**: record a clawback and deduct it from the agency's next payout; if there is none, move it to receivables.
+      - **Unit swap**: the new deal inherits the channel; the difference is recalculated on the new unit value.
+      - **Contract transfer**: usually no new commission for the original agency unless the policy says otherwise.
+
+      Each adjustment needs a proposer, an approver and a reason so that auditors and agencies can trace it.
+
+      ## Reports leadership needs
+
+      Useful reports include expected, eligible and paid commission by project; sales cost per unit by channel; agencies with frequent holds or clawbacks; and ageing of approved but unpaid lines. These let you compare channels and adjust the next sales phase on real data. The commission module in [LandBase](/en/products/landbase) connects booking, contracts, payment schedules and payouts on the same deal record.
+
+      ## Frequently asked questions
+
+      ### Should commission be paid at deposit?
+
+      It depends on your sales strategy. Paying part early motivates agencies but raises clawback risk. Splitting commission across milestones linked to buyer payments is a common balance.
+
+      ### How do we handle two agencies claiming the same buyer?
+
+      Define a registration-time rule and a protection period from day one, check duplicates automatically by ID or phone, and assign one person with authority to rule on exceptions.
+
+      ### Can in-house sales commission be managed in the same place?
+
+      Yes, but keep separate policies. In-house staff are tied to payroll and KPIs, agencies to cooperation contracts and invoices. See [sales KPIs and commission](/en/insights/sales-kpi-and-commission).
+
+      ## Next steps
+
+      Start by rewriting your current commission policy using the component table above and listing every exception you have encountered. To see how the whole process can run alongside project sales, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-customer-journey
+  category: real-estate-technology
+  date: "2026-04-06"
+  sort: 181
+  cover: /images/blog/real-estate-customer-journey.webp
+  coverIcon: Route
+  vi:
+    slug: hanh-trinh-khach-hang-bat-dong-san
+    title: "Hành trình khách hàng bất động sản: từ lần quan tâm đầu tiên đến ngày bàn giao"
+    seoTitle: "Hành trình khách hàng bất động sản từ A đến Z"
+    seoDescription: "Bản đồ hành trình khách hàng bất động sản qua 6 giai đoạn: nhu cầu, điểm chạm, dữ liệu, người phụ trách và cách giữ trải nghiệm liền mạch đến bàn giao."
+    summary: "Một khách mua nhà đi qua nhiều phòng ban trong nhiều năm. Bài viết giúp chủ đầu tư vẽ bản đồ hành trình, xác định điểm chạm then chốt và nối dữ liệu để không đánh rơi khách."
+    tags: "Hành trình khách hàng, Bất động sản, Trải nghiệm khách hàng, CRM bất động sản, LandBase"
+    figure:
+      type: steps
+      title: "6 giai đoạn hành trình khách hàng bất động sản"
+      alt: "Sơ đồ hành trình khách hàng bất động sản gồm quan tâm, tư vấn, giữ chỗ, ký hợp đồng, chờ xây dựng và bàn giao"
+      caption: "Mỗi giai đoạn có người phụ trách khác nhau, nhưng khách hàng chỉ nhìn thấy một thương hiệu duy nhất."
+      items:
+        - { title: "Quan tâm", text: "Khách để lại thông tin từ quảng cáo, sự kiện, giới thiệu hoặc đại lý" }
+        - { title: "Tư vấn, tham quan", text: "Tìm hiểu sản phẩm, xem nhà mẫu, so sánh căn và phương án tài chính" }
+        - { title: "Giữ chỗ, đặt cọc", text: "Chọn căn, nộp tiền giữ chỗ, ký thỏa thuận đặt cọc" }
+        - { title: "Ký hợp đồng", text: "Hoàn thiện hồ sơ, ký hợp đồng mua bán, bắt đầu lịch thanh toán" }
+        - { title: "Chờ xây dựng", text: "Thanh toán theo tiến độ, cập nhật công trình, điều chỉnh yêu cầu" }
+        - { title: "Bàn giao", text: "Kiểm tra căn, nhận nhà, hồ sơ pháp lý và chuyển sang vận hành" }
+    body: |
+      Mua một căn nhà là quyết định tài chính lớn, kéo dài từ vài tháng tìm hiểu đến vài năm chờ bàn giao. Trong suốt thời gian đó, khách hàng tiếp xúc với môi giới, nhân viên kinh doanh, pháp lý, kế toán, chăm sóc khách hàng và đội bàn giao. Nếu mỗi bộ phận chỉ nhìn thấy phần việc của mình, **hành trình khách hàng bất động sản** sẽ đầy những khoảng trống: hỏi lại giấy tờ đã nộp, thông báo thanh toán sai, không ai trả lời câu hỏi về tiến độ.
+
+      Bài viết này giúp chủ đầu tư vẽ bản đồ hành trình theo 6 giai đoạn, xác định nhu cầu và điểm chạm ở mỗi giai đoạn, người chịu trách nhiệm, dữ liệu cần chuyển giao, và cách dùng hệ thống để khách hàng cảm nhận một trải nghiệm liền mạch.
+
+      ![Sơ đồ 6 giai đoạn hành trình khách hàng bất động sản từ quan tâm đến bàn giao](/images/blog/real-estate-customer-journey-vi.webp)
+
+      ## Vì sao cần bản đồ hành trình khách hàng
+
+      Trong bất động sản, khách hàng thường không phàn nàn về sản phẩm trước tiên, mà về sự thiếu nhất quán: người này nói một đằng, người kia nói một nẻo. Bản đồ hành trình giúp doanh nghiệp:
+
+      - Thấy rõ những **điểm chuyển giao** giữa các bộ phận, nơi thông tin hay bị rơi.
+      - Xác định **khoảnh khắc quyết định** có ảnh hưởng lớn đến cảm nhận và khả năng giới thiệu người mua mới.
+      - Chuẩn hóa **thông điệp và thời hạn phản hồi** cho từng loại yêu cầu.
+      - Xác định dữ liệu nào phải được ghi lại ở bước trước để bước sau không phải hỏi lại.
+
+      Cách làm đơn giản nhất là mời đại diện từng phòng ban ngồi cùng nhau, đi lại từng bước như thể mình là người mua, và ghi lại mọi lần khách phải chờ, phải hỏi hoặc phải cung cấp lại thông tin.
+
+      ## Giai đoạn 1 và 2: từ quan tâm đến tư vấn
+
+      Ở giai đoạn đầu, khách hàng cần thông tin nhanh, chính xác và không bị làm phiền quá mức. Doanh nghiệp cần biết khách đến từ đâu và ai đang chăm sóc.
+
+      - **Ghi nhận nguồn**: quảng cáo, sự kiện, giới thiệu, đại lý. Mỗi khách tiềm năng có một hồ sơ duy nhất, tránh trùng lặp giữa các kênh.
+      - **Phân công nhanh**: quy tắc phân khách cho nhân viên hoặc đại lý, có thời hạn liên hệ lần đầu.
+      - **Ghi nhận nhu cầu**: loại sản phẩm, ngân sách, mục đích ở hay đầu tư, nhu cầu vay, thời điểm dự kiến mua.
+      - **Lịch sử tương tác**: cuộc gọi, tin nhắn, lần tham quan nhà mẫu, tài liệu đã gửi.
+
+      Khoảnh khắc quyết định ở đây là buổi tham quan nhà mẫu: khách cần được chuẩn bị sẵn căn phù hợp, bảng tính tài chính theo ngân sách và câu trả lời rõ ràng về pháp lý dự án.
+
+      ## Giai đoạn 3 và 4: giữ chỗ, đặt cọc và ký hợp đồng
+
+      Đây là lúc khách hàng lo lắng nhất vì phải chuyển tiền. Mọi sai sót về căn, giá hay chính sách đều gây mất niềm tin ngay lập tức.
+
+      | Điểm chạm | Khách hàng cần | Doanh nghiệp cần đảm bảo |
+      |---|---|---|
+      | Chọn căn | Biết căn còn trống thật | Giỏ hàng cập nhật theo thời gian thực |
+      | Nộp tiền giữ chỗ | Xác nhận đã nhận tiền | Biên nhận, thông báo tự động |
+      | Ký thỏa thuận cọc | Hiểu rõ điều khoản và chính sách | Đúng chính sách bán hàng tại thời điểm giao dịch |
+      | Nộp hồ sơ | Biết cần giấy tờ gì, nộp một lần | Danh sách hồ sơ chuẩn, theo dõi đủ hay thiếu |
+      | Ký hợp đồng mua bán | Lịch hẹn rõ, hợp đồng đúng thông tin | Dữ liệu từ booking chuyển thẳng vào hợp đồng |
+
+      Nguyên tắc quan trọng: thông tin khách đã cung cấp ở bước giữ chỗ phải chảy sang hợp đồng mà không nhập lại. Chi tiết quy trình được bàn trong bài [quy trình booking bất động sản](/vi/kien-thuc/quy-trinh-booking-bat-dong-san).
+
+      ## Giai đoạn 5: khoảng chờ dài nhất và dễ bị bỏ quên
+
+      Sau khi ký hợp đồng, nhiều doanh nghiệp coi như đã xong việc bán hàng. Nhưng với khách, đây là giai đoạn dài nhất, nhiều lo lắng nhất: tiền đã đóng nhiều, nhà chưa thấy.
+
+      Những việc nên làm trong giai đoạn này:
+
+      - **Thông báo thanh toán chủ động**: nhắc trước hạn, xác nhận ngay khi nhận tiền, cung cấp sao kê công nợ khi khách cần. Xem thêm bài [quản lý tiến độ thanh toán khách mua](/vi/kien-thuc/quan-ly-tien-do-thanh-toan-khach-mua).
+      - **Cập nhật tiến độ công trình định kỳ**: hình ảnh, mốc thi công, thay đổi kế hoạch nếu có, với lời giải thích thẳng thắn.
+      - **Kênh hỏi đáp có thời hạn phản hồi**: mỗi yêu cầu có mã, người phụ trách và trạng thái khách có thể tra cứu.
+      - **Quản lý thay đổi hồ sơ**: đổi tên đồng sở hữu, chuyển nhượng, cập nhật địa chỉ liên hệ đều có quy trình rõ.
+
+      Ví dụ, một chủ đầu tư giả định gửi bản tin tiến độ mỗi quý và trả lời yêu cầu trong thời hạn cam kết. Chỉ riêng việc khách hàng biết "ai đang xử lý việc của mình" đã giảm đáng kể số cuộc gọi gay gắt lên ban lãnh đạo.
+
+      ## Giai đoạn 6: bàn giao và chuyển sang vận hành
+
+      Bàn giao là khoảnh khắc quyết định cuối cùng của hành trình bán hàng và là khởi đầu của quan hệ dài hạn với ban quản lý tòa nhà.
+
+      1. Gửi thông báo bàn giao kèm số tiền còn phải thanh toán và danh sách giấy tờ cần mang theo.
+      2. Đặt lịch bàn giao theo khung giờ để tránh dồn khách.
+      3. Kiểm tra căn theo checklist, ghi nhận lỗi có hình ảnh và thời hạn khắc phục.
+      4. Ký biên bản, bàn giao chìa khóa, hướng dẫn sử dụng và nội quy.
+      5. Chuyển hồ sơ cư dân sang hệ thống vận hành tòa nhà.
+
+      Phần vận hành sau bàn giao được trình bày trong bài [vận hành tòa nhà sau bàn giao](/vi/kien-thuc/van-hanh-toa-nha-sau-ban-giao).
+
+      ## Dữ liệu và hệ thống: nối các giai đoạn lại với nhau
+
+      Hành trình chỉ liền mạch khi dữ liệu liền mạch. Một mô hình dữ liệu tối thiểu nên có:
+
+      - **Hồ sơ khách hàng duy nhất** dùng xuyên suốt từ khách tiềm năng đến cư dân.
+      - **Giao dịch gắn với căn**, lưu lịch sử booking, cọc, hợp đồng, thanh toán, thay đổi.
+      - **Dòng thời gian tương tác** mà mọi bộ phận được phép xem theo vai trò.
+      - **Yêu cầu và khiếu nại** có mã, phân loại, người phụ trách, thời hạn.
+
+      Các nền tảng như [LandBase](/vi/san-pham/landbase) gom khách hàng, giỏ hàng, booking, hợp đồng và thanh toán vào một hồ sơ, giúp nhân viên ở bất kỳ giai đoạn nào cũng nhìn thấy bối cảnh đầy đủ trước khi trả lời khách.
+
+      ## Đo lường trải nghiệm theo từng giai đoạn
+
+      Không cần những chỉ số phức tạp. Hãy chọn một vài thước đo cho mỗi giai đoạn và theo dõi đều đặn:
+
+      | Giai đoạn | Thước đo gợi ý |
+      |---|---|
+      | Quan tâm | Thời gian từ khi để lại thông tin đến lần liên hệ đầu tiên |
+      | Tư vấn | Tỷ lệ chuyển từ tham quan sang giữ chỗ theo kênh |
+      | Đặt cọc, ký hợp đồng | Số lần hồ sơ bị trả lại, thời gian từ cọc đến ký |
+      | Chờ xây dựng | Số yêu cầu mở quá hạn, thời gian phản hồi trung bình |
+      | Bàn giao | Số lỗi ghi nhận mỗi căn, thời gian khắc phục |
+
+      ## Câu hỏi thường gặp
+
+      ### Ai nên sở hữu bản đồ hành trình khách hàng?
+
+      Nên có một người chịu trách nhiệm chung, thường thuộc khối kinh doanh hoặc dịch vụ khách hàng, nhưng mỗi giai đoạn vẫn cần chủ sở hữu riêng từ phòng ban phụ trách.
+
+      ### Đại lý phân phối có nằm trong hành trình không?
+
+      Có. Với khách mua qua đại lý, môi giới là bộ mặt của dự án ở giai đoạn đầu. Cần quy định rõ thời điểm chuyển giao khách từ đại lý sang chủ đầu tư và dữ liệu nào được chia sẻ.
+
+      ### Có cần ứng dụng riêng cho khách hàng không?
+
+      Không bắt buộc ngay từ đầu. Quan trọng hơn là dữ liệu nội bộ đã thống nhất; sau đó mới mở cổng tra cứu cho khách xem công nợ, tiến độ và yêu cầu.
+
+      ## Bước tiếp theo
+
+      Hãy tổ chức một buổi làm việc liên phòng ban để vẽ hành trình hiện tại và đánh dấu các điểm khách phải chờ hoặc cung cấp lại thông tin. Nếu bạn muốn xem cách nối các giai đoạn đó trên một hệ thống, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-customer-journey
+    title: "The real estate customer journey: from first interest to handover"
+    seoTitle: "Mapping the real estate customer journey"
+    seoDescription: "Map the real estate customer journey in six stages: needs, touchpoints, owners and data at each step, and how to keep the experience seamless through handover."
+    summary: "A home buyer passes through many departments over several years. Learn how developers map the journey, find the moments that matter and connect data so no buyer is dropped."
+    tags: "Customer journey, Real estate, Customer experience, Property CRM, LandBase"
+    figure:
+      type: steps
+      title: "Six stages of the real estate customer journey"
+      alt: "Diagram of the real estate customer journey: interest, consultation, reservation, contract, construction wait and handover"
+      caption: "Each stage has a different owner, but the buyer only ever sees one brand."
+      items:
+        - { title: "Interest", text: "The prospect leaves details from ads, events, referrals or agencies" }
+        - { title: "Consultation", text: "Learns about the product, visits the show unit, compares units and finance" }
+        - { title: "Reservation", text: "Chooses a unit, pays the booking fee, signs the deposit agreement" }
+        - { title: "Contract", text: "Completes documents, signs the sale contract, payment schedule starts" }
+        - { title: "Construction wait", text: "Pays by milestone, receives progress updates, raises requests" }
+        - { title: "Handover", text: "Inspects the unit, receives keys and documents, moves to operations" }
+    body: |
+      Buying a home is a major financial decision that stretches from months of research to years of waiting for handover. Along the way the buyer deals with brokers, sales staff, legal, finance, customer care and the handover team. If each department only sees its own piece, the **real estate customer journey** fills with gaps: documents requested twice, wrong payment notices, nobody answering questions about construction progress.
+
+      This article shows developers how to map the journey in six stages, identify needs and touchpoints at each stage, assign owners, define the data to hand over, and use systems so buyers experience one continuous relationship.
+
+      ![Diagram of the six stages of the real estate customer journey from interest to handover](/images/blog/real-estate-customer-journey-en.webp)
+
+      ## Why map the customer journey
+
+      Buyers rarely complain about the product first; they complain about inconsistency. A journey map helps you:
+
+      - See the **handoffs** between departments where information gets lost.
+      - Identify the **moments that matter** most for satisfaction and referrals.
+      - Standardise **messages and response times** for each type of request.
+      - Decide what data must be captured early so later teams never ask again.
+
+      The simplest method is a workshop with a representative from every department, walking through each step as if you were the buyer and noting every wait, repeated question or duplicate request for information.
+
+      ## Stages 1 and 2: from interest to consultation
+
+      Early on, buyers want fast, accurate information without being chased. You need to know where they came from and who owns the relationship.
+
+      - **Record the source**: ads, events, referrals, agencies, with one profile per person across channels.
+      - **Assign quickly** with clear rules and a first-contact deadline.
+      - **Capture needs**: product type, budget, owner-occupier or investor, financing, expected timing.
+      - **Keep an interaction history** of calls, messages, show-unit visits and documents sent.
+
+      The moment that matters here is the show-unit visit: have suitable units ready, a financing illustration for the buyer's budget and clear answers on the project's legal status.
+
+      Two common failure points deserve attention. First, slow follow-up: a prospect who enquires on a weekend and hears nothing until midweek has often moved on to a competing project. Second, over-contact: when the same person is called by several brokers from different channels, the project looks disorganised before the buyer has even seen it. A single profile with a clear owner and a contact log solves both problems, and it gives marketing an honest view of which sources actually lead to reservations rather than just enquiries.
+
+      ## Stages 3 and 4: reservation, deposit and contract
+
+      This is when buyers are most anxious because they are transferring money. Any mistake on unit, price or policy destroys trust instantly.
+
+      | Touchpoint | Buyer needs | Developer must ensure |
+      |---|---|---|
+      | Choosing a unit | Confidence it is truly available | Real-time inventory |
+      | Paying the booking fee | Confirmation of receipt | Automatic receipt and notification |
+      | Deposit agreement | Clear terms and policy | Policy valid at the time of the deal |
+      | Submitting documents | One list, submitted once | Standard checklist, completeness tracking |
+      | Sale contract | Clear appointment, correct details | Booking data flows straight into the contract |
+
+      Data captured at booking should flow into the contract without re-entry. See our guide to the [real estate booking process](/en/insights/real-estate-booking-process).
+
+      ## Stage 5: the long wait that is easy to neglect
+
+      After signing, many developers treat the sale as done. For the buyer, this is the longest and most worrying stage: a lot of money paid, no home yet.
+
+      - **Proactive payment communication**: reminders before due dates, instant confirmation on receipt, statements on request. See [managing buyer payment schedules](/en/insights/property-buyer-payment-schedule).
+      - **Regular construction updates** with photos, milestones and honest explanations of any changes.
+      - **A request channel with response commitments**, where each request has an ID, an owner and a status the buyer can check.
+      - **Controlled profile changes** such as co-owner updates, transfers and contact changes.
+
+      For example, a hypothetical developer that sends quarterly progress updates and answers requests within its stated time finds that simply knowing who is handling their case removes many escalations to leadership.
+
+      ## Stage 6: handover and transition to operations
+
+      Handover is the final moment that matters in the sales journey and the start of a long relationship with building management.
+
+      1. Send a handover notice with the remaining balance and the documents to bring.
+      2. Schedule time slots to avoid crowds.
+      3. Inspect the unit with a checklist, logging defects with photos and fix deadlines.
+      4. Sign the handover record, hand over keys, manuals and house rules.
+      5. Transfer the resident profile into the building operations system.
+
+      What follows is covered in [property operations after handover](/en/insights/property-management-after-handover).
+
+      ## Data and systems that connect the stages
+
+      A seamless journey needs seamless data: a single customer profile from prospect to resident, deals linked to units with the full history of booking, deposit, contract, payments and changes, an interaction timeline visible by role, and tracked requests with categories, owners and deadlines. Platforms such as [LandBase](/en/products/landbase) keep customers, inventory, bookings, contracts and payments in one record, so staff at any stage see the full context before replying.
+
+      ## Measuring experience stage by stage
+
+      | Stage | Suggested measure |
+      |---|---|
+      | Interest | Time from enquiry to first contact |
+      | Consultation | Conversion from visit to reservation by channel |
+      | Deposit and contract | Documents returned, time from deposit to signing |
+      | Construction wait | Overdue open requests, average response time |
+      | Handover | Defects logged per unit, time to fix |
+
+      ## Frequently asked questions
+
+      ### Who should own the journey map?
+
+      One overall owner, usually in sales or customer service, with a named owner for each stage from the responsible department.
+
+      ### Are agencies part of the journey?
+
+      Yes. For buyers who come through agencies, the broker is the face of the project early on. Define when the buyer is handed to the developer and which data is shared.
+
+      ### Do we need a customer app?
+
+      Not at first. Unified internal data matters more; a portal for balances, progress and requests can follow.
+
+      ### How often should the journey map be reviewed?
+
+      Review it after every sales phase and every handover wave. Complaints, overdue requests and repeated questions are the best signals of where the map, or the process behind it, needs to change.
+
+      ## Next steps
+
+      Run a cross-department workshop to map your current journey and mark every point where buyers wait or repeat information. To see how those stages can be connected in one system, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-project-launch
+  category: real-estate-technology
+  date: "2026-04-09"
+  sort: 182
+  cover: /images/blog/real-estate-project-launch.webp
+  coverIcon: CalendarCheck
+  vi:
+    slug: chuan-bi-mo-ban-du-an
+    title: "Chuẩn bị mở bán dự án bất động sản: dữ liệu, quy trình và hệ thống sẵn sàng"
+    seoTitle: "Chuẩn bị mở bán dự án bất động sản: checklist"
+    seoDescription: "Checklist chuẩn bị mở bán dự án bất động sản: điều kiện pháp lý, dữ liệu giỏ hàng, bảng giá, chính sách, đại lý, diễn tập hệ thống và vận hành ngày mở bán."
+    summary: "Ngày mở bán chỉ suôn sẻ khi dữ liệu, quy trình và hệ thống đã được chuẩn bị từ nhiều tuần trước. Bài viết đưa ra checklist theo từng hạng mục và kịch bản cho ngày sự kiện."
+    tags: "Mở bán dự án, Bất động sản, Giỏ hàng, Đại lý phân phối, LandBase"
+    figure:
+      type: steps
+      title: "6 bước chuẩn bị mở bán dự án bất động sản"
+      alt: "Sơ đồ 6 bước chuẩn bị mở bán dự án bất động sản: pháp lý, dữ liệu sản phẩm, bảng giá, kênh phân phối, diễn tập và ngày mở bán"
+      caption: "Mỗi bước nên có người chịu trách nhiệm và tiêu chí hoàn thành trước khi chốt ngày mở bán."
+      items:
+        - { title: "Pháp lý, điều kiện bán", text: "Xác nhận dự án đủ điều kiện kinh doanh theo quy định hiện hành" }
+        - { title: "Dữ liệu sản phẩm", text: "Danh mục căn, diện tích, hướng, tầng, trạng thái được kiểm duyệt" }
+        - { title: "Bảng giá, chính sách", text: "Giá từng căn, chiết khấu, phương thức thanh toán, có phiên bản" }
+        - { title: "Kênh phân phối", text: "Ký hợp đồng đại lý, phân bổ giỏ hàng, cấp tài khoản, đào tạo" }
+        - { title: "Diễn tập", text: "Chạy thử booking, thu tiền, khóa căn, báo cáo với dữ liệu giả" }
+        - { title: "Ngày mở bán", text: "Điều phối giỏ hàng, xác nhận giao dịch, xử lý ngoại lệ tại chỗ" }
+    body: |
+      Một sự kiện mở bán có thể được chuẩn bị nhiều tháng, nhưng thành bại thường được quyết định trong vài giờ: căn bị bán trùng, bảng giá trên màn hình khác bảng giá trong hợp đồng, đại lý không đăng nhập được, kế toán không kịp xác nhận tiền. **Chuẩn bị mở bán dự án bất động sản** vì thế không chỉ là chuyện truyền thông và sân khấu, mà là chuẩn bị dữ liệu, quy trình và hệ thống ở mức chi tiết.
+
+      Bài viết đưa ra một checklist theo 6 hạng mục, cùng kịch bản vận hành cho ngày mở bán và những việc cần làm ngay sau sự kiện.
+
+      ![Sơ đồ 6 bước chuẩn bị mở bán dự án bất động sản từ pháp lý đến ngày mở bán](/images/blog/real-estate-project-launch-vi.webp)
+
+      ## 1. Pháp lý và điều kiện mở bán
+
+      Trước mọi hoạt động bán hàng, bộ phận pháp lý cần xác nhận dự án đã đủ điều kiện kinh doanh theo quy định hiện hành, và những loại giao dịch nào được phép ở thời điểm đó. Kết quả nên được ghi thành một văn bản nội bộ ngắn, trả lời rõ:
+
+      - Được phép nhận loại tiền nào (giữ chỗ, đặt cọc, thanh toán theo hợp đồng) và với điều kiện gì.
+      - Mẫu thỏa thuận và hợp đồng nào đã được duyệt để sử dụng.
+      - Các thông tin bắt buộc phải công bố cho khách hàng.
+      - Những điều đại lý không được cam kết với khách.
+
+      Vì quy định có thể thay đổi, hãy để chuyên gia pháp lý rà soát lại ngay trước ngày mở bán thay vì dùng kết luận cũ.
+
+      ## 2. Dữ liệu sản phẩm: nền móng của giỏ hàng
+
+      Giỏ hàng sai là nguồn gốc của hầu hết sự cố ngày mở bán. Mỗi căn cần một bản ghi duy nhất với các thuộc tính đã được đối chiếu với hồ sơ thiết kế:
+
+      | Thuộc tính | Lưu ý khi kiểm tra |
+      |---|---|
+      | Mã căn | Quy tắc đặt mã thống nhất giữa bản vẽ, bảng giá, hợp đồng |
+      | Diện tích | Phân biệt rõ loại diện tích dùng để tính giá |
+      | Tầng, hướng, view | Thống nhất cách gọi, tránh mô tả chủ quan |
+      | Loại sản phẩm | Số phòng ngủ, căn góc, căn có sân vườn |
+      | Trạng thái | Chưa mở bán, đang mở bán, giữ chỗ, đã cọc, khóa nội bộ |
+
+      Hãy để một người ngoài nhóm nhập liệu kiểm tra chéo ngẫu nhiên một số căn so với bản vẽ. Quy tắc trạng thái và phân bổ được bàn kỹ hơn trong bài [quản lý giỏ hàng bất động sản](/vi/kien-thuc/quan-ly-gio-hang-bat-dong-san).
+
+      ## 3. Bảng giá và chính sách bán hàng
+
+      Bảng giá phải được ban hành dưới dạng phiên bản có hiệu lực, không phải một file gửi qua tin nhắn. Kèm theo đó là chính sách bán hàng gồm chiết khấu, phương thức thanh toán, quà tặng và điều kiện áp dụng.
+
+      - Mỗi phiên bản có người lập, người duyệt và thời điểm hiệu lực.
+      - Hệ thống chỉ cho phép tạo giao dịch theo phiên bản đang hiệu lực.
+      - Các ưu đãi đặc biệt cho khách tại sự kiện có quy tắc rõ ràng và số lượng giới hạn.
+      - Chuẩn bị sẵn bảng tính dòng tiền cho từng phương thức thanh toán để nhân viên tư vấn nhất quán.
+
+      Cách thiết kế chính sách được phân tích sâu hơn trong bài [quản lý chính sách bán hàng bất động sản](/vi/kien-thuc/quan-ly-chinh-sach-ban-hang-bat-dong-san).
+
+      ## 4. Kênh phân phối và con người
+
+      Với dự án bán qua đại lý, phần chuẩn bị kênh thường bị dồn vào tuần cuối. Hãy hoàn thành sớm:
+
+      1. Ký hợp đồng hợp tác, có phụ lục về chính sách hoa hồng và quy tắc ghi nhận khách.
+      2. Phân bổ giỏ hàng theo đại lý nếu có, hoặc quy định rõ cơ chế giỏ hàng chung.
+      3. Cấp tài khoản hệ thống cho từng nhân viên môi giới, phân quyền chỉ xem phần được phép.
+      4. Tổ chức buổi đào tạo sản phẩm, chính sách và thao tác hệ thống, có bài kiểm tra ngắn.
+      5. Đăng ký khách hàng tiềm năng trước sự kiện để kiểm tra trùng.
+
+      Ở phía nội bộ, cần chỉ định rõ người điều phối giỏ hàng, người xác nhận tiền, người duyệt ngoại lệ và đội hỗ trợ kỹ thuật trực tại sự kiện.
+
+      ## 5. Diễn tập: bước hay bị bỏ qua nhất
+
+      Diễn tập là chạy toàn bộ quy trình với dữ liệu giả và đúng những người sẽ làm việc trong ngày mở bán. Kịch bản nên gồm:
+
+      - Hai đại lý cùng chọn một căn trong vài giây: hệ thống khóa thế nào, ai được ưu tiên.
+      - Khách chuyển khoản nhưng nội dung sai: kế toán đối chiếu và xác nhận ra sao.
+      - Khách muốn đổi căn sau khi giữ chỗ: ai duyệt, giỏ hàng cập nhật thế nào.
+      - Mất kết nối mạng tại hội trường: phương án dự phòng là gì.
+      - Nhiều người truy cập cùng lúc: hệ thống có đáp ứng không.
+
+      Sau diễn tập, ghi lại lỗi phát hiện, người sửa và hạn hoàn thành. Chỉ chốt ngày mở bán khi các lỗi nghiêm trọng đã đóng.
+
+      ## 6. Vận hành trong ngày mở bán
+
+      Ngày mở bán cần một "phòng điều phối" với màn hình giỏ hàng theo thời gian thực và quy trình xử lý ngoại lệ:
+
+      | Vai trò | Nhiệm vụ chính |
+      |---|---|
+      | Điều phối giỏ hàng | Theo dõi trạng thái, mở hoặc khóa căn theo kịch bản |
+      | Xác nhận tài chính | Đối chiếu tiền giữ chỗ, xác nhận trên hệ thống |
+      | Pháp lý tại chỗ | Giải đáp điều khoản, duyệt thay đổi mẫu |
+      | Hỗ trợ đại lý | Xử lý đăng nhập, thao tác, trùng khách |
+      | Ban lãnh đạo | Quyết định chính sách bổ sung nếu cần |
+
+      Mỗi quyết định ngoại lệ trong ngày cần được ghi lại trên hệ thống, kể cả quyết định bằng lời, để hôm sau không ai phải đi tìm lại.
+
+      ## Sự cố thường gặp và nguyên nhân gốc
+
+      | Triệu chứng trong ngày mở bán | Nguyên nhân thường gặp | Cách phòng ngừa |
+      |---|---|---|
+      | Một căn bán cho hai khách | Cập nhật trạng thái thủ công trên nhiều file | Một giỏ hàng duy nhất, hệ thống tự khóa căn |
+      | Tranh cãi giá khi ký | Bảng giá cũ vẫn lưu hành | Bảng giá có phiên bản, giao dịch gắn phiên bản hiệu lực |
+      | Đại lý không đăng nhập được | Tài khoản tạo sát ngày | Cấp và thử tài khoản ngay trong buổi đào tạo |
+      | Tiền chưa xác nhận dồn ứ | Nội dung chuyển khoản không chuẩn | Quy định cú pháp chuyển khoản, bàn tài chính tại chỗ |
+
+      Phần lớn sự cố không nằm ở công nghệ mà ở việc chuẩn bị bị dồn vào những ngày cuối. Nguyên tắc hữu ích: mọi việc sẽ diễn ra trong ngày mở bán nên đã được làm thử ít nhất một lần, với đúng người và đúng công cụ.
+
+      ## Sau mở bán: 72 giờ đầu tiên
+
+      Những ngày ngay sau sự kiện quyết định chất lượng dữ liệu cho cả dự án:
+
+      - Đối chiếu toàn bộ giao dịch với tiền đã nhận, xử lý các khoản chưa xác định.
+      - Hoàn tất hồ sơ khách hàng còn thiếu, hẹn lịch ký thỏa thuận đặt cọc.
+      - Gửi xác nhận chính thức cho khách và bảng kê sơ bộ cho đại lý.
+      - Họp rút kinh nghiệm, cập nhật checklist cho đợt bán sau.
+
+      Khi giỏ hàng, bảng giá, booking và đại lý cùng nằm trên một nền tảng như [LandBase](/vi/san-pham/landbase), các bước đối chiếu này nhẹ hơn nhiều so với việc gom file từ nhiều nguồn.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên bắt đầu chuẩn bị hệ thống trước ngày mở bán bao lâu?
+
+      Không có con số chung. Nguyên tắc là đủ thời gian để nhập và kiểm tra dữ liệu, đào tạo đại lý và tổ chức ít nhất một buổi diễn tập đầy đủ, sau đó còn thời gian sửa lỗi.
+
+      ### Có nên cho đại lý tự giữ chỗ trên hệ thống không?
+
+      Có thể, nếu quy tắc khóa căn, thời hạn giữ chỗ và kiểm tra trùng khách đã rõ ràng. Nhiều chủ đầu tư chọn cho đại lý gửi yêu cầu và để điều phối viên xác nhận.
+
+      ### Làm gì nếu hệ thống gặp sự cố trong sự kiện?
+
+      Chuẩn bị sẵn phương án dự phòng đã diễn tập: danh sách căn in sẵn, quy trình ghi nhận thủ công có đánh số và người chịu trách nhiệm nhập lại ngay khi hệ thống phục hồi.
+
+      ## Bước tiếp theo
+
+      Hãy dùng 6 hạng mục trên làm khung, giao người phụ trách và tiêu chí hoàn thành cho từng mục. Nếu bạn đang chuẩn bị một đợt mở bán và muốn đánh giá mức sẵn sàng của hệ thống, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-project-launch
+    title: "Preparing a real estate project launch: data, process and systems"
+    seoTitle: "Real estate project launch preparation checklist"
+    seoDescription: "A real estate project launch checklist: sales eligibility, unit data, price lists, policies, agencies, system rehearsal and how to run the launch day itself."
+    summary: "Launch day only runs smoothly when data, process and systems were prepared weeks before. This article gives a checklist by workstream and a playbook for the day itself."
+    tags: "Project launch, Real estate, Unit inventory, Agency sales, LandBase"
+    figure:
+      type: steps
+      title: "Six steps to prepare a real estate project launch"
+      alt: "Six-step diagram for preparing a real estate project launch: eligibility, unit data, pricing, channels, rehearsal and launch day"
+      caption: "Each step needs an owner and completion criteria before the launch date is confirmed."
+      items:
+        - { title: "Sales eligibility", text: "Confirm the project may be sold under current regulations" }
+        - { title: "Unit data", text: "Unit list, areas, orientation, floor and status, verified" }
+        - { title: "Pricing and policy", text: "Unit prices, discounts, payment plans, all versioned" }
+        - { title: "Sales channels", text: "Agency contracts, inventory allocation, accounts and training" }
+        - { title: "Rehearsal", text: "Test booking, payment, unit locking and reports with dummy data" }
+        - { title: "Launch day", text: "Coordinate inventory, confirm deals, resolve exceptions on site" }
+    body: |
+      A launch event may take months to prepare, yet success is often decided in a few hours: a unit sold twice, a price on screen that differs from the contract, agencies unable to log in, finance unable to confirm payments in time. **Preparing a real estate project launch** is therefore not only about marketing and staging; it is about getting data, process and systems right in detail.
+
+      This article provides a checklist across six workstreams, plus a playbook for launch day and the critical days that follow.
+
+      ![Six-step diagram for preparing a real estate project launch from eligibility to launch day](/images/blog/real-estate-project-launch-en.webp)
+
+      ## 1. Legal readiness and sales eligibility
+
+      Before any sales activity, legal should confirm the project meets the conditions to be sold under current regulations and which transaction types are allowed at that point. Capture the conclusion in a short internal memo that answers:
+
+      - Which payments may be accepted (booking fee, deposit, contract instalments) and under what conditions.
+      - Which agreement and contract templates are approved.
+      - What information must be disclosed to buyers.
+      - What agencies must not promise.
+
+      Because rules change, have a legal specialist review this again just before launch rather than relying on an old conclusion.
+
+      ## 2. Unit data: the foundation of inventory
+
+      Wrong inventory data causes most launch-day incidents. Each unit needs one record whose attributes are checked against design documents:
+
+      | Attribute | What to check |
+      |---|---|
+      | Unit code | Same convention across drawings, price list and contract |
+      | Area | Clear definition of the area used for pricing |
+      | Floor, orientation, view | Consistent naming, no subjective descriptions |
+      | Product type | Bedrooms, corner unit, garden unit |
+      | Status | Not released, released, reserved, deposited, internal hold |
+
+      Ask someone outside the data entry team to spot-check a sample of units against the drawings. Status and allocation rules are covered in [real estate inventory management](/en/insights/real-estate-inventory-management).
+
+      ## 3. Price lists and sales policies
+
+      Issue the price list as a versioned, effective document, not a file passed around in chat. Pair it with the sales policy: discounts, payment plans, gifts and conditions.
+
+      - Each version has a preparer, an approver and an effective time.
+      - The system only allows deals under the active version.
+      - Launch-day incentives have clear rules and limited quantities.
+      - Prepare cash-flow illustrations for each payment plan so advisers stay consistent.
+
+      Policy design is explored further in [managing sales policies for property projects](/en/insights/real-estate-sales-policy-management).
+
+      ## 4. Channels and people
+
+      Channel preparation is often squeezed into the final week. Finish it early: sign agency agreements with commission and buyer-registration appendices, allocate inventory by agency or define shared-pool rules, issue system accounts with role-based visibility, run product, policy and system training with a short test, and pre-register prospects to check duplicates.
+
+      Internally, name the inventory coordinator, the payment confirmer, the exception approver and the technical support team on site.
+
+      ## 5. Rehearsal: the most skipped step
+
+      A rehearsal runs the full process with dummy data and the actual people who will work on the day. Scenarios should include:
+
+      - Two agencies select the same unit within seconds: how the lock works and who wins.
+      - A buyer transfers money with the wrong reference: how finance matches and confirms it.
+      - A buyer wants to swap units after reserving: who approves and how inventory updates.
+      - The venue loses its internet connection: what the fallback is.
+      - Many users log in at once: whether the system copes.
+
+      Log every issue with an owner and a due date. Only confirm the launch date once critical issues are closed.
+
+      ## 6. Running launch day
+
+      Launch day needs a control room with a real-time inventory screen and an exception process:
+
+      | Role | Main duty |
+      |---|---|
+      | Inventory coordinator | Monitor status, release or lock units per plan |
+      | Payment confirmer | Match booking fees and confirm in the system |
+      | On-site legal | Answer contract questions, approve template changes |
+      | Agency support | Logins, usage, duplicate buyers |
+      | Leadership | Decide on additional incentives if needed |
+
+      Record every exception decision in the system, including verbal ones, so nobody has to reconstruct them the next day.
+
+      ## Common launch-day failures and their root causes
+
+      | Symptom on the day | Usual root cause | Prevention |
+      |---|---|---|
+      | Same unit sold twice | Manual status updates in several files | One live inventory with system-enforced locks |
+      | Price disputes at signing | Old price list still circulating | Versioned price lists, deals bound to the active version |
+      | Agencies cannot log in | Accounts created the night before | Accounts issued and tested during training |
+      | Unconfirmed payments pile up | Transfer references not standardised | Fixed reference format, finance desk on site |
+      | Lost exception decisions | Approvals given verbally | Exceptions recorded in the system with approver |
+
+      Most of these failures are not technical. They come from preparation that was left until the final days, which is why the rehearsal step matters so much. A useful rule is that anything that will happen on launch day should have happened at least once before, with the same people and the same tools.
+
+      ## After launch: the first 72 hours
+
+      The days right after the event decide data quality for the whole project. Reconcile every deal with funds received, complete missing buyer documents, schedule deposit agreement signings, send official confirmations to buyers and preliminary statements to agencies, and hold a review to update the checklist for the next phase. With inventory, pricing, booking and agencies on one platform such as [LandBase](/en/products/landbase), this reconciliation is far lighter than merging files from several sources.
+
+      ## Frequently asked questions
+
+      ### How early should system preparation start?
+
+      There is no universal number. Allow enough time to load and verify data, train agencies and hold at least one full rehearsal, with time left to fix what it reveals.
+
+      ### Should agencies reserve units directly in the system?
+
+      They can, if unit locking, reservation expiry and duplicate checks are clear. Many developers let agencies submit requests that a coordinator confirms.
+
+      ### What if the system fails during the event?
+
+      Have a rehearsed fallback: printed unit lists, a numbered manual log and a named person to enter records as soon as the system recovers.
+
+      ## Next steps
+
+      Use the six workstreams above as your framework and assign an owner and completion criteria to each. If you are preparing a launch and want to assess system readiness, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+- type: post
+  postKind: knowledge
+  key: blog-warehouse-management-system
+  category: enterprise-technology
+  date: "2026-04-12"
+  sort: 183
+  cover: /images/blog/warehouse-management-system.webp
+  coverIcon: Warehouse
+  vi:
+    slug: phan-mem-quan-ly-kho-wms
+    title: "Phần mềm quản lý kho (WMS): vị trí, nhập xuất và kiểm kê trong vận hành thực tế"
+    seoTitle: "Phần mềm quản lý kho WMS: vị trí, nhập xuất, kiểm kê"
+    seoDescription: "Phần mềm quản lý kho WMS giúp quản lý vị trí, nhận hàng, cất hàng, lấy hàng, xuất kho và kiểm kê theo vị trí. Hướng dẫn thiết kế và triển khai từng bước."
+    summary: "WMS quản lý hàng ở cấp vị trí và thao tác trong kho, khác với tồn kho trên ERP. Bài viết giải thích mã hóa vị trí, quy trình nhập, lấy hàng, xuất và kiểm kê bằng mã vạch."
+    tags: "WMS, Quản lý kho, Kiểm kê, Mã vạch, Logistics"
+    figure:
+      type: steps
+      title: "Luồng vận hành cốt lõi trong phần mềm quản lý kho WMS"
+      alt: "Sơ đồ luồng vận hành WMS: nhận hàng, kiểm tra và dán nhãn, cất vào vị trí, lấy hàng, đóng gói xuất kho và kiểm kê theo vị trí"
+      caption: "Mỗi bước đều được xác nhận bằng quét mã, để tồn kho trên hệ thống luôn khớp với vị trí thực tế."
+      items:
+        - { title: "Nhận hàng", text: "Đối chiếu với đơn mua hoặc thông báo giao hàng, ghi nhận chênh lệch" }
+        - { title: "Kiểm tra, dán nhãn", text: "Kiểm chất lượng, gắn mã lô, hạn dùng, in nhãn pallet hoặc thùng" }
+        - { title: "Cất hàng", text: "Hệ thống gợi ý vị trí, nhân viên quét vị trí để xác nhận" }
+        - { title: "Lấy hàng", text: "Danh sách lấy theo tuyến, ưu tiên lô theo FIFO hoặc FEFO" }
+        - { title: "Đóng gói, xuất", text: "Kiểm đếm lần cuối, đóng gói, bàn giao cho vận chuyển" }
+        - { title: "Kiểm kê vị trí", text: "Kiểm kê luân phiên theo khu, xử lý chênh lệch có phê duyệt" }
+    body: |
+      Khi kho chỉ có vài trăm mã hàng và một thủ kho, sổ sách hay một bảng tính là đủ. Nhưng khi kho mở rộng lên hàng nghìn mã, nhiều lô, nhiều kệ và ca làm việc, câu hỏi không còn là "còn bao nhiêu hàng" mà là "hàng đang nằm chính xác ở đâu, lô nào cần xuất trước". Đó là lúc doanh nghiệp cần **phần mềm quản lý kho (WMS)**.
+
+      Bài viết này tập trung vào vận hành bên trong kho: mã hóa vị trí, nhận và cất hàng, lấy hàng, xuất kho và kiểm kê theo vị trí. Phần quản lý mức tồn, cảnh báo và kế hoạch mua thuộc về ERP và được trình bày trong bài [quản lý tồn kho bằng ERP](/vi/kien-thuc/quan-ly-ton-kho-bang-erp).
+
+      ![Sơ đồ luồng vận hành phần mềm quản lý kho WMS từ nhận hàng, cất hàng, lấy hàng đến kiểm kê](/images/blog/warehouse-management-system-vi.webp)
+
+      ## WMS khác gì quản lý tồn kho trong ERP
+
+      Hai hệ thống bổ sung cho nhau chứ không thay thế nhau:
+
+      | Khía cạnh | Tồn kho trong ERP | WMS |
+      |---|---|---|
+      | Câu hỏi chính | Có bao nhiêu, giá trị bao nhiêu | Nằm ở đâu, ai thao tác, khi nào |
+      | Mức chi tiết | Kho, mã hàng, có thể theo lô | Vị trí kệ, pallet, thùng, lô, hạn dùng |
+      | Người dùng | Kế toán, mua hàng, kế hoạch | Thủ kho, nhân viên kho, giám sát ca |
+      | Thiết bị | Máy tính văn phòng | Máy quét cầm tay, máy in nhãn, máy tính bảng |
+      | Kết quả | Báo cáo tồn, giá vốn | Năng suất, độ chính xác, thời gian xử lý đơn |
+
+      Nguyên tắc tích hợp phổ biến: ERP phát lệnh nhập, xuất; WMS thực hiện và trả kết quả thực tế về ERP. Như vậy kế toán vẫn có số liệu chuẩn, còn kho được tối ưu thao tác.
+
+      ## Mã hóa vị trí: việc phải làm trước tiên
+
+      Không có hệ thống vị trí rõ ràng, WMS chỉ là một bảng tính đắt tiền. Một quy tắc mã vị trí phổ biến gồm: khu, dãy, kệ, tầng, ô. Ví dụ "A-03-05-2-B" nghĩa là khu A, dãy 3, kệ 5, tầng 2, ô B.
+
+      Khi thiết kế, cần quyết định:
+
+      - **Loại vị trí**: kệ pallet, kệ hàng lẻ, khu hàng cồng kềnh, khu chờ kiểm, khu hàng lỗi, khu chờ xuất.
+      - **Sức chứa**: theo số pallet, thể tích hoặc trọng lượng, để hệ thống không gợi ý cất quá tải.
+      - **Quy tắc hàng hóa**: vị trí cố định cho hàng bán chạy gần khu xuất, vị trí linh hoạt cho hàng còn lại.
+      - **Nhãn vật lý**: mỗi vị trí có nhãn mã vạch hoặc QR dán ở độ cao dễ quét.
+
+      Đầu tư thời gian vào bước này giúp mọi thao tác sau đó đều có thể xác nhận bằng một lần quét.
+
+      ## Nhận hàng và cất hàng
+
+      Quy trình nhận hàng tốt giúp phát hiện sai lệch ngay tại cửa kho, trước khi hàng đi vào kệ:
+
+      1. Đối chiếu hàng thực nhận với đơn mua hoặc thông báo giao hàng của nhà cung cấp.
+      2. Ghi nhận thiếu, thừa, hư hỏng kèm ảnh chụp ngay trên máy quét.
+      3. Gắn thông tin lô, ngày sản xuất, hạn dùng nếu mặt hàng cần theo dõi.
+      4. In nhãn cho pallet hoặc thùng, chuyển hàng cần kiểm tra chất lượng vào khu chờ kiểm.
+      5. Hệ thống gợi ý vị trí cất theo quy tắc; nhân viên quét mã vị trí để xác nhận đã cất đúng.
+
+      Ví dụ, một kho phân phối giả định trước đây để hàng ở khu tập kết đến cuối ca mới cất. Sau khi yêu cầu quét xác nhận vị trí cho từng pallet, hàng "đã nhập nhưng không tìm thấy" gần như biến mất.
+
+      ## Lấy hàng và xuất kho
+
+      Lấy hàng thường chiếm phần lớn thời gian lao động trong kho, nên đây là nơi WMS tạo ra nhiều giá trị nhất.
+
+      - **Chiến lược lấy hàng**: theo từng đơn cho đơn lớn; gom nhiều đơn rồi chia lại cho đơn lẻ nhiều dòng; theo khu khi kho rộng và có nhiều nhân viên.
+      - **Quy tắc chọn lô**: FIFO (nhập trước xuất trước) cho hàng thông thường, FEFO (hết hạn trước xuất trước) cho hàng có hạn dùng.
+      - **Tuyến đường lấy hàng**: danh sách sắp xếp theo thứ tự vị trí để giảm quãng đường đi bộ.
+      - **Xác nhận bằng quét**: quét vị trí, quét hàng, nhập số lượng; hệ thống cảnh báo ngay nếu sai mã hoặc sai lô.
+
+      Sau khi lấy, hàng được kiểm đếm lần cuối, đóng gói, in phiếu và bàn giao cho đơn vị vận chuyển. Thông tin xuất kho nên đẩy ngay sang hệ thống vận tải để điều phối xe, như trình bày trong bài [quản lý vận tải logistics](/vi/kien-thuc/quan-ly-van-tai-logistics).
+
+      ## Kiểm kê theo vị trí thay vì đóng kho
+
+      Kiểm kê toàn bộ cuối năm thường buộc kho phải ngừng hoạt động. WMS cho phép chuyển sang kiểm kê luân phiên theo vị trí:
+
+      - Chia kho thành các khu, lên lịch kiểm mỗi khu theo tần suất phù hợp; khu có hàng giá trị cao hoặc luân chuyển nhanh kiểm thường xuyên hơn.
+      - Nhân viên kiểm kê không nhìn thấy số tồn trên hệ thống để tránh "đếm cho khớp".
+      - Chênh lệch vượt ngưỡng phải đếm lại bởi người khác trước khi điều chỉnh.
+      - Mọi điều chỉnh tồn có lý do, người duyệt và được đồng bộ về ERP.
+
+      Phân tích nguyên nhân chênh lệch theo vị trí, theo người thao tác và theo loại nghiệp vụ giúp sửa gốc rễ, thay vì chỉ điều chỉnh số.
+
+      ## Thiết bị, nhãn và con người tại kho
+
+      Phần mềm không tự thay đổi cách kho vận hành, đội ngũ trực tiếp mới làm được điều đó. Một vài quyết định thực tế giúp việc áp dụng dễ hơn nhiều:
+
+      - **Chọn thiết bị phù hợp môi trường**: kho lạnh, khu nhiều bụi, ca dài cần máy quét bền, pin đủ một ca và có máy dự phòng.
+      - **Chuẩn hóa nhãn**: một mẫu cho vị trí, một cho pallet, một cho thùng, in trên chất liệu chịu được va chạm.
+      - **Màn hình thao tác một tay**: nút lớn, ít phải gõ, âm báo lỗi rõ ràng.
+      - **Đào tạo theo nhiệm vụ**: người nhận hàng chỉ cần học nhận và cất; người lấy hàng chỉ cần học lấy và xác nhận.
+
+      ## Chỉ số vận hành kho nên theo dõi
+
+      | Chỉ số | Ý nghĩa |
+      |---|---|
+      | Độ chính xác tồn theo vị trí | Số vị trí kiểm kê khớp trên tổng số vị trí đã kiểm |
+      | Thời gian từ nhận đến cất | Hàng nằm ở khu tập kết bao lâu |
+      | Năng suất lấy hàng | Số dòng lấy mỗi giờ công |
+      | Tỷ lệ đơn xuất đúng | Đơn không bị phản hồi thiếu, sai hàng |
+      | Thời gian xử lý đơn | Từ khi nhận lệnh xuất đến khi bàn giao |
+
+      ## Lộ trình triển khai WMS
+
+      - **Bước 1**: chuẩn hóa danh mục hàng, đơn vị tính, mã vạch sản phẩm. Xem thêm về [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc).
+      - **Bước 2**: thiết kế và dán nhãn vị trí, thử nghiệm ở một khu.
+      - **Bước 3**: triển khai nhận và cất hàng, sau đó lấy hàng và xuất.
+      - **Bước 4**: kiểm kê toàn bộ một lần để chốt tồn đầu theo vị trí, rồi chuyển sang kiểm kê luân phiên.
+      - **Bước 5**: tích hợp với ERP, hệ thống bán hàng và vận tải.
+
+      Doanh nghiệp logistics có thể kết hợp WMS với [CrmLogistics](/vi/san-pham/crmlogistics) để khách hàng theo dõi được tình trạng đơn từ kho đến điểm giao.
+
+      ## Câu hỏi thường gặp
+
+      ### Kho nhỏ có cần WMS không?
+
+      Không phải lúc nào cũng cần. Khi số mã hàng, số lô và số nhân viên tăng đến mức thường xuyên tìm không thấy hàng hoặc xuất sai lô, đó là tín hiệu nên đầu tư.
+
+      ### Có bắt buộc dùng máy quét chuyên dụng không?
+
+      Không bắt buộc. Điện thoại có camera có thể dùng cho kho nhỏ, nhưng máy quét chuyên dụng bền hơn và quét nhanh hơn trong môi trường nhiều thao tác.
+
+      ### WMS có thay thế phần mềm kế toán kho không?
+
+      Không. WMS quản lý thao tác và vị trí; giá trị tồn kho và giá vốn vẫn do ERP hoặc phần mềm kế toán đảm nhận.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc vẽ sơ đồ kho hiện tại, đặt quy tắc mã vị trí và thử nghiệm ở một khu. Nếu bạn cần đánh giá nên dùng WMS độc lập hay tích hợp vào hệ thống hiện có, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: warehouse-management-system
+    title: "Warehouse management systems: locations, inbound, outbound and stock counts"
+    seoTitle: "Warehouse management system: locations and counts"
+    seoDescription: "A warehouse management system tracks locations, receiving, putaway, picking, shipping and location-based counts. A practical guide to design and rollout."
+    summary: "A WMS manages stock at location level and the work inside the warehouse, unlike ERP inventory. Learn location coding, receiving, picking, shipping and barcode-based counts."
+    tags: "WMS, Warehouse management, Stock count, Barcode, Logistics"
+    figure:
+      type: steps
+      title: "Core operating flow in a warehouse management system"
+      alt: "WMS flow diagram: receiving, inspection and labelling, putaway, picking, packing and shipping, and location-based stock counts"
+      caption: "Every step is confirmed by a scan, so system stock always matches the physical location."
+      items:
+        - { title: "Receive", text: "Match against purchase order or advance notice, record differences" }
+        - { title: "Inspect and label", text: "Check quality, record lot and expiry, print pallet or carton labels" }
+        - { title: "Put away", text: "System suggests a location, the operator scans it to confirm" }
+        - { title: "Pick", text: "Route-ordered pick lists, lots chosen by FIFO or FEFO" }
+        - { title: "Pack and ship", text: "Final count, packing, handover to the carrier" }
+        - { title: "Count by location", text: "Rolling counts by zone, approved adjustments for differences" }
+    body: |
+      With a few hundred items and one storekeeper, a ledger or spreadsheet is enough. Once a warehouse grows to thousands of items, many lots, many racks and several shifts, the question is no longer "how much do we have" but "exactly where is it, and which lot should go first". That is when a company needs a **warehouse management system (WMS)**.
+
+      This article focuses on work inside the warehouse: location coding, receiving and putaway, picking, shipping and location-based counting. Stock levels, alerts and purchasing belong to ERP and are covered in [inventory management with ERP](/en/insights/inventory-management-with-erp).
+
+      ![WMS operating flow diagram from receiving and putaway to picking, shipping and stock counts](/images/blog/warehouse-management-system-en.webp)
+
+      ## How a WMS differs from ERP inventory
+
+      | Aspect | ERP inventory | WMS |
+      |---|---|---|
+      | Main question | How much, worth how much | Where, who handled it, when |
+      | Detail | Warehouse, item, maybe lot | Rack location, pallet, carton, lot, expiry |
+      | Users | Finance, purchasing, planning | Storekeepers, operators, shift leads |
+      | Devices | Office computers | Handheld scanners, label printers, tablets |
+      | Outputs | Stock and cost reports | Productivity, accuracy, order cycle time |
+
+      A common integration principle: ERP issues receiving and shipping orders, the WMS executes them and returns actual results. Finance keeps clean numbers while the warehouse optimises its work.
+
+      ## Location coding comes first
+
+      Without a clear location scheme, a WMS is just an expensive spreadsheet. A typical code combines zone, aisle, rack, level and bin; "A-03-05-2-B" means zone A, aisle 3, rack 5, level 2, bin B. Decide on:
+
+      - **Location types**: pallet racking, shelving for loose items, bulky goods, quarantine, damaged goods, staging for dispatch.
+      - **Capacity** by pallets, volume or weight, so the system never suggests overloading.
+      - **Slotting rules**: fixed locations near dispatch for fast movers, dynamic locations for the rest.
+      - **Physical labels**: a barcode or QR label on every location at a scannable height.
+
+      Time invested here means every later action can be confirmed with a single scan.
+
+      ## Receiving and putaway
+
+      Good receiving catches errors at the dock, before goods reach the racks:
+
+      1. Match goods received against the purchase order or supplier notice.
+      2. Record shortages, overages and damage with photos on the scanner.
+      3. Capture lot, production date and expiry where needed.
+      4. Print pallet or carton labels and move goods that need inspection to quarantine.
+      5. The system suggests a putaway location; the operator scans it to confirm.
+
+      For example, a hypothetical distribution warehouse used to leave goods in staging until the end of the shift. Once every pallet required a location scan, stock that was "received but cannot be found" practically disappeared.
+
+      ## Picking and shipping
+
+      Picking usually consumes most labour time, so this is where a WMS adds the most value.
+
+      - **Picking strategy**: by order for large orders, batch picking then sorting for many small multi-line orders, zone picking for large sites with many operators.
+      - **Lot rules**: FIFO for general goods, FEFO (first expired, first out) for goods with expiry dates.
+      - **Pick routes** sorted by location sequence to cut walking distance.
+      - **Scan confirmation** of location, item and quantity, with instant warnings for wrong items or lots.
+
+      After picking, goods are checked, packed, documented and handed to the carrier. Dispatch data should flow straight into the transport system, as described in [transport management for logistics](/en/insights/transport-management-for-logistics).
+
+      ## Counting by location instead of shutting down
+
+      Annual wall-to-wall counts often force the warehouse to stop. A WMS enables rolling counts by location: zones are scheduled at a frequency that matches their value and velocity, counters do not see system quantities, differences above a threshold are recounted by someone else before adjustment, and every adjustment carries a reason and approver and syncs to ERP. Analysing differences by location, operator and transaction type fixes root causes rather than just numbers.
+
+      ## Devices, labels and the people on the floor
+
+      Software alone does not change how a warehouse works; the floor team does. A few practical decisions make adoption much easier:
+
+      - **Choose devices for the environment**: cold stores, dusty areas and long shifts call for rugged scanners with batteries that last a full shift, plus spares on charge.
+      - **Standardise labels**: one template for location labels, one for pallets and one for cartons, printed on material that survives handling.
+      - **Design screens for one hand**: large buttons, minimal typing, clear error sounds, because operators are often holding goods with the other hand.
+      - **Train by task, not by menu**: a receiver only needs to learn receiving and putaway; a picker only needs picking and confirmation.
+      - **Give shift leads a live view** of open tasks, operators and exceptions so they can rebalance work during the shift.
+
+      When the team sees that scanning removes searching and rework rather than adding steps, resistance fades quickly.
+
+      ## Warehouse metrics worth tracking
+
+      | Metric | Meaning |
+      |---|---|
+      | Location accuracy | Counted locations that match, over locations counted |
+      | Dock-to-stock time | How long goods sit in staging |
+      | Pick productivity | Lines picked per labour hour |
+      | Perfect orders | Orders shipped without shortage or wrong item |
+      | Order cycle time | From release to carrier handover |
+
+      ## A practical rollout path
+
+      - **Step 1**: clean item master data, units and product barcodes; see [master data governance](/en/insights/master-data-governance).
+      - **Step 2**: design and label locations, pilot one zone.
+      - **Step 3**: go live with receiving and putaway, then picking and shipping.
+      - **Step 4**: run one full count to set opening stock by location, then switch to rolling counts.
+      - **Step 5**: integrate with ERP, sales and transport systems.
+
+      Logistics providers can pair a WMS with [CrmLogistics](/en/products/crmlogistics) so customers can follow orders from the warehouse to the delivery point.
+
+      ## Frequently asked questions
+
+      ### Does a small warehouse need a WMS?
+
+      Not always. When items, lots and staff grow to the point where goods are regularly misplaced or the wrong lot ships, it is time to invest.
+
+      ### Are dedicated scanners required?
+
+      No. Camera phones can work in small warehouses, but dedicated scanners are tougher and faster in high-volume environments.
+
+      ### Does a WMS replace inventory accounting?
+
+      No. The WMS manages tasks and locations; stock valuation and cost of goods remain in ERP or accounting software.
+
+      ## Next steps
+
+      Start by drawing your current layout, defining a location code and piloting one zone. If you need to decide between a standalone WMS and extending your current systems, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-freight-quotation-management
+  category: enterprise-technology
+  date: "2026-04-15"
+  sort: 184
+  cover: /images/blog/freight-quotation-management.webp
+  coverIcon: Receipt
+  vi:
+    slug: quan-ly-bao-gia-cuoc-van-chuyen
+    title: "Quản lý báo giá cước vận chuyển cho doanh nghiệp logistics: nhanh, đúng, có lãi"
+    seoTitle: "Quản lý báo giá cước vận chuyển cho logistics"
+    seoDescription: "Quản lý báo giá cước vận chuyển: bảng giá mua và bán, phụ phí, hiệu lực, kiểm soát biên lợi nhuận, phê duyệt và chuyển báo giá thành đơn hàng trên một hệ thống."
+    summary: "Báo giá cước là nơi doanh nghiệp logistics thắng hoặc mất đơn, và cũng là nơi biên lợi nhuận bị bào mòn âm thầm. Bài viết hướng dẫn cách tổ chức bảng giá, phụ phí và quy trình duyệt."
+    tags: "Báo giá cước, Logistics, Bảng giá vận chuyển, Biên lợi nhuận, CrmLogistics"
+    figure:
+      type: steps
+      title: "Quy trình báo giá cước vận chuyển có kiểm soát"
+      alt: "Sơ đồ quy trình quản lý báo giá cước vận chuyển: nhận yêu cầu, tra giá mua, tính giá bán và phụ phí, duyệt biên lợi nhuận, gửi báo giá, chuyển thành đơn"
+      caption: "Báo giá được lập từ bảng giá có hiệu lực, có kiểm soát biên lợi nhuận và liên kết trực tiếp với đơn hàng khi khách chấp nhận."
+      items:
+        - { title: "Nhận yêu cầu", text: "Tuyến, loại hàng, khối lượng, loại xe hoặc container, thời gian" }
+        - { title: "Tra giá mua", text: "Lấy giá từ nhà xe, hãng tàu, đối tác còn hiệu lực cho tuyến" }
+        - { title: "Tính giá bán", text: "Áp bảng giá bán, phụ phí, điều kiện theo nhóm khách hàng" }
+        - { title: "Duyệt biên lợi nhuận", text: "Báo giá dưới ngưỡng biên tối thiểu phải qua cấp có thẩm quyền" }
+        - { title: "Gửi và theo dõi", text: "Gửi khách theo mẫu chuẩn, nhắc hạn, ghi nhận thắng hoặc thua" }
+        - { title: "Chuyển thành đơn", text: "Báo giá được chấp nhận sinh đơn vận chuyển với giá đã chốt" }
+    body: |
+      Trong ngành logistics, khách hàng thường gửi yêu cầu báo giá cho nhiều đơn vị cùng lúc, và ai trả lời nhanh, rõ ràng, giá hợp lý sẽ có lợi thế. Nhưng tốc độ không được đánh đổi bằng sai sót: quên một khoản phụ phí, dùng giá mua đã hết hiệu lực hay giảm giá quá tay đều có thể biến một chuyến hàng thành chuyến lỗ. **Quản lý báo giá cước vận chuyển** là cách cân bằng giữa tốc độ phản hồi và kỷ luật biên lợi nhuận.
+
+      Bài viết này đi vào đặc thù báo giá cước: bảng giá mua và bán, cấu trúc phụ phí, hiệu lực giá, kiểm soát biên lợi nhuận, phê duyệt và liên kết báo giá với đơn hàng. Các nguyên tắc báo giá B2B chung được trình bày trong bài [quản lý báo giá B2B](/vi/kien-thuc/quan-ly-bao-gia-b2b).
+
+      ![Sơ đồ quy trình quản lý báo giá cước vận chuyển từ nhận yêu cầu đến chuyển thành đơn hàng](/images/blog/freight-quotation-management-vi.webp)
+
+      ## Vì sao báo giá cước khó hơn báo giá hàng hóa
+
+      Một báo giá cước phụ thuộc vào nhiều biến số cùng lúc:
+
+      - **Tuyến và điểm**: điểm lấy, điểm giao, khoảng cách, khu vực hạn chế giờ chạy.
+      - **Phương tiện**: loại xe, tải trọng, container khô hay lạnh, hàng nguyên chuyến hay ghép.
+      - **Hàng hóa**: trọng lượng thực, thể tích quy đổi, hàng cồng kềnh, hàng cần điều kiện đặc biệt.
+      - **Giá mua biến động**: giá nhiên liệu, mùa cao điểm, năng lực của đối tác vận tải.
+      - **Dịch vụ đi kèm**: bốc xếp, lưu kho, thủ tục, bảo hiểm hàng hóa.
+
+      Khi mỗi nhân viên kinh doanh tự tính trên bảng tính của mình, cùng một tuyến có thể được báo hai mức giá khác nhau cho hai khách tương tự, và không ai biết biên lợi nhuận thực của từng báo giá.
+
+      ## Tổ chức bảng giá mua và bảng giá bán
+
+      Nền tảng của báo giá nhanh là bảng giá được cấu trúc tốt. Nên tách rõ hai lớp:
+
+      | Lớp | Nội dung | Người cập nhật |
+      |---|---|---|
+      | Giá mua | Giá từ nhà xe, hãng tàu, đối tác theo tuyến, phương tiện, hiệu lực | Bộ phận điều vận hoặc mua cước |
+      | Giá bán chuẩn | Giá niêm yết theo tuyến, phương tiện, bậc khối lượng | Bộ phận kinh doanh, được duyệt bởi quản lý |
+      | Giá hợp đồng | Giá riêng cho khách có hợp đồng khung | Kinh doanh phụ trách khách, có phê duyệt |
+
+      Mỗi dòng giá cần có ngày bắt đầu, ngày kết thúc và đơn vị tính rõ ràng (theo chuyến, theo tấn, theo khối, theo container). Khi giá mua thay đổi, hệ thống nên cảnh báo các báo giá đang mở và hợp đồng sử dụng tuyến đó.
+
+      ## Phụ phí: nơi biên lợi nhuận hay bị rò rỉ
+
+      Phụ phí thường bị quên hơn là giá cước chính. Hãy xây dựng danh mục phụ phí chuẩn và quy tắc tự động áp dụng:
+
+      - **Phụ phí nhiên liệu**: điều chỉnh theo cơ chế đã thỏa thuận khi giá nhiên liệu biến động.
+      - **Phụ phí mùa cao điểm** trong các giai đoạn nhu cầu tăng.
+      - **Phí bốc xếp, chờ đợi, giao nhiều điểm, giao ngoài giờ.**
+      - **Phí hàng đặc biệt**: hàng quá khổ, quá tải, hàng cần nhiệt độ.
+      - **Phí lưu kho, lưu bãi** khi hàng hoặc container nằm quá thời gian miễn phí.
+
+      Nguyên tắc: phụ phí nào có điều kiện rõ thì để hệ thống tự thêm; phụ phí nào cần đánh giá thì bắt buộc nhân viên xác nhận "có" hoặc "không" trước khi gửi báo giá.
+
+      ## Trọng lượng tính cước và các giả định của báo giá
+
+      Nhiều tranh chấp cước bắt đầu từ một câu hỏi đơn giản: báo giá đã tính trên cơ sở nào? Hàng nhẹ nhưng cồng kềnh thường được tính theo trọng lượng thể tích quy đổi, với hệ số do hai bên thỏa thuận hoặc theo quy định của hãng vận chuyển. Nếu báo giá tính theo trọng lượng thực còn hóa đơn tính theo thể tích, khách hàng sẽ cảm thấy bị "đội giá" dù hợp đồng cho phép.
+
+      Hãy buộc mỗi báo giá ghi rõ giả định:
+
+      - **Cơ sở tính cước**: trọng lượng thực, trọng lượng quy đổi hay giá trị lớn hơn, kèm hệ số quy đổi.
+      - **Mô tả hàng hóa** theo khai báo của khách, kèm ghi chú rằng thay đổi có thể ảnh hưởng đến giá.
+      - **Thời gian miễn phí** bốc xếp, chờ đợi, sử dụng container trước khi tính phí.
+      - **Các khoản không bao gồm** như thuế, kiểm hóa hoặc dịch vụ khách tự thu xếp.
+
+      Mẫu báo giá có các trường bắt buộc này biến kinh nghiệm của nhân viên lâu năm thành chuẩn chung mà nhân viên mới có thể áp dụng ngay.
+
+      ## Kiểm soát biên lợi nhuận và phê duyệt
+
+      Mỗi báo giá nên hiển thị ngay giá mua dự kiến, giá bán và biên lợi nhuận gộp. Từ đó thiết lập quy tắc duyệt:
+
+      | Điều kiện | Xử lý |
+      |---|---|
+      | Biên lợi nhuận trên ngưỡng tối thiểu | Nhân viên kinh doanh tự gửi |
+      | Biên lợi nhuận dưới ngưỡng | Trưởng nhóm kinh doanh duyệt |
+      | Biên lợi nhuận rất thấp hoặc âm | Giám đốc kinh doanh duyệt, kèm lý do chiến lược |
+      | Tuyến mới chưa có giá mua | Bộ phận điều vận xác nhận năng lực và giá trước |
+
+      Ngưỡng cụ thể do mỗi doanh nghiệp tự quyết định theo chiến lược. Quan trọng là quy tắc được thực thi trên hệ thống thay vì phụ thuộc vào trí nhớ. Luồng phê duyệt có thể dùng chung cơ chế với các quy trình khác, như trình bày trong bài [tự động hóa quy trình phê duyệt](/vi/kien-thuc/tu-dong-hoa-quy-trinh-phe-duyet).
+
+      ## Gửi báo giá, theo dõi và phân tích thắng thua
+
+      Một báo giá chuyên nghiệp gồm: mã báo giá, thông tin khách, tuyến, phương tiện, giá cước, phụ phí liệt kê rõ, điều kiện áp dụng, thời hạn hiệu lực và các khoản không bao gồm. Sau khi gửi:
+
+      1. Hệ thống nhắc nhân viên liên hệ lại trước khi báo giá hết hạn.
+      2. Mỗi báo giá được đóng với kết quả: thắng, thua hoặc khách hủy nhu cầu.
+      3. Khi thua, ghi lý do: giá, thời gian, năng lực, dịch vụ.
+      4. Định kỳ phân tích theo tuyến, nhóm khách và nhân viên để điều chỉnh bảng giá.
+
+      Ví dụ, một doanh nghiệp vận tải giả định nhận thấy thua liên tục ở một tuyến do giá. Dữ liệu thắng thua giúp họ quyết định đàm phán lại giá mua với nhà xe trên tuyến đó thay vì giảm giá đại trà.
+
+      ## Từ báo giá đến đơn hàng và hóa đơn
+
+      Giá trị lớn nhất của hệ thống là nối liền báo giá với vận hành:
+
+      - Báo giá được chấp nhận sinh đơn vận chuyển với đúng giá và phụ phí đã chốt, không nhập lại.
+      - Bộ phận điều vận thấy ngay giá mua dự kiến để chọn đối tác phù hợp. Xem thêm bài [quản lý vận tải logistics](/vi/kien-thuc/quan-ly-van-tai-logistics).
+      - Sau chuyến, chi phí thực tế được so sánh với dự kiến để biết biên lợi nhuận thực.
+      - Hóa đơn cho khách lấy từ giá đã chốt cộng các phụ phí phát sinh có xác nhận.
+
+      [CrmLogistics](/vi/san-pham/crmlogistics) được thiết kế cho chuỗi này: khách hàng, cơ hội, báo giá, đơn hàng và vận chuyển trên cùng dữ liệu, giúp nhân viên báo giá nhanh mà ban lãnh đạo vẫn kiểm soát được biên lợi nhuận.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên công khai bảng giá cho khách tự tra cứu?
+
+      Với dịch vụ chuẩn hóa như giao hàng nội thành theo khu vực, cổng tra giá giúp tiết kiệm thời gian. Với vận tải nguyên chuyến hoặc đa phương thức, báo giá theo yêu cầu vẫn phù hợp hơn.
+
+      ### Bao lâu nên cập nhật bảng giá mua một lần?
+
+      Tùy mức biến động của thị trường và hợp đồng với đối tác. Điều quan trọng là mỗi dòng giá có thời hạn hiệu lực rõ ràng và hệ thống cảnh báo khi sắp hết hạn.
+
+      ### Làm sao tránh nhân viên giảm giá quá mức để chốt đơn?
+
+      Hiển thị biên lợi nhuận ngay khi lập báo giá, đặt ngưỡng duyệt trên hệ thống và gắn một phần thưởng kinh doanh với lợi nhuận gộp thay vì chỉ doanh thu.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc gom các bảng giá mua và bán đang rải rác về một cấu trúc thống nhất, kèm danh mục phụ phí chuẩn. Nếu bạn muốn xem cách số hóa toàn bộ quy trình báo giá đến đơn hàng, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=crmlogistics).
+  en:
+    slug: freight-quotation-management
+    title: "Freight quotation management for logistics companies: fast, accurate and profitable"
+    seoTitle: "Freight quotation management for logistics firms"
+    seoDescription: "Freight quotation management: buy and sell rate cards, surcharges, validity, margin control, approvals and converting quotes into orders in one system."
+    summary: "Freight quotes are where logistics companies win or lose business, and where margin quietly erodes. Learn how to organise rate cards, surcharges and approval rules."
+    tags: "Freight quotation, Logistics, Rate cards, Margin control, CrmLogistics"
+    figure:
+      type: steps
+      title: "A controlled freight quotation process"
+      alt: "Freight quotation process diagram: request, buy-rate lookup, sell price and surcharges, margin approval, send and track, convert to order"
+      caption: "Quotes are built from valid rate cards, checked for margin and linked directly to the order once the customer accepts."
+      items:
+        - { title: "Capture request", text: "Lane, cargo, weight, vehicle or container type, timing" }
+        - { title: "Look up buy rates", text: "Valid rates from carriers, shipping lines and partners for the lane" }
+        - { title: "Build sell price", text: "Apply sell rates, surcharges and customer-group conditions" }
+        - { title: "Approve margin", text: "Quotes below minimum margin go to an authorised approver" }
+        - { title: "Send and track", text: "Standard template, expiry reminders, win or loss recorded" }
+        - { title: "Convert to order", text: "Accepted quote creates a shipment order at the agreed price" }
+    body: |
+      In logistics, customers often send the same request for quotation to several providers, and whoever replies fastest with a clear, sensible price has the edge. Speed cannot come at the cost of mistakes, though: a forgotten surcharge, an expired buy rate or an over-generous discount can turn a shipment into a loss. **Freight quotation management** balances response speed with margin discipline.
+
+      This article covers what is specific to freight quotes: buy and sell rate cards, surcharge structure, rate validity, margin control, approvals and linking quotes to orders. General B2B quoting principles are covered in [B2B quotation management](/en/insights/b2b-quotation-management).
+
+      ![Freight quotation management process diagram from request to order](/images/blog/freight-quotation-management-en.webp)
+
+      ## Why freight quotes are harder than product quotes
+
+      A freight quote depends on many variables at once:
+
+      - **Lane and stops**: pickup, delivery, distance, areas with time restrictions.
+      - **Equipment**: truck type, payload, dry or reefer container, full or shared load.
+      - **Cargo**: actual weight, volumetric weight, oversized goods, special handling.
+      - **Volatile buy rates**: fuel, peak seasons, carrier capacity.
+      - **Add-on services**: loading, storage, customs paperwork, cargo insurance.
+
+      When every salesperson calculates in a personal spreadsheet, the same lane can be quoted at two prices to similar customers, and nobody knows the real margin of any quote.
+
+      ## Organising buy and sell rate cards
+
+      Fast quoting rests on well-structured rate cards. Keep the layers separate:
+
+      | Layer | Content | Maintained by |
+      |---|---|---|
+      | Buy rates | Carrier and partner rates by lane, equipment, validity | Operations or procurement |
+      | Standard sell rates | List prices by lane, equipment, volume band | Sales, approved by management |
+      | Contract rates | Customer-specific rates under a framework agreement | Account owner, with approval |
+
+      Every rate line needs a start date, an end date and a clear unit (per trip, per tonne, per cubic metre, per container). When a buy rate changes, the system should flag open quotes and contracts that use that lane.
+
+      ## Surcharges: where margin leaks
+
+      Surcharges are forgotten more often than base freight. Build a standard surcharge list with rules for automatic application:
+
+      - **Fuel adjustment** under an agreed mechanism when fuel prices move.
+      - **Peak season surcharge** during high-demand periods.
+      - **Loading, waiting time, multi-drop and out-of-hours delivery fees.**
+      - **Special cargo fees** for oversized, overweight or temperature-controlled goods.
+      - **Storage and demurrage** once free time is exceeded.
+
+      Rule of thumb: surcharges with clear conditions are added automatically; those requiring judgement force the salesperson to confirm yes or no before sending.
+
+      ## Chargeable weight and quote assumptions
+
+      Many freight disputes start with a simple question: what exactly was priced? Light but bulky cargo is usually charged on volumetric weight rather than actual weight, using a conversion factor agreed with the customer or set by the carrier. If the quote is built on actual weight and the invoice on volumetric weight, the customer feels misled even when the contract allows it.
+
+      Make every quote state its assumptions explicitly:
+
+      - **Chargeable basis**: actual weight, volumetric weight or the higher of the two, and the conversion factor used.
+      - **Cargo description** as declared by the customer, with a note that changes may affect the price.
+      - **Free time** for loading, unloading and container use before waiting or storage fees apply.
+      - **Exclusions** such as duties, inspections or services the customer arranges directly.
+
+      For example, a hypothetical forwarder quoting a shipment of furniture records both the declared dimensions and the chargeable weight on the quote. When the goods arrive larger than declared, the difference is easy to explain because the original assumptions are on file, and the adjustment follows a rule both sides accepted.
+
+      A quote template that forces these fields turns tacit knowledge held by senior staff into a standard that new salespeople can apply from day one.
+
+      ## Margin control and approvals
+
+      Each quote should show expected buy cost, sell price and gross margin as it is built. Then set approval rules:
+
+      | Condition | Handling |
+      |---|---|
+      | Margin above minimum | Salesperson sends directly |
+      | Margin below minimum | Sales team lead approves |
+      | Very low or negative margin | Sales director approves with a strategic reason |
+      | New lane with no buy rate | Operations confirms capacity and cost first |
+
+      Thresholds are a business decision; what matters is that the system enforces them. The approval flow can share the engine used elsewhere, as described in [automating internal approval workflows](/en/insights/approval-workflow-automation).
+
+      ## Sending, following up and win-loss analysis
+
+      A professional quote lists the quote ID, customer, lane, equipment, base freight, itemised surcharges, conditions, validity and exclusions. After sending, the system reminds the salesperson to follow up before expiry, every quote is closed as won, lost or cancelled, and lost quotes carry a reason such as price, timing, capacity or service. Periodic analysis by lane, customer group and salesperson then informs rate card changes.
+
+      For example, a hypothetical haulier notices it keeps losing one lane on price. Win-loss data leads it to renegotiate buy rates with carriers on that lane rather than cutting prices across the board.
+
+      ## From quote to order and invoice
+
+      The biggest value comes from connecting quotes with operations:
+
+      - An accepted quote creates a shipment order with the agreed price and surcharges, without re-entry.
+      - Dispatchers see the expected buy cost when choosing a carrier; see [transport management for logistics](/en/insights/transport-management-for-logistics).
+      - After the trip, actual cost is compared with the estimate to reveal real margin.
+      - The customer invoice uses the agreed price plus confirmed additional charges.
+
+      [CrmLogistics](/en/products/crmlogistics) is built for this chain, keeping customers, opportunities, quotes, orders and transport on the same data so sales can quote quickly while leadership keeps control of margin.
+
+      ## Frequently asked questions
+
+      ### Should we publish rates for customers to look up?
+
+      For standardised services such as zone-based urban delivery, a rate lookup portal saves time. For full truckload or multimodal moves, quote-on-request usually fits better.
+
+      ### How often should buy rates be updated?
+
+      It depends on market volatility and carrier agreements. What matters is that every rate line has a clear validity period and the system warns before it expires.
+
+      ### How do we stop over-discounting to close deals?
+
+      Show margin while the quote is built, enforce approval thresholds in the system, and link part of sales incentives to gross profit rather than revenue alone.
+
+      ## Next steps
+
+      Start by consolidating scattered buy and sell rate sheets into one structure with a standard surcharge list. To see how the full quote-to-order process can be digitised, [book a consultation with xFlow AI](/en/consultation?product=crmlogistics).

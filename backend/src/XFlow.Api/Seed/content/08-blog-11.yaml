@@ -1,0 +1,1359 @@
+- type: post
+  postKind: knowledge
+  key: blog-erp-for-mid-sized-companies
+  category: erp
+  date: "2026-01-03"
+  sort: 150
+  cover: /images/blog/erp-for-mid-sized-companies.webp
+  coverIcon: Building2
+  vi:
+    slug: erp-cho-doanh-nghiep-vua
+    title: "ERP cho doanh nghiệp vừa: khi nào thực sự cần và nên bắt đầu từ đâu"
+    seoTitle: "ERP cho doanh nghiệp vừa: khi nào cần, bắt đầu từ đâu"
+    seoDescription: "ERP cho doanh nghiệp vừa: 8 dấu hiệu cho thấy đã đến lúc cần hệ thống tích hợp, cách chọn điểm bắt đầu, phạm vi giai đoạn đầu và những sai lầm nên tránh."
+    summary: "Không phải doanh nghiệp vừa nào cũng cần ERP ngay. Bài viết giúp nhận diện đúng thời điểm, chọn điểm bắt đầu theo nỗi đau lớn nhất và khoanh phạm vi giai đoạn đầu vừa sức."
+    tags: "ERP, Doanh nghiệp vừa, Chuyển đổi số, Quản trị doanh nghiệp"
+    figure:
+      type: compare
+      title: "Công cụ rời rạc và ERP tích hợp ở doanh nghiệp vừa"
+      alt: "Sơ đồ so sánh doanh nghiệp vừa dùng công cụ rời rạc với doanh nghiệp dùng ERP tích hợp: dữ liệu, báo cáo, kiểm soát và mở rộng"
+      caption: "Khi chi phí của việc ghép nối thủ công lớn hơn chi phí thay đổi, đó là lúc nên nghiêm túc tính đến ERP."
+      left:
+        title: "Công cụ rời rạc"
+        points:
+          - "Mỗi phòng ban một file Excel, một phần mềm riêng"
+          - "Báo cáo tổng hợp bằng tay, mất nhiều ngày"
+          - "Số liệu giữa các bộ phận thường lệch nhau"
+          - "Kiểm soát dựa vào con người và trí nhớ"
+      right:
+        title: "ERP tích hợp"
+        points:
+          - "Một nguồn dữ liệu chung cho mua, bán, kho, tài chính"
+          - "Báo cáo quản trị có sẵn, cập nhật liên tục"
+          - "Chứng từ đi theo luồng, có phê duyệt"
+          - "Dễ thêm chi nhánh, sản phẩm, công ty con"
+    body: |
+      Khi doanh nghiệp đã vượt qua giai đoạn khởi nghiệp, có vài trăm nhân sự, nhiều kho hoặc nhiều chi nhánh, câu hỏi về **ERP cho doanh nghiệp vừa** bắt đầu xuất hiện thường xuyên trong các cuộc họp ban giám đốc. Nhưng "có nên làm ERP không" thực ra là câu hỏi sai. Câu hỏi đúng là: chi phí của việc tiếp tục vận hành bằng các công cụ rời rạc đã lớn đến mức nào, và nếu làm thì nên bắt đầu từ phần nào để có kết quả sớm mà không ôm đồm.
+
+      Bài viết này dành cho chủ doanh nghiệp, giám đốc tài chính và trưởng bộ phận công nghệ ở các công ty quy mô vừa. Mục tiêu là giúp bạn tự đánh giá thời điểm, chọn điểm khởi đầu và tránh những sai lầm phổ biến khi lần đầu đầu tư vào một hệ thống quản trị tích hợp.
+
+      ![Sơ đồ so sánh doanh nghiệp vừa dùng công cụ rời rạc và dùng ERP tích hợp về dữ liệu, báo cáo, kiểm soát và khả năng mở rộng](/images/blog/erp-for-mid-sized-companies-vi.webp)
+
+      ## Doanh nghiệp vừa khác gì doanh nghiệp nhỏ và tập đoàn lớn
+
+      Doanh nghiệp vừa nằm ở một vị trí đặc biệt. Quy mô đủ lớn để các vấn đề về phối hợp, kiểm soát và báo cáo trở nên nghiêm trọng, nhưng nguồn lực công nghệ và ngân sách lại chưa dồi dào như tập đoàn. Điều đó dẫn đến ba đặc điểm cần lưu ý khi tính đến ERP:
+
+      - **Đội IT mỏng:** thường chỉ vài người, kiêm nhiệm cả hạ tầng, phần cứng và hỗ trợ người dùng. Hệ thống được chọn phải dễ vận hành, không đòi hỏi một đội chuyên gia riêng.
+      - **Quy trình chưa chuẩn hóa hoàn toàn:** nhiều việc vẫn dựa vào kinh nghiệm của một vài người chủ chốt. ERP sẽ buộc doanh nghiệp phải viết ra và thống nhất cách làm.
+      - **Tốc độ thay đổi nhanh:** mở thêm chi nhánh, thêm dòng sản phẩm, thêm công ty con. Hệ thống cần mở rộng được mà không phải làm lại từ đầu.
+
+      Vì vậy, ERP cho doanh nghiệp vừa không nên là một bản thu nhỏ của dự án tập đoàn, mà là một lộ trình gọn, ưu tiên rõ ràng và có thể mở rộng dần.
+
+      ## 8 dấu hiệu cho thấy đã đến lúc cần ERP
+
+      Hãy đánh dấu những tình huống đang diễn ra ở doanh nghiệp bạn:
+
+      1. Báo cáo lãi lỗ tháng chỉ có sau khi kế toán ngồi ghép số liệu từ nhiều file trong nhiều ngày.
+      2. Số tồn kho trên sổ sách và trên thực tế thường xuyên lệch, và không ai giải thích được vì sao.
+      3. Kinh doanh hứa giao hàng nhưng không biết kho còn hay hết, mua hàng không biết đơn nào đang cần gấp.
+      4. Cùng một khách hàng, một mã hàng nhưng mỗi phòng ban đặt tên một kiểu.
+      5. Phê duyệt chi tiêu đi qua tin nhắn và chữ ký tay, khó truy lại ai đã duyệt gì.
+      6. Ban giám đốc phải hỏi qua nhiều người mới biết công nợ phải thu, phải trả thực tế.
+      7. Mỗi lần mở chi nhánh mới, doanh nghiệp lại phải dựng thêm một bộ file và quy trình riêng.
+      8. Một nhân sự chủ chốt nghỉ việc là cả một mảng nghiệp vụ bị đình trệ vì kiến thức nằm trong đầu họ.
+
+      Nếu doanh nghiệp có từ ba đến bốn dấu hiệu trở lên và các dấu hiệu này lặp lại hằng tháng, chi phí ẩn của việc vận hành rời rạc nhiều khả năng đã vượt chi phí đầu tư một hệ thống tích hợp. Đây là lúc nên lập kế hoạch nghiêm túc, bắt đầu bằng một [checklist triển khai ERP](/vi/kien-thuc/checklist-trien-khai-erp) rõ ràng.
+
+      ## Khi nào chưa nên làm ERP
+
+      Đầu tư ERP sai thời điểm có thể còn tệ hơn không làm. Hãy cân nhắc hoãn lại nếu:
+
+      - Mô hình kinh doanh đang thay đổi lớn, ví dụ chuẩn bị tái cấu trúc, sáp nhập hoặc chuyển ngành.
+      - Ban lãnh đạo chưa sẵn sàng dành thời gian cho dự án và chưa có người đủ uy tín để làm trưởng dự án.
+      - Vấn đề thực sự chỉ nằm ở một bộ phận và có thể giải quyết bằng một phần mềm chuyên biệt.
+      - Doanh nghiệp đang kỳ vọng ERP sẽ "tự sửa" những bất đồng nội bộ chưa được giải quyết.
+
+      Trong những trường hợp này, việc nên làm trước là chuẩn hóa quy trình cốt lõi và dữ liệu danh mục, để khi bắt đầu ERP, nền móng đã sẵn sàng.
+
+      ## Bắt đầu từ đâu: chọn theo nỗi đau, không theo danh sách phân hệ
+
+      Sai lầm phổ biến là mở danh sách phân hệ của nhà cung cấp và muốn có tất cả. Cách tiếp cận hiệu quả hơn là đi từ vấn đề kinh doanh lớn nhất:
+
+      | Nỗi đau lớn nhất | Điểm bắt đầu gợi ý | Kết quả kỳ vọng |
+      |---|---|---|
+      | Không biết lãi lỗ thật, đóng sổ chậm | Tài chính kế toán, công nợ, danh mục dùng chung | Báo cáo quản trị nhanh và nhất quán |
+      | Tồn kho lệch, thiếu hàng, đọng hàng | Kho, mua hàng, bán hàng | Tồn kho chính xác, đặt hàng đúng lúc |
+      | Chi phí dự án vượt kiểm soát | Quản lý dự án, dự toán, mua hàng theo dự án | Biết lãi lỗ từng dự án khi còn kịp điều chỉnh |
+      | Bán hàng, giao hàng không khớp | Bán hàng, kho, vận chuyển | Đơn hàng xuyên suốt từ báo giá đến thu tiền |
+      | Chi phí nhân sự khó kiểm soát | Nhân sự, chấm công, tính lương | Dữ liệu nhân sự và lương tập trung |
+
+      Phân hệ tài chính và danh mục dùng chung gần như luôn có mặt trong giai đoạn đầu, vì mọi luồng nghiệp vụ khác đều đổ về đó. Phần còn lại nên được chọn theo bảng trên. Bạn có thể xem cách sắp xếp thứ tự phân hệ chi tiết hơn trong bài [triển khai ERP theo giai đoạn](/vi/kien-thuc/trien-khai-erp-theo-giai-doan).
+
+      ## Chọn mô hình giải pháp phù hợp với quy mô vừa
+
+      Doanh nghiệp vừa thường cân nhắc ba hướng:
+
+      - **ERP đóng gói:** triển khai nhanh với quy trình chuẩn, phù hợp khi nghiệp vụ không quá đặc thù. Đổi lại, doanh nghiệp cần chấp nhận thay đổi cách làm để khớp với phần mềm.
+      - **Phần mềm chuyên ngành kết hợp tài chính:** ví dụ một hệ thống chuyên cho xây dựng hoặc bất động sản, tích hợp với kế toán. Phù hợp khi giá trị cốt lõi nằm ở nghiệp vụ ngành.
+      - **Nền tảng có sẵn cộng phần phát triển riêng:** dùng các phân hệ chuẩn cho phần phổ biến và xây thêm module cho quy trình tạo khác biệt. Đây là hướng mà [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI theo đuổi.
+
+      Dù chọn hướng nào, hãy đánh giá theo ba câu hỏi: hệ thống có xử lý được phần lớn tình huống nghiệp vụ hằng ngày mà không cần tùy biến không, đội IT nội bộ có vận hành được không, và có mở rộng được khi doanh nghiệp tăng gấp đôi quy mô không. Các tiêu chí chọn đối tác được phân tích kỹ trong bài [tiêu chí chọn nhà cung cấp ERP](/vi/kien-thuc/cach-chon-nha-cung-cap-erp).
+
+      ## Phạm vi giai đoạn đầu: nhỏ đủ để thành công, lớn đủ để có ý nghĩa
+
+      Một phạm vi giai đoạn đầu tốt thường có các đặc điểm sau:
+
+      - Bao phủ trọn một luồng nghiệp vụ end-to-end, ví dụ từ đơn mua hàng đến thanh toán nhà cung cấp, thay vì làm dở dang nhiều luồng.
+      - Có ít nhất một báo cáo quản trị mà ban giám đốc thực sự dùng hằng tuần.
+      - Có thể vận hành song song hoặc chuyển đổi dứt điểm mà không làm gián đoạn hoạt động kinh doanh.
+      - Có chỉ tiêu đo được để nghiệm thu, ví dụ thời gian đóng sổ hoặc mức chênh lệch tồn kho.
+
+      Ví dụ, một công ty phân phối có ba kho và một văn phòng chính có thể chọn giai đoạn đầu gồm danh mục hàng hóa, kho, mua hàng, bán hàng và công nợ. Nhân sự và CRM được để sang giai đoạn sau, khi dữ liệu lõi đã ổn định.
+
+      ## Những sai lầm doanh nghiệp vừa hay mắc
+
+      - **Giao toàn bộ dự án cho phòng IT:** ERP là dự án thay đổi cách vận hành, cần chủ quy trình ở từng phòng ban chịu trách nhiệm.
+      - **Tùy biến để giữ nguyên cách làm cũ:** chi phí tùy biến tích lũy dần và khiến hệ thống khó nâng cấp.
+      - **Bỏ qua dữ liệu danh mục:** mã hàng, mã khách hàng không chuẩn sẽ làm hỏng mọi báo cáo phía sau.
+      - **Chỉ tính chi phí bản quyền:** bỏ sót chi phí nhân sự nội bộ, đào tạo, tích hợp và vận hành dài hạn.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp bao nhiêu nhân sự thì nên dùng ERP?
+
+      Không có ngưỡng cố định. Số lượng giao dịch, số đơn vị, số kho và mức độ phối hợp giữa các phòng ban quan trọng hơn số nhân sự. Hãy dùng danh sách 8 dấu hiệu ở trên để tự đánh giá.
+
+      ### Doanh nghiệp vừa có nên tự xây ERP từ đầu không?
+
+      Thường là không nên xây toàn bộ từ đầu. Cách hợp lý hơn là dùng nền tảng có sẵn cho phần phổ biến và chỉ phát triển riêng những quy trình tạo ra lợi thế cạnh tranh.
+
+      ### Có cần thay phần mềm kế toán đang dùng không?
+
+      Không nhất thiết trong giai đoạn đầu. Có thể tích hợp ERP với phần mềm kế toán hiện tại, sau đó đánh giá lại khi hệ thống đã ổn định. Quyết định phụ thuộc vào mức độ liên thông dữ liệu doanh nghiệp cần.
+
+      ### Bao lâu thì thấy hiệu quả từ ERP?
+
+      Phụ thuộc vào phạm vi và mức độ sẵn sàng. Một giai đoạn đầu được khoanh gọn, có chỉ tiêu đo được, sẽ cho thấy kết quả rõ hơn nhiều so với một dự án ôm toàn bộ phân hệ.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc liệt kê ba vấn đề vận hành gây tốn kém nhất trong năm qua và đối chiếu với bảng điểm bắt đầu ở trên. Danh sách đó là đầu vào tốt cho buổi trao đổi đầu tiên với đơn vị tư vấn. Nếu bạn muốn được hỗ trợ đánh giá thời điểm và phạm vi phù hợp, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: erp-for-mid-sized-companies
+    title: "ERP for mid-sized companies: when you really need it and where to start"
+    seoTitle: "ERP for mid-sized companies: when and where to start"
+    seoDescription: "ERP for mid-sized companies: eight signs you have outgrown spreadsheets, how to pick a starting point, how to scope phase one and which mistakes to avoid."
+    summary: "Not every mid-sized company needs ERP right now. Learn how to recognise the right moment, start from your biggest pain point and scope a first phase you can actually deliver."
+    tags: "ERP, Mid-sized companies, Digital transformation, Business management"
+    figure:
+      type: compare
+      title: "Disconnected tools versus integrated ERP in a mid-sized company"
+      alt: "Comparison diagram of a mid-sized company running disconnected tools versus an integrated ERP across data, reporting, control and growth"
+      caption: "When the cost of stitching data together by hand exceeds the cost of change, it is time to take ERP seriously."
+      left:
+        title: "Disconnected tools"
+        points:
+          - "Each department has its own spreadsheets and apps"
+          - "Consolidated reports are built by hand over days"
+          - "Figures rarely match between departments"
+          - "Control depends on people and their memory"
+      right:
+        title: "Integrated ERP"
+        points:
+          - "One shared data source for buying, selling, stock, finance"
+          - "Management reports available and always current"
+          - "Documents flow through defined approvals"
+          - "Easy to add branches, products or subsidiaries"
+    body: |
+      Once a company has outgrown its startup years, with a few hundred staff, several warehouses or a handful of branches, the question of **ERP for mid-sized companies** starts coming up in every leadership meeting. Yet "should we do ERP?" is the wrong question. The right one is: how much is it already costing us to run on disconnected tools, and if we act, which part should we start with to get early results without overreaching?
+
+      This article is written for owners, CFOs and IT leads in mid-sized businesses. It will help you judge the timing, choose a starting point and avoid the classic mistakes of a first investment in an integrated management system.
+
+      ![Comparison diagram of a mid-sized company using disconnected tools versus an integrated ERP for data, reporting, control and growth](/images/blog/erp-for-mid-sized-companies-en.webp)
+
+      ## How mid-sized companies differ from small firms and large groups
+
+      Mid-sized companies sit in an awkward spot. They are big enough for coordination, control and reporting problems to hurt, but they rarely have the technology budget or staff of a large group. Three traits matter when you consider ERP:
+
+      - **A thin IT team** that often covers infrastructure, hardware and user support at once. The system has to be easy to run without a dedicated team of specialists.
+      - **Partly standardised processes.** Much still depends on the experience of a few key people. ERP will force the company to write down and agree on how work is done.
+      - **Fast change.** New branches, product lines and subsidiaries appear quickly. The system must grow without being rebuilt.
+
+      So ERP for a mid-sized business should not be a shrunken version of a group-wide programme. It should be a lean roadmap with clear priorities that can expand step by step.
+
+      ## Eight signs it is time for ERP
+
+      Tick the situations you recognise:
+
+      1. The monthly P&L only exists after accounting spends days merging numbers from many files.
+      2. Book stock and physical stock regularly disagree, and nobody can explain why.
+      3. Sales promise delivery without knowing what is in stock, and purchasing cannot see which orders are urgent.
+      4. The same customer or item is named differently in every department.
+      5. Spending approvals happen over chat messages and wet signatures, so it is hard to trace who approved what.
+      6. Leadership has to ask several people to learn the real receivables and payables position.
+      7. Every new branch means another set of spreadsheets and its own way of working.
+      8. When one key employee leaves, a whole area of the business stalls because the knowledge lived in their head.
+
+      If three or four of these apply and they recur every month, the hidden cost of disconnected operations has probably overtaken the cost of an integrated system. That is the moment to plan seriously, starting with a clear [ERP implementation checklist](/en/insights/erp-implementation-checklist).
+
+      ## When not to start ERP yet
+
+      ERP at the wrong moment can be worse than no ERP. Consider waiting if:
+
+      - The business model is about to change significantly, for example through restructuring, a merger or a new line of business.
+      - Leadership cannot commit time, and nobody with enough authority can lead the project.
+      - The real problem sits in one department and a specialised application would solve it.
+      - The company expects ERP to "fix" internal disagreements that nobody has resolved.
+
+      In these cases, standardise core processes and master data first, so that the foundations are ready when ERP begins.
+
+      ## Where to start: follow the pain, not the module list
+
+      A common mistake is to open a vendor's module list and want everything. A better approach starts from the biggest business problem:
+
+      | Biggest pain point | Suggested starting scope | Expected result |
+      |---|---|---|
+      | No reliable P&L, slow month-end close | Finance, receivables and payables, shared master data | Fast, consistent management reports |
+      | Stock mismatches, shortages, dead stock | Inventory, purchasing, sales | Accurate stock and timely replenishment |
+      | Project costs out of control | Projects, estimates, project purchasing | Project margin visible while it can still be fixed |
+      | Sales and delivery out of sync | Sales, inventory, transport | One order flow from quote to cash |
+      | Payroll costs hard to manage | HR, attendance, payroll | Central people and payroll data |
+
+      Finance and shared master data almost always belong in phase one, because every other flow ends there. Choose the rest from the table above. For a deeper look at sequencing, see [phased ERP rollout: which modules to start with](/en/insights/phased-erp-rollout).
+
+      ## Choosing a solution model that fits a mid-sized business
+
+      Mid-sized companies usually weigh three options:
+
+      - **Packaged ERP:** quick to deploy with standard processes, ideal when operations are not unusual. The trade-off is adapting your way of working to the software.
+      - **Industry software plus finance:** for example a dedicated construction or real estate system integrated with accounting. Best when your core value lies in industry-specific operations.
+      - **A ready platform plus custom modules:** standard modules for common needs, and purpose-built modules for the processes that differentiate you. This is the approach behind xFlow AI's [enterprise ERP solution](/en/solutions/enterprise-erp).
+
+      Whatever the option, test it against three questions: can it handle most everyday scenarios without customisation, can your internal IT team run it, and will it still work if the company doubles in size? Vendor criteria are covered in detail in [how to choose an ERP vendor](/en/insights/how-to-choose-an-erp-vendor).
+
+      ## Scoping phase one: small enough to succeed, big enough to matter
+
+      A good first phase usually:
+
+      - Covers one complete end-to-end flow, such as purchase order to supplier payment, rather than several half-finished ones.
+      - Delivers at least one management report that leadership genuinely uses every week.
+      - Can run in parallel or switch over cleanly without disrupting the business.
+      - Has measurable acceptance criteria, such as close time or stock variance.
+
+      For example, a distributor with three warehouses and a head office might choose items, inventory, purchasing, sales and receivables for phase one, leaving HR and CRM until the core data has settled.
+
+      ## Mistakes mid-sized companies often make
+
+      - **Handing the whole project to IT.** ERP changes how the business runs; process owners in each department must own it.
+      - **Customising to preserve old habits.** Customisation costs pile up and make upgrades painful.
+      - **Ignoring master data.** Inconsistent item and customer codes break every report downstream.
+      - **Counting only licence fees.** Internal staff time, training, integration and long-term running costs are left out.
+
+      ## Frequently asked questions
+
+      ### How many employees does a company need before ERP makes sense?
+
+      There is no fixed threshold. Transaction volume, the number of entities and warehouses, and how much departments depend on each other matter more than headcount. Use the eight signs above as a self-check.
+
+      ### Should a mid-sized company build its own ERP from scratch?
+
+      Usually not in full. It is more sensible to use a ready platform for common needs and build only the processes that give you a competitive edge.
+
+      ### Do we have to replace our current accounting software?
+
+      Not necessarily in phase one. ERP can be integrated with existing accounting software and the decision revisited once the system is stable.
+
+      ### How soon will we see results?
+
+      It depends on scope and readiness. A tightly scoped first phase with measurable goals shows results far more clearly than a project that tries to cover every module at once.
+
+      ## Next steps
+
+      List the three operational problems that cost you most over the past year and compare them with the starting-point table above. That list is the best input for a first conversation with an advisor. If you would like help assessing timing and scope, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-erp-total-cost-of-ownership
+  category: erp
+  date: "2026-01-06"
+  sort: 151
+  cover: /images/blog/erp-total-cost-of-ownership.webp
+  coverIcon: Calculator
+  vi:
+    slug: tong-chi-phi-so-huu-erp
+    title: "Tổng chi phí sở hữu ERP (TCO): những khoản doanh nghiệp hay bỏ sót"
+    seoTitle: "Tổng chi phí sở hữu ERP (TCO): khoản hay bỏ sót"
+    seoDescription: "Tổng chi phí sở hữu ERP không chỉ là bản quyền. Xem đủ các khoản trước, trong và sau triển khai, chi phí ẩn hay bị bỏ sót và cách lập bảng TCO nhiều năm."
+    summary: "Giá chào bán chỉ là phần nổi của dự án ERP. Bài viết liệt kê đủ các nhóm chi phí trong vòng đời hệ thống, chỉ ra khoản hay bị bỏ sót và hướng dẫn lập bảng TCO để so sánh phương án."
+    tags: "ERP, TCO, Chi phí ERP, Ngân sách công nghệ, CFO"
+    figure:
+      type: layers
+      title: "Các tầng chi phí trong tổng chi phí sở hữu ERP"
+      alt: "Sơ đồ các tầng của tổng chi phí sở hữu ERP: bản quyền, triển khai, nhân lực nội bộ, vận hành hằng năm và chi phí thay đổi"
+      caption: "Càng xuống dưới, chi phí càng khó nhìn thấy trong báo giá nhưng càng kéo dài suốt vòng đời hệ thống."
+      items:
+        - { title: "Bản quyền hoặc thuê bao", text: "Khoản dễ thấy nhất, thường nằm ngay trong báo giá" }
+        - { title: "Triển khai và tùy biến", text: "Tư vấn, cấu hình, phát triển riêng, tích hợp, chuyển dữ liệu" }
+        - { title: "Nhân lực nội bộ", text: "Thời gian của key user, trưởng dự án, người thay thế công việc" }
+        - { title: "Vận hành hằng năm", text: "Hạ tầng, bảo trì, hỗ trợ, bảo mật, sao lưu, đào tạo lại" }
+        - { title: "Chi phí thay đổi", text: "Nâng cấp phiên bản, yêu cầu mới, mở rộng, chi phí thoát" }
+    body: |
+      Khi so sánh các phương án ERP, nhiều doanh nghiệp chỉ đặt cạnh nhau các báo giá bản quyền và phí triển khai. Cách so sánh đó gần như luôn dẫn đến bất ngờ về sau. **Tổng chi phí sở hữu ERP (TCO – Total Cost of Ownership)** là toàn bộ chi phí doanh nghiệp bỏ ra để có, vận hành và duy trì hệ thống trong suốt vòng đời của nó, thường được tính cho nhiều năm chứ không chỉ năm đầu tiên.
+
+      Bài viết này giúp giám đốc tài chính và ban lãnh đạo nhìn thấy đủ các khoản chi phí, đặc biệt là những khoản không xuất hiện trong báo giá, và lập một bảng TCO đủ tin cậy để ra quyết định.
+
+      ![Sơ đồ các tầng của tổng chi phí sở hữu ERP từ bản quyền, triển khai, nhân lực nội bộ, vận hành hằng năm đến chi phí thay đổi](/images/blog/erp-total-cost-of-ownership-vi.webp)
+
+      ## Vì sao phải tính TCO thay vì chỉ nhìn giá mua
+
+      Hai phương án có giá ban đầu tương tự có thể khác nhau rất nhiều sau vài năm. Một phương án rẻ lúc đầu nhưng cần tùy biến nhiều, phụ thuộc một đơn vị duy nhất có thể sửa, và mỗi lần nâng cấp lại phải làm lại phần tùy biến. Phương án khác có giá ban đầu cao hơn nhưng phần lớn nhu cầu nằm sẵn trong sản phẩm chuẩn, chi phí vận hành ổn định.
+
+      Tính TCO giúp doanh nghiệp:
+
+      - So sánh các phương án trên cùng một mặt bằng thời gian, thường từ 5 năm trở lên.
+      - Lập ngân sách thực tế, tránh tình trạng phải xin bổ sung ngân sách giữa dự án.
+      - Nhận ra rủi ro phụ thuộc nhà cung cấp và chi phí thoát ra trước khi ký hợp đồng.
+      - Có cơ sở để đo hiệu quả đầu tư sau này.
+
+      ## Nhóm 1: Chi phí trước và trong triển khai
+
+      Đây là những khoản phát sinh từ khi bắt đầu dự án đến khi hệ thống vận hành chính thức:
+
+      - **Bản quyền hoặc thuê bao năm đầu:** theo số người dùng, số đơn vị, số phân hệ hoặc gói chức năng. Cần làm rõ cách tính khi tăng người dùng.
+      - **Tư vấn và khảo sát:** phân tích quy trình, thiết kế giải pháp.
+      - **Cấu hình và phát triển riêng:** phần tùy biến, báo cáo đặc thù, biểu mẫu.
+      - **Tích hợp:** kết nối với ngân hàng, hóa đơn điện tử, phần mềm chuyên ngành, hệ thống đang có. Mỗi điểm tích hợp đều có chi phí xây dựng và chi phí duy trì.
+      - **Chuyển đổi dữ liệu:** làm sạch, chuẩn hóa, nhập thử nhiều lần và đối chiếu.
+      - **Hạ tầng ban đầu:** máy chủ, thiết bị mạng, thiết bị đầu cuối, máy quét mã vạch nếu triển khai tại chỗ hoặc cần thiết bị hiện trường.
+      - **Đào tạo ban đầu:** soạn tài liệu, tổ chức lớp, môi trường thực hành.
+
+      ## Nhóm 2: Chi phí nhân lực nội bộ – khoản hay bị bỏ sót nhất
+
+      Báo giá của nhà cung cấp không bao giờ có dòng "thời gian của nhân viên bạn", nhưng đây thường là một trong những khoản lớn nhất:
+
+      - Trưởng dự án phía doanh nghiệp dành phần lớn thời gian cho dự án trong nhiều tháng.
+      - Key user các phòng ban tham gia khảo sát, thiết kế, làm sạch dữ liệu, kiểm thử và đào tạo lại.
+      - Chi phí thuê thêm người hoặc làm thêm giờ để bù phần công việc thường ngày của key user.
+      - Giai đoạn chạy song song hệ thống cũ và mới, khi nhân viên phải nhập liệu hai lần.
+      - Năng suất giảm tạm thời trong những tuần đầu sau go-live khi người dùng còn chưa quen.
+
+      Cách ước tính đơn giản: lập danh sách người tham gia, ước số ngày công theo từng giai đoạn, nhân với chi phí nhân sự bình quân. Con số này giúp ban lãnh đạo thấy rõ dự án thực sự "tốn" bao nhiêu nguồn lực.
+
+      ## Nhóm 3: Chi phí vận hành hằng năm
+
+      Sau go-live, hệ thống vẫn tiếp tục phát sinh chi phí mỗi năm:
+
+      - Phí thuê bao hoặc phí bảo trì bản quyền hằng năm.
+      - Hạ tầng: phí cloud, hoặc khấu hao máy chủ, điện, phòng máy, sao lưu, bản quyền hệ điều hành và cơ sở dữ liệu nếu triển khai tại chỗ.
+      - Hỗ trợ kỹ thuật và sửa lỗi theo cam kết dịch vụ.
+      - Nhân sự quản trị hệ thống nội bộ.
+      - Bảo mật: kiểm tra định kỳ, giám sát, cập nhật bản vá.
+      - Đào tạo lại khi có nhân viên mới hoặc thay đổi quy trình.
+      - Duy trì các điểm tích hợp khi hệ thống đối tác thay đổi.
+
+      Nếu doanh nghiệp đang phân vân giữa thuê dịch vụ đám mây và tự đặt máy chủ, bài [cloud hay on-premise](/vi/kien-thuc/cloud-hay-on-premise) phân tích sự khác nhau về cấu trúc chi phí của hai mô hình.
+
+      ## Nhóm 4: Chi phí thay đổi và chi phí thoát
+
+      Doanh nghiệp không đứng yên, nên hệ thống cũng phải thay đổi:
+
+      - **Yêu cầu mới:** báo cáo mới, quy trình mới, chi nhánh mới, công ty con mới.
+      - **Nâng cấp phiên bản:** đặc biệt tốn kém nếu hệ thống bị tùy biến sâu vào lõi sản phẩm.
+      - **Thay đổi quy định:** cập nhật theo quy định hiện hành về thuế, hóa đơn, bảo hiểm.
+      - **Mở rộng người dùng hoặc phân hệ:** cần biết trước đơn giá khi mở rộng.
+      - **Chi phí thoát:** nếu muốn đổi nhà cung cấp, doanh nghiệp có lấy được toàn bộ dữ liệu ở định dạng dùng được không, có bị ràng buộc hợp đồng dài hạn không.
+
+      ## Bảng các khoản chi phí hay bị bỏ sót
+
+      | Khoản chi phí | Vì sao hay bị bỏ sót | Câu hỏi nên đặt ra |
+      |---|---|---|
+      | Thời gian key user | Không có trong báo giá | Ai sẽ làm phần việc thường ngày của họ? |
+      | Chạy song song | Được coi là việc tạm thời | Kéo dài bao lâu, ai nhập liệu hai lần? |
+      | Duy trì tích hợp | Chỉ tính chi phí xây dựng | Ai sửa khi hệ thống bên kia thay đổi? |
+      | Nâng cấp phần tùy biến | Chỉ lộ ra khi nâng cấp | Phần tùy biến có tách khỏi lõi sản phẩm không? |
+      | Tăng người dùng | Báo giá theo số người dùng hiện tại | Đơn giá khi mở rộng là bao nhiêu? |
+      | Báo cáo mới | Nghĩ là "có sẵn" | Người dùng có tự tạo được báo cáo không? |
+      | Chi phí thoát | Không ai nghĩ đến khi bắt đầu | Dữ liệu xuất ra ở định dạng nào, mất phí không? |
+
+      ## Cách lập bảng TCO để so sánh phương án
+
+      1. **Chọn khung thời gian:** thường là 5 năm, đủ để thấy chi phí vận hành và ít nhất một lần nâng cấp.
+      2. **Liệt kê đủ bốn nhóm chi phí** cho từng phương án, kể cả những khoản phải ước tính.
+      3. **Tách chi phí một lần và chi phí định kỳ** để thấy dòng tiền theo từng năm.
+      4. **Ghi rõ giả định:** số người dùng mỗi năm, số chi nhánh mở thêm, số yêu cầu thay đổi dự kiến.
+      5. **Thêm dự phòng** cho các khoản chưa chắc chắn, đặc biệt là tùy biến và tích hợp.
+      6. **Đặt TCO cạnh lợi ích dự kiến** để thấy bức tranh đầu tư đầy đủ, không chỉ chi phí.
+
+      Một bảng TCO tốt không cần chính xác tuyệt đối, nhưng phải đầy đủ và minh bạch giả định. Khi các nhà cung cấp được yêu cầu điền vào cùng một mẫu, việc so sánh trở nên công bằng hơn nhiều. Với phần phát triển riêng, bài [chi phí phát triển phần mềm theo yêu cầu](/vi/kien-thuc/chi-phi-phat-trien-phan-mem-theo-yeu-cau) giải thích những yếu tố làm thay đổi chi phí.
+
+      ## Cách giảm TCO mà không giảm giá trị
+
+      - Ưu tiên chức năng chuẩn, chỉ tùy biến những gì tạo lợi thế cạnh tranh.
+      - Thiết kế phần tùy biến tách khỏi lõi để nâng cấp không bị ảnh hưởng.
+      - Đầu tư vào dữ liệu danh mục sạch ngay từ đầu, tránh chi phí sửa sai kéo dài.
+      - Xây đội key user nội bộ đủ mạnh để tự xử lý phần lớn yêu cầu hỗ trợ.
+      - Triển khai theo giai đoạn để chi phí đi cùng với giá trị đạt được.
+
+      Các phân hệ chuẩn kết hợp module riêng trong [giải pháp ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI được thiết kế theo hướng này.
+
+      ## Câu hỏi thường gặp
+
+      ### TCO nên tính cho bao nhiêu năm?
+
+      Phổ biến là 5 năm, vì đủ dài để thấy chi phí vận hành, chi phí nâng cấp và chi phí mở rộng. Với hệ thống dự kiến dùng lâu hơn, có thể tính dài hơn.
+
+      ### Thuê bao cloud có luôn rẻ hơn mua bản quyền?
+
+      Không nhất thiết. Thuê bao giảm chi phí ban đầu nhưng là khoản trả liên tục. Cần so sánh trên cùng khung thời gian và tính cả chi phí hạ tầng, nhân sự vận hành của phương án tại chỗ.
+
+      ### Làm sao ước tính chi phí nhân lực nội bộ?
+
+      Liệt kê người tham gia, ước số ngày công theo giai đoạn và nhân với chi phí nhân sự bình quân. Con số không cần chính xác tuyệt đối, quan trọng là không bỏ trống.
+
+      ### Có nên chọn phương án có TCO thấp nhất?
+
+      Không phải lúc nào cũng vậy. TCO cần đặt cạnh mức độ phù hợp nghiệp vụ và lợi ích kỳ vọng. Phương án rẻ nhưng không giải quyết được vấn đề chính vẫn là phương án đắt.
+
+      ## Bước tiếp theo
+
+      Hãy dùng bảng các khoản hay bị bỏ sót ở trên làm mẫu và yêu cầu từng nhà cung cấp điền đầy đủ. Nếu doanh nghiệp cần hỗ trợ dựng khung TCO và lộ trình đầu tư theo giai đoạn, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: erp-total-cost-of-ownership
+    title: "ERP total cost of ownership: the costs companies often miss"
+    seoTitle: "ERP total cost of ownership: the costs often missed"
+    seoDescription: "ERP total cost of ownership goes far beyond licences. See every cost across the system life, the hidden items budgets miss and how to build a TCO model."
+    summary: "The quoted price is only the tip of an ERP project. This guide lists every cost category across the system's life, highlights the items companies miss and shows how to build a multi-year TCO model."
+    tags: "ERP, TCO, ERP costs, IT budgeting, CFO"
+    figure:
+      type: layers
+      title: "The cost layers of ERP total cost of ownership"
+      alt: "Layered diagram of ERP total cost of ownership: licences, implementation, internal staff time, annual running costs and cost of change"
+      caption: "The lower the layer, the harder it is to see in a quote, and the longer it lasts across the system's life."
+      items:
+        - { title: "Licence or subscription", text: "The most visible cost, usually right in the quote" }
+        - { title: "Implementation", text: "Consulting, configuration, custom work, integration, data" }
+        - { title: "Internal staff time", text: "Key users, project lead and backfill for their daily work" }
+        - { title: "Annual running costs", text: "Infrastructure, maintenance, support, security, retraining" }
+        - { title: "Cost of change", text: "Upgrades, new requirements, expansion and exit costs" }
+    body: |
+      When comparing ERP options, many companies simply line up licence quotes and implementation fees. That comparison almost always leads to surprises later. **ERP total cost of ownership (TCO)** is everything the company spends to acquire, run and maintain the system over its whole life, usually measured over several years rather than the first one.
+
+      This guide helps CFOs and leadership teams see every cost, especially those that never appear in a quote, and build a TCO model reliable enough to support a decision.
+
+      ![Layered diagram of ERP total cost of ownership from licences and implementation to internal staff time, annual running costs and cost of change](/images/blog/erp-total-cost-of-ownership-en.webp)
+
+      ## Why TCO matters more than the purchase price
+
+      Two options with similar upfront prices can diverge sharply after a few years. One is cheap at first but needs heavy customisation, depends on a single party who can change it, and has to redo that customisation at every upgrade. The other costs more upfront but covers most needs out of the box and runs at a predictable cost.
+
+      Working out TCO helps you:
+
+      - Compare options over the same time horizon, typically five years or more.
+      - Set a realistic budget and avoid asking for more money mid-project.
+      - Spot vendor lock-in and exit costs before signing.
+      - Establish a baseline for measuring the return later.
+
+      ## Group 1: Costs before and during implementation
+
+      - **First-year licence or subscription**, priced per user, entity, module or bundle. Clarify how pricing changes as users grow.
+      - **Consulting and discovery:** process analysis and solution design.
+      - **Configuration and custom development:** custom features, specific reports and forms.
+      - **Integration** with banks, e-invoicing, industry software and existing systems. Every interface has a build cost and an upkeep cost.
+      - **Data migration:** cleansing, standardising, repeated trial loads and reconciliation.
+      - **Initial infrastructure:** servers, network gear, devices and barcode scanners for on-premise or field deployments.
+      - **Initial training:** materials, sessions and a practice environment.
+
+      ## Group 2: Internal staff time, the most overlooked cost
+
+      No vendor quote has a line for "your employees' time", yet it is often one of the largest items:
+
+      - The internal project lead spends most of their time on the project for months.
+      - Key users join discovery, design, data cleansing, testing and train-the-trainer sessions.
+      - Temporary hires or overtime cover the key users' everyday work.
+      - Parallel running means staff enter data twice for a period.
+      - Productivity dips in the first weeks after go-live while users adjust.
+
+      A simple estimate: list the people involved, estimate days per phase and multiply by average staff cost. This makes the true resource demand visible to leadership.
+
+      ## Group 3: Annual running costs
+
+      - Annual subscription or licence maintenance fees.
+      - Infrastructure: cloud fees, or server depreciation, power, server room, backup and database licences on premise.
+      - Technical support and bug fixing under the service agreement.
+      - Internal system administration staff.
+      - Security: periodic reviews, monitoring and patching.
+      - Retraining for new hires and process changes.
+      - Keeping integrations working when partner systems change.
+
+      If you are weighing hosted services against your own servers, [cloud or on-premise](/en/insights/cloud-vs-on-premise) explains how the cost structures differ.
+
+      ## Group 4: Cost of change and exit
+
+      - **New requirements:** new reports, processes, branches and subsidiaries.
+      - **Version upgrades:** especially expensive when customisation touches the product core.
+      - **Regulatory changes:** updates for tax, invoicing and insurance under current regulations.
+      - **More users or modules:** know the expansion pricing in advance.
+      - **Exit costs:** can you get all your data out in a usable format, and are you tied to a long contract?
+
+      ## Costs that are often missed
+
+      | Cost item | Why it gets missed | Question to ask |
+      |---|---|---|
+      | Key user time | Not in the quote | Who does their daily work meanwhile? |
+      | Parallel running | Seen as temporary | How long, and who enters data twice? |
+      | Integration upkeep | Only build cost counted | Who fixes it when the other system changes? |
+      | Upgrading customisations | Only visible at upgrade time | Are custom parts separated from the core? |
+      | User growth | Quote based on today's headcount | What is the unit price when we expand? |
+      | New reports | Assumed to be "built in" | Can users build reports themselves? |
+      | Exit | Nobody thinks of it at the start | In what format can data be exported, at what cost? |
+
+      ## How to build a TCO model to compare options
+
+      1. **Pick a horizon**, usually five years, long enough to include running costs and at least one upgrade.
+      2. **List all four cost groups** for each option, including estimates.
+      3. **Separate one-off from recurring costs** to see cash flow by year.
+      4. **Write down assumptions:** users per year, new branches, expected change requests.
+      5. **Add contingency** for uncertain items, especially customisation and integration.
+      6. **Put TCO next to expected benefits** to see the full investment picture.
+
+      A good TCO model does not need to be perfectly precise, but it must be complete and transparent about assumptions. Asking every vendor to fill in the same template makes the comparison far fairer. For custom development, [what drives the cost of custom software](/en/insights/custom-software-cost-factors) explains the main cost drivers.
+
+      ## Reducing TCO without reducing value
+
+      - Prefer standard functionality and customise only what creates an advantage.
+      - Keep custom work separate from the core so upgrades stay simple.
+      - Invest in clean master data from day one to avoid long-running correction costs.
+      - Build a strong key user group that can handle most support questions internally.
+      - Roll out in phases so spending follows delivered value.
+
+      The combination of standard modules and purpose-built extensions in xFlow AI's [enterprise ERP solution](/en/solutions/enterprise-erp) follows this principle.
+
+      ## Frequently asked questions
+
+      ### Over how many years should TCO be calculated?
+
+      Five years is common because it captures running, upgrade and expansion costs. For systems you expect to keep longer, extend the horizon.
+
+      ### Is a cloud subscription always cheaper than buying licences?
+
+      Not necessarily. Subscriptions lower upfront costs but never stop. Compare both over the same horizon and include infrastructure and operations staff for the on-premise option.
+
+      ### How do we estimate internal staff costs?
+
+      List participants, estimate days per phase and multiply by average staff cost. Precision matters less than not leaving the line blank.
+
+      ### Should we simply pick the lowest TCO?
+
+      Not always. TCO must be weighed against business fit and expected benefits. A cheap option that does not solve the main problem is still an expensive one.
+
+      ## Next steps
+
+      Use the table of commonly missed costs as a template and ask every vendor to complete it. If you would like help building a TCO model and a phased investment roadmap, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-phased-erp-rollout
+  category: erp
+  date: "2026-01-09"
+  sort: 152
+  cover: /images/blog/phased-erp-rollout.webp
+  coverIcon: Layers
+  vi:
+    slug: trien-khai-erp-theo-giai-doan
+    title: "Triển khai ERP theo giai đoạn: chọn phân hệ nào trước, phân hệ nào sau"
+    seoTitle: "Triển khai ERP theo giai đoạn: chọn phân hệ nào trước"
+    seoDescription: "Triển khai ERP theo giai đoạn giúp giảm rủi ro và có kết quả sớm. Xem tiêu chí chọn phân hệ đầu tiên, thứ tự gợi ý theo ngành và cách chạy song song cũ – mới."
+    summary: "Big-bang hay từng phần? Bài viết đưa ra tiêu chí chấm điểm để chọn phân hệ ERP đầu tiên, thứ tự gợi ý cho thương mại, sản xuất, xây dựng, bất động sản và cách vận hành giai đoạn chuyển tiếp."
+    tags: "ERP, Triển khai ERP, Phân hệ ERP, Lộ trình triển khai, Quản trị dự án"
+    figure:
+      type: steps
+      title: "Lộ trình triển khai ERP theo giai đoạn"
+      alt: "Sơ đồ lộ trình triển khai ERP theo giai đoạn: nền tảng dữ liệu, lõi tài chính, chuỗi vận hành, nghiệp vụ ngành và phân tích nâng cao"
+      caption: "Mỗi giai đoạn xây trên nền dữ liệu của giai đoạn trước và chỉ bắt đầu khi giai đoạn trước đã ổn định."
+      items:
+        - { title: "Nền tảng dữ liệu", text: "Danh mục dùng chung, cơ cấu tổ chức, phân quyền" }
+        - { title: "Lõi tài chính", text: "Kế toán, công nợ, ngân quỹ, báo cáo quản trị cơ bản" }
+        - { title: "Chuỗi vận hành", text: "Mua hàng, kho, bán hàng liên thông với tài chính" }
+        - { title: "Nghiệp vụ ngành", text: "Dự án, sản xuất, giỏ hàng, vận tải tùy ngành" }
+        - { title: "Mở rộng và phân tích", text: "Nhân sự, CRM, dashboard, AI hỗ trợ ra quyết định" }
+    body: |
+      Một trong những quyết định quan trọng nhất của dự án ERP không nằm ở việc chọn phần mềm, mà ở việc chọn thứ tự. **Triển khai ERP theo giai đoạn** cho phép doanh nghiệp đưa từng nhóm phân hệ vào vận hành, học từ đợt đầu, rồi mở rộng với ít rủi ro hơn. Nhưng nếu chọn sai phân hệ khởi đầu, doanh nghiệp có thể mất nhiều tháng xây những tích hợp tạm thời không cần thiết, hoặc đưa vào vận hành một phân hệ không có dữ liệu nền để chạy.
+
+      Bài viết này tập trung vào câu hỏi cụ thể: nên chọn phân hệ nào trước, phân hệ nào sau, và vận hành thế nào trong thời gian hệ thống cũ và mới cùng tồn tại.
+
+      ![Sơ đồ lộ trình triển khai ERP theo giai đoạn từ nền tảng dữ liệu, lõi tài chính, chuỗi vận hành đến nghiệp vụ ngành và phân tích](/images/blog/phased-erp-rollout-vi.webp)
+
+      ## Big-bang hay theo giai đoạn: so sánh nhanh
+
+      | Tiêu chí | Big-bang (một lần) | Theo giai đoạn |
+      |---|---|---|
+      | Rủi ro khi go-live | Cao, mọi thứ thay đổi cùng lúc | Thấp hơn, chia nhỏ theo đợt |
+      | Thời gian thấy kết quả đầu tiên | Lâu, phải chờ toàn bộ | Sớm hơn, sau đợt đầu |
+      | Tích hợp tạm cũ – mới | Không cần | Cần thiết kế cẩn thận |
+      | Áp lực lên người dùng | Rất lớn trong thời gian ngắn | Phân bổ đều hơn |
+      | Phù hợp khi | Hệ thống cũ sắp ngừng, quy mô nhỏ, quy trình đơn giản | Doanh nghiệp vừa và lớn, nhiều đơn vị, nhiều nghiệp vụ |
+
+      Với doanh nghiệp vừa và lớn, triển khai theo giai đoạn thường là lựa chọn an toàn hơn. Big-bang chỉ nên cân nhắc khi có lý do bắt buộc, ví dụ hệ thống cũ sắp hết hỗ trợ và không thể duy trì song song.
+
+      ## Năm tiêu chí chấm điểm để chọn phân hệ đầu tiên
+
+      Hãy liệt kê các phân hệ ứng viên và chấm từng phân hệ theo năm tiêu chí, mỗi tiêu chí từ 1 đến 5:
+
+      1. **Mức độ đau:** vấn đề phân hệ này giải quyết đang gây tổn thất hoặc rủi ro lớn đến đâu.
+      2. **Phụ thuộc:** phân hệ này có phải là nền cho các phân hệ khác không. Phân hệ càng là nền thì càng nên làm sớm.
+      3. **Mức sẵn sàng dữ liệu:** dữ liệu cần thiết đã có, đã đủ sạch chưa.
+      4. **Mức độ sẵn sàng của con người:** chủ quy trình có ủng hộ, key user có đủ thời gian không.
+      5. **Giá trị nhìn thấy được:** kết quả có đủ rõ để ban lãnh đạo và người dùng tin vào dự án không.
+
+      Phân hệ có tổng điểm cao và là nền cho các phần khác là ứng viên tốt nhất. Phân hệ có điểm "đau" cao nhưng điểm dữ liệu thấp nên được chuẩn bị dữ liệu trước, rồi đưa vào đợt sau.
+
+      ## Vì sao danh mục dùng chung và tài chính thường đi trước
+
+      Gần như mọi giao dịch trong ERP đều tham chiếu đến danh mục: khách hàng, nhà cung cấp, hàng hóa, vật tư, tài khoản, trung tâm chi phí, dự án. Nếu đợt đầu không chuẩn hóa danh mục, mọi đợt sau sẽ phải sửa lại. Bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc) giải thích vì sao đây là nền móng.
+
+      Tài chính là nơi mọi luồng nghiệp vụ hội tụ. Khi lõi tài chính đã chạy trên hệ thống mới, các phân hệ vận hành đưa vào sau chỉ cần đổ dữ liệu về một đích đã ổn định. Ngược lại, nếu đưa bán hàng, kho lên trước mà tài chính vẫn ở hệ thống cũ, doanh nghiệp phải duy trì tích hợp tạm thời trong suốt thời gian đó.
+
+      Tuy vậy, đây không phải quy tắc cứng. Có doanh nghiệp vẫn giữ phần mềm kế toán hiện tại và đưa phân hệ vận hành lên trước, miễn là tích hợp về kế toán được thiết kế rõ ràng ngay từ đầu.
+
+      ## Thứ tự gợi ý theo loại hình doanh nghiệp
+
+      ### Thương mại, phân phối
+
+      - Đợt 1: danh mục, tài chính, công nợ.
+      - Đợt 2: mua hàng, kho, bán hàng.
+      - Đợt 3: quản lý kênh phân phối, CRM, vận chuyển.
+
+      ### Sản xuất
+
+      - Đợt 1: danh mục (đặc biệt là định mức nguyên vật liệu), tài chính, kho.
+      - Đợt 2: mua hàng, kế hoạch sản xuất, lệnh sản xuất.
+      - Đợt 3: giá thành, chất lượng, bảo trì thiết bị. Tham khảo thêm bài [lập kế hoạch sản xuất trên hệ thống](/vi/kien-thuc/lap-ke-hoach-san-xuat).
+
+      ### Xây dựng
+
+      - Đợt 1: danh mục dự án, dự toán, tài chính dự án.
+      - Đợt 2: vật tư, mua hàng theo dự án, thầu phụ.
+      - Đợt 3: tiến độ, nghiệm thu, thanh toán khối lượng. Các phân hệ này có sẵn trong [ConBase](/vi/san-pham/conbase).
+
+      ### Bất động sản
+
+      - Đợt 1: dự án, sản phẩm, giỏ hàng, chính sách bán hàng.
+      - Đợt 2: booking, hợp đồng, tiến độ thanh toán.
+      - Đợt 3: hoa hồng, đại lý, vận hành sau bàn giao.
+
+      Những thứ tự này chỉ là gợi ý. Bảng chấm điểm ở trên mới là công cụ ra quyết định cho trường hợp cụ thể của doanh nghiệp.
+
+      ## Quản lý giai đoạn chuyển tiếp khi cũ và mới cùng tồn tại
+
+      Điểm khó nhất của triển khai theo giai đoạn là khoảng thời gian một phần nghiệp vụ chạy trên hệ thống mới, phần còn lại vẫn ở hệ thống cũ. Một số nguyên tắc:
+
+      - **Xác định hệ thống gốc cho từng loại dữ liệu:** ví dụ danh mục khách hàng chỉ được tạo trên ERP mới, hệ thống cũ chỉ nhận đồng bộ.
+      - **Tích hợp tạm đơn giản nhất có thể:** nhập xuất file định kỳ có kiểm soát đôi khi đủ dùng, không cần xây API phức tạp cho một cầu nối sẽ bỏ đi.
+      - **Đối chiếu định kỳ:** lập báo cáo so khớp số liệu giữa hai hệ thống hằng tuần hoặc hằng tháng.
+      - **Giới hạn thời gian chuyển tiếp:** đặt mốc rõ ràng để tránh trạng thái "tạm thời" kéo dài vô hạn.
+
+      ## Quản trị xuyên suốt các giai đoạn
+
+      - Giữ một kiến trúc tổng thể và một bộ quy ước dữ liệu cho cả lộ trình, không thiết kế riêng từng đợt.
+      - Sau mỗi đợt, họp rút kinh nghiệm và cập nhật kế hoạch đợt sau.
+      - Không bắt đầu đợt mới khi đợt trước còn nhiều lỗi nghiêm trọng chưa xử lý.
+      - Giữ đội key user ổn định để kiến thức tích lũy qua các đợt.
+
+      Với tập đoàn nhiều công ty, có thể kết hợp cả hai chiều: theo phân hệ và theo đơn vị, ví dụ triển khai trọn bộ cho một công ty thí điểm rồi nhân rộng. Bài [ERP cho tập đoàn đa công ty](/vi/kien-thuc/erp-da-cong-ty-hop-nhat-bao-cao) trình bày thêm về cách tiếp cận này.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên chia thành bao nhiêu giai đoạn?
+
+      Thường từ ba đến bốn đợt là dễ quản lý. Quá nhiều đợt làm dự án kéo dài và chi phí tích hợp tạm tăng lên; quá ít đợt thì mỗi đợt lại mang nhiều rủi ro.
+
+      ### Có thể triển khai theo chi nhánh thay vì theo phân hệ không?
+
+      Có. Triển khai trọn bộ phân hệ cho một chi nhánh thí điểm rồi nhân rộng là cách phổ biến với doanh nghiệp nhiều đơn vị có nghiệp vụ giống nhau.
+
+      ### Giữa hai đợt nên nghỉ bao lâu?
+
+      Đủ để đợt trước ổn định: lỗi nghiêm trọng đã xử lý, người dùng đã quen, số liệu đã được đối chiếu. Không nên đặt mốc cố định mà nên dựa vào tiêu chí ổn định.
+
+      ### Nhân sự và CRM có nên đưa vào đợt đầu?
+
+      Tùy nỗi đau lớn nhất. Nếu vấn đề chính là chi phí nhân sự hoặc quản lý khách hàng, hoàn toàn có thể đưa vào đợt đầu vì các phân hệ này ít phụ thuộc vào chuỗi vận hành.
+
+      ## Bước tiếp theo
+
+      Hãy lập bảng chấm điểm năm tiêu chí cho các phân hệ ứng viên cùng chủ quy trình các phòng ban. Kết quả sẽ là bản nháp lộ trình đầu tiên. Nếu cần trao đổi để hoàn thiện lộ trình phù hợp với ngành và quy mô, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: phased-erp-rollout
+    title: "Phased ERP rollout: which modules to start with and which can wait"
+    seoTitle: "Phased ERP rollout: which modules to start with"
+    seoDescription: "A phased ERP rollout lowers risk and delivers results sooner. Score candidate modules, see sequences by industry and learn to run old and new together."
+    summary: "Big bang or step by step? A scoring method for choosing your first ERP modules, suggested sequences for trading, manufacturing, construction and real estate, and how to manage the transition period."
+    tags: "ERP, ERP implementation, ERP modules, Rollout roadmap, Project management"
+    figure:
+      type: steps
+      title: "A phased ERP rollout roadmap"
+      alt: "Diagram of a phased ERP rollout: data foundation, finance core, operations chain, industry processes and analytics"
+      caption: "Each phase builds on the data of the one before and starts only when the previous phase is stable."
+      items:
+        - { title: "Data foundation", text: "Shared master data, organisation structure, permissions" }
+        - { title: "Finance core", text: "Accounting, receivables, payables, treasury, basic reports" }
+        - { title: "Operations chain", text: "Purchasing, inventory and sales linked to finance" }
+        - { title: "Industry processes", text: "Projects, production, property inventory or transport" }
+        - { title: "Extend and analyse", text: "HR, CRM, dashboards and AI-assisted decisions" }
+    body: |
+      One of the most important decisions in an ERP project is not which software to buy but in what order to deploy it. A **phased ERP rollout** lets a company bring groups of modules live one at a time, learn from the first wave and expand with less risk. Choose the wrong starting module, though, and you may spend months building temporary interfaces, or go live with a module that has no foundation data to run on.
+
+      This article focuses on a specific question: which modules should come first, which can wait, and how to operate while old and new systems coexist.
+
+      ![Diagram of a phased ERP rollout roadmap from data foundation and finance core to operations, industry processes and analytics](/images/blog/phased-erp-rollout-en.webp)
+
+      ## Big bang or phased: a quick comparison
+
+      | Criterion | Big bang | Phased |
+      |---|---|---|
+      | Go-live risk | High, everything changes at once | Lower, split into waves |
+      | Time to first results | Long, wait for everything | Sooner, after wave one |
+      | Temporary old-new interfaces | Not needed | Need careful design |
+      | Pressure on users | Very high for a short period | Spread more evenly |
+      | Best when | Legacy is ending, small scale, simple processes | Mid-sized and large firms, many entities and processes |
+
+      For mid-sized and large companies, a phased approach is usually the safer choice. Big bang makes sense only with a compelling reason, such as a legacy system losing support with no way to run in parallel.
+
+      ## Five criteria for scoring your first module
+
+      List the candidate modules and score each one from 1 to 5 on five criteria:
+
+      1. **Pain:** how much loss or risk the problem behind this module is causing.
+      2. **Dependency:** whether other modules build on it. The more foundational, the earlier it should go.
+      3. **Data readiness:** whether the required data exists and is clean enough.
+      4. **People readiness:** whether process owners support it and key users have time.
+      5. **Visible value:** whether results will be clear enough for leadership and users to believe in the project.
+
+      High-scoring, foundational modules are your best candidates. A module with high pain but poor data should have its data prepared first and go live in a later wave.
+
+      ## Why master data and finance usually go first
+
+      Almost every ERP transaction refers to master data: customers, suppliers, items, materials, accounts, cost centres, projects. If wave one does not standardise it, every later wave will have to fix it. [Master data governance](/en/insights/master-data-governance) explains why this is the foundation.
+
+      Finance is where every business flow converges. Once the finance core runs on the new system, later operational modules feed into a stable destination. If sales and inventory go first while finance stays on the old system, you must maintain temporary interfaces for the whole period.
+
+      This is not a hard rule. Some companies keep their current accounting software and bring operational modules up first, provided the accounting interface is clearly designed from the start.
+
+      ## Suggested sequences by business type
+
+      ### Trading and distribution
+
+      - Wave 1: master data, finance, receivables and payables.
+      - Wave 2: purchasing, inventory, sales.
+      - Wave 3: distribution management, CRM, transport.
+
+      ### Manufacturing
+
+      - Wave 1: master data (especially bills of materials), finance, inventory.
+      - Wave 2: purchasing, production planning, work orders.
+      - Wave 3: costing, quality, maintenance. See also [production planning in software](/en/insights/production-planning-for-manufacturers).
+
+      ### Construction
+
+      - Wave 1: project master data, estimates, project finance.
+      - Wave 2: materials, project purchasing, subcontractors.
+      - Wave 3: schedule, progress measurement and payment claims, all available in [ConBase](/en/products/conbase).
+
+      ### Real estate
+
+      - Wave 1: projects, units, inventory, sales policies.
+      - Wave 2: bookings, contracts, payment schedules.
+      - Wave 3: commissions, agencies, post-handover operations.
+
+      These sequences are only suggestions. The scoring table above is the real decision tool for your situation.
+
+      ## Managing the transition while old and new coexist
+
+      The hardest part of a phased rollout is the period when some processes run on the new system and the rest stay on the old one. A few principles:
+
+      - **Name the system of record for each data type.** For example, customers are created only in the new ERP and the old system just receives a sync.
+      - **Keep temporary interfaces as simple as possible.** A controlled periodic file exchange is sometimes enough; there is no need for complex APIs on a bridge you will remove.
+      - **Reconcile regularly** with a weekly or monthly report matching figures across both systems.
+      - **Time-box the transition** with a clear end date, so "temporary" does not become permanent.
+
+      ## Governance across all phases
+
+      - Keep one overall architecture and one set of data conventions for the whole roadmap.
+      - After each wave, hold a lessons-learned session and update the next wave's plan.
+      - Do not start a new wave while the previous one still has serious open defects.
+      - Keep the key user team stable so knowledge builds up from wave to wave.
+      - Track a small set of stability indicators per wave, such as open defects, support requests and reconciliation gaps, and agree in advance what "stable enough" means.
+
+      A useful habit is to treat each wave's go-live as a decision point rather than a date. The steering committee reviews the indicators, confirms the next wave's scope and only then commits resources. This keeps the roadmap honest and prevents problems from one wave being carried silently into the next.
+
+      Groups with many companies can phase in two directions, by module and by entity, for example a full rollout at one pilot company before replicating it. [Multi-company ERP](/en/insights/multi-company-erp-consolidated-reporting) covers that approach.
+
+      ## Frequently asked questions
+
+      ### How many phases should we plan?
+
+      Three or four waves are usually manageable. Too many stretch the project and raise temporary interface costs; too few put a lot of risk into each wave.
+
+      ### Can we phase by branch instead of by module?
+
+      Yes. Rolling out all modules at a pilot branch and then replicating is a common approach for companies with many similar units.
+
+      ### How long should we wait between waves?
+
+      Long enough for the previous wave to stabilise: serious defects resolved, users comfortable and figures reconciled. Use stability criteria rather than a fixed date.
+
+      ### Should HR and CRM be in wave one?
+
+      It depends on your biggest pain. If people costs or customer management are the main issue, they can go first, as they depend little on the operations chain.
+
+      ## Next steps
+
+      Run the five-criteria scoring exercise with process owners from each department. The result is your first draft roadmap. If you would like to refine it for your industry and size, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-erp-user-training
+  category: erp
+  date: "2026-01-12"
+  sort: 153
+  cover: /images/blog/erp-user-training.webp
+  coverIcon: UserCheck
+  vi:
+    slug: dao-tao-nguoi-dung-erp
+    title: "Đào tạo người dùng ERP theo vai trò để hệ thống được dùng thật"
+    seoTitle: "Đào tạo người dùng ERP theo vai trò: cách làm hiệu quả"
+    seoDescription: "Đào tạo người dùng ERP theo vai trò: ma trận đào tạo, key user đào tạo lại, môi trường thực hành, đánh giá trước khi cấp quyền và kèm cặp sau go-live."
+    summary: "Đào tạo ERP thất bại khi dạy mọi người mọi chức năng. Bài viết hướng dẫn thiết kế chương trình theo vai trò, dùng dữ liệu thật, đánh giá năng lực trước go-live và duy trì đào tạo khi hệ thống đã chạy."
+    tags: "ERP, Đào tạo người dùng, Key user, Go-live, Quản trị thay đổi"
+    figure:
+      type: steps
+      title: "6 bước đào tạo người dùng ERP theo vai trò"
+      alt: "Sơ đồ 6 bước đào tạo người dùng ERP theo vai trò: phân tích vai trò, thiết kế lộ trình, chuẩn bị môi trường, thực hành, đánh giá và kèm cặp sau go-live"
+      caption: "Đào tạo không kết thúc ở lớp học: người dùng chỉ được cấp quyền sau khi chứng minh làm được việc của mình trên hệ thống."
+      items:
+        - { title: "Phân tích vai trò", text: "Ai làm giao dịch nào, trên màn hình nào, với tần suất nào" }
+        - { title: "Thiết kế lộ trình", text: "Bài học theo tình huống công việc, không theo menu phần mềm" }
+        - { title: "Chuẩn bị môi trường", text: "Hệ thống thực hành với dữ liệu gần giống thật" }
+        - { title: "Đào tạo và thực hành", text: "Key user hướng dẫn đồng nghiệp, làm bài tập theo kịch bản" }
+        - { title: "Đánh giá, cấp quyền", text: "Bài kiểm tra thao tác trước khi mở quyền trên hệ thống thật" }
+        - { title: "Kèm cặp sau go-live", text: "Hỗ trợ tại chỗ, tài liệu ngắn, lớp bổ sung theo lỗi thực tế" }
+    body: |
+      Nhiều dự án ERP có phần mềm tốt, dữ liệu sạch nhưng vài tháng sau go-live, người dùng vẫn quay về file Excel. Nguyên nhân thường không nằm ở hệ thống mà ở cách đào tạo: dạy quá nhiều chức năng không liên quan, dạy quá sớm, dạy trên dữ liệu mẫu xa lạ và không kiểm tra xem người học có làm được việc thật không. **Đào tạo người dùng ERP theo vai trò** giải quyết đúng những điểm này.
+
+      Bài viết dành cho trưởng dự án, trưởng phòng nhân sự đào tạo và các trưởng bộ phận đang chuẩn bị đưa đội ngũ của mình lên hệ thống mới. Mục tiêu không phải là "đã đào tạo xong" mà là "người dùng làm được việc của mình trên hệ thống từ ngày đầu".
+
+      ![Sơ đồ 6 bước đào tạo người dùng ERP theo vai trò từ phân tích vai trò, thiết kế lộ trình, môi trường thực hành đến đánh giá và kèm cặp sau go-live](/images/blog/erp-user-training-vi.webp)
+
+      ## Vì sao đào tạo theo chức năng thường thất bại
+
+      Cách đào tạo phổ biến là đi lần lượt từng menu của phần mềm: đây là màn hình tạo đơn mua hàng, đây là màn hình nhập kho, đây là báo cáo. Cách này có ba vấn đề:
+
+      - **Quá tải:** người dùng phải nghe về hàng chục chức năng nhưng công việc hằng ngày chỉ cần vài chức năng.
+      - **Thiếu ngữ cảnh:** họ biết bấm nút nào nhưng không hiểu vì sao, nên gặp tình huống khác một chút là lúng túng.
+      - **Không gắn với trách nhiệm:** không ai kiểm tra xem sau buổi học họ có tự làm được không.
+
+      Đào tạo theo vai trò đảo ngược cách tiếp cận: bắt đầu từ công việc của từng người, rồi mới chỉ ra họ cần dùng phần nào của hệ thống.
+
+      ## Bước 1: Lập ma trận vai trò và giao dịch
+
+      Trước khi soạn bất kỳ bài giảng nào, hãy lập một ma trận cho biết mỗi vai trò cần làm những giao dịch nào. Ví dụ rút gọn:
+
+      | Vai trò | Giao dịch chính | Tần suất | Mức độ cần thành thạo |
+      |---|---|---|---|
+      | Nhân viên mua hàng | Tạo đề nghị mua, đơn mua, theo dõi giao hàng | Hằng ngày | Thành thạo |
+      | Thủ kho | Nhập kho, xuất kho, chuyển kho, kiểm kê | Hằng ngày | Thành thạo |
+      | Kế toán công nợ | Ghi nhận hóa đơn, đối chiếu, lập lệnh thanh toán | Hằng ngày | Thành thạo |
+      | Trưởng phòng | Phê duyệt chứng từ, xem báo cáo bộ phận | Hằng tuần | Biết sử dụng |
+      | Ban giám đốc | Xem dashboard, phê duyệt vượt hạn mức | Không thường xuyên | Biết tra cứu |
+
+      Ma trận này còn giúp kiểm tra chéo với ma trận phân quyền: ai được đào tạo giao dịch nào thì cũng là người được cấp quyền giao dịch đó. Bài [phân quyền theo vai trò](/vi/kien-thuc/phan-quyen-theo-vai-tro) trình bày cách xây ma trận quyền tương ứng.
+
+      ## Bước 2: Thiết kế bài học theo tình huống công việc
+
+      Mỗi bài học nên mô phỏng một tình huống thật, từ đầu đến cuối, thay vì một màn hình:
+
+      - "Nhận đề nghị mua vật tư gấp từ công trường và đặt hàng nhà cung cấp quen."
+      - "Hàng về thiếu so với đơn mua: nhập kho phần đã nhận và xử lý phần còn thiếu."
+      - "Khách hàng yêu cầu đối chiếu công nợ cuối tháng."
+
+      Mỗi tình huống gồm: mục tiêu, các bước trên hệ thống, những lỗi thường gặp và cách xử lý, và một bài tập tự làm. Với người dùng ở nhiều chi nhánh, có thể chia nhỏ thành video ngắn kèm bài tập để học linh hoạt.
+
+      ## Bước 3: Chuẩn bị môi trường thực hành
+
+      Môi trường đào tạo cần tách biệt với hệ thống thật nhưng phải giống thật nhất có thể:
+
+      - Dùng danh mục thật của doanh nghiệp: mã hàng, khách hàng, nhà cung cấp, kho, dự án.
+      - Có sẵn chứng từ dở dang để người học xử lý tiếp, như đơn mua chờ duyệt, hàng chờ nhập.
+      - Tài khoản thực hành được phân quyền đúng như vai trò thật.
+      - Có thể làm mới dữ liệu sau mỗi lớp để lớp sau bắt đầu từ cùng một trạng thái.
+
+      Học trên dữ liệu quen thuộc giúp người dùng tập trung vào thao tác thay vì phải hiểu một bộ dữ liệu mẫu xa lạ.
+
+      ## Bước 4: Mô hình key user đào tạo lại
+
+      Đội triển khai không thể và không nên đào tạo từng người dùng cuối. Mô hình hiệu quả hơn là đào tạo sâu cho key user, sau đó key user đào tạo lại đồng nghiệp trong bộ phận:
+
+      - Key user hiểu nghiệp vụ bộ phận và nói cùng ngôn ngữ với đồng nghiệp.
+      - Sau go-live, key user là người hỗ trợ đầu tiên tại chỗ.
+      - Kiến thức ở lại trong doanh nghiệp khi đơn vị triển khai rời đi.
+
+      Để mô hình này hoạt động, key user cần được giảm bớt việc thường ngày, có bộ tài liệu chuẩn để dạy lại và được ghi nhận vai trò trong đánh giá hiệu suất.
+
+      ## Bước 5: Đánh giá trước khi cấp quyền
+
+      Đây là bước nhiều dự án bỏ qua. Thay vì điểm danh "đã tham dự", hãy yêu cầu mỗi người dùng hoàn thành một bài kiểm tra thao tác trên môi trường thực hành, ví dụ tự tạo và hoàn tất ba tình huống của vai trò mình. Chỉ người đạt yêu cầu mới được cấp quyền trên hệ thống thật vào ngày go-live. Người chưa đạt được học bổ sung, không bị bỏ lại.
+
+      Cách làm này nghe có vẻ khắt khe nhưng giảm đáng kể lỗi nhập liệu trong những tuần đầu, vốn là nguồn gốc của nhiều số liệu sai khó sửa về sau.
+
+      ## Bước 6: Đào tạo không dừng lại sau go-live
+
+      - **Kèm cặp tại chỗ** trong những tuần đầu, ưu tiên các bộ phận có nhiều giao dịch.
+      - **Tài liệu hướng dẫn ngắn** một trang cho từng tình huống, dán ngay trong hệ thống hoặc kênh nội bộ.
+      - **Lớp bổ sung theo lỗi thực tế:** phân tích các yêu cầu hỗ trợ để biết tình huống nào người dùng còn yếu.
+      - **Đào tạo nhân viên mới:** đưa lộ trình theo vai trò vào chương trình hội nhập, kết nối với hệ thống [quản lý đào tạo nội bộ](/vi/kien-thuc/quan-ly-dao-tao-noi-bo).
+      - **Cập nhật khi quy trình thay đổi:** mỗi thay đổi trên hệ thống đi kèm cập nhật tài liệu và thông báo cho đúng vai trò bị ảnh hưởng.
+
+      Đào tạo là một phần của quản trị thay đổi rộng hơn. Bài [quản trị thay đổi khi triển khai phần mềm](/vi/kien-thuc/quan-tri-thay-doi-khi-trien-khai-phan-mem) bàn về các yếu tố con người khác cần chuẩn bị song song.
+
+      ## Đo hiệu quả đào tạo bằng hành vi, không bằng số giờ học
+
+      Các chỉ số nên theo dõi sau go-live:
+
+      - Số yêu cầu hỗ trợ theo vai trò và theo loại tình huống.
+      - Số chứng từ bị trả lại hoặc phải điều chỉnh do nhập sai.
+      - Mức độ người dùng đăng nhập và thực hiện giao dịch trên hệ thống thay vì làm ngoài.
+      - Thời gian xử lý các tình huống chính so với trước khi triển khai.
+
+      Các nền tảng như [HrOnline](/vi/san-pham/hronline) có thể giúp quản lý kế hoạch đào tạo, theo dõi người đã đạt yêu cầu và lưu hồ sơ năng lực theo vai trò.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên đào tạo người dùng cuối vào lúc nào?
+
+      Sát ngày go-live, thường trong vài tuần cuối, sau khi hệ thống và dữ liệu đã ổn định. Đào tạo quá sớm khiến người dùng quên, còn quá muộn thì không đủ thời gian thực hành.
+
+      ### Lãnh đạo có cần tham gia đào tạo không?
+
+      Có, nhưng với nội dung riêng: phê duyệt, xem báo cáo, tra cứu dashboard. Sự tham gia của lãnh đạo cũng là tín hiệu mạnh rằng hệ thống mới là cách làm chính thức.
+
+      ### Làm sao đào tạo cho nhân viên ở nhiều chi nhánh xa?
+
+      Kết hợp video ngắn theo tình huống, lớp trực tuyến có thực hành và key user tại mỗi chi nhánh. Bài kiểm tra thao tác vẫn áp dụng như ở trụ sở.
+
+      ### Người dùng lớn tuổi, ít dùng máy tính thì sao?
+
+      Tách nhóm riêng, giảm số tình huống mỗi buổi, tăng thời gian thực hành và có người kèm cặp sau go-live. Giao diện di động đơn giản cũng giúp ích cho nhóm này.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng ma trận vai trò và giao dịch cho phạm vi giai đoạn đầu. Đây là đầu vào cho cả kế hoạch đào tạo lẫn ma trận phân quyền. Nếu bạn cần hỗ trợ thiết kế chương trình đào tạo gắn với lộ trình triển khai, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: erp-user-training
+    title: "Role-based ERP user training that drives real adoption"
+    seoTitle: "Role-based ERP user training that drives adoption"
+    seoDescription: "Role-based ERP user training: a training matrix, train-the-trainer, realistic practice data, skills tests before go-live and coaching afterwards."
+    summary: "ERP training fails when everyone is taught every feature. Learn how to design role-based programmes, train on realistic data, test competence before go-live and keep training alive afterwards."
+    tags: "ERP, User training, Key users, Go-live, Change management"
+    figure:
+      type: steps
+      title: "Six steps of role-based ERP user training"
+      alt: "Diagram of six steps of role-based ERP user training: role analysis, curriculum design, practice environment, training, assessment and post go-live coaching"
+      caption: "Training does not end in the classroom: users get system access only after showing they can do their own job in it."
+      items:
+        - { title: "Analyse roles", text: "Who performs which transactions, on which screens, how often" }
+        - { title: "Design the curriculum", text: "Lessons built on work scenarios, not on software menus" }
+        - { title: "Prepare the sandbox", text: "A practice system loaded with realistic company data" }
+        - { title: "Train and practise", text: "Key users teach colleagues through scripted exercises" }
+        - { title: "Assess, then grant", text: "Hands-on test before access to the live system is opened" }
+        - { title: "Coach after go-live", text: "Floor support, one-page guides, follow-up sessions" }
+    body: |
+      Many ERP projects have good software and clean data, yet a few months after go-live users drift back to spreadsheets. The cause is rarely the system. It is usually the training: too many irrelevant features, delivered too early, on unfamiliar sample data, with no check that people can actually do their jobs. **Role-based ERP user training** addresses exactly these problems.
+
+      This article is for project leads, HR and learning managers, and department heads preparing their teams for a new system. The goal is not "training completed" but "users can do their work in the system from day one".
+
+      ![Diagram of six steps of role-based ERP user training from role analysis and curriculum design to practice, assessment and post go-live coaching](/images/blog/erp-user-training-en.webp)
+
+      ## Why feature-based training usually fails
+
+      The common approach walks through the software menu by menu. It has three problems:
+
+      - **Overload:** users hear about dozens of functions when their daily work needs only a few.
+      - **No context:** they know which button to press but not why, so any variation confuses them.
+      - **No accountability:** nobody checks whether they can work on their own afterwards.
+
+      Role-based training reverses the logic. It starts from each person's job and only then shows which parts of the system they need.
+
+      ## Step 1: Build a role and transaction matrix
+
+      Before writing any lesson, map which transactions each role performs. A simplified example:
+
+      | Role | Main transactions | Frequency | Proficiency needed |
+      |---|---|---|---|
+      | Buyer | Purchase requests, purchase orders, delivery follow-up | Daily | Expert |
+      | Storekeeper | Receipts, issues, transfers, stock counts | Daily | Expert |
+      | Payables accountant | Invoice entry, matching, payment runs | Daily | Expert |
+      | Department head | Approvals, department reports | Weekly | Competent |
+      | Executive | Dashboards, over-limit approvals | Occasional | Can look things up |
+
+      The matrix doubles as a cross-check against permissions: whoever is trained on a transaction is the person who receives access to it. [Role-based access control](/en/insights/role-based-access-control) explains how to build the matching permission matrix.
+
+      ## Step 2: Design lessons around work scenarios
+
+      Each lesson should simulate a real situation from start to finish rather than a single screen:
+
+      - "An urgent material request arrives from site; order it from a regular supplier."
+      - "A delivery is short against the purchase order; receive what arrived and handle the rest."
+      - "A customer asks for a month-end balance confirmation."
+
+      Each scenario covers the goal, the system steps, common mistakes and how to fix them, and a hands-on exercise. For staff in many branches, split scenarios into short videos with exercises for flexible learning.
+
+      ## Step 3: Prepare a realistic practice environment
+
+      The training environment must be separate from production but as close to reality as possible:
+
+      - Use the company's real master data: items, customers, suppliers, warehouses and projects.
+      - Preload open documents for learners to continue, such as orders awaiting approval or goods awaiting receipt.
+      - Give practice accounts the same permissions as the real roles.
+      - Reset data after each session so every class starts from the same state.
+
+      Familiar data lets users focus on the process instead of decoding unfamiliar samples.
+
+      ## Step 4: Train the trainers
+
+      The implementation team cannot, and should not, train every end user. It works better to train key users in depth and let them train colleagues in their own department:
+
+      - Key users understand the department's work and speak its language.
+      - After go-live they become the first line of support on the floor.
+      - Knowledge stays in the company when the implementation partner leaves.
+
+      For this to work, key users need part of their daily workload removed, a standard set of teaching materials and recognition of the role in their performance reviews.
+
+      ## Step 5: Assess before granting access
+
+      Many projects skip this step. Instead of recording attendance, ask every user to complete a hands-on test in the practice environment, for example finishing three scenarios from their own role. Only those who pass receive access to the live system on go-live day. Those who do not pass get extra coaching rather than being left behind.
+
+      It sounds strict, but it sharply reduces data-entry errors in the first weeks, which are the source of many hard-to-fix mistakes later.
+
+      ## Step 6: Keep training going after go-live
+
+      - **Floor coaching** in the first weeks, prioritising high-volume departments.
+      - **One-page guides** for each scenario, available inside the system or on internal channels.
+      - **Follow-up sessions based on real errors:** analyse support requests to see which scenarios users still struggle with.
+      - **New-hire onboarding:** add the role-based path to induction and link it to [internal training management](/en/insights/internal-training-management).
+      - **Updates when processes change:** every system change comes with updated materials and a notice to the affected roles.
+
+      Training is one part of wider change management; [change management for software rollouts](/en/insights/change-management-for-software-rollout) covers the other people factors to prepare in parallel.
+
+      ## Measure training by behaviour, not hours
+
+      Indicators worth tracking after go-live:
+
+      - Support requests by role and by scenario.
+      - Documents rejected or corrected because of entry errors.
+      - How much work users actually perform in the system rather than outside it.
+      - Time to complete key scenarios compared with before.
+
+      Platforms such as [HrOnline](/en/products/hronline) can manage training plans, track who has passed and keep role-based competence records.
+
+      ## Frequently asked questions
+
+      ### When should end users be trained?
+
+      Close to go-live, usually in the final weeks, once the system and data are stable. Too early and people forget; too late and there is no time to practise.
+
+      ### Do executives need training?
+
+      Yes, with their own content: approvals, reports and dashboards. Their participation also signals that the new system is the official way of working.
+
+      ### How do we train staff in distant branches?
+
+      Combine short scenario videos, live online sessions with exercises and a key user in each branch. The hands-on test applies just as it does at head office.
+
+      ### What about users who are less comfortable with computers?
+
+      Put them in a separate group, cover fewer scenarios per session, allow more practice time and provide coaching after go-live. A simple mobile interface also helps.
+
+      ## Next steps
+
+      Start with the role and transaction matrix for your first-phase scope. It feeds both the training plan and the permission matrix. If you would like help designing a training programme tied to your rollout plan, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-erp-post-go-live-support
+  category: erp
+  date: "2026-01-15"
+  sort: 154
+  cover: /images/blog/erp-post-go-live-support.webp
+  coverIcon: Headset
+  vi:
+    slug: van-hanh-erp-sau-go-live
+    title: "Vận hành ERP sau go-live: hỗ trợ, cải tiến và đo lường hiệu quả"
+    seoTitle: "Vận hành ERP sau go-live: hỗ trợ, cải tiến, đo lường"
+    seoDescription: "Vận hành ERP sau go-live: giai đoạn hỗ trợ tăng cường, mô hình hỗ trợ ba tầng, quản lý yêu cầu cải tiến, lịch phát hành và bộ chỉ số đo sức khỏe hệ thống."
+    summary: "Go-live chỉ là điểm bắt đầu. Bài viết hướng dẫn tổ chức hỗ trợ sau go-live, phân loại sự cố, quản lý danh sách cải tiến và đo lường để ERP ngày càng tạo ra giá trị thay vì xuống cấp dần."
+    tags: "ERP, Go-live, Hỗ trợ người dùng, Cải tiến liên tục, Vận hành hệ thống"
+    figure:
+      type: cycle
+      title: "Vòng vận hành và cải tiến ERP sau go-live"
+      alt: "Sơ đồ vòng vận hành ERP sau go-live: tiếp nhận yêu cầu, phân loại, xử lý, phân tích nguyên nhân, cải tiến và đo lường"
+      caption: "Mỗi sự cố được xử lý xong cần trả lời thêm một câu hỏi: làm gì để nó không lặp lại?"
+      items:
+        - { title: "Tiếp nhận", text: "Một kênh duy nhất ghi nhận sự cố và yêu cầu từ người dùng" }
+        - { title: "Phân loại", text: "Lỗi, hướng dẫn, dữ liệu hay yêu cầu thay đổi; mức độ ưu tiên" }
+        - { title: "Xử lý", text: "Key user, đội ERP nội bộ hoặc nhà cung cấp theo tầng hỗ trợ" }
+        - { title: "Phân tích gốc rễ", text: "Tìm nguyên nhân lặp lại: đào tạo, cấu hình, quy trình, dữ liệu" }
+        - { title: "Cải tiến", text: "Đưa vào danh sách cải tiến, phát hành theo lịch có kiểm thử" }
+        - { title: "Đo lường", text: "Theo dõi chỉ số sử dụng, chất lượng dữ liệu và giá trị kinh doanh" }
+    body: |
+      Ngày go-live thường được ăn mừng như vạch đích, nhưng với ERP đó mới là điểm bắt đầu của phần dài nhất trong vòng đời hệ thống. **Vận hành ERP sau go-live** quyết định hệ thống sẽ ngày càng hữu ích hơn, hay dần xuống cấp với những file Excel mọc lại bên cạnh, những báo cáo không ai tin và những yêu cầu thay đổi xếp hàng không ai xử lý.
+
+      Bài viết này trình bày cách tổ chức hỗ trợ, cải tiến và đo lường sau go-live cho doanh nghiệp vừa và lớn, từ giai đoạn hỗ trợ tăng cường những tuần đầu đến mô hình vận hành dài hạn.
+
+      ![Sơ đồ vòng vận hành ERP sau go-live gồm tiếp nhận, phân loại, xử lý, phân tích nguyên nhân, cải tiến và đo lường](/images/blog/erp-post-go-live-support-vi.webp)
+
+      ## Giai đoạn hỗ trợ tăng cường (hypercare)
+
+      Những tuần đầu sau go-live có lượng câu hỏi và sự cố cao nhất. Đây là lúc cần nguồn lực dày hơn bình thường:
+
+      - **Đội hỗ trợ tại chỗ** ở các bộ phận có nhiều giao dịch, gồm key user và người của đơn vị triển khai.
+      - **Họp nhanh hằng ngày** để rà soát sự cố tồn đọng, phân công xử lý và phát hiện vấn đề lặp lại.
+      - **Theo dõi sát các nghiệp vụ quan trọng:** lần thanh toán nhà cung cấp đầu tiên, lần chạy lương đầu tiên, lần đóng sổ tháng đầu tiên trên hệ thống mới.
+      - **Tiêu chí kết thúc hypercare rõ ràng**, ví dụ không còn sự cố nghiêm trọng mở, đóng sổ tháng thành công, lượng yêu cầu hỗ trợ đã giảm về mức ổn định.
+
+      Kết thúc hypercare nên dựa vào tiêu chí, không dựa vào ngày cố định trong hợp đồng. Nếu chuyển giao quá sớm, doanh nghiệp sẽ phải tự xử lý những vấn đề chưa ổn định.
+
+      ## Mô hình hỗ trợ ba tầng
+
+      Sau hypercare, cần một mô hình hỗ trợ bền vững. Mô hình ba tầng phù hợp với hầu hết doanh nghiệp:
+
+      | Tầng | Ai thực hiện | Xử lý loại việc gì |
+      |---|---|---|
+      | Tầng 1 | Key user trong từng bộ phận | Hướng dẫn thao tác, lỗi nhập liệu, câu hỏi nghiệp vụ đơn giản |
+      | Tầng 2 | Đội ERP nội bộ (quản trị hệ thống, chuyên viên nghiệp vụ) | Phân quyền, cấu hình, báo cáo, lỗi dữ liệu, phân tích nguyên nhân |
+      | Tầng 3 | Nhà cung cấp hoặc đơn vị phát triển | Lỗi phần mềm, thay đổi mã nguồn, tích hợp, hiệu năng |
+
+      Nguyên tắc quan trọng: mọi yêu cầu đi qua một kênh duy nhất, có mã theo dõi, để không yêu cầu nào bị thất lạc trong tin nhắn cá nhân. Doanh nghiệp nên thỏa thuận với nhà cung cấp về thời gian phản hồi và xử lý theo từng mức độ nghiêm trọng, ghi rõ trong hợp đồng dịch vụ.
+
+      ## Phân loại yêu cầu để xử lý đúng chỗ
+
+      Không phải mọi "lỗi" người dùng báo đều là lỗi phần mềm. Phân loại đúng giúp tiết kiệm thời gian và chi phí:
+
+      - **Câu hỏi hướng dẫn:** người dùng chưa biết cách làm. Giải pháp là đào tạo, tài liệu.
+      - **Lỗi dữ liệu:** danh mục sai, số dư sai, chứng từ nhập nhầm. Giải pháp là sửa dữ liệu và kiểm soát đầu vào.
+      - **Lỗi cấu hình:** quyền, luồng phê duyệt, tham số chưa đúng. Đội nội bộ thường tự sửa được.
+      - **Lỗi phần mềm:** hệ thống chạy sai so với thiết kế. Chuyển tầng 3.
+      - **Yêu cầu thay đổi:** hệ thống chạy đúng thiết kế nhưng người dùng muốn khác. Đưa vào danh sách cải tiến, không xử lý như sự cố.
+
+      Việc tách rõ "sự cố" và "yêu cầu thay đổi" giúp tránh tình trạng hệ thống bị sửa liên tục theo từng ý kiến cá nhân.
+
+      ## Quản lý danh sách cải tiến và lịch phát hành
+
+      Sau go-live, yêu cầu cải tiến sẽ đến từ mọi phía. Để không bị cuốn theo, hãy:
+
+      1. **Gom vào một danh sách duy nhất**, mỗi yêu cầu ghi rõ người đề xuất, vấn đề kinh doanh và lợi ích kỳ vọng.
+      2. **Chấm điểm ưu tiên** theo giá trị, mức độ ảnh hưởng và công sức thực hiện.
+      3. **Duyệt định kỳ** trong một hội đồng nhỏ gồm đại diện nghiệp vụ, IT và người có quyền quyết định ngân sách.
+      4. **Phát hành theo lịch**, ví dụ theo tháng hoặc theo quý, mỗi đợt có kiểm thử trên môi trường thử nghiệm trước khi đưa lên hệ thống thật.
+      5. **Thông báo thay đổi** cho đúng vai trò bị ảnh hưởng, kèm tài liệu cập nhật.
+
+      Lịch phát hành cố định giúp người dùng biết khi nào yêu cầu của mình được xem xét, và giúp đội IT tránh việc sửa vội trên hệ thống đang chạy.
+
+      ## Đo lường: hệ thống có đang tạo ra giá trị không
+
+      Nên theo dõi ba nhóm chỉ số, tốt nhất là trên một dashboard dành riêng cho hội đồng vận hành ERP:
+
+      ### Chỉ số sử dụng
+
+      - Số người dùng hoạt động thường xuyên so với số người được cấp quyền.
+      - Các nghiệp vụ còn làm ngoài hệ thống, như file Excel song song hoặc phê duyệt qua tin nhắn.
+
+      ### Chỉ số chất lượng vận hành
+
+      - Số yêu cầu hỗ trợ theo loại và xu hướng theo thời gian.
+      - Số chứng từ bị điều chỉnh, hủy, nhập lại.
+      - Chất lượng dữ liệu danh mục: bản ghi trùng, thiếu thông tin bắt buộc.
+
+      ### Chỉ số giá trị kinh doanh
+
+      - Thời gian đóng sổ tháng, thời gian ra báo cáo quản trị.
+      - Chênh lệch tồn kho sau kiểm kê.
+      - Thời gian xử lý đơn hàng, thời gian phê duyệt.
+
+      Những chỉ số giá trị kinh doanh nên được so với mốc trước khi triển khai, đã ghi nhận từ giai đoạn khảo sát. Cách thiết kế dashboard cho lãnh đạo được trình bày trong bài [thiết kế dashboard điều hành](/vi/kien-thuc/thiet-ke-dashboard-dieu-hanh).
+
+      ## Những vai trò giữ cho ERP khỏe mạnh lâu dài
+
+      Hỗ trợ và cải tiến chỉ vận hành tốt khi có người chịu trách nhiệm rõ ràng. Ngoài các tầng hỗ trợ, hãy chỉ định:
+
+      - **Chủ quy trình nghiệp vụ:** quyết định quy trình chạy trên hệ thống như thế nào và phê duyệt thay đổi ảnh hưởng đến quy trình đó.
+      - **Chủ sở hữu dữ liệu:** giữ sạch từng nhóm danh mục như hàng hóa, khách hàng, nhà cung cấp và duyệt bản ghi mới.
+      - **Người phụ trách sản phẩm ERP:** quản lý danh sách cải tiến, chủ trì hội đồng duyệt và cân đối yêu cầu giữa các phòng ban.
+      - **Nhà tài trợ từ ban điều hành:** giải quyết xung đột giữa các bộ phận và bảo vệ ngân sách cho cải tiến liên tục.
+
+      Thiếu các vai trò này, mọi việc sau go-live dồn hết về phòng IT, nơi hiểu hệ thống nhưng không có quyền quyết định doanh nghiệp nên vận hành ra sao.
+
+      ## Kiểm tra sức khỏe hệ thống định kỳ
+
+      Mỗi sáu tháng hoặc mỗi năm, hãy tổ chức một đợt rà soát toàn diện:
+
+      - Rà soát quyền truy cập: tài khoản nhân viên đã nghỉ, quyền vượt quá vai trò.
+      - Kiểm tra sao lưu và diễn tập khôi phục, tham khảo bài [sao lưu và khôi phục dữ liệu](/vi/kien-thuc/sao-luu-va-khoi-phuc-du-lieu).
+      - Đánh giá hiệu năng: báo cáo chạy chậm, dữ liệu tăng nhanh.
+      - Rà soát phần tùy biến và tích hợp: phần nào còn dùng, phần nào có thể bỏ.
+      - Đối chiếu lộ trình phát triển của nhà cung cấp với nhu cầu của doanh nghiệp.
+
+      ## Câu hỏi thường gặp
+
+      ### Hypercare nên kéo dài bao lâu?
+
+      Không nên cố định trước. Hãy đặt tiêu chí kết thúc như không còn sự cố nghiêm trọng, đã đóng sổ tháng thành công trên hệ thống mới và lượng yêu cầu hỗ trợ đã ổn định.
+
+      ### Doanh nghiệp vừa có cần đội ERP nội bộ riêng không?
+
+      Cần ít nhất một đầu mối am hiểu cả nghiệp vụ lẫn hệ thống, kết hợp với mạng lưới key user. Không có đầu mối này, mọi yêu cầu sẽ dồn sang nhà cung cấp, vừa chậm vừa tốn kém.
+
+      ### Làm sao biết người dùng còn làm ngoài hệ thống?
+
+      Quan sát các file Excel được gửi qua email, hỏi trực tiếp key user và so sánh số giao dịch trên hệ thống với khối lượng công việc thực tế của bộ phận.
+
+      ### Khi nào nên nâng cấp phiên bản ERP?
+
+      Khi phiên bản mới có chức năng doanh nghiệp cần, khi phiên bản hiện tại sắp hết hỗ trợ, hoặc có bản vá bảo mật quan trọng. Mỗi lần nâng cấp cần kiểm thử lại phần tùy biến và tích hợp.
+
+      ## Bước tiếp theo
+
+      Hãy rà soát xem doanh nghiệp đã có đủ ba thành phần: kênh hỗ trợ duy nhất, danh sách cải tiến có hội đồng duyệt, và bộ chỉ số đo lường. Nếu còn thiếu, đó là nơi nên bắt đầu. Để được hỗ trợ thiết lập mô hình vận hành ERP bền vững, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: erp-post-go-live-support
+    title: "Running ERP after go-live: support, continuous improvement and measurement"
+    seoTitle: "Running ERP after go-live: support and improvement"
+    seoDescription: "Running ERP after go-live: hypercare, a three-tier support model, managing change requests, release cycles and the metrics that show system health and value."
+    summary: "Go-live is only the beginning. Learn how to organise post go-live support, classify issues, manage an improvement backlog and measure results so ERP keeps adding value instead of slowly decaying."
+    tags: "ERP, Go-live, User support, Continuous improvement, System operations"
+    figure:
+      type: cycle
+      title: "The ERP run-and-improve cycle after go-live"
+      alt: "Cycle diagram of ERP operations after go-live: intake, triage, resolution, root cause analysis, improvement and measurement"
+      caption: "Every resolved issue should answer one more question: what do we change so it does not happen again?"
+      items:
+        - { title: "Intake", text: "One channel records every issue and request from users" }
+        - { title: "Triage", text: "How-to, data, configuration, defect or change; set priority" }
+        - { title: "Resolve", text: "Key user, internal ERP team or vendor, by support tier" }
+        - { title: "Root cause", text: "Find repeat causes: training, setup, process or data" }
+        - { title: "Improve", text: "Add to the backlog and release on a tested schedule" }
+        - { title: "Measure", text: "Track usage, data quality and business value indicators" }
+    body: |
+      Go-live day is often celebrated as the finish line, but for ERP it is the start of the longest part of the system's life. **Running ERP after go-live** determines whether the system becomes more useful over time or slowly decays, with spreadsheets growing back around it, reports nobody trusts and change requests queuing with no owner.
+
+      This article explains how mid-sized and large companies can organise support, improvement and measurement after go-live, from the first weeks of hypercare to a long-term operating model.
+
+      ![Cycle diagram of ERP operations after go-live covering intake, triage, resolution, root cause analysis, improvement and measurement](/images/blog/erp-post-go-live-support-en.webp)
+
+      ## Hypercare: the first weeks
+
+      The first weeks after go-live bring the highest volume of questions and issues. This is when you need more resources than usual:
+
+      - **On-site support** in high-volume departments, combining key users and implementation staff.
+      - **Daily stand-ups** to review open issues, assign owners and spot repeat problems.
+      - **Close watch on critical events:** the first supplier payment run, the first payroll, the first month-end close on the new system.
+      - **Clear exit criteria**, such as no open critical issues, a successful month-end close and support volume settling to a steady level.
+
+      End hypercare based on criteria, not on a date fixed in the contract. Hand over too early and the business is left to solve unstable problems alone.
+
+      ## A three-tier support model
+
+      After hypercare you need a sustainable model. Three tiers suit most companies:
+
+      | Tier | Who | Handles |
+      |---|---|---|
+      | Tier 1 | Key users in each department | How-to questions, entry errors, simple business questions |
+      | Tier 2 | Internal ERP team (administrators, business analysts) | Permissions, configuration, reports, data errors, root cause |
+      | Tier 3 | Vendor or development partner | Software defects, code changes, integrations, performance |
+
+      One principle matters most: every request goes through a single channel with a tracking number, so nothing gets lost in private messages. Agree response and resolution times per severity with your vendor and write them into the service agreement.
+
+      ## Classify requests so they land in the right place
+
+      Not every "bug" a user reports is a software defect. Classifying correctly saves time and money:
+
+      - **How-to questions:** the user does not know how. Fix with training and guides.
+      - **Data errors:** wrong master data, balances or entries. Fix the data and tighten input controls.
+      - **Configuration issues:** permissions, approval routes or parameters. The internal team can usually fix these.
+      - **Software defects:** the system behaves differently from its design. Escalate to tier 3.
+      - **Change requests:** the system works as designed but users want something different. Add to the improvement backlog rather than treating as an incident.
+
+      Separating incidents from change requests stops the system being modified endlessly to suit individual opinions.
+
+      ## Manage the improvement backlog and release cycle
+
+      After go-live, improvement ideas arrive from every direction. To stay in control:
+
+      1. **Keep one backlog**, with the requester, business problem and expected benefit for each item.
+      2. **Score priorities** by value, impact and effort.
+      3. **Review regularly** in a small board with business, IT and a budget holder.
+      4. **Release on a schedule**, for example monthly or quarterly, testing each release in a staging environment first.
+      5. **Communicate changes** to the affected roles with updated guides.
+
+      A fixed release rhythm tells users when their request will be considered and protects IT from rushed fixes on a live system.
+
+      ## Measure whether the system is creating value
+
+      Track three groups of indicators, ideally on a dashboard for the ERP steering board:
+
+      ### Usage indicators
+
+      - Active users compared with licensed users.
+      - Processes still run outside the system, such as parallel spreadsheets or approvals by chat.
+
+      ### Operational quality indicators
+
+      - Support requests by type and trend over time.
+      - Documents corrected, cancelled or re-entered.
+      - Master data quality: duplicates and missing mandatory fields.
+
+      ### Business value indicators
+
+      - Month-end close time and time to produce management reports.
+      - Stock variances after counts.
+      - Order processing and approval cycle times.
+
+      Compare business value indicators with the baseline captured during discovery. [Designing an executive dashboard](/en/insights/executive-dashboard-design) shows how to present them to leadership.
+
+      ## Roles that keep ERP healthy over time
+
+      Support and improvement only work when someone owns them. Beyond the tiers above, name these roles explicitly:
+
+      - **Business process owners** decide how their process should work in the system and approve changes that affect it.
+      - **Data owners** keep each master data domain clean, such as items, customers or suppliers, and approve new records.
+      - **The ERP product owner** manages the backlog, chairs the review board and balances requests across departments.
+      - **An executive sponsor** resolves conflicts between departments and protects the budget for continuous improvement.
+
+      Without these roles, post go-live work tends to fall entirely on IT, which knows the system but cannot decide how the business should run.
+
+      ## Periodic health checks
+
+      Every six or twelve months, run a full review:
+
+      - Access review: accounts of departed staff and permissions beyond the role.
+      - Backup checks and restore drills; see [enterprise backup and disaster recovery](/en/insights/backup-and-disaster-recovery).
+      - Performance: slow reports and fast-growing data.
+      - Customisations and integrations: which are still used and which can be retired.
+      - The vendor's roadmap compared with your business needs.
+
+      ## Frequently asked questions
+
+      ### How long should hypercare last?
+
+      Do not fix it in advance. Set exit criteria such as no open critical issues, a successful month-end close on the new system and stable support volume.
+
+      ### Does a mid-sized company need its own ERP team?
+
+      It needs at least one owner who understands both the business and the system, backed by a key user network. Without that owner, every request goes to the vendor, which is slow and costly.
+
+      ### How do we know users still work outside the system?
+
+      Watch for spreadsheets circulating by email, ask key users directly and compare transaction volumes in the system with each department's actual workload.
+
+      ### When should we upgrade the ERP version?
+
+      When a new version offers functions you need, when your version is nearing end of support, or when an important security patch is released. Retest customisations and integrations every time.
+
+      ## Next steps
+
+      Check whether you have the three essentials: a single support channel, a backlog with a review board, and a set of measurement indicators. Whatever is missing is where to start. For help setting up a sustainable ERP operating model, [book a consultation with xFlow AI](/en/consultation).

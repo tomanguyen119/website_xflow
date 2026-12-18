@@ -1,0 +1,1300 @@
+- type: post
+  postKind: knowledge
+  key: blog-proof-of-delivery-and-tracking
+  category: enterprise-technology
+  date: "2026-04-18"
+  sort: 185
+  cover: /images/blog/proof-of-delivery-and-tracking.webp
+  coverIcon: PackageCheck
+  vi:
+    slug: theo-doi-giao-hang-va-epod
+    title: "Theo dõi giao hàng và xác nhận giao nhận điện tử (ePOD): hướng dẫn triển khai"
+    seoTitle: "Theo dõi giao hàng và ePOD cho doanh nghiệp"
+    seoDescription: "Theo dõi giao hàng và ePOD giúp ghi nhận trạng thái, ảnh, chữ ký, vị trí khi giao, xử lý giao thất bại và rút ngắn thời gian đối soát, xuất hóa đơn."
+    summary: "Biên bản giao nhận giấy thường về văn phòng muộn, thất lạc hoặc thiếu chữ ký. ePOD ghi nhận bằng chứng giao hàng ngay tại điểm giao và nối thẳng vào đối soát, công nợ."
+    tags: "ePOD, Theo dõi giao hàng, Logistics, Ứng dụng tài xế, CrmLogistics"
+    figure:
+      type: steps
+      title: "Luồng theo dõi giao hàng và ePOD"
+      alt: "Sơ đồ luồng theo dõi giao hàng và ePOD: điều phối, nhận hàng, trên đường, tại điểm giao, xử lý ngoại lệ, đóng chuyến và đối soát"
+      caption: "Mỗi trạng thái được ghi nhận trên ứng dụng tài xế kèm thời gian, vị trí và bằng chứng khi cần."
+      items:
+        - { title: "Điều phối", text: "Đơn được gán cho chuyến, tài xế nhận danh sách điểm giao trên ứng dụng" }
+        - { title: "Nhận hàng", text: "Quét mã kiện tại kho, xác nhận đủ số lượng trước khi xuất phát" }
+        - { title: "Trên đường", text: "Cập nhật trạng thái, vị trí, thời gian dự kiến đến cho khách" }
+        - { title: "Tại điểm giao", text: "Ảnh hàng, chữ ký hoặc mã xác nhận, số lượng thực giao" }
+        - { title: "Xử lý ngoại lệ", text: "Giao thiếu, từ chối nhận, hư hỏng, hẹn lại có lý do chuẩn" }
+        - { title: "Đóng chuyến", text: "Chứng từ điện tử chuyển ngay sang đối soát và công nợ" }
+    body: |
+      Với nhiều doanh nghiệp phân phối và vận tải, chuyến hàng chưa thật sự kết thúc khi xe đã giao xong, mà khi biên bản giao nhận có chữ ký về đến văn phòng. Quá trình đó có thể mất nhiều ngày, giấy tờ bị nhàu, thiếu chữ ký, thất lạc, kéo theo chậm đối soát và chậm thu tiền. **Theo dõi giao hàng và xác nhận giao nhận điện tử (ePOD)** giải quyết vấn đề này bằng cách ghi nhận bằng chứng giao hàng ngay tại điểm giao.
+
+      Bài viết giải thích ePOD gồm những gì, cách thiết kế trạng thái giao hàng, xử lý các tình huống giao thất bại và những lưu ý khi triển khai ứng dụng cho tài xế.
+
+      ![Sơ đồ luồng theo dõi giao hàng và ePOD từ điều phối đến đóng chuyến và đối soát](/images/blog/proof-of-delivery-and-tracking-vi.webp)
+
+      ## ePOD là gì và khác gì biên bản giấy
+
+      ePOD (electronic proof of delivery) là bằng chứng giao hàng được thu thập dưới dạng điện tử trên thiết bị di động của tài xế hoặc nhân viên giao nhận. Một bản ghi ePOD thường gồm:
+
+      - Mã đơn, mã kiện, số lượng giao thực tế.
+      - Thời điểm và vị trí giao hàng từ thiết bị.
+      - Ảnh hàng hóa tại điểm giao, ảnh chứng từ đi kèm nếu có.
+      - Chữ ký trên màn hình, mã xác nhận gửi cho người nhận, hoặc cả hai.
+      - Ghi chú ngoại lệ: thiếu, hư hỏng, từ chối, kèm lý do theo danh mục chuẩn.
+
+      | Tiêu chí | Biên bản giấy | ePOD |
+      |---|---|---|
+      | Thời điểm văn phòng nhận được | Khi tài xế quay về hoặc gửi chuyển phát | Ngay sau khi giao |
+      | Khả năng thất lạc | Cao, nhất là chuyến nhiều điểm | Thấp, lưu trên hệ thống |
+      | Bằng chứng khi tranh chấp | Chữ ký, đôi khi khó đọc | Chữ ký, ảnh, thời gian, vị trí |
+      | Đối soát với khách | Nhập tay từ giấy | Tự động từ dữ liệu |
+      | Chi phí lưu trữ | Kho giấy, scan lại | Lưu trữ điện tử |
+
+      Giá trị pháp lý của chứng từ điện tử trong từng loại giao dịch nên được kiểm tra với bộ phận pháp lý theo quy định hiện hành, và thống nhất trong hợp đồng với khách hàng.
+
+      ## Thiết kế trạng thái giao hàng rõ ràng
+
+      Theo dõi giao hàng chỉ hữu ích khi các trạng thái có định nghĩa thống nhất. Một bộ trạng thái gợi ý:
+
+      1. **Đã điều phối**: đơn đã gán cho chuyến và tài xế.
+      2. **Đã lấy hàng**: tài xế quét đủ kiện tại kho hoặc điểm lấy.
+      3. **Đang giao**: xe đã xuất phát, có thời gian dự kiến đến.
+      4. **Đã đến điểm giao**: tài xế xác nhận có mặt.
+      5. **Giao thành công**: có ePOD đầy đủ.
+      6. **Giao một phần** hoặc **Giao thất bại**: có lý do và bằng chứng.
+      7. **Đã hoàn hàng**: hàng không giao được đã về kho.
+
+      Mỗi trạng thái nên có quy tắc: ai được cập nhật, cần bằng chứng gì, và có thông báo cho khách hàng hay không. Ví dụ, khi chuyển sang "Đang giao", hệ thống gửi tin nhắn cho người nhận kèm khung giờ dự kiến.
+
+      ## Xử lý ngoại lệ: phần quan trọng nhất của ePOD
+
+      Giao thành công là trường hợp dễ. Giá trị thật của ePOD nằm ở cách xử lý những chuyến không suôn sẻ:
+
+      | Tình huống | Bằng chứng cần thu | Bước tiếp theo |
+      |---|---|---|
+      | Người nhận vắng mặt | Ảnh tại điểm giao, thời gian, vị trí | Hẹn lại theo quy tắc, thông báo khách |
+      | Giao thiếu | Số lượng thực giao, chữ ký xác nhận | Tạo phiếu thiếu, kiểm tra kho và chuyến |
+      | Hàng hư hỏng | Ảnh chi tiết, mô tả | Tạo yêu cầu khiếu nại, xác định trách nhiệm |
+      | Từ chối nhận | Lý do từ danh mục, chữ ký nếu có | Hoàn hàng, báo kinh doanh xử lý |
+      | Sai địa chỉ | Vị trí thực tế, liên hệ người nhận | Cập nhật địa chỉ, điều phối lại |
+
+      Danh mục lý do chuẩn quan trọng hơn ghi chú tự do: khi lý do được phân loại, doanh nghiệp mới thống kê được nguyên nhân giao thất bại theo tuyến, theo khách và theo tài xế để cải thiện.
+
+      ## Ứng dụng cho tài xế: đơn giản là ưu tiên số một
+
+      Tài xế làm việc trong điều kiện vội, nhiều điểm giao, đôi khi sóng yếu. Ứng dụng cần:
+
+      - **Ít thao tác**: mở điểm giao, chụp ảnh, ký, xác nhận, xong.
+      - **Hoạt động khi mất mạng**: lưu tạm trên máy và đồng bộ khi có sóng, giữ đúng thời điểm thực hiện.
+      - **Thứ tự điểm giao rõ ràng** kèm chỉ đường và thông tin liên hệ người nhận.
+      - **Quét mã kiện** để tránh giao nhầm kiện cho điểm khác.
+      - **Không bắt nhập dữ liệu không cần thiết** tại điểm giao.
+
+      Những nguyên tắc chung khi xây ứng dụng cho lực lượng làm việc ngoài hiện trường được trình bày trong bài [ứng dụng di động cho nhân viên hiện trường](/vi/kien-thuc/ung-dung-di-dong-cho-nhan-vien-hien-truong).
+
+      ## Chia sẻ thông tin theo dõi cho khách hàng
+
+      Khách hàng doanh nghiệp thường muốn tự tra cứu thay vì gọi điện hỏi. Có thể cung cấp:
+
+      - Đường dẫn tra cứu đơn theo mã, hiển thị trạng thái và thời gian dự kiến.
+      - Thông báo tự động ở các mốc quan trọng: đã lấy hàng, đang giao, đã giao, giao thất bại.
+      - Cổng thông tin cho khách hàng lớn xem toàn bộ đơn trong kỳ và tải ePOD.
+      - Kết nối dữ liệu qua API để khách cập nhật trạng thái vào hệ thống của họ.
+
+      Cần cân nhắc quyền riêng tư: không hiển thị vị trí tài xế theo thời gian thực cho mọi người, và chỉ chia sẻ ePOD cho đúng khách hàng liên quan.
+
+      ## Từ ePOD đến đối soát và thu tiền
+
+      Lợi ích tài chính rõ nhất của ePOD là rút ngắn chu trình từ giao hàng đến xuất hóa đơn:
+
+      - Đơn có ePOD đầy đủ tự động đủ điều kiện đối soát.
+      - Bảng kê đối soát với khách kèm đường dẫn đến từng ePOD, giảm tranh luận.
+      - Phụ phí phát sinh tại điểm giao như chờ đợi, bốc xếp được ghi nhận có bằng chứng.
+      - Kế toán xuất hóa đơn sớm hơn, công nợ phải thu bắt đầu tính sớm hơn.
+
+      Liên kết này được bàn thêm trong bài [quản lý công nợ phải thu](/vi/kien-thuc/quan-ly-cong-no-phai-thu). Với doanh nghiệp vận tải, ePOD là mảnh ghép cuối của chuỗi [quản lý vận tải](/vi/kien-thuc/quan-ly-van-tai-logistics) từ đơn hàng đến chuyến xe.
+
+      ## Lộ trình triển khai gợi ý
+
+      1. Thống nhất bộ trạng thái và danh mục lý do ngoại lệ với điều vận, kinh doanh, kế toán.
+      2. Thử nghiệm ứng dụng với một nhóm tài xế trên vài tuyến, thu phản hồi.
+      3. Song song giấy và điện tử trong thời gian ngắn để so sánh, sau đó chuyển hẳn.
+      4. Mở tra cứu cho khách hàng, rồi kết nối đối soát và hóa đơn.
+
+      Trên [CrmLogistics](/vi/san-pham/crmlogistics), đơn hàng, chuyến xe, trạng thái giao và ePOD dùng chung dữ liệu, giúp bộ phận chăm sóc khách hàng trả lời ngay "hàng của tôi đang ở đâu".
+
+      ## Câu hỏi thường gặp
+
+      ### Khách hàng không muốn ký trên điện thoại thì sao?
+
+      Có thể dùng mã xác nhận gửi qua tin nhắn cho người nhận, hoặc chụp ảnh chứng từ giấy có chữ ký. Điều quan trọng là thống nhất trước với khách cách xác nhận được chấp nhận.
+
+      ### Có cần thiết bị định vị riêng trên xe không?
+
+      Không bắt buộc cho ePOD, vì vị trí có thể lấy từ điện thoại tài xế tại thời điểm giao. Thiết bị định vị trên xe hữu ích hơn cho giám sát hành trình và nhiên liệu.
+
+      ### Làm sao để tài xế chịu dùng ứng dụng?
+
+      Giữ thao tác tối giản, đào tạo ngay tại bãi xe, và cho tài xế thấy lợi ích trực tiếp: không phải quay về nộp giấy, ít bị gọi điện hỏi trạng thái.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc liệt kê các trạng thái và lý do giao thất bại bạn đang gặp, rồi thử nghiệm ePOD trên một tuyến. Nếu bạn muốn đánh giá giải pháp phù hợp với đội xe và khách hàng hiện tại, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=crmlogistics).
+  en:
+    slug: proof-of-delivery-and-tracking
+    title: "Delivery tracking and electronic proof of delivery (ePOD): a practical guide"
+    seoTitle: "Delivery tracking and electronic proof of delivery"
+    seoDescription: "Delivery tracking and ePOD capture status, photos, signatures and location at drop-off, handle failed deliveries and shorten reconciliation and invoicing."
+    summary: "Paper delivery notes reach the office late, get lost or arrive unsigned. ePOD captures proof at the drop point and feeds it straight into reconciliation and receivables."
+    tags: "ePOD, Delivery tracking, Logistics, Driver app, CrmLogistics"
+    figure:
+      type: steps
+      title: "Delivery tracking and ePOD flow"
+      alt: "Delivery tracking and ePOD flow diagram: dispatch, pickup, in transit, at drop point, exception handling, trip close and reconciliation"
+      caption: "Each status is recorded in the driver app with time, location and evidence where needed."
+      items:
+        - { title: "Dispatch", text: "Orders assigned to a trip, the driver receives stops in the app" }
+        - { title: "Pickup", text: "Scan parcels at the warehouse, confirm quantities before leaving" }
+        - { title: "In transit", text: "Status, location and estimated arrival shared with the customer" }
+        - { title: "At drop point", text: "Photos, signature or confirmation code, quantity delivered" }
+        - { title: "Exceptions", text: "Short delivery, refusal, damage, rescheduling with standard reasons" }
+        - { title: "Close trip", text: "Digital proof flows straight into reconciliation and receivables" }
+    body: |
+      For many distributors and hauliers, a trip is not really over when the truck has delivered; it is over when the signed delivery note reaches the office. That can take days, and the paper arrives creased, unsigned or not at all, delaying reconciliation and cash collection. **Delivery tracking and electronic proof of delivery (ePOD)** solve this by capturing evidence at the point of delivery.
+
+      This article explains what ePOD includes, how to design delivery statuses, how to handle failed deliveries and what to consider when rolling out a driver app.
+
+      ![Delivery tracking and ePOD flow diagram from dispatch to trip close and reconciliation](/images/blog/proof-of-delivery-and-tracking-en.webp)
+
+      ## What ePOD is and how it differs from paper
+
+      ePOD is proof of delivery captured electronically on the driver's or courier's mobile device. A typical record includes order and parcel IDs and the quantity actually delivered, the time and device location at delivery, photos of the goods and any accompanying documents, an on-screen signature or a confirmation code sent to the recipient, and exception notes such as shortage, damage or refusal with a reason from a standard list.
+
+      | Criterion | Paper note | ePOD |
+      |---|---|---|
+      | When the office receives it | When the driver returns or posts it | Right after delivery |
+      | Risk of loss | High, especially on multi-drop trips | Low, stored in the system |
+      | Evidence in disputes | Signature, sometimes illegible | Signature, photos, time, location |
+      | Customer reconciliation | Typed from paper | Generated from data |
+      | Storage | Paper archives, rescanning | Digital archive |
+
+      Check the legal standing of electronic records for each transaction type with your legal team under current regulations, and agree on it in customer contracts.
+
+      ## Designing clear delivery statuses
+
+      Tracking is only useful when statuses mean the same thing to everyone. A suggested set:
+
+      1. **Dispatched**: assigned to a trip and driver.
+      2. **Picked up**: all parcels scanned at the warehouse or pickup point.
+      3. **Out for delivery**: vehicle departed, estimated arrival known.
+      4. **Arrived**: driver confirms presence at the stop.
+      5. **Delivered**: complete ePOD captured.
+      6. **Partially delivered** or **Failed**: with reason and evidence.
+      7. **Returned**: undelivered goods back in the warehouse.
+
+      For each status, define who may set it, what evidence is required and whether the customer is notified. For example, moving to "Out for delivery" can trigger a message to the recipient with an expected time window.
+
+      ## Exceptions: the most important part of ePOD
+
+      Successful deliveries are easy. The real value of ePOD lies in handling the trips that go wrong:
+
+      | Situation | Evidence to capture | Next step |
+      |---|---|---|
+      | Recipient absent | Photo at the address, time, location | Reschedule per rules, notify customer |
+      | Short delivery | Quantity delivered, signed confirmation | Raise a shortage case, check warehouse and trip |
+      | Damaged goods | Detailed photos, description | Open a claim, determine responsibility |
+      | Refused | Reason from list, signature if possible | Return goods, alert sales |
+      | Wrong address | Actual location, recipient contact | Update address, re-dispatch |
+
+      A standard reason list matters more than free text. Only categorised reasons let you analyse failed deliveries by lane, customer and driver and fix the causes.
+
+      ## The driver app: simplicity comes first
+
+      Drivers work under time pressure, with many stops and sometimes poor signal. The app needs:
+
+      - **Few taps**: open stop, take photo, sign, confirm, done.
+      - **Offline mode** that stores records locally and syncs later while preserving the real timestamp.
+      - **Clear stop sequence** with navigation and recipient contact.
+      - **Parcel scanning** to prevent handing the wrong parcel to the wrong stop.
+      - **No unnecessary data entry** at the door.
+
+      General principles for field apps are covered in [mobile apps for field staff](/en/insights/mobile-apps-for-field-staff).
+
+      ## Sharing tracking with customers
+
+      Business customers prefer to look things up rather than call. Options include a tracking link by order ID showing status and estimated time, automatic notifications at key milestones, a portal where large accounts see all orders for the period and download ePODs, and an API so customers can pull statuses into their own systems.
+
+      Mind privacy: do not expose live driver location to everyone, and share each ePOD only with the customer it concerns.
+
+      ## From ePOD to reconciliation and cash
+
+      The clearest financial benefit of ePOD is a shorter cycle from delivery to invoice:
+
+      - Orders with a complete ePOD become eligible for reconciliation automatically.
+      - Customer statements link to each ePOD, reducing disputes.
+      - Extra charges incurred at the stop, such as waiting or handling, are recorded with evidence.
+      - Finance invoices earlier, so receivables start ageing earlier.
+
+      This link is discussed further in [accounts receivable management](/en/insights/accounts-receivable-management). For transport companies, ePOD is the last piece of [transport management](/en/insights/transport-management-for-logistics) from order to trip.
+
+      ## Measures worth tracking
+
+      | Measure | What it tells you |
+      |---|---|
+      | First-attempt delivery success | How well addresses, time windows and planning work |
+      | Time from delivery to ePOD available | Whether drivers complete records at the stop |
+      | Deliveries with exceptions by reason | Where to fix processes, customers or lanes |
+      | Time from delivery to invoice | How quickly proof turns into billing |
+      | Disputes resolved with ePOD evidence | The practical value of photos and signatures |
+
+      Review these measures monthly with dispatch, customer service and finance together, because each team controls part of the result.
+
+      ## A suggested rollout path
+
+      1. Agree statuses and exception reasons with dispatch, sales and finance.
+      2. Pilot the app with a group of drivers on a few routes and collect feedback.
+      3. Run paper and electronic in parallel briefly to compare, then switch.
+      4. Open tracking to customers, then connect reconciliation and invoicing.
+
+      In [CrmLogistics](/en/products/crmlogistics), orders, trips, delivery statuses and ePODs share the same data, so customer service can answer "where is my shipment" immediately.
+
+      ## Frequently asked questions
+
+      ### What if recipients do not want to sign on a phone?
+
+      Use a confirmation code sent to the recipient by text, or photograph a signed paper document. What matters is agreeing the accepted method with the customer upfront.
+
+      ### Do we need GPS devices in vehicles?
+
+      Not for ePOD, since the location can come from the driver's phone at delivery. Vehicle trackers are more useful for route and fuel monitoring.
+
+      ### How do we get drivers to use the app?
+
+      Keep it minimal, train them in the yard, and show direct benefits: no trips back to hand in paper and fewer calls asking for status.
+
+      ## Next steps
+
+      Start by listing the statuses and failure reasons you face today, then pilot ePOD on one route. To assess a solution that fits your fleet and customers, [book a consultation with xFlow AI](/en/consultation?product=crmlogistics).
+- type: post
+  postKind: knowledge
+  key: blog-fleet-maintenance-management
+  category: enterprise-technology
+  date: "2026-04-21"
+  sort: 186
+  cover: /images/blog/fleet-maintenance-management.webp
+  coverIcon: Truck
+  vi:
+    slug: quan-ly-bao-duong-doi-xe
+    title: "Quản lý đội xe: bảo dưỡng, nhiên liệu và chi phí vận hành trên từng xe"
+    seoTitle: "Quản lý đội xe: bảo dưỡng, nhiên liệu, chi phí"
+    seoDescription: "Quản lý đội xe hiệu quả: hồ sơ xe, lịch bảo dưỡng định kỳ theo km và thời gian, kiểm tra trước chuyến, sửa chữa, nhiên liệu và chi phí vận hành từng xe."
+    summary: "Đội xe là tài sản lớn và tốn kém nhất của doanh nghiệp vận tải. Bài viết hướng dẫn quản lý bảo dưỡng phòng ngừa, nhiên liệu, giấy tờ và tính chi phí vận hành theo từng xe."
+    tags: "Quản lý đội xe, Bảo dưỡng xe, Nhiên liệu, Chi phí vận hành, Logistics"
+    figure:
+      type: cycle
+      title: "Vòng quản lý đội xe liên tục"
+      alt: "Sơ đồ vòng quản lý đội xe gồm hồ sơ xe, lịch bảo dưỡng, kiểm tra trước chuyến, sửa chữa, nhiên liệu và phân tích chi phí"
+      caption: "Dữ liệu từ mỗi bước quay lại cập nhật hồ sơ xe và giúp điều chỉnh kế hoạch bảo dưỡng, thay thế."
+      items:
+        - { title: "Hồ sơ xe", text: "Thông tin xe, giấy tờ, hạn đăng kiểm, bảo hiểm, lịch sử sửa chữa" }
+        - { title: "Lịch bảo dưỡng", text: "Theo số km, giờ máy hoặc thời gian, tự nhắc trước hạn" }
+        - { title: "Kiểm tra trước chuyến", text: "Tài xế kiểm theo checklist, báo lỗi kèm ảnh" }
+        - { title: "Sửa chữa", text: "Lệnh sửa chữa, phụ tùng, chi phí, thời gian xe dừng" }
+        - { title: "Nhiên liệu", text: "Ghi nhận đổ nhiên liệu, đối chiếu với quãng đường và định mức" }
+        - { title: "Phân tích chi phí", text: "Chi phí trên mỗi km, so sánh giữa các xe, quyết định thay thế" }
+    body: |
+      Với doanh nghiệp vận tải và phân phối, đội xe vừa là tài sản lớn vừa là nguồn chi phí khó kiểm soát nhất. Một chiếc xe hỏng giữa đường không chỉ tốn tiền sửa, mà còn làm trễ đơn hàng, phát sinh chi phí thuê xe thay thế và ảnh hưởng uy tín với khách. **Quản lý đội xe** bài bản giúp chuyển từ "hỏng đâu sửa đó" sang bảo dưỡng chủ động, và biết chính xác mỗi xe đang tốn bao nhiêu để vận hành.
+
+      Bài viết tập trung vào ba mảng: bảo dưỡng và sửa chữa, nhiên liệu, và chi phí vận hành theo từng xe. Phần điều phối chuyến và tính chi phí chuyến được trình bày trong bài [quản lý vận tải logistics](/vi/kien-thuc/quan-ly-van-tai-logistics).
+
+      ![Sơ đồ vòng quản lý đội xe gồm hồ sơ xe, bảo dưỡng, kiểm tra trước chuyến, sửa chữa, nhiên liệu và phân tích chi phí](/images/blog/fleet-maintenance-management-vi.webp)
+
+      ## Hồ sơ xe: một nguồn dữ liệu duy nhất
+
+      Mọi hoạt động quản lý đều bắt đầu từ hồ sơ xe đầy đủ. Mỗi xe nên có:
+
+      - **Thông tin định danh**: biển số, số khung, số máy, loại xe, tải trọng, năm sản xuất.
+      - **Giấy tờ và hạn**: đăng ký, đăng kiểm, bảo hiểm, giấy phép kinh doanh vận tải và các giấy tờ khác theo quy định hiện hành.
+      - **Thông số bảo dưỡng**: số km hiện tại, chu kỳ bảo dưỡng theo khuyến cáo nhà sản xuất.
+      - **Lịch sử**: các lần bảo dưỡng, sửa chữa, thay lốp, tai nạn, kèm chi phí.
+      - **Tài xế phụ trách** và lịch sử thay đổi.
+
+      Riêng phần giấy tờ, hệ thống nên nhắc trước hạn đủ sớm để kịp làm thủ tục. Một chiếc xe hết hạn đăng kiểm hay bảo hiểm là một chiếc xe không được phép chạy, bất kể tình trạng kỹ thuật tốt đến đâu.
+
+      ## Bảo dưỡng phòng ngừa thay vì sửa khi hỏng
+
+      Bảo dưỡng phòng ngừa là thực hiện các hạng mục theo chu kỳ trước khi xảy ra hư hỏng. Chu kỳ có thể dựa trên:
+
+      | Căn cứ | Phù hợp với | Ví dụ hạng mục |
+      |---|---|---|
+      | Số km | Xe tải, xe giao hàng | Thay dầu, lọc, kiểm tra phanh |
+      | Giờ máy | Xe nâng, xe chuyên dụng, máy phát | Bảo dưỡng động cơ, thủy lực |
+      | Thời gian | Hạng mục lão hóa theo thời gian | Ắc quy, dầu phanh, bình chữa cháy |
+      | Điều kiện | Khi phát hiện dấu hiệu bất thường | Lốp mòn, rò rỉ, tiếng động lạ |
+
+      Hệ thống cần biết số km cập nhật của từng xe, từ thiết bị định vị, từ báo cáo chuyến hoặc từ tài xế nhập khi đổ nhiên liệu. Khi xe gần đến mốc, hệ thống tạo lịch bảo dưỡng và nhắc điều vận để sắp xếp xe thay thế, tránh đưa xe vào xưởng giữa mùa cao điểm.
+
+      ## Kiểm tra trước chuyến và báo lỗi từ tài xế
+
+      Tài xế là người phát hiện vấn đề sớm nhất. Một checklist kiểm tra trước chuyến trên điện thoại giúp ghi nhận có hệ thống:
+
+      - Đèn, còi, gương, gạt mưa.
+      - Lốp: áp suất bằng mắt, vết nứt, độ mòn.
+      - Phanh, dầu, nước làm mát, rò rỉ.
+      - Giấy tờ xe và thiết bị an toàn.
+      - Tình trạng thùng hàng, thiết bị làm lạnh nếu có.
+
+      Khi một hạng mục không đạt, tài xế chụp ảnh và gửi báo lỗi. Hệ thống phân loại mức độ: lỗi nghiêm trọng thì không cho xuất phát, lỗi nhẹ thì tạo yêu cầu sửa trong lịch gần nhất. Cách xây ứng dụng cho nhân viên làm ngoài văn phòng được bàn thêm trong bài [ứng dụng di động cho nhân viên hiện trường](/vi/kien-thuc/ung-dung-di-dong-cho-nhan-vien-hien-truong).
+
+      ## Quản lý sửa chữa và phụ tùng
+
+      Mỗi lần xe vào xưởng, dù là xưởng nội bộ hay bên ngoài, nên có một lệnh sửa chữa ghi nhận:
+
+      1. Mô tả lỗi, nguồn phát hiện (bảo dưỡng định kỳ, tài xế báo, sự cố trên đường).
+      2. Hạng mục thực hiện, phụ tùng thay thế, số lượng, đơn giá.
+      3. Nhân công hoặc chi phí thuê ngoài.
+      4. Thời gian xe dừng hoạt động.
+      5. Người duyệt chi và chứng từ kèm theo.
+
+      Dữ liệu này cho phép trả lời những câu hỏi quan trọng: xe nào sửa nhiều nhất, phụ tùng nào thay thường xuyên bất thường, xưởng ngoài nào có chi phí cao hơn mặt bằng. Với doanh nghiệp có xưởng riêng, tồn kho phụ tùng nên được quản lý như một kho vật tư thông thường.
+
+      ## Nhiên liệu: khoản chi lớn cần đối chiếu
+
+      Nhiên liệu thường là một trong những khoản chi phí vận hành lớn nhất, và cũng dễ thất thoát nhất. Các bước kiểm soát:
+
+      - **Ghi nhận mỗi lần đổ**: thời gian, địa điểm, số lít, số tiền, số km tại thời điểm đổ, ảnh hóa đơn.
+      - **Ưu tiên thẻ nhiên liệu hoặc cây xăng ký hợp đồng** để có dữ liệu đối chiếu từ bên thứ ba.
+      - **Định mức tiêu hao** theo loại xe, tải trọng, loại tuyến, do doanh nghiệp tự xây dựng từ dữ liệu thực tế.
+      - **So sánh tiêu hao thực tế với định mức** theo từng xe và từng tài xế; chênh lệch lớn cần kiểm tra.
+
+      Ví dụ, một doanh nghiệp phân phối giả định phát hiện hai xe cùng loại chạy cùng tuyến có mức tiêu hao chênh lệch đáng kể. Kiểm tra cho thấy một xe có vấn đề kỹ thuật, và cách xử lý đúng là bảo dưỡng chứ không phải kỷ luật tài xế. Dữ liệu tốt giúp đưa ra quyết định công bằng.
+
+      ## Phân vai trong quản lý đội xe
+
+      | Vai trò | Trách nhiệm chính |
+      |---|---|
+      | Tài xế | Kiểm tra trước chuyến, báo lỗi, ghi nhận nhiên liệu và số km |
+      | Điều vận | Sắp xếp lịch chạy quanh lịch bảo dưỡng, bố trí xe thay thế |
+      | Phụ trách đội xe hoặc xưởng | Kế hoạch bảo dưỡng, lệnh sửa chữa, phụ tùng, xưởng ngoài |
+      | Kế toán | Đối chiếu thẻ nhiên liệu, hóa đơn sửa chữa, khấu hao |
+      | Quản lý vận hành | Xem chi phí theo xe, duyệt quyết định thay thế |
+
+      Lốp xe đáng được theo dõi riêng: ghi nhận từng lốp theo vị trí và số km, kể cả đảo lốp và đắp lốp, thường cho thấy chi phí lốp tưởng như ngẫu nhiên lại gắn với tuyến, tải trọng hoặc thói quen lái xe cụ thể.
+
+      ## Chi phí vận hành trên từng xe
+
+      Khi bảo dưỡng, sửa chữa, nhiên liệu, lốp, bảo hiểm, phí đường bộ và khấu hao được ghi nhận theo xe, doanh nghiệp có thể tính chi phí trên mỗi km cho từng xe:
+
+      | Nhóm chi phí | Nguồn dữ liệu |
+      |---|---|
+      | Nhiên liệu | Phiếu đổ nhiên liệu, thẻ nhiên liệu |
+      | Bảo dưỡng, sửa chữa | Lệnh sửa chữa, hóa đơn xưởng |
+      | Lốp | Phiếu thay lốp, theo dõi theo vị trí lốp |
+      | Bảo hiểm, phí, giấy tờ | Hợp đồng, chứng từ thanh toán |
+      | Khấu hao | Sổ tài sản cố định |
+
+      Chỉ số này giúp so sánh các xe cùng loại, nhận diện xe đã đến lúc nên thay thế, và làm đầu vào cho bảng giá cước. Phần khấu hao và vòng đời tài sản liên quan đến bài [quản lý tài sản thiết bị](/vi/kien-thuc/quan-ly-tai-san-thiet-bi).
+
+      Với doanh nghiệp logistics, [CrmLogistics](/vi/san-pham/crmlogistics) giúp liên kết đội xe với đơn hàng và chuyến, để chi phí xe được phản ánh vào lợi nhuận từng khách hàng và từng tuyến.
+
+      ## Câu hỏi thường gặp
+
+      ### Đội xe nhỏ có cần phần mềm quản lý không?
+
+      Với vài xe, một bảng tính có kỷ luật có thể đủ. Khi số xe tăng, nhiều tài xế, nhiều điểm đổ nhiên liệu và xưởng sửa chữa, phần mềm giúp tránh bỏ sót hạn bảo dưỡng và giấy tờ.
+
+      ### Có cần thiết bị giám sát hành trình để quản lý bảo dưỡng?
+
+      Không bắt buộc, nhưng dữ liệu số km tự động từ thiết bị giúp lịch bảo dưỡng chính xác hơn so với tài xế tự nhập.
+
+      ### Khi nào nên thay xe thay vì tiếp tục sửa?
+
+      Khi chi phí trên mỗi km của xe tăng rõ so với xe cùng loại và thời gian dừng sửa ảnh hưởng đến vận hành. Quyết định cần dựa trên dữ liệu lịch sử của chính xe đó.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc lập hồ sơ đầy đủ cho từng xe và ghi nhận nhiên liệu, sửa chữa theo xe trong một quý. Nếu bạn muốn xây dựng hệ thống quản lý đội xe gắn với vận hành vận tải, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=crmlogistics).
+  en:
+    slug: fleet-maintenance-management
+    title: "Fleet management: maintenance, fuel and operating cost per vehicle"
+    seoTitle: "Fleet management: maintenance, fuel and costs"
+    seoDescription: "Effective fleet management: vehicle records, preventive maintenance by mileage and time, pre-trip checks, repairs, fuel control and operating cost per vehicle."
+    summary: "A fleet is a transport company's largest and costliest asset. Learn how to manage preventive maintenance, fuel, documents and operating cost for every vehicle."
+    tags: "Fleet management, Vehicle maintenance, Fuel control, Operating costs, Logistics"
+    figure:
+      type: cycle
+      title: "The continuous fleet management cycle"
+      alt: "Fleet management cycle diagram: vehicle record, maintenance schedule, pre-trip check, repairs, fuel and cost analysis"
+      caption: "Data from every step feeds back into the vehicle record and helps adjust maintenance and replacement plans."
+      items:
+        - { title: "Vehicle record", text: "Vehicle data, documents, inspection and insurance dates, repair history" }
+        - { title: "Maintenance plan", text: "By mileage, engine hours or time, with reminders before due" }
+        - { title: "Pre-trip check", text: "Drivers check against a list and report defects with photos" }
+        - { title: "Repairs", text: "Work orders, parts, costs and vehicle downtime" }
+        - { title: "Fuel", text: "Record every fill-up and compare with distance and benchmarks" }
+        - { title: "Cost analysis", text: "Cost per kilometre, vehicle comparison, replacement decisions" }
+    body: |
+      For transport and distribution companies, the fleet is both a major asset and one of the hardest costs to control. A truck breaking down on the road costs more than the repair: late orders, hired replacement vehicles and damaged customer trust. Structured **fleet management** moves you from fixing whatever breaks to proactive maintenance, and tells you exactly what each vehicle costs to run.
+
+      This article focuses on three areas: maintenance and repairs, fuel, and operating cost per vehicle. Trip dispatching and trip costing are covered in [transport management for logistics](/en/insights/transport-management-for-logistics).
+
+      ![Fleet management cycle diagram covering vehicle records, maintenance, pre-trip checks, repairs, fuel and cost analysis](/images/blog/fleet-maintenance-management-en.webp)
+
+      ## The vehicle record: one source of truth
+
+      Every management activity starts with a complete vehicle record:
+
+      - **Identity**: plate, chassis and engine numbers, type, payload, year.
+      - **Documents and expiry dates**: registration, roadworthiness inspection, insurance, transport business permits and other papers required under current regulations.
+      - **Maintenance parameters**: current mileage and the manufacturer's recommended intervals.
+      - **History** of services, repairs, tyre changes and accidents, with costs.
+      - **Assigned driver** and the history of changes.
+
+      For documents, the system should remind you early enough to complete renewals. A vehicle with an expired inspection or insurance cannot legally run, however good its mechanical condition.
+
+      ## Preventive maintenance instead of fixing failures
+
+      Preventive maintenance means servicing on a schedule before failures occur. Intervals can be based on:
+
+      | Basis | Suits | Example tasks |
+      |---|---|---|
+      | Mileage | Trucks, delivery vans | Oil and filter change, brake check |
+      | Engine hours | Forklifts, special vehicles, generators | Engine and hydraulic service |
+      | Time | Items that age regardless of use | Batteries, brake fluid, extinguishers |
+      | Condition | When warning signs appear | Worn tyres, leaks, unusual noise |
+
+      The system needs up-to-date mileage for each vehicle, from trackers, trip reports or drivers entering it at fill-ups. As a vehicle approaches a threshold, the system schedules the service and alerts dispatch to plan a substitute, so vehicles do not go into the workshop in the middle of a peak period.
+
+      ## Pre-trip checks and driver defect reports
+
+      Drivers spot problems first. A pre-trip checklist on a phone makes this systematic: lights, horn, mirrors and wipers; tyres for visible pressure issues, cracks and wear; brakes, oil, coolant and leaks; vehicle documents and safety equipment; and the cargo body or refrigeration unit where relevant.
+
+      When an item fails, the driver photographs it and submits a defect report. The system grades severity: critical defects block departure, minor ones create a repair request in the next available slot. Design principles for such apps are covered in [mobile apps for field staff](/en/insights/mobile-apps-for-field-staff).
+
+      ## Managing repairs and parts
+
+      Every workshop visit, in-house or external, should have a work order recording:
+
+      1. The fault and how it was found (scheduled service, driver report, roadside incident).
+      2. Work performed and parts replaced, with quantities and unit prices.
+      3. Labour or external service cost.
+      4. Vehicle downtime.
+      5. The approver and supporting documents.
+
+      This data answers important questions: which vehicles are repaired most, which parts are replaced unusually often, and which external workshops charge above the norm. If you run your own workshop, manage spare parts stock like any other materials store.
+
+      ## Fuel: a large cost that needs reconciling
+
+      Fuel is usually among the largest operating costs and among the easiest to leak. Controls include:
+
+      - **Record every fill-up**: time, place, litres, amount, odometer reading and a receipt photo.
+      - **Prefer fuel cards or contracted stations** for third-party data to reconcile against.
+      - **Consumption benchmarks** by vehicle type, load and route type, built from your own data.
+      - **Compare actual consumption with benchmarks** by vehicle and driver, and investigate large gaps.
+
+      For example, a hypothetical distributor finds that two identical trucks on the same route consume noticeably different amounts of fuel. Investigation reveals a mechanical issue in one of them; the right response is maintenance, not disciplining the driver. Good data leads to fair decisions.
+
+      ## Who does what in fleet management
+
+      Fleet data is only reliable when responsibilities are clear. A simple split of roles:
+
+      | Role | Main responsibilities |
+      |---|---|
+      | Driver | Pre-trip checks, defect reports, fuel records, odometer readings |
+      | Dispatcher | Plans around scheduled services, assigns substitute vehicles |
+      | Fleet or workshop lead | Maintenance plans, work orders, parts, external workshops |
+      | Finance | Fuel card reconciliation, repair invoices, depreciation |
+      | Operations manager | Reviews cost per vehicle, approves replacement decisions |
+
+      Tyres deserve a special mention. Tracking each tyre by position and mileage, including rotations and retreads, often reveals that apparently random tyre costs follow patterns linked to specific routes, loads or driving habits. The same applies to driver behaviour more broadly: harsh braking and idling show up in fuel and repair data long before anyone raises them, which makes coaching conversations factual rather than personal.
+
+      ## Operating cost per vehicle
+
+      When maintenance, repairs, fuel, tyres, insurance, road fees and depreciation are recorded per vehicle, you can calculate cost per kilometre for each one:
+
+      | Cost group | Data source |
+      |---|---|
+      | Fuel | Fill-up records, fuel cards |
+      | Maintenance and repairs | Work orders, workshop invoices |
+      | Tyres | Tyre change records by wheel position |
+      | Insurance, fees, documents | Contracts and payment records |
+      | Depreciation | Fixed asset register |
+
+      This metric lets you compare similar vehicles, identify those due for replacement and feed realistic costs into your freight rates. Depreciation and asset lifecycle are discussed in [fixed asset and equipment management](/en/insights/fixed-asset-and-equipment-management).
+
+      For logistics companies, [CrmLogistics](/en/products/crmlogistics) links the fleet to orders and trips, so vehicle costs flow into profitability by customer and lane.
+
+      ## Frequently asked questions
+
+      ### Does a small fleet need software?
+
+      With a handful of vehicles, a disciplined spreadsheet may do. As vehicles, drivers, fuel stations and workshops multiply, software prevents missed services and expired documents.
+
+      ### Do we need trackers to manage maintenance?
+
+      Not necessarily, but automatic mileage from a tracker makes maintenance scheduling more accurate than driver-entered readings.
+
+      ### When should we replace rather than repair?
+
+      When a vehicle's cost per kilometre rises clearly above similar vehicles and its downtime starts to affect operations. Base the decision on that vehicle's own history.
+
+      ## Next steps
+
+      Start by building a complete record for each vehicle and logging fuel and repairs per vehicle for one quarter. To build fleet management that is connected to your transport operations, [book a consultation with xFlow AI](/en/consultation?product=crmlogistics).
+- type: post
+  postKind: knowledge
+  key: blog-manufacturing-quality-control
+  category: enterprise-technology
+  date: "2026-04-24"
+  sort: 187
+  cover: /images/blog/manufacturing-quality-control.webp
+  coverIcon: ClipboardCheck
+  vi:
+    slug: quan-ly-chat-luong-san-xuat
+    title: "Quản lý chất lượng trong sản xuất: kiểm tra, truy vết lô và xử lý lỗi có hệ thống"
+    seoTitle: "Quản lý chất lượng sản xuất: kiểm tra và truy vết"
+    seoDescription: "Quản lý chất lượng sản xuất theo từng điểm kiểm tra: đầu vào, trong quy trình, thành phẩm; truy vết theo lô, xử lý hàng không phù hợp và hành động khắc phục."
+    summary: "Chất lượng không chỉ là khâu kiểm cuối dây chuyền. Bài viết hướng dẫn thiết kế điểm kiểm tra, ghi nhận kết quả số, truy vết lô hai chiều và vòng xử lý lỗi đến khắc phục tận gốc."
+    tags: "Quản lý chất lượng, Sản xuất, Truy vết lô, Kiểm soát chất lượng, CAPA"
+    figure:
+      type: steps
+      title: "Các điểm kiểm soát chất lượng trong sản xuất"
+      alt: "Sơ đồ quản lý chất lượng sản xuất: kiểm tra đầu vào, kiểm tra trong quy trình, kiểm tra thành phẩm, xử lý hàng không phù hợp, khắc phục và truy vết lô"
+      caption: "Mỗi điểm kiểm tra tạo dữ liệu gắn với lô, giúp truy vết hai chiều và tìm nguyên nhân gốc khi có lỗi."
+      items:
+        - { title: "Kiểm tra đầu vào", text: "Nguyên vật liệu được kiểm theo tiêu chuẩn trước khi nhập kho" }
+        - { title: "Kiểm tra trong quy trình", text: "Thông số tại từng công đoạn, mẫu kiểm theo tần suất quy định" }
+        - { title: "Kiểm tra thành phẩm", text: "Kiểm trước khi nhập kho thành phẩm hoặc trước khi xuất hàng" }
+        - { title: "Hàng không phù hợp", text: "Cách ly, đánh giá, quyết định làm lại, hạ cấp hoặc hủy" }
+        - { title: "Khắc phục, phòng ngừa", text: "Tìm nguyên nhân gốc, hành động, kiểm chứng hiệu quả" }
+        - { title: "Truy vết lô", text: "Từ thành phẩm về nguyên liệu và ngược lại trong vài phút" }
+    body: |
+      Ở nhiều nhà máy, chất lượng vẫn được hiểu là khâu kiểm tra cuối cùng trước khi đóng gói. Khi đó, lỗi được phát hiện muộn, chi phí làm lại cao, và khi khách hàng khiếu nại, đội ngũ phải lục sổ giấy hàng giờ để biết lô hàng đó dùng nguyên liệu nào, chạy trên máy nào, ca nào. **Quản lý chất lượng trong sản xuất** hiệu quả cần đặt điểm kiểm soát xuyên suốt quy trình, ghi nhận dữ liệu gắn với lô, và có vòng xử lý lỗi đến tận nguyên nhân gốc.
+
+      Bài viết trình bày cách thiết kế các điểm kiểm tra, số hóa phiếu kiểm, truy vết lô hai chiều, xử lý hàng không phù hợp và hành động khắc phục, phòng ngừa.
+
+      ![Sơ đồ các điểm kiểm soát chất lượng trong sản xuất từ kiểm tra đầu vào đến truy vết lô](/images/blog/manufacturing-quality-control-vi.webp)
+
+      ## Ba lớp kiểm tra: đầu vào, trong quy trình, thành phẩm
+
+      Mỗi lớp kiểm tra có mục tiêu riêng, và thiếu một lớp thì lớp sau phải gánh nhiều hơn:
+
+      | Lớp kiểm tra | Mục tiêu | Ví dụ nội dung |
+      |---|---|---|
+      | Đầu vào | Không để nguyên liệu lỗi đi vào sản xuất | Đối chiếu chứng nhận chất lượng, kiểm mẫu kích thước, độ ẩm, ngoại quan |
+      | Trong quy trình | Phát hiện sai lệch sớm, khi còn rẻ để sửa | Nhiệt độ, áp suất, thời gian, kích thước sau công đoạn |
+      | Thành phẩm | Đảm bảo sản phẩm đạt trước khi đến tay khách | Kiểm chức năng, ngoại quan, bao bì, nhãn |
+
+      Với mỗi lớp, cần định nghĩa: tiêu chí kiểm, phương pháp và dụng cụ đo, cỡ mẫu và tần suất, giới hạn chấp nhận, người kiểm và hành động khi không đạt. Những định nghĩa này nên được quản lý như tài liệu có phiên bản, gắn với quy trình vận hành chuẩn. Xem thêm bài [số hóa quy trình SOP](/vi/kien-thuc/so-hoa-quy-trinh-sop).
+
+      ## Số hóa phiếu kiểm tra
+
+      Phiếu kiểm giấy có ba vấn đề: khó đọc, khó tổng hợp và dễ bị điền "cho đủ". Phiếu kiểm điện tử trên máy tính bảng tại chuyền giải quyết cả ba:
+
+      - **Biểu mẫu sinh tự động** theo sản phẩm, công đoạn và phiên bản tiêu chuẩn đang hiệu lực.
+      - **Giới hạn được cài sẵn**: giá trị ngoài giới hạn hiện màu cảnh báo ngay khi nhập.
+      - **Bắt buộc ảnh** cho các lỗi ngoại quan.
+      - **Gắn với lô và lệnh sản xuất** bằng cách quét mã, không gõ tay.
+      - **Kết nối thiết bị đo** khi có thể, để giảm sai sót ghi chép.
+
+      Ví dụ, một nhà máy giả định chuyển phiếu kiểm công đoạn sang máy tính bảng. Trưởng ca thấy ngay các giá trị gần chạm giới hạn trên màn hình tổng hợp và điều chỉnh máy trước khi phát sinh hàng lỗi, thay vì chỉ biết khi đọc phiếu cuối ca.
+
+      ## Truy vết lô hai chiều
+
+      Truy vết là khả năng trả lời nhanh hai câu hỏi:
+
+      - **Truy ngược**: lô thành phẩm này được làm từ những lô nguyên liệu nào, trên máy nào, ca nào, ai vận hành, kết quả kiểm tra ra sao?
+      - **Truy xuôi**: lô nguyên liệu này đã đi vào những lô thành phẩm nào, và các lô đó đã giao cho khách hàng nào?
+
+      Để truy vết được, hệ thống cần ghi nhận:
+
+      1. Mã lô cho nguyên liệu khi nhận hàng.
+      2. Lô nguyên liệu thực tế xuất cho từng lệnh sản xuất, không chỉ định mức.
+      3. Mã lô bán thành phẩm và thành phẩm, kèm máy, ca, người vận hành.
+      4. Kết quả kiểm tra gắn với từng lô.
+      5. Lô thành phẩm xuất cho từng đơn hàng.
+
+      Khi có khiếu nại hoặc cần thu hồi, truy vết tốt giúp khoanh vùng chính xác các lô bị ảnh hưởng thay vì thu hồi diện rộng. Việc này liên quan chặt với quản lý kho và [lập kế hoạch sản xuất](/vi/kien-thuc/lap-ke-hoach-san-xuat).
+
+      ## Xử lý hàng không phù hợp
+
+      Khi một lô không đạt, quy trình phải rõ ràng để không ai tự ý quyết định:
+
+      1. **Cách ly**: chuyển trạng thái lô sang "tạm giữ" trên hệ thống, đưa vào khu riêng; hệ thống chặn xuất kho.
+      2. **Đánh giá**: bộ phận chất lượng xác định mức độ, phạm vi ảnh hưởng.
+      3. **Quyết định xử lý**: làm lại, sửa chữa, hạ cấp, trả nhà cung cấp, hoặc hủy. Mỗi phương án có người có thẩm quyền duyệt.
+      4. **Ghi nhận chi phí**: chi phí làm lại, vật tư hủy, thời gian máy để biết giá của chất lượng kém.
+      5. **Đóng hồ sơ** khi lô đã được xử lý và kiểm lại đạt.
+
+      Nguyên tắc quan trọng: trạng thái chất lượng của lô phải được hệ thống thực thi, không chỉ ghi trên bảng treo ở kho.
+
+      ## Hành động khắc phục và phòng ngừa
+
+      Xử lý lô lỗi là chữa triệu chứng. Hành động khắc phục và phòng ngừa (thường gọi là CAPA) là chữa bệnh:
+
+      - **Mô tả vấn đề** bằng dữ liệu: lỗi gì, ở đâu, bao nhiêu lần, từ khi nào.
+      - **Tìm nguyên nhân gốc** bằng các kỹ thuật như hỏi "tại sao" nhiều lần hoặc biểu đồ xương cá theo con người, máy móc, nguyên liệu, phương pháp, đo lường, môi trường.
+      - **Hành động** có người phụ trách và thời hạn: sửa máy, đổi nhà cung cấp, cập nhật quy trình, đào tạo lại.
+      - **Kiểm chứng hiệu quả** sau một khoảng thời gian: lỗi có lặp lại không.
+
+      Hệ thống nên liên kết CAPA với lô lỗi, khiếu nại khách hàng và đánh giá nhà cung cấp để thấy bức tranh đầy đủ.
+
+      ## Chất lượng nhà cung cấp và theo dõi xu hướng
+
+      Nhiều lỗi bắt nguồn từ trước khi nguyên liệu vào nhà máy. Dữ liệu kiểm tra đầu vào hữu ích hơn nhiều khi được tổng hợp theo nhà cung cấp: số lô đạt, số lô bị trả, loại lỗi và tốc độ phản hồi khi có khiếu nại. Lịch sử này giúp bộ phận mua hàng đánh giá nhà cung cấp dựa trên dữ kiện, điều chỉnh mức độ kiểm tra (nới cho nhà cung cấp ổn định, siết cho nhà cung cấp mới hoặc có vấn đề) và yêu cầu hành động khắc phục.
+
+      Bên trong nhà máy, số đo trong quy trình có giá trị nhất khi nhìn theo xu hướng thay vì từng giá trị đơn lẻ. Một biểu đồ kiểm soát đơn giản cho kích thước hoặc nhiệt độ quan trọng cho thấy quy trình đang trôi dần về giới hạn, ngay cả khi từng giá trị vẫn đạt. Khi phản ứng theo xu hướng, doanh nghiệp ngăn lỗi xảy ra thay vì chỉ phát hiện lỗi.
+
+      ## Báo cáo chất lượng cho ban lãnh đạo
+
+      | Báo cáo | Câu hỏi trả lời |
+      |---|---|
+      | Tỷ lệ đạt lần đầu theo sản phẩm, công đoạn | Công đoạn nào đang tạo nhiều lỗi nhất? |
+      | Lỗi theo loại và nguyên nhân | Nên tập trung cải tiến vào đâu? |
+      | Chất lượng theo nhà cung cấp | Nhà cung cấp nào cần đánh giá lại? |
+      | Chi phí chất lượng kém | Lỗi đang tiêu tốn bao nhiêu nguồn lực? |
+      | CAPA quá hạn | Cam kết cải tiến nào đang bị bỏ dở? |
+
+      Khi dữ liệu chất lượng nằm cùng hệ thống với sản xuất, kho và mua hàng, các báo cáo này được tạo tự động. Xem thêm định hướng cho [ngành sản xuất](/vi/nganh-nghe/san-xuat) hoặc giải pháp [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) nếu bạn đang cân nhắc hợp nhất các phân hệ.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp đã có chứng nhận hệ thống quản lý chất lượng có cần phần mềm không?
+
+      Chứng nhận xác nhận hệ thống được thiết kế đúng; phần mềm giúp vận hành và chứng minh hệ thống đó hằng ngày với ít giấy tờ hơn, truy vết nhanh hơn.
+
+      ### Nên bắt đầu số hóa chất lượng từ đâu?
+
+      Thường bắt đầu từ truy vết lô và xử lý hàng không phù hợp, vì đây là nơi rủi ro lớn nhất khi có khiếu nại. Sau đó mở rộng sang phiếu kiểm công đoạn.
+
+      ### Công nhân có chấp nhận nhập liệu trên máy tính bảng không?
+
+      Có, nếu biểu mẫu ngắn, quét mã thay vì gõ và họ thấy kết quả được dùng để hỗ trợ chứ không chỉ để bắt lỗi.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một dòng sản phẩm, vẽ lại các điểm kiểm tra hiện có và thử truy vết một lô thành phẩm bất kỳ để xem mất bao lâu. Nếu bạn muốn xây dựng hệ thống quản lý chất lượng gắn với sản xuất, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: manufacturing-quality-control
+    title: "Manufacturing quality control: inspection, lot traceability and defect handling"
+    seoTitle: "Manufacturing quality control and traceability"
+    seoDescription: "Manufacturing quality control at every checkpoint: incoming, in-process and final inspection, lot traceability, nonconforming product and corrective action."
+    summary: "Quality is more than the final check at the end of the line. Learn how to design checkpoints, capture results digitally, trace lots both ways and close the loop on defects."
+    tags: "Quality control, Manufacturing, Lot traceability, Nonconformance, CAPA"
+    figure:
+      type: steps
+      title: "Quality checkpoints in manufacturing"
+      alt: "Manufacturing quality control diagram: incoming, in-process and final inspection, nonconforming product, corrective action, lot traceability"
+      caption: "Each checkpoint creates data linked to a lot, enabling two-way traceability and root-cause analysis when defects occur."
+      items:
+        - { title: "Incoming inspection", text: "Materials checked against specifications before entering stock" }
+        - { title: "In-process inspection", text: "Parameters at each operation, samples at a defined frequency" }
+        - { title: "Final inspection", text: "Checked before finished goods stock or before shipping" }
+        - { title: "Nonconforming product", text: "Quarantine, assess, decide on rework, downgrade or scrap" }
+        - { title: "Corrective action", text: "Find root cause, act, verify effectiveness" }
+        - { title: "Lot traceability", text: "From finished goods to materials and back in minutes" }
+    body: |
+      In many factories, quality still means the last check before packing. Defects are found late, rework is expensive, and when a customer complains the team spends hours going through paper logs to find which materials, machine and shift produced the lot. Effective **manufacturing quality control** places checkpoints throughout the process, captures data linked to lots and runs a defect loop that reaches the root cause.
+
+      This article covers designing checkpoints, digitising inspection sheets, two-way lot traceability, handling nonconforming product and corrective and preventive action.
+
+      ![Diagram of quality checkpoints in manufacturing from incoming inspection to lot traceability](/images/blog/manufacturing-quality-control-en.webp)
+
+      ## Three layers of inspection
+
+      Each layer has its own purpose; if one is missing, the next must carry more weight.
+
+      | Layer | Purpose | Example content |
+      |---|---|---|
+      | Incoming | Keep defective materials out of production | Certificates of conformity, sample dimensions, moisture, appearance |
+      | In-process | Catch drift early, while it is cheap to fix | Temperature, pressure, cycle time, dimensions after an operation |
+      | Final | Ensure products pass before reaching customers | Function, appearance, packaging, labelling |
+
+      For each layer, define the criteria, method and gauges, sample size and frequency, acceptance limits, inspector and the action on failure. Manage these definitions as versioned documents tied to your standard operating procedures; see [digitising standard operating procedures](/en/insights/digital-sop-management).
+
+      ## Digitising inspection sheets
+
+      Paper sheets are hard to read, hard to aggregate and easy to fill in just for the sake of it. Digital sheets on a tablet at the line address all three:
+
+      - **Forms generated automatically** for the product, operation and active specification version.
+      - **Built-in limits**: out-of-range values are flagged as soon as they are entered.
+      - **Mandatory photos** for visual defects.
+      - **Linked to lot and work order** by scanning, not typing.
+      - **Gauge integration** where possible, to reduce transcription errors.
+
+      For example, a hypothetical plant moves operation checks to tablets. The shift lead sees values approaching their limits on a summary screen and adjusts the machine before scrap occurs, instead of finding out when reading sheets at the end of the shift.
+
+      ## Two-way lot traceability
+
+      Traceability means answering two questions quickly:
+
+      - **Backward**: which material lots, machine, shift and operator produced this finished lot, and what did inspections show?
+      - **Forward**: which finished lots used this material lot, and which customers received them?
+
+      To make that possible, the system must record material lot numbers at receipt, the actual material lots issued to each work order (not just the standard bill of materials), lot numbers for semi-finished and finished goods with machine, shift and operator, inspection results per lot, and finished lots shipped against each order.
+
+      When a complaint or recall arises, good traceability narrows the scope to the affected lots instead of a broad recall. It ties closely to warehouse management and [production planning](/en/insights/production-planning-for-manufacturers).
+
+      ## Handling nonconforming product
+
+      When a lot fails, the process must be clear so no one improvises:
+
+      1. **Quarantine**: set the lot status to "on hold" in the system and move it to a separate area; the system blocks shipment.
+      2. **Assess** severity and scope.
+      3. **Decide disposition**: rework, repair, downgrade, return to supplier or scrap, each approved by an authorised person.
+      4. **Record the cost** of rework, scrapped materials and machine time, so the cost of poor quality is visible.
+      5. **Close the case** once the lot is handled and re-inspected.
+
+      The key principle is that lot quality status is enforced by the system, not just written on a whiteboard in the warehouse.
+
+      ## Corrective and preventive action
+
+      Dispositioning a bad lot treats the symptom. Corrective and preventive action (CAPA) treats the cause:
+
+      - **Describe the problem with data**: what defect, where, how often, since when.
+      - **Find the root cause** with techniques such as repeated "why" questions or a fishbone diagram across people, machines, materials, methods, measurement and environment.
+      - **Act** with an owner and a deadline: fix equipment, change supplier, update procedures, retrain.
+      - **Verify effectiveness** after a period: has the defect recurred?
+
+      Link CAPA records to defective lots, customer complaints and supplier evaluations to see the full picture.
+
+      ## Supplier quality and trend monitoring
+
+      Many defects originate before materials reach the factory. Incoming inspection data becomes far more useful when it is summarised by supplier: lots accepted, lots rejected, the defect types found and how quickly the supplier responded to complaints. That history gives purchasing a factual basis for supplier reviews, for adjusting inspection intensity (lighter checks for consistently good suppliers, tighter checks for new or problematic ones) and for negotiating corrective action.
+
+      Inside the plant, in-process measurements are most valuable when you look at trends rather than single readings. A simple control chart for a critical dimension or temperature shows whether the process is drifting toward a limit even while every individual value still passes. Teams can then agree on reaction rules in advance, such as stopping to adjust when several consecutive readings move in the same direction. Acting on trends prevents defects instead of merely detecting them, and it moves quality from inspection toward process control.
+
+      ## Quality reports for leadership
+
+      | Report | Question it answers |
+      |---|---|
+      | First-pass yield by product and operation | Which operation creates the most defects? |
+      | Defects by type and cause | Where should improvement focus? |
+      | Quality by supplier | Which suppliers need re-evaluation? |
+      | Cost of poor quality | How many resources do defects consume? |
+      | Overdue CAPAs | Which improvement commitments are stalling? |
+
+      When quality data lives in the same system as production, inventory and purchasing, these reports are generated automatically. See our perspective on [manufacturing](/en/industries/manufacturing) or [enterprise ERP](/en/solutions/enterprise-erp) if you are considering consolidating modules.
+
+      ## Frequently asked questions
+
+      ### We already hold a quality management certification. Do we still need software?
+
+      Certification confirms the system is designed properly; software helps you run and evidence it every day with less paper and faster traceability.
+
+      ### Where should digital quality start?
+
+      Usually with lot traceability and nonconforming product handling, because that is where risk is highest when complaints arrive. Then extend to in-process inspection sheets.
+
+      ### Will operators accept entering data on tablets?
+
+      Yes, if forms are short, scanning replaces typing and they see the results used to support them rather than only to catch mistakes.
+
+      ## Next steps
+
+      Pick one product line, map its current checkpoints and try tracing any finished lot to see how long it takes. To build quality management that is connected to production, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-retail-chain-store-operations
+  category: enterprise-technology
+  date: "2026-04-27"
+  sort: 188
+  cover: /images/blog/retail-chain-store-operations.webp
+  coverIcon: Store
+  vi:
+    slug: van-hanh-chuoi-cua-hang
+    title: "Vận hành chuỗi cửa hàng bán lẻ bằng hệ thống tập trung: từ trụ sở đến từng điểm bán"
+    seoTitle: "Vận hành chuỗi cửa hàng bán lẻ bằng hệ thống"
+    seoDescription: "Vận hành chuỗi cửa hàng bán lẻ tập trung: danh mục, giá, khuyến mãi thống nhất, bổ sung hàng, điều chuyển, đối soát tiền, kiểm tra cửa hàng và báo cáo."
+    summary: "Khi chuỗi mở rộng, mỗi cửa hàng tự làm theo cách riêng sẽ khiến giá, tồn kho và tiền mặt khó kiểm soát. Bài viết mô tả mô hình vận hành tập trung và các quy trình cần chuẩn hóa."
+    tags: "Chuỗi bán lẻ, Vận hành cửa hàng, Quản lý tập trung, Tồn kho cửa hàng, Bán lẻ"
+    figure:
+      type: layers
+      title: "Mô hình vận hành chuỗi cửa hàng tập trung"
+      alt: "Sơ đồ các lớp vận hành chuỗi cửa hàng bán lẻ: điều hành trụ sở, dữ liệu dùng chung, vận hành cửa hàng, bán hàng tại quầy và báo cáo"
+      caption: "Trụ sở quyết định chính sách và dữ liệu chuẩn; cửa hàng tập trung bán hàng và phục vụ khách theo quy trình thống nhất."
+      items:
+        - { title: "Điều hành trụ sở", text: "Chiến lược, chủng loại hàng, giá, khuyến mãi, chỉ tiêu từng cửa hàng" }
+        - { title: "Dữ liệu dùng chung", text: "Danh mục hàng, bảng giá, khách hàng thành viên, nhân sự, cửa hàng" }
+        - { title: "Vận hành cửa hàng", text: "Đặt hàng bổ sung, nhận hàng, điều chuyển, kiểm kê, ca làm việc" }
+        - { title: "Bán hàng tại quầy", text: "Thanh toán, tích điểm, đổi trả, chốt ca và nộp tiền" }
+        - { title: "Báo cáo và kiểm soát", text: "Doanh số, biên lợi nhuận, tồn kho, chênh lệch tiền theo ngày" }
+    body: |
+      Một cửa hàng có thể vận hành tốt nhờ một người quản lý giỏi. Nhưng khi chuỗi có hàng chục điểm bán, sự phụ thuộc vào từng cá nhân trở thành rủi ro: giá bán khác nhau giữa các cửa hàng, khuyến mãi áp dụng sai, hàng thừa ở điểm này thiếu ở điểm kia, tiền mặt cuối ngày không khớp. **Vận hành chuỗi cửa hàng bán lẻ bằng hệ thống tập trung** giúp trụ sở đặt chuẩn một lần và nhìn thấy mọi điểm bán mỗi ngày.
+
+      Bài viết mô tả mô hình vận hành tập trung, các quy trình cửa hàng cần chuẩn hóa và cách tổ chức báo cáo để quản lý chuỗi bằng dữ liệu.
+
+      ![Sơ đồ các lớp vận hành chuỗi cửa hàng bán lẻ bằng hệ thống tập trung từ trụ sở đến quầy bán hàng](/images/blog/retail-chain-store-operations-vi.webp)
+
+      ## Phân định rõ: trụ sở quyết gì, cửa hàng làm gì
+
+      Vận hành tập trung không có nghĩa là trụ sở làm hết. Nó có nghĩa là phân định rõ quyền quyết định:
+
+      | Hạng mục | Trụ sở | Cửa hàng |
+      |---|---|---|
+      | Danh mục hàng, mã vạch | Tạo và duyệt | Đề xuất hàng mới |
+      | Giá bán, khuyến mãi | Ban hành theo vùng, theo nhóm cửa hàng | Áp dụng, không tự sửa |
+      | Bổ sung hàng | Đặt quy tắc tồn tối thiểu, tối đa | Xác nhận đề xuất, điều chỉnh theo thực tế |
+      | Nhân sự, ca làm | Định biên, chính sách | Xếp ca, chấm công |
+      | Tiền mặt | Quy định nộp tiền, hạn mức | Chốt ca, nộp tiền đúng hạn |
+      | Trưng bày | Hướng dẫn chuẩn | Thực hiện, chụp ảnh xác nhận |
+
+      Khi bảng phân quyền này rõ, hệ thống mới cấu hình được: ai được sửa giá, ai được duyệt đổi trả vượt hạn mức, ai được điều chỉnh tồn kho.
+
+      ## Dữ liệu dùng chung: một danh mục, một bảng giá
+
+      Nền móng của chuỗi là dữ liệu dùng chung được quản trị tại trụ sở:
+
+      - **Danh mục hàng**: mã, mã vạch, đơn vị tính, quy cách, nhóm hàng, thuộc tính, ảnh.
+      - **Bảng giá có hiệu lực** theo vùng hoặc nhóm cửa hàng, đẩy xuống máy bán hàng tự động.
+      - **Chương trình khuyến mãi** với điều kiện, thời gian, cửa hàng áp dụng và ngân sách.
+      - **Khách hàng thành viên** dùng chung toàn chuỗi để tích điểm và nhận ưu đãi ở bất kỳ điểm nào.
+
+      Nếu mỗi cửa hàng tự tạo mã hàng, báo cáo toàn chuỗi gần như không thể chính xác. Nguyên tắc quản trị danh mục được trình bày trong bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc).
+
+      Khuyến mãi là nơi dữ liệu dùng chung bị thử thách nhiều nhất. Mỗi chương trình nên có người đề xuất, người duyệt, ngân sách dự kiến và danh sách cửa hàng áp dụng; hệ thống tự kích hoạt và tự kết thúc đúng thời gian. Sau chương trình, so sánh doanh số và biên lợi nhuận của nhóm hàng khuyến mãi với giai đoạn trước để biết chương trình có thật sự hiệu quả, thay vì chỉ nhìn doanh thu tăng. Khi các chương trình chồng lên nhau, cần quy tắc ưu tiên rõ ràng để máy bán hàng không áp dụng hai ưu đãi cho cùng một sản phẩm ngoài ý muốn.
+
+      ## Bổ sung hàng và điều chuyển giữa cửa hàng
+
+      Đặt hàng cảm tính dẫn đến tình trạng quen thuộc: hàng bán chạy hết sớm, hàng chậm tồn lâu. Một quy trình bổ sung hàng có hệ thống:
+
+      1. Trụ sở đặt mức tồn tối thiểu và tối đa cho từng nhóm hàng theo loại cửa hàng, dựa trên dữ liệu bán thực tế.
+      2. Hệ thống đề xuất số lượng bổ sung hằng ngày hoặc hằng tuần dựa trên tồn hiện tại và tốc độ bán.
+      3. Quản lý cửa hàng xem, điều chỉnh có lý do (sự kiện địa phương, thời tiết) và gửi.
+      4. Kho trung tâm hoặc nhà cung cấp giao hàng; cửa hàng nhận và quét xác nhận.
+
+      Điều chuyển giữa các cửa hàng giúp xử lý hàng thừa thiếu mà không phải nhập thêm. Mỗi phiếu điều chuyển cần trạng thái rõ: đã xuất, đang đi đường, đã nhận, có chênh lệch. Quy trình phân phối từ kho đến điểm bán được bàn thêm trong bài [quản lý kênh phân phối DMS](/vi/kien-thuc/quan-ly-kenh-phan-phoi-dms).
+
+      ## Chốt ca, đối soát tiền và đổi trả
+
+      Tiền mặt và đổi trả là hai điểm rủi ro lớn nhất ở cửa hàng. Quy trình gợi ý:
+
+      - **Chốt ca**: nhân viên thu ngân đếm tiền, nhập số thực tế; hệ thống so sánh với doanh thu tiền mặt của ca và hiển thị chênh lệch.
+      - **Đối soát thanh toán không dùng tiền mặt**: đối chiếu giao dịch thẻ, ví điện tử, chuyển khoản với sao kê.
+      - **Nộp tiền**: theo hạn mức và lịch quy định, có chứng từ nộp ngân hàng hoặc bàn giao.
+      - **Đổi trả**: theo chính sách chung, hóa đơn gốc tra trên hệ thống, đổi trả vượt hạn mức cần quản lý duyệt.
+
+      Chênh lệch tiền nhỏ lặp lại ở một ca hoặc một người là tín hiệu cần xem xét, và chỉ thấy được khi dữ liệu chốt ca được lưu đầy đủ.
+
+      ## Kiểm tra cửa hàng và tuân thủ tiêu chuẩn
+
+      Ngoài số liệu, trải nghiệm tại cửa hàng cũng cần được chuẩn hóa. Bộ phận vận hành vùng có thể dùng checklist kiểm tra trên điện thoại:
+
+      - Vệ sinh, ánh sáng, nhiệt độ.
+      - Trưng bày theo hướng dẫn, nhãn giá đúng với hệ thống.
+      - Hàng cận hạn, hàng lỗi được xử lý đúng quy trình.
+      - Đồng phục, thái độ phục vụ, thời gian chờ thanh toán.
+
+      Mỗi hạng mục không đạt tạo thành việc cần khắc phục, có hạn và người chịu trách nhiệm. Lịch làm việc và chấm công của nhân viên cửa hàng có thể quản lý trên cùng nền tảng, như trong bài [xếp ca làm việc](/vi/kien-thuc/xep-ca-lam-viec).
+
+      ## Báo cáo hằng ngày để quản lý chuỗi bằng dữ liệu
+
+      | Báo cáo | Người dùng | Tần suất |
+      |---|---|---|
+      | Doanh số, số hóa đơn, giá trị trung bình mỗi hóa đơn | Trụ sở, quản lý vùng | Hằng ngày |
+      | Biên lợi nhuận theo nhóm hàng, cửa hàng | Ban điều hành, mua hàng | Hằng tuần |
+      | Hàng hết, hàng tồn lâu theo cửa hàng | Mua hàng, vận hành | Hằng ngày |
+      | Chênh lệch tiền, đổi trả bất thường | Kiểm soát nội bộ | Hằng ngày |
+      | Kết quả kiểm tra cửa hàng | Quản lý vùng | Theo đợt |
+
+      Bài [quản trị chuỗi chi nhánh bằng dữ liệu](/vi/kien-thuc/quan-tri-chuoi-chi-nhanh-bang-du-lieu) trình bày thêm cách thiết kế chỉ số so sánh giữa các điểm. Với doanh nghiệp có hệ thống đặc thù, giải pháp [phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau) có thể kết nối máy bán hàng hiện có với trụ sở thay vì thay thế toàn bộ.
+
+      ## Lộ trình chuyển sang vận hành tập trung
+
+      1. Chuẩn hóa danh mục hàng và bảng giá toàn chuỗi.
+      2. Thống nhất phần mềm bán hàng hoặc kết nối dữ liệu từ các hệ thống hiện có về trụ sở.
+      3. Triển khai chốt ca và đối soát tiền theo ngày.
+      4. Áp dụng bổ sung hàng theo quy tắc, bắt đầu với nhóm hàng chủ lực.
+      5. Bổ sung kiểm tra cửa hàng và báo cáo vùng.
+
+      Mỗi bước đều tạo ra giá trị riêng, nên chuỗi không cần chờ một dự án lớn mới thấy kết quả. Bắt đầu từ danh mục và kiểm soát tiền thường giúp ban lãnh đạo cải thiện khả năng quan sát nhanh nhất.
+
+      ## Câu hỏi thường gặp
+
+      ### Cửa hàng mất mạng thì có bán được không?
+
+      Phần mềm bán hàng nên có chế độ hoạt động ngoại tuyến, lưu giao dịch trên máy và đồng bộ khi có mạng trở lại. Giá và khuyến mãi được tải sẵn trước.
+
+      ### Có nên cho quản lý cửa hàng điều chỉnh giá không?
+
+      Thường không nên cho sửa trực tiếp. Có thể cho phép giảm giá trong hạn mức với lý do chuẩn, hoặc gửi đề xuất để trụ sở duyệt.
+
+      ### Chuỗi nhượng quyền có áp dụng được mô hình này không?
+
+      Được, nhưng phạm vi chia sẻ dữ liệu và quyền quyết định cần được ghi rõ trong hợp đồng nhượng quyền.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc lập bảng phân quyền trụ sở và cửa hàng, rồi kiểm tra xem danh mục và bảng giá đã thống nhất chưa. Nếu bạn muốn đánh giá lộ trình vận hành tập trung cho chuỗi của mình, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: retail-chain-store-operations
+    title: "Running a retail chain on a centralised system: from head office to every store"
+    seoTitle: "Retail chain store operations on one system"
+    seoDescription: "Run retail chain operations centrally: one item master, prices and promotions, replenishment, transfers, cash reconciliation, store audits and daily reports."
+    summary: "As a chain grows, stores doing things their own way makes prices, stock and cash hard to control. This article describes a centralised operating model and the processes to standardise."
+    tags: "Retail chain, Store operations, Centralised management, Store inventory, Retail"
+    figure:
+      type: layers
+      title: "A centralised retail chain operating model"
+      alt: "Layered diagram of retail chain operations: head office control, shared master data, store operations, point of sale and reporting"
+      caption: "Head office sets policy and master data; stores focus on selling and serving customers under consistent processes."
+      items:
+        - { title: "Head office control", text: "Strategy, assortment, pricing, promotions and targets per store" }
+        - { title: "Shared master data", text: "Items, price lists, loyalty members, staff and store records" }
+        - { title: "Store operations", text: "Replenishment, receiving, transfers, stock counts, shifts" }
+        - { title: "Point of sale", text: "Payments, loyalty points, returns, shift close and cash deposit" }
+        - { title: "Reporting and control", text: "Daily sales, margin, stock and cash differences" }
+    body: |
+      A single store can run well on the strength of one good manager. Once a chain has dozens of outlets, reliance on individuals becomes a risk: prices differ between stores, promotions are applied wrongly, one store is overstocked while another runs out, and cash does not match at the end of the day. **Running a retail chain on a centralised system** lets head office set standards once and see every store every day.
+
+      This article describes a centralised operating model, the store processes worth standardising and how to organise reporting so the chain is managed by data.
+
+      ![Layered diagram of retail chain store operations on a centralised system from head office to the point of sale](/images/blog/retail-chain-store-operations-en.webp)
+
+      ## Decide what head office owns and what stores do
+
+      Centralised does not mean head office does everything. It means decision rights are clear:
+
+      | Area | Head office | Store |
+      |---|---|---|
+      | Items and barcodes | Create and approve | Suggest new items |
+      | Prices and promotions | Issue by region or store group | Apply, never edit |
+      | Replenishment | Set minimum and maximum rules | Confirm suggestions, adjust for local conditions |
+      | Staffing and shifts | Headcount and policy | Roster and time records |
+      | Cash | Deposit rules and limits | Close shifts and deposit on time |
+      | Merchandising | Standard guidelines | Execute and confirm with photos |
+
+      Only when this table is agreed can the system be configured: who can change prices, who can approve returns above a limit, who can adjust stock.
+
+      ## Shared master data: one item list, one price list
+
+      The foundation of a chain is master data governed at head office:
+
+      - **Item master**: codes, barcodes, units, pack sizes, categories, attributes, images.
+      - **Effective price lists** by region or store group, pushed to tills automatically.
+      - **Promotions** with conditions, dates, participating stores and budgets.
+      - **Loyalty members** shared across the chain so customers earn and redeem anywhere.
+
+      If each store creates its own item codes, chain-wide reporting can never be accurate. Governance principles are covered in [master data governance](/en/insights/master-data-governance).
+
+      Promotions test shared data more than anything else. Each campaign should have a proposer, an approver, an expected budget and a list of participating stores, and the system should start and end it automatically. Afterwards, compare sales and margin for the promoted categories with the previous period to judge whether the campaign really worked, rather than looking at revenue alone. When campaigns overlap, define priority rules so tills never stack two offers on the same item by accident.
+
+      ## Replenishment and transfers between stores
+
+      Gut-feel ordering leads to a familiar pattern: best sellers run out early while slow movers sit on shelves. A systematic replenishment process works like this:
+
+      1. Head office sets minimum and maximum stock per category and store type, based on actual sales data.
+      2. The system suggests replenishment quantities daily or weekly from current stock and sales velocity.
+      3. Store managers review, adjust with a reason (a local event, the weather) and submit.
+      4. The central warehouse or supplier delivers; the store receives by scanning.
+
+      Transfers between stores fix imbalances without buying more stock. Every transfer needs clear statuses: dispatched, in transit, received, received with differences. Distribution from warehouse to outlet is discussed further in [distribution management systems](/en/insights/distribution-management-system).
+
+      ## Shift close, cash reconciliation and returns
+
+      Cash and returns are the two biggest risk points in a store. A suggested process:
+
+      - **Shift close**: the cashier counts cash and enters the actual amount; the system compares it with cash sales for the shift and shows the difference.
+      - **Non-cash reconciliation**: card, e-wallet and bank transfer transactions matched against provider statements.
+      - **Deposits** made on schedule and within limits, with bank or handover receipts.
+      - **Returns** under a single policy, original receipts looked up in the system, and returns above a limit approved by a manager.
+
+      Small cash differences that recur on one shift or with one person are a signal worth investigating, and you can only see them when shift-close data is recorded consistently.
+
+      ## Store audits and standards compliance
+
+      Beyond numbers, the in-store experience also needs a standard. Area managers can use a mobile checklist covering cleanliness, lighting and temperature; displays that follow guidelines and shelf labels that match system prices; handling of near-expiry and damaged goods; and uniforms, service attitude and checkout waiting times.
+
+      Every failed item becomes a corrective task with a deadline and an owner. Store staff rosters and attendance can run on the same platform, as described in [shift scheduling](/en/insights/shift-scheduling).
+
+      ## Daily reports to manage the chain by data
+
+      | Report | Users | Frequency |
+      |---|---|---|
+      | Sales, receipts, average basket value | Head office, area managers | Daily |
+      | Margin by category and store | Leadership, buying | Weekly |
+      | Out-of-stocks and slow movers by store | Buying, operations | Daily |
+      | Cash differences, unusual returns | Internal control | Daily |
+      | Store audit results | Area managers | Per audit round |
+
+      Our article on [managing a multi-branch business with centralised data](/en/insights/multi-branch-management-with-data) explains how to design comparable metrics across locations. Companies with specialised systems can use [custom enterprise software](/en/solutions/custom-enterprise-software) to connect existing tills to head office rather than replacing everything.
+
+      ## A path to centralised operations
+
+      1. Standardise the item master and price lists across the chain.
+      2. Unify the point-of-sale software, or connect data from existing systems to head office.
+      3. Introduce daily shift close and cash reconciliation.
+      4. Apply rule-based replenishment, starting with core categories.
+      5. Add store audits and area reporting.
+
+      Each step delivers value on its own, so the chain does not have to wait for a big-bang project to see results. Starting with master data and cash control usually gives leadership the quickest improvement in visibility.
+
+      ## Frequently asked questions
+
+      ### Can stores keep selling when the internet is down?
+
+      Point-of-sale software should work offline, storing transactions locally and syncing when the connection returns. Prices and promotions are downloaded in advance.
+
+      ### Should store managers be allowed to change prices?
+
+      Usually not directly. Allow discounts within a limit with a standard reason, or let them submit requests for head office approval.
+
+      ### Does this model work for franchise chains?
+
+      Yes, but the scope of data sharing and decision rights should be written into the franchise agreement.
+
+      ## Next steps
+
+      Start by drafting the head office and store decision-rights table, then check whether your item master and price lists are truly unified. To assess a path to centralised operations for your chain, [book a consultation with xFlow AI](/en/consultation).
+- type: post
+  postKind: knowledge
+  key: blog-ai-agents-for-business
+  category: ai-automation
+  date: "2026-04-30"
+  sort: 189
+  cover: /images/blog/ai-agents-for-business.webp
+  coverIcon: Bot
+  vi:
+    slug: ai-agent-trong-doanh-nghiep
+    title: "AI Agent trong doanh nghiệp: làm được gì, không nên giao gì và cần kiểm soát ra sao"
+    seoTitle: "AI Agent trong doanh nghiệp: ứng dụng và kiểm soát"
+    seoDescription: "AI Agent trong doanh nghiệp có thể tự lập kế hoạch và dùng công cụ để hoàn thành việc. Tìm hiểu ứng dụng phù hợp, mức tự chủ và các lớp kiểm soát cần có."
+    summary: "AI Agent không chỉ trả lời câu hỏi mà còn thực hiện hành động trên hệ thống. Bài viết giúp lãnh đạo chọn việc phù hợp, xác định mức tự chủ và thiết kế lớp kiểm soát trước khi triển khai."
+    tags: "AI Agent, AI trong doanh nghiệp, Tự động hóa, Quản trị AI, AI Automation"
+    figure:
+      type: layers
+      title: "Các lớp kiểm soát khi triển khai AI Agent"
+      alt: "Sơ đồ các lớp kiểm soát AI Agent trong doanh nghiệp: mục tiêu và phạm vi, công cụ và quyền, phê duyệt của con người, nhật ký giám sát, đánh giá cải tiến"
+      caption: "Mỗi lớp giới hạn những gì agent được làm, và lớp dưới giúp phát hiện, sửa sai khi lớp trên chưa đủ."
+      items:
+        - { title: "Mục tiêu và phạm vi", text: "Việc gì được giao, kết quả mong muốn, việc gì tuyệt đối không làm" }
+        - { title: "Công cụ và quyền", text: "Chỉ cấp đúng công cụ, dữ liệu và quyền cần thiết cho nhiệm vụ" }
+        - { title: "Phê duyệt của con người", text: "Hành động quan trọng hoặc không thể hoàn tác phải có người duyệt" }
+        - { title: "Nhật ký và giám sát", text: "Ghi lại mọi bước, công cụ đã gọi, dữ liệu đã đọc và kết quả" }
+        - { title: "Đánh giá và cải tiến", text: "Bộ tình huống kiểm thử, xem lại lỗi, điều chỉnh trước khi mở rộng" }
+    body: |
+      Sau giai đoạn chatbot trả lời câu hỏi, nhiều doanh nghiệp bắt đầu nghe đến **AI Agent**: những hệ thống AI có thể tự lập kế hoạch, gọi công cụ, đọc và ghi dữ liệu trên hệ thống để hoàn thành một nhiệm vụ nhiều bước. Khả năng này mở ra nhiều cơ hội, nhưng cũng đặt ra câu hỏi mới cho ban lãnh đạo: nên giao cho **AI Agent trong doanh nghiệp** những việc gì, và kiểm soát thế nào khi AI không chỉ nói mà còn làm?
+
+      Bài viết giải thích AI Agent khác gì chatbot và RPA, các nhóm việc phù hợp, các mức tự chủ, và năm lớp kiểm soát nên có trước khi đưa agent vào vận hành thật.
+
+      ![Sơ đồ các lớp kiểm soát khi triển khai AI Agent trong doanh nghiệp](/images/blog/ai-agents-for-business-vi.webp)
+
+      ## AI Agent khác gì chatbot và RPA
+
+      | Tiêu chí | Chatbot hỏi đáp | RPA | AI Agent |
+      |---|---|---|---|
+      | Đầu vào | Câu hỏi của người dùng | Dữ liệu có cấu trúc, màn hình cố định | Mục tiêu hoặc yêu cầu bằng ngôn ngữ tự nhiên |
+      | Cách làm | Tìm và tổng hợp câu trả lời | Lặp lại đúng các bước đã ghi | Tự chia nhỏ nhiệm vụ, chọn công cụ, điều chỉnh theo kết quả |
+      | Hành động | Thường chỉ trả lời | Thao tác trên hệ thống | Đọc, ghi, gửi, tạo bản ghi qua công cụ được cấp |
+      | Xử lý ngoại lệ | Hạn chế | Dừng khi gặp tình huống lạ | Có thể suy luận, nhưng cũng có thể suy luận sai |
+      | Rủi ro chính | Trả lời sai | Hỏng khi giao diện đổi | Hành động sai trên dữ liệu thật |
+
+      Điểm khác biệt cốt lõi là AI Agent có thể hành động. Vì vậy câu hỏi không chỉ là "AI có trả lời đúng không" mà là "nếu AI làm sai thì hậu quả là gì và ai phát hiện". So sánh chi tiết giữa RPA và AI được trình bày trong bài [RPA hay AI automation](/vi/kien-thuc/rpa-hay-ai-automation).
+
+      ## AI Agent làm tốt những việc gì
+
+      Các nhóm việc phù hợp thường có đặc điểm: nhiều bước, cần đọc thông tin không cấu trúc, có quy tắc rõ nhưng nhiều biến thể, và kết quả có thể kiểm tra được.
+
+      - **Chuẩn bị hồ sơ**: tổng hợp thông tin khách hàng từ CRM, email, hợp đồng để chuẩn bị cho buổi gặp.
+      - **Xử lý yêu cầu nội bộ**: đọc đề nghị mua sắm, kiểm tra ngân sách, đối chiếu nhà cung cấp, tạo bản nháp phiếu đề nghị chờ duyệt.
+      - **Phân loại và chuyển tiếp**: đọc email, phiếu hỗ trợ, phân loại, gắn đúng người phụ trách, soạn sẵn phản hồi.
+      - **Đối chiếu dữ liệu**: so sánh chứng từ với đơn hàng, đánh dấu chênh lệch để kế toán xử lý.
+      - **Theo dõi và nhắc việc**: kiểm tra hạn hợp đồng, công nợ, giấy tờ sắp hết hạn và tạo nhắc việc.
+
+      Ví dụ, một phòng mua hàng giả định giao cho agent nhận đề nghị mua sắm qua email, tra danh mục nhà cung cấp, lấy báo giá gần nhất và tạo bản nháp phiếu đề nghị trên hệ thống. Nhân viên chỉ kiểm tra và bấm duyệt, thay vì tự làm toàn bộ các bước.
+
+      ## Những việc không nên giao cho agent tự quyết
+
+      - **Quyết định không thể hoàn tác**: chuyển tiền, xóa dữ liệu, ký hoặc gửi cam kết pháp lý ra bên ngoài.
+      - **Quyết định ảnh hưởng đến con người**: tuyển dụng, đánh giá, kỷ luật, xem thêm bài [AI trong tuyển dụng](/vi/kien-thuc/ai-trong-tuyen-dung).
+      - **Việc thiếu dữ liệu đáng tin cậy**: agent sẽ suy đoán, và suy đoán sai trên quy mô lớn nguy hiểm hơn một người làm sai.
+      - **Việc không có tiêu chí đúng sai rõ ràng**: không đánh giá được thì không kiểm soát được.
+
+      ## Các mức tự chủ: đi từ thấp lên cao
+
+      Không cần chọn giữa "AI làm hết" và "không dùng AI". Hãy xác định mức tự chủ cho từng loại hành động:
+
+      | Mức | Agent làm gì | Con người làm gì | Phù hợp khi |
+      |---|---|---|---|
+      | Gợi ý | Đề xuất, soạn nháp | Quyết định và thực hiện | Mới bắt đầu, rủi ro cao |
+      | Thực hiện có duyệt | Chuẩn bị đầy đủ, chờ duyệt | Duyệt hoặc sửa từng việc | Quy trình đã ổn, cần kiểm soát |
+      | Thực hiện, báo cáo sau | Tự làm trong giới hạn | Xem lại theo mẫu, xử lý ngoại lệ | Việc lặp lại, rủi ro thấp, dễ hoàn tác |
+      | Tự chủ trong phạm vi hẹp | Tự làm hoàn toàn | Giám sát chỉ số tổng | Đã chứng minh ổn định qua thời gian |
+
+      Một agent có thể ở mức "thực hiện, báo cáo sau" cho việc gắn nhãn phiếu hỗ trợ, nhưng ở mức "gợi ý" cho việc gửi phản hồi ra khách hàng.
+
+      Cách chọn mức tự chủ hữu ích là đặt hai câu hỏi cho từng hành động: nếu sai thì tốn kém đến đâu, và bao lâu thì có người phát hiện? Sai sót rẻ và lộ ra sau vài phút có thể chấp nhận mức tự chủ cao hơn. Sai sót tốn kém, chạm đến khách hàng hoặc nằm ẩn nhiều tuần cần có người trong vòng kiểm soát, ít nhất cho đến khi agent có lịch sử vận hành dài và được ghi nhận đầy đủ.
+
+      ## Năm lớp kiểm soát cần có
+
+      ### 1. Mục tiêu và phạm vi
+
+      Viết rõ agent được giao việc gì, kết quả mong muốn là gì, và danh sách việc tuyệt đối không làm. Phạm vi càng hẹp, hành vi càng dễ dự đoán.
+
+      ### 2. Công cụ và quyền tối thiểu
+
+      Agent chỉ được cấp đúng công cụ và quyền cần thiết, với tài khoản riêng chứ không mượn tài khoản của người dùng. Nếu chỉ cần đọc thì không cấp quyền ghi. Nguyên tắc này giống với [phân quyền theo vai trò](/vi/kien-thuc/phan-quyen-theo-vai-tro) cho nhân viên.
+
+      ### 3. Phê duyệt của con người
+
+      Hành động quan trọng, tốn kém hoặc không thể hoàn tác phải dừng lại chờ người duyệt. Màn hình duyệt cần hiển thị agent định làm gì, dựa trên dữ liệu nào.
+
+      ### 4. Nhật ký và giám sát
+
+      Ghi lại mọi bước: yêu cầu ban đầu, dữ liệu đã đọc, công cụ đã gọi, kết quả và ai đã duyệt. Thiết lập cảnh báo khi agent gọi công cụ bất thường hoặc vượt số lần cho phép.
+
+      ### 5. Đánh giá và cải tiến
+
+      Trước khi mở rộng, chạy agent trên một bộ tình huống kiểm thử gồm cả trường hợp khó và trường hợp cố tình gây nhầm lẫn. Xem lại lỗi định kỳ và điều chỉnh hướng dẫn, công cụ hoặc mức tự chủ.
+
+      Các nguyên tắc quản trị AI rộng hơn được trình bày trong bài [quản trị AI và bảo mật dữ liệu](/vi/kien-thuc/quan-tri-ai-va-bao-mat-du-lieu).
+
+      ## Lộ trình thử nghiệm AI Agent
+
+      1. Chọn một quy trình có khối lượng đủ lớn, rủi ro thấp và kết quả dễ kiểm tra.
+      2. Đo cách làm hiện tại: thời gian, lỗi thường gặp, điểm nghẽn.
+      3. Triển khai ở mức "gợi ý" hoặc "thực hiện có duyệt" cho một nhóm nhỏ.
+      4. So sánh kết quả với cách làm cũ, thu thập phản hồi người dùng.
+      5. Chỉ nâng mức tự chủ khi dữ liệu cho thấy ổn định.
+
+      Giải pháp [AI & Automation](/vi/giai-phap/ai-automation) của xFlow AI tập trung vào việc gắn AI với dữ liệu và quy trình có sẵn của doanh nghiệp, kèm lớp phân quyền và nhật ký ngay từ thiết kế.
+
+      ## Câu hỏi thường gặp
+
+      ### AI Agent có thay thế nhân viên không?
+
+      Trong phần lớn trường hợp, agent đảm nhận các bước chuẩn bị và lặp lại, còn nhân viên tập trung vào quyết định, xử lý ngoại lệ và quan hệ với khách hàng.
+
+      ### Dữ liệu doanh nghiệp có bị lộ khi dùng AI Agent không?
+
+      Rủi ro phụ thuộc vào cách triển khai: mô hình chạy ở đâu, dữ liệu nào được gửi đi, điều khoản của nhà cung cấp. Cần đánh giá cùng bộ phận công nghệ thông tin và pháp lý trước khi triển khai.
+
+      ### Làm sao biết agent đang làm đúng?
+
+      Dựa vào bộ tình huống kiểm thử, nhật ký hành động, tỷ lệ việc bị người duyệt sửa hoặc từ chối, và phản hồi của người dùng cuối.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê ba quy trình có nhiều bước lặp lại, xác định mức tự chủ phù hợp và các hành động cần người duyệt. Nếu bạn muốn thiết kế thử nghiệm AI Agent an toàn trên hệ thống hiện có, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van).
+  en:
+    slug: ai-agents-for-business
+    title: "AI agents in business: what they can do, what not to delegate and how to control them"
+    seoTitle: "AI agents in business: uses and controls"
+    seoDescription: "AI agents in business can plan and use tools to complete multi-step work. Learn which tasks suit them, how to set autonomy levels and which controls you need."
+    summary: "AI agents do not just answer questions; they take actions in your systems. This article helps leaders choose suitable work, set autonomy levels and design controls before rollout."
+    tags: "AI agents, Enterprise AI, Automation, AI governance, AI Automation"
+    figure:
+      type: layers
+      title: "Layers of control for AI agents"
+      alt: "Layered diagram of AI agent controls in business: goals and scope, tools and permissions, human approval, logging and monitoring, evaluation"
+      caption: "Each layer limits what the agent can do, and lower layers help detect and correct mistakes the upper layers miss."
+      items:
+        - { title: "Goals and scope", text: "What the agent is asked to do, the desired result, what it must never do" }
+        - { title: "Tools and permissions", text: "Only the tools, data and rights the task actually needs" }
+        - { title: "Human approval", text: "Important or irreversible actions wait for a person to approve" }
+        - { title: "Logging and monitoring", text: "Record every step, tool call, data read and outcome" }
+        - { title: "Evaluation", text: "Test scenarios, error reviews and tuning before scaling up" }
+    body: |
+      After the first wave of question-answering chatbots, many companies are now hearing about **AI agents**: AI systems that can plan, call tools, and read and write data in business systems to complete multi-step tasks. That capability opens real opportunities, but it raises a new question for leadership: what should **AI agents in business** be trusted to do, and how do you control an AI that does not just talk but acts?
+
+      This article explains how agents differ from chatbots and RPA, which kinds of work suit them, the levels of autonomy available and five layers of control to put in place before agents touch live operations.
+
+      ![Layered diagram of controls for deploying AI agents in business](/images/blog/ai-agents-for-business-en.webp)
+
+      ## How AI agents differ from chatbots and RPA
+
+      | Criterion | Q&A chatbot | RPA | AI agent |
+      |---|---|---|---|
+      | Input | A user question | Structured data, fixed screens | A goal or request in natural language |
+      | Method | Find and summarise an answer | Repeat recorded steps exactly | Break down the task, choose tools, adapt to results |
+      | Actions | Usually answers only | Operates systems | Reads, writes, sends and creates records via granted tools |
+      | Exceptions | Limited | Stops on anything unexpected | Can reason through them, and can reason wrongly |
+      | Main risk | Wrong answers | Breaks when screens change | Wrong actions on real data |
+
+      The core difference is that agents act. The question is therefore not only "is the answer right?" but "if the agent gets it wrong, what happens and who notices?" A detailed comparison of RPA and AI is in [RPA or AI automation](/en/insights/rpa-vs-ai-automation).
+
+      ## Where AI agents do well
+
+      Suitable work tends to be multi-step, involves reading unstructured information, follows clear rules with many variations, and produces results that can be checked.
+
+      - **Preparing briefs**: pulling customer information from CRM, email and contracts ahead of a meeting.
+      - **Handling internal requests**: reading a purchase request, checking budget, matching suppliers and drafting a requisition for approval.
+      - **Triage and routing**: reading emails and tickets, categorising them, assigning the right owner and drafting replies.
+      - **Data matching**: comparing documents with orders and flagging differences for finance.
+      - **Monitoring and reminders**: checking contract expiry, overdue receivables and expiring documents, then creating follow-up tasks.
+
+      For example, a hypothetical purchasing team lets an agent receive purchase requests by email, look up approved suppliers, fetch the latest quotes and create a draft requisition in the system. Staff review and approve instead of doing every step by hand.
+
+      ## What agents should not decide alone
+
+      - **Irreversible decisions**: transferring money, deleting data, signing or sending legal commitments to third parties.
+      - **Decisions about people**: hiring, appraisal and discipline; see [responsible AI in recruitment](/en/insights/responsible-ai-in-recruitment).
+      - **Work without reliable data**: the agent will guess, and wrong guesses at scale are more dangerous than one person's mistake.
+      - **Work with no clear definition of right and wrong**: if you cannot evaluate it, you cannot control it.
+
+      ## Levels of autonomy: start low, move up
+
+      You do not have to choose between "AI does everything" and "no AI". Set an autonomy level for each type of action:
+
+      | Level | Agent does | People do | Suits |
+      |---|---|---|---|
+      | Suggest | Proposes and drafts | Decide and execute | Early stages, high risk |
+      | Act with approval | Prepares everything, waits | Approve or edit each item | Stable processes needing control |
+      | Act, report after | Acts within limits | Sample reviews, handle exceptions | Repetitive, low-risk, reversible work |
+      | Narrow autonomy | Acts fully | Monitor aggregate metrics | Proven stable over time |
+
+      The same agent might "act, report after" when tagging support tickets but only "suggest" when replying to customers.
+
+      A useful way to choose the level is to ask two questions for each action: how costly is a mistake, and how quickly would someone notice it? Mistakes that are cheap and visible within minutes can tolerate more autonomy. Mistakes that are expensive, reach customers or stay hidden for weeks need a person in the loop, at least until the agent has a long and well-documented track record.
+
+      ## Five layers of control
+
+      ### 1. Goals and scope
+
+      Write down what the agent is asked to do, the expected result and an explicit list of things it must never do. The narrower the scope, the more predictable the behaviour.
+
+      ### 2. Minimal tools and permissions
+
+      Grant only the tools and rights the task needs, through a dedicated service identity rather than a borrowed user account. If reading is enough, do not grant write access. This mirrors [role-based access control](/en/insights/role-based-access-control) for employees.
+
+      ### 3. Human approval
+
+      Important, costly or irreversible actions must pause for approval. The approval screen should show what the agent intends to do and which data it relied on.
+
+      ### 4. Logging and monitoring
+
+      Record every step: the original request, data read, tools called, results and who approved. Alert on unusual tool calls or when an agent exceeds its allowed number of actions.
+
+      ### 5. Evaluation and improvement
+
+      Before scaling, run the agent against a set of test scenarios that includes hard cases and deliberately misleading inputs. Review errors regularly and adjust instructions, tools or autonomy levels.
+
+      Broader governance principles are covered in [AI governance and data security](/en/insights/ai-governance-and-data-security).
+
+      ## A practical pilot path
+
+      1. Pick a process with enough volume, low risk and easily checked results.
+      2. Measure how it works today: time taken, common errors, bottlenecks.
+      3. Deploy at "suggest" or "act with approval" for a small group.
+      4. Compare results with the old way and gather user feedback.
+      5. Raise autonomy only when the data shows the agent is stable.
+
+      The [AI & Automation](/en/solutions/ai-automation) solution from xFlow AI focuses on connecting AI to a company's existing data and processes, with permissions and audit logs built in from the start.
+
+      ## Frequently asked questions
+
+      ### Will AI agents replace employees?
+
+      In most cases agents take over preparation and repetitive steps, while people focus on decisions, exceptions and customer relationships.
+
+      ### Is company data exposed when using AI agents?
+
+      It depends on the deployment: where the model runs, what data is sent and the provider's terms. Assess this with IT and legal before rollout.
+
+      ### How do we know the agent is doing the right thing?
+
+      Use test scenarios, action logs, the share of work that approvers edit or reject, and feedback from end users.
+
+      ## Next steps
+
+      List three processes with many repetitive steps, decide the right autonomy level for each and identify which actions need approval. To design a safe AI agent pilot on your existing systems, [book a consultation with xFlow AI](/en/consultation).

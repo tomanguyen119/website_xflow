@@ -266,7 +266,7 @@ public class BlogContentTests
     public void Blog_articles_have_seo_fields_and_faq_structured_data()
     {
         var blog = Posts.Where(p => p.Key?.StartsWith("blog-") == true).ToList();
-        Assert.Equal(50, blog.Count);
+        Assert.Equal(100, blog.Count);
         foreach (var t in blog.SelectMany(p => new[] { p.Vi!, p.En! }))
         {
             Assert.InRange(t.SeoTitle!.Length, 30, 60);

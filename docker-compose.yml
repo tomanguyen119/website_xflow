@@ -31,6 +31,8 @@ services:
       ConnectionStrings__Default: "Server=db,1433;Database=XFlowWebsite;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;Encrypt=True"
       Site__BaseUrl: ${SITE_BASE_URL:?set SITE_BASE_URL}
       Site__AllowIndexing: ${SITE_ALLOW_INDEXING:-true}
+      # Requests from the host-side nginx reach the container from the Docker bridge network.
+      ReverseProxy__KnownNetworks: ${TRUSTED_PROXY_NETWORKS:-172.16.0.0/12}
       Admin__Email: ${ADMIN_EMAIL:-}
       Admin__Password: ${ADMIN_PASSWORD:-}
       Smtp__Host: ${SMTP_HOST:-}

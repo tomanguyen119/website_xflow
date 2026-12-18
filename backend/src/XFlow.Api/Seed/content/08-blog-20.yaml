@@ -1,0 +1,1253 @@
+- type: post
+  postKind: knowledge
+  key: blog-low-code-vs-custom-software
+  category: digital-transformation
+  date: "2026-05-18"
+  sort: 195
+  cover: /images/blog/low-code-vs-custom-software.webp
+  coverIcon: Puzzle
+  vi:
+    slug: low-code-hay-phan-mem-theo-yeu-cau
+    title: "Low-code hay phần mềm thiết kế theo yêu cầu: tiêu chí chọn cho doanh nghiệp"
+    seoTitle: "Low-code hay phần mềm theo yêu cầu: chọn thế nào"
+    seoDescription: "So sánh low-code và phần mềm thiết kế theo yêu cầu theo độ phức tạp nghiệp vụ, quy mô, tích hợp, bảo mật và chi phí dài hạn để chọn đúng cho từng bài toán."
+    summary: "Low-code giúp ra ứng dụng nhanh, phần mềm theo yêu cầu cho toàn quyền kiểm soát. Bộ tiêu chí giúp doanh nghiệp chọn đúng cho từng bài toán, và khi nào nên kết hợp cả hai."
+    tags: "Low-code, Phần mềm theo yêu cầu, Chuyển đổi số, Kiến trúc hệ thống"
+    figure:
+      type: compare
+      title: "Low-code và phần mềm thiết kế theo yêu cầu"
+      alt: "Sơ đồ so sánh low-code và phần mềm thiết kế theo yêu cầu theo tốc độ, mức tùy biến, quy mô, tích hợp và quyền sở hữu"
+      caption: "Low-code phù hợp ứng dụng phòng ban, quy trình đơn giản; phần mềm theo yêu cầu phù hợp hệ thống lõi, nghiệp vụ phức tạp và quy mô lớn."
+      left:
+        title: "Low-code"
+        points:
+          - "Ra phiên bản đầu nhanh, người nghiệp vụ tự sửa được"
+          - "Phù hợp biểu mẫu, phê duyệt, ứng dụng phòng ban"
+          - "Giới hạn bởi khả năng của nền tảng"
+          - "Phí bản quyền thường tăng theo số người dùng"
+          - "Phụ thuộc nhà cung cấp nền tảng"
+      right:
+        title: "Phần mềm theo yêu cầu"
+        points:
+          - "Thiết kế đúng nghiệp vụ đặc thù, không giới hạn logic"
+          - "Phù hợp hệ thống lõi, dữ liệu lớn, nhiều tích hợp"
+          - "Kiểm soát kiến trúc, bảo mật, hiệu năng"
+          - "Đầu tư ban đầu và thời gian xây dựng lớn hơn"
+          - "Doanh nghiệp sở hữu mã nguồn theo hợp đồng"
+    body: |
+      Khi cần số hóa một quy trình mà phần mềm đóng gói không đáp ứng, doanh nghiệp thường đứng trước hai lựa chọn: dùng nền tảng **low-code** để tự lắp ghép ứng dụng, hay đặt làm **phần mềm thiết kế theo yêu cầu**. Câu hỏi "low-code hay phần mềm theo yêu cầu" không có đáp án chung; mỗi lựa chọn mạnh ở một loại bài toán khác nhau, và nhiều doanh nghiệp dùng cả hai trong cùng một kiến trúc.
+
+      Bài viết này giúp ban lãnh đạo và trưởng bộ phận CNTT đánh giá theo những tiêu chí cụ thể, tránh hai cái bẫy phổ biến: dùng low-code cho hệ thống lõi rồi chạm trần, hoặc đặt làm phần mềm riêng cho một biểu mẫu đơn giản.
+
+      ![Sơ đồ so sánh low-code và phần mềm thiết kế theo yêu cầu theo tốc độ, mức tùy biến, quy mô, tích hợp và quyền sở hữu](/images/blog/low-code-vs-custom-software-vi.webp)
+
+      ## Low-code là gì và mạnh ở đâu
+
+      Nền tảng low-code cho phép tạo ứng dụng bằng cách kéo thả biểu mẫu, cấu hình luồng phê duyệt, định nghĩa bảng dữ liệu, chỉ viết mã ở những chỗ cần thiết. Thế mạnh của low-code nằm ở:
+
+      - **Tốc độ ra phiên bản đầu:** một ứng dụng đề xuất mua sắm, đăng ký xe, theo dõi yêu cầu nội bộ có thể dựng trong thời gian ngắn.
+      - **Người nghiệp vụ tham gia trực tiếp:** nhân viên am hiểu quy trình có thể tự chỉnh biểu mẫu, trường dữ liệu.
+      - **Thử nghiệm ý tưởng:** phù hợp để kiểm chứng một quy trình mới trước khi đầu tư lớn.
+
+      Nhưng low-code cũng có giới hạn rõ ràng: logic nghiệp vụ phức tạp trở nên khó đọc, hiệu năng phụ thuộc nền tảng, chi phí bản quyền thường tăng theo số người dùng, và việc chuyển sang nền tảng khác gần như phải làm lại.
+
+      ## Phần mềm thiết kế theo yêu cầu mạnh ở đâu
+
+      Phần mềm theo yêu cầu được xây dựng bằng ngôn ngữ lập trình và kiến trúc do doanh nghiệp (cùng đơn vị phát triển) lựa chọn. Thế mạnh nằm ở:
+
+      - **Nghiệp vụ đặc thù:** cách tính giá thành, định mức, hoa hồng nhiều tầng, quy tắc phân bổ phức tạp được mô hình hóa chính xác.
+      - **Quy mô và hiệu năng:** xử lý khối lượng giao dịch lớn, nhiều người dùng đồng thời.
+      - **Tích hợp sâu:** kết nối với ERP, ngân hàng, hóa đơn điện tử, thiết bị, ứng dụng di động theo thiết kế riêng.
+      - **Kiểm soát bảo mật và dữ liệu:** chọn nơi triển khai, mô hình phân quyền, chính sách lưu trữ.
+      - **Tài sản lâu dài:** mã nguồn và tài liệu thuộc về doanh nghiệp theo thỏa thuận hợp đồng.
+
+      Đổi lại, phần mềm theo yêu cầu cần đầu tư ban đầu lớn hơn, đòi hỏi tài liệu yêu cầu tốt và đơn vị phát triển có năng lực. Bài [chi phí phát triển phần mềm theo yêu cầu](/vi/kien-thuc/chi-phi-phat-trien-phan-mem-theo-yeu-cau) phân tích chi tiết các yếu tố tạo nên chi phí này.
+
+      ## Bộ tiêu chí lựa chọn
+
+      Hãy chấm từng bài toán theo bảng dưới đây. Càng nhiều tiêu chí nghiêng về cột phải, càng nên cân nhắc phần mềm theo yêu cầu.
+
+      | Tiêu chí | Nghiêng về low-code | Nghiêng về phần mềm theo yêu cầu |
+      |---|---|---|
+      | Độ phức tạp nghiệp vụ | Biểu mẫu, phê duyệt, danh sách theo dõi | Tính toán nhiều tầng, quy tắc đặc thù ngành |
+      | Vai trò hệ thống | Ứng dụng phòng ban, hỗ trợ | Hệ thống lõi tạo ra doanh thu hoặc số liệu tài chính |
+      | Số người dùng | Nhóm nhỏ, nội bộ | Toàn công ty, đối tác, khách hàng bên ngoài |
+      | Khối lượng dữ liệu | Vừa phải | Lớn, tăng nhanh, cần báo cáo phức tạp |
+      | Tích hợp | Ít, qua kết nối có sẵn | Nhiều hệ thống, cần đồng bộ hai chiều |
+      | Vòng đời dự kiến | Ngắn hoặc chưa chắc chắn | Dài hạn, là nền tảng mở rộng |
+      | Yêu cầu bảo mật | Thông thường | Dữ liệu nhạy cảm, yêu cầu triển khai riêng |
+
+      Ngoài bảng tiêu chí, hãy hỏi thêm: **ai sẽ bảo trì ứng dụng sau một năm?** Ứng dụng low-code do một nhân viên nhiệt tình dựng lên có thể trở thành "hộp đen" khi người đó nghỉ việc, nếu không có quy tắc quản trị.
+
+      ## Chi phí dài hạn: đừng chỉ nhìn chi phí ban đầu
+
+      So sánh chi phí cần nhìn theo vòng đời nhiều năm, không chỉ chi phí để có phiên bản đầu tiên.
+
+      - **Low-code:** chi phí ban đầu thấp, nhưng phí bản quyền định kỳ theo người dùng, phí tính năng nâng cao và chi phí xử lý khi chạm giới hạn nền tảng có thể tích lũy đáng kể.
+      - **Phần mềm theo yêu cầu:** chi phí ban đầu cao hơn, sau đó là chi phí bảo trì, hạ tầng và phát triển tính năng mới.
+      - **Chi phí chuyển đổi:** nếu sau vài năm phải rời nền tảng low-code, doanh nghiệp gần như phải xây lại và chuyển đổi dữ liệu.
+
+      Hãy lập bảng ước tính cho ba đến năm năm với giả định về số người dùng và mức độ thay đổi yêu cầu, thay vì so sánh báo giá năm đầu.
+
+      ## Mô hình kết hợp: lõi theo yêu cầu, vệ tinh low-code
+
+      Với doanh nghiệp vừa và lớn, cách làm hợp lý thường là:
+
+      1. **Hệ thống lõi** (tài chính, sản xuất, dự án, bán hàng) được xây dựng hoặc tùy biến theo yêu cầu, có kiến trúc và dữ liệu chuẩn.
+      2. **Ứng dụng vệ tinh** cho từng phòng ban như khảo sát nội bộ, đăng ký tài sản, theo dõi sự kiện dùng low-code.
+      3. **Lớp tích hợp** qua API để dữ liệu danh mục dùng chung (nhân viên, khách hàng, dự án) đi từ hệ thống lõi sang ứng dụng vệ tinh, không nhập lại.
+      4. **Quy tắc quản trị low-code:** ai được tạo ứng dụng, dữ liệu nào được phép dùng, ai duyệt trước khi đưa vào sử dụng rộng.
+
+      Khi đã xác định cần phần mềm riêng, bước tiếp theo là viết tài liệu yêu cầu rõ ràng, như hướng dẫn trong bài [cách viết tài liệu yêu cầu phần mềm](/vi/kien-thuc/cach-viet-yeu-cau-phan-mem), và tìm hiểu dịch vụ [thiết kế phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau).
+
+      ## Câu hỏi cần làm rõ trước khi chọn nền tảng hoặc đối tác
+
+      Dù nghiêng về hướng nào, hãy yêu cầu nhà cung cấp trả lời bằng văn bản các câu hỏi sau:
+
+      - Dữ liệu được lưu ở đâu, xuất ra định dạng nào và mất bao lâu nếu doanh nghiệp muốn rời đi?
+      - Khi số người dùng hoặc khối lượng dữ liệu tăng gấp nhiều lần, chi phí và hiệu năng thay đổi ra sao?
+      - Ai sở hữu mã nguồn, cấu hình và tài liệu thiết kế?
+      - Quy trình cập nhật phiên bản có làm ảnh hưởng đến phần đã tùy biến không?
+      - Cam kết hỗ trợ và bảo trì trong bao lâu, theo mức độ phản hồi nào?
+
+      Câu trả lời mơ hồ ở bất kỳ câu nào là tín hiệu cần đàm phán kỹ hơn trước khi ký.
+
+      ## Câu hỏi thường gặp
+
+      ### Low-code có an toàn cho dữ liệu doanh nghiệp không?
+
+      Tùy nền tảng và cách cấu hình. Cần kiểm tra nơi lưu dữ liệu, cơ chế phân quyền, nhật ký truy cập và khả năng xuất dữ liệu khi ngừng sử dụng.
+
+      ### Có thể bắt đầu bằng low-code rồi chuyển sang phần mềm riêng không?
+
+      Có, và đây là cách tốt để kiểm chứng quy trình. Nhưng nên xem phiên bản low-code là bản thử nghiệm, chuẩn bị tinh thần xây lại khi quy mô tăng, thay vì cố kéo dài.
+
+      ### Phần mềm theo yêu cầu có nhất thiết phải làm từ đầu không?
+
+      Không. Nhiều đơn vị phát triển dùng nền tảng và module sẵn có cho phần chung như người dùng, phân quyền, báo cáo, chỉ phát triển riêng phần nghiệp vụ đặc thù, giúp rút ngắn thời gian.
+
+      ### Đội CNTT nội bộ nhỏ thì nên chọn hướng nào?
+
+      Đội nhỏ có thể quản trị tốt nền tảng low-code cho ứng dụng phòng ban, còn hệ thống lõi nên hợp tác với đơn vị phát triển có cam kết bảo trì dài hạn.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê các quy trình đang cần số hóa và chấm điểm từng quy trình theo bảng tiêu chí trên. Nếu bạn cần trao đổi để xác định phần nào nên làm theo yêu cầu và phần nào có thể dùng công cụ sẵn có, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) cùng xFlow AI.
+  en:
+    slug: low-code-vs-custom-software
+    title: "Low-code or custom software: how to choose for each business need"
+    seoTitle: "Low-code or custom software: how to choose"
+    seoDescription: "Compare low-code and custom software by process complexity, scale, integration, security and long-term cost, so you choose the right approach for each need."
+    summary: "Low-code gets an app running quickly; custom software gives full control. A set of criteria to choose the right approach for each problem, and when to combine the two."
+    tags: "Low-code, Custom software, Digital transformation, System architecture"
+    figure:
+      type: compare
+      title: "Low-code versus custom software"
+      alt: "Comparison diagram of low-code and custom software by speed, flexibility, scale, integration and ownership"
+      caption: "Low-code suits departmental apps and simple workflows; custom software suits core systems, complex processes and scale."
+      left:
+        title: "Low-code"
+        points:
+          - "Fast first version, business users can adjust it"
+          - "Good for forms, approvals and departmental apps"
+          - "Limited by what the platform can do"
+          - "License fees usually grow with user numbers"
+          - "Dependence on the platform vendor"
+      right:
+        title: "Custom software"
+        points:
+          - "Built around specific processes, no logic ceiling"
+          - "Good for core systems, big data, many integrations"
+          - "Control over architecture, security, performance"
+          - "Higher upfront investment and build time"
+          - "Company owns the source code by contract"
+    body: |
+      When a process needs digitizing and packaged software does not fit, companies usually face two options: assemble an application on a **low-code** platform, or commission **custom software**. There is no universal answer to "low-code or custom software". Each is strong for a different kind of problem, and many companies use both within the same architecture.
+
+      This article helps leadership and IT heads assess the choice against concrete criteria and avoid two common traps: running a core system on low-code until it hits the ceiling, or commissioning custom development for a simple form.
+
+      ![Comparison diagram of low-code and custom software by speed, flexibility, scale, integration and ownership](/images/blog/low-code-vs-custom-software-en.webp)
+
+      ## What low-code is good at
+
+      Low-code platforms let you build applications by dragging forms together, configuring approval flows and defining data tables, writing code only where needed. Their strengths:
+
+      - **Speed to a first version:** an internal purchase request, vehicle booking or request tracker can be built quickly.
+      - **Business users take part directly:** people who know the process can adjust forms and fields themselves.
+      - **Testing ideas:** useful for validating a new process before a larger investment.
+
+      The limits are just as clear: complex logic becomes hard to follow, performance depends on the platform, license fees usually grow with user numbers, and moving to another platform means rebuilding almost everything.
+
+      ## What custom software is good at
+
+      Custom software is built with the languages and architecture chosen by the company and its development partner. Its strengths:
+
+      - **Specific processes:** costing methods, consumption norms, multi-tier commissions and complex allocation rules can be modeled precisely.
+      - **Scale and performance:** high transaction volumes and many concurrent users.
+      - **Deep integration** with ERP, banks, e-invoicing, devices and mobile apps, designed as needed.
+      - **Control over security and data:** where it runs, how permissions work, how long data is kept.
+      - **A long-term asset:** source code and documentation belong to the company under the contract.
+
+      In return it needs more upfront investment, good requirements and a capable development partner. [What drives the cost of custom software](/en/insights/custom-software-cost-factors) breaks those costs down.
+
+      ## Selection criteria
+
+      Score each need against the table below. The more criteria point right, the stronger the case for custom software.
+
+      | Criterion | Points to low-code | Points to custom software |
+      |---|---|---|
+      | Process complexity | Forms, approvals, tracking lists | Multi-step calculations, industry-specific rules |
+      | Role of the system | Departmental or supporting app | Core system driving revenue or financial figures |
+      | Users | Small internal group | Whole company, partners, external customers |
+      | Data volume | Moderate | Large, growing fast, complex reporting |
+      | Integration | Few, via ready-made connectors | Many systems with two-way sync |
+      | Expected life | Short or uncertain | Long-term platform for growth |
+      | Security needs | Standard | Sensitive data, dedicated deployment |
+
+      Also ask: **who will maintain this in a year?** A low-code app built by one enthusiastic employee can become a black box when that person leaves, unless governance rules exist.
+
+      ## Long-term cost, not just the first invoice
+
+      Compare costs over a multi-year life, not just the price of version one.
+
+      - **Low-code:** low starting cost, but recurring per-user licenses, premium features and workarounds at the platform's limits can add up.
+      - **Custom software:** higher starting cost, followed by maintenance, infrastructure and new feature development.
+      - **Exit cost:** leaving a low-code platform after a few years usually means a rebuild plus data migration.
+
+      Build a three-to-five-year estimate with assumptions about user numbers and how often requirements change, instead of comparing first-year quotes.
+
+      ## A combined model: custom core, low-code satellites
+
+      For mid-sized and large companies, a sensible pattern is:
+
+      1. **Core systems** such as finance, production, projects and sales are built or tailored, with a sound architecture and clean data.
+      2. **Satellite apps** for individual departments, such as internal polls, asset requests or event tracking, run on low-code.
+      3. **An integration layer** via APIs so shared master data (employees, customers, projects) flows from the core to satellites instead of being re-entered.
+      4. **Low-code governance:** who may build apps, which data they may use, and who approves an app before wider use.
+
+      Once you know you need custom software, the next step is clear requirements, as described in [how to write requirements for custom software](/en/insights/writing-software-requirements), and a look at [custom enterprise software](/en/solutions/custom-enterprise-software) services.
+
+      ## Questions to settle before choosing a platform or partner
+
+      Whichever way you lean, ask the vendor to answer these in writing:
+
+      - Where is data stored, in what format can it be exported, and how long would leaving take?
+      - How do cost and performance change if users or data volumes grow several times over?
+      - Who owns the source code, configuration and design documents?
+      - Do version upgrades affect the parts you have customized?
+      - How long are support and maintenance committed for, and at what response levels?
+
+      A vague answer to any of these is a signal to negotiate harder before signing. The same questions are worth asking again at every renewal, because platform terms and your own scale both change over time.
+
+      ## Frequently asked questions
+
+      ### Is low-code safe for company data?
+
+      It depends on the platform and configuration. Check where data is stored, how permissions and access logs work, and whether you can export everything if you stop using it.
+
+      ### Can we start with low-code and move to custom software later?
+
+      Yes, and it is a good way to validate a process. Treat the low-code version as a prototype and expect to rebuild as scale grows, rather than stretching it indefinitely.
+
+      ### Does custom software have to be built from scratch?
+
+      No. Many development partners reuse existing platforms and modules for common parts such as users, permissions and reporting, and build only the specific business logic, which shortens delivery.
+
+      ### Our in-house IT team is small. Which way should we go?
+
+      A small team can govern a low-code platform for departmental apps well, while core systems are better developed with a partner committed to long-term maintenance.
+
+      ## Next steps
+
+      List the processes you need to digitize and score each one against the criteria above. If you want help deciding which parts should be custom-built and which can use ready-made tools, [book a consultation](/en/consultation) with xFlow AI.
+- type: post
+  postKind: knowledge
+  key: blog-saas-vs-custom-software
+  category: digital-transformation
+  date: "2026-05-21"
+  sort: 196
+  cover: /images/blog/saas-vs-custom-software.webp
+  coverIcon: Cloud
+  vi:
+    slug: mua-saas-hay-xay-dung-rieng
+    title: "Mua phần mềm SaaS hay xây dựng hệ thống riêng: khung ra quyết định cho ban lãnh đạo"
+    seoTitle: "Mua phần mềm SaaS hay xây dựng hệ thống riêng"
+    seoDescription: "Khung quyết định mua phần mềm SaaS hay xây dựng hệ thống riêng: mức độ khác biệt của quy trình, dữ liệu, tích hợp, tổng chi phí, rủi ro phụ thuộc nhà cung cấp."
+    summary: "SaaS triển khai nhanh, hệ thống riêng tạo lợi thế khác biệt. Khung năm bước giúp ban lãnh đạo quyết định cho từng mảng nghiệp vụ và cách kết hợp hai hướng trong một kiến trúc."
+    tags: "SaaS, Phần mềm theo yêu cầu, Mua hay xây, Chuyển đổi số, Kiến trúc hệ thống"
+    figure:
+      type: steps
+      title: "Năm bước quyết định mua SaaS hay xây dựng riêng"
+      alt: "Sơ đồ năm bước quyết định mua phần mềm SaaS hay xây dựng hệ thống riêng: phân loại quy trình, đối chiếu SaaS, dữ liệu và tích hợp, tổng chi phí, quyết định"
+      caption: "Quyết định được đưa ra cho từng mảng nghiệp vụ, không phải một lần cho cả doanh nghiệp."
+      items:
+        - { title: "Phân loại quy trình", text: "Quy trình chuẩn của ngành hay quy trình tạo lợi thế riêng" }
+        - { title: "Đối chiếu SaaS", text: "Thử các gói SaaS với kịch bản nghiệp vụ thật, ghi lại khoảng trống" }
+        - { title: "Dữ liệu và tích hợp", text: "Yêu cầu về nơi lưu dữ liệu, xuất dữ liệu, kết nối hệ thống khác" }
+        - { title: "Tổng chi phí", text: "So sánh chi phí nhiều năm, gồm cả chi phí rời đi" }
+        - { title: "Quyết định", text: "Mua, xây, hoặc mua lõi và xây phần mở rộng" }
+    body: |
+      Khi cần một hệ thống mới cho bán hàng, nhân sự, dự án hay kho vận, câu hỏi đầu tiên ban lãnh đạo thường gặp là nên **mua phần mềm SaaS hay xây dựng hệ thống riêng**. SaaS (phần mềm dạng dịch vụ, trả phí thuê bao) hứa hẹn dùng được ngay, chi phí ban đầu thấp. Hệ thống riêng hứa hẹn đúng quy trình, toàn quyền kiểm soát. Cả hai đều đúng, nhưng chỉ trong những điều kiện nhất định.
+
+      Bài viết này đưa ra một khung quyết định năm bước, áp dụng cho từng mảng nghiệp vụ thay vì một lựa chọn chung cho toàn doanh nghiệp. Với câu hỏi về nơi triển khai (đám mây hay máy chủ riêng), bạn có thể đọc thêm bài [cloud hay on-premise](/vi/kien-thuc/cloud-hay-on-premise); đây là hai câu hỏi khác nhau dù hay bị nhầm lẫn.
+
+      ![Sơ đồ năm bước quyết định mua phần mềm SaaS hay xây dựng hệ thống riêng từ phân loại quy trình đến quyết định](/images/blog/saas-vs-custom-software-vi.webp)
+
+      ## Bước 1 – Phân loại quy trình: chuẩn hay tạo khác biệt
+
+      Câu hỏi quan trọng nhất không phải là công nghệ, mà là: **quy trình này có phải là thứ giúp doanh nghiệp khác biệt với đối thủ không?**
+
+      - **Quy trình chuẩn:** kế toán, chấm công, quản lý văn bản, email. Mọi doanh nghiệp làm gần giống nhau, có quy định pháp luật dẫn dắt. Ở đây, SaaS thường là lựa chọn hợp lý; doanh nghiệp nên điều chỉnh theo phần mềm thay vì ngược lại.
+      - **Quy trình tạo khác biệt:** cách định giá, cách điều phối đội xe, cách quản lý chính sách bán hàng dự án, cách kiểm soát chi phí công trình. Đây là nơi doanh nghiệp làm tốt hơn đối thủ, và ép nó vào một phần mềm chung có thể làm mất lợi thế.
+      - **Quy trình đặc thù ngành:** nằm giữa hai nhóm trên; có thể có phần mềm chuyên ngành đáp ứng phần lớn, cần mở rộng thêm.
+
+      ## Bước 2 – Đối chiếu SaaS với kịch bản nghiệp vụ thật
+
+      Đừng đánh giá SaaS qua bản trình diễn chuẩn của nhà cung cấp. Hãy chuẩn bị ba đến năm kịch bản thật, ví dụ "xử lý một đơn hàng có giao nhiều đợt, khách thanh toán nhiều lần", và yêu cầu chạy thử trên tài khoản dùng thử.
+
+      - Ghi lại từng khoảng trống: tính năng thiếu, bước phải làm thủ công ngoài hệ thống.
+      - Phân loại khoảng trống: chấp nhận được, có thể xử lý bằng cấu hình, hay bắt buộc phải có.
+      - Hỏi rõ lộ trình sản phẩm: tính năng còn thiếu có nằm trong kế hoạch không, khi nào, có cam kết không.
+      - Kiểm tra khả năng tùy biến: trường dữ liệu bổ sung, quy trình phê duyệt, mẫu in, báo cáo.
+
+      Nếu số khoảng trống "bắt buộc phải có" ít và có thể xử lý bằng cấu hình, SaaS là ứng viên mạnh.
+
+      ## Bước 3 – Dữ liệu, tích hợp và kiểm soát
+
+      | Câu hỏi | Tín hiệu nghiêng về SaaS | Tín hiệu nghiêng về hệ thống riêng |
+      |---|---|---|
+      | Dữ liệu được lưu ở đâu? | Doanh nghiệp chấp nhận lưu trên hạ tầng của nhà cung cấp | Có yêu cầu nội bộ hoặc quy định về nơi lưu trữ |
+      | Xuất dữ liệu thế nào? | Có công cụ xuất đầy đủ, định dạng mở | Xuất hạn chế, phụ thuộc định dạng riêng |
+      | Tích hợp với hệ thống khác? | Có API chuẩn, kết nối sẵn với hệ thống đang dùng | Cần đồng bộ sâu, hai chiều, theo thời gian thực |
+      | Phân quyền? | Mô hình phân quyền của SaaS đáp ứng | Cần phân quyền theo dự án, chi nhánh, dữ liệu chi tiết |
+      | Thay đổi phiên bản? | Doanh nghiệp chấp nhận cập nhật theo lịch nhà cung cấp | Cần kiểm soát thời điểm thay đổi vì ảnh hưởng vận hành |
+
+      Đặc biệt với doanh nghiệp nhiều công ty con, khả năng [tích hợp hệ thống qua API](/vi/kien-thuc/tich-hop-he-thong-qua-api) và hợp nhất dữ liệu thường là yếu tố quyết định.
+
+      ## Bước 4 – So sánh tổng chi phí nhiều năm
+
+      SaaS và hệ thống riêng có cấu trúc chi phí rất khác nhau, nên phải so trên cùng một khung thời gian, thường là ba đến năm năm.
+
+      **Với SaaS, tính:**
+
+      - Phí thuê bao theo người dùng hoặc theo gói, và mức tăng dự kiến khi doanh nghiệp tăng người dùng.
+      - Phí triển khai, cấu hình, đào tạo, chuyển đổi dữ liệu.
+      - Phí gói tính năng nâng cao, dung lượng lưu trữ, kết nối API.
+      - Chi phí cho các phần phải làm thủ công hoặc phần mềm bổ trợ.
+      - Chi phí rời đi: xuất dữ liệu, chuyển sang hệ thống khác.
+
+      **Với hệ thống riêng, tính:**
+
+      - Chi phí phân tích, thiết kế, phát triển, kiểm thử.
+      - Hạ tầng vận hành và giám sát.
+      - Bảo trì, sửa lỗi, cập nhật bảo mật hằng năm.
+      - Phát triển tính năng mới khi quy trình thay đổi.
+
+      Bài [tổng chi phí sở hữu ERP](/vi/kien-thuc/tong-chi-phi-so-huu-erp) liệt kê chi tiết các khoản hay bị bỏ sót, áp dụng được cho cả hai hướng.
+
+      ## Bước 5 – Ra quyết định: mua, xây, hay kết hợp
+
+      Kết quả thường rơi vào một trong ba lựa chọn:
+
+      1. **Mua SaaS:** quy trình chuẩn, ít khoảng trống, chấp nhận điều kiện dữ liệu. Tập trung vào triển khai tốt và thay đổi quy trình nội bộ cho phù hợp.
+      2. **Xây riêng:** quy trình tạo khác biệt, khoảng trống lớn, yêu cầu kiểm soát cao. Đầu tư vào tài liệu yêu cầu và đối tác phát triển có năng lực.
+      3. **Kết hợp:** dùng một nền tảng có sẵn làm lõi cho phần chuẩn, phát triển thêm module riêng cho phần đặc thù, kết nối qua API. Đây là hướng phổ biến với doanh nghiệp vừa và lớn.
+
+      Lưu ý rằng "nền tảng có sẵn" không nhất thiết là SaaS dùng chung. Các sản phẩm chuyên ngành như [ConBase](/vi/san-pham/conbase) cho xây dựng hay [LandBase](/vi/san-pham/landbase) cho bất động sản có thể đóng vai trò lõi, rồi mở rộng theo yêu cầu riêng thông qua dịch vụ [thiết kế phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau).
+
+      ## Những sai lầm thường gặp khi quyết định
+
+      - **Quyết định theo bản trình diễn đẹp:** giao diện hấp dẫn không chứng minh được phần mềm xử lý đúng kịch bản khó nhất của doanh nghiệp.
+      - **Muốn xây riêng mọi thứ:** đầu tư phát triển cả những quy trình chuẩn như chấm công hay quản lý văn bản thường không tạo thêm giá trị.
+      - **Mua SaaS rồi tùy biến quá mức:** khi phần tùy biến vượt xa phần dùng chuẩn, doanh nghiệp vừa trả phí thuê bao vừa gánh chi phí như tự xây.
+      - **Bỏ qua người dùng cuối:** quyết định chỉ ở cấp lãnh đạo và CNTT, không cho người dùng then chốt thử kịch bản thật.
+      - **Không tính đến tăng trưởng:** phương án vừa đủ cho hôm nay có thể không chịu được khi số chi nhánh hoặc giao dịch tăng lên.
+
+      ## Câu hỏi thường gặp
+
+      ### SaaS có rẻ hơn phần mềm xây dựng riêng không?
+
+      Thường rẻ hơn ở năm đầu. Trong dài hạn, kết quả phụ thuộc số người dùng, mức tăng phí và chi phí bù đắp các khoảng trống. Cần tính trên cùng khung thời gian nhiều năm mới so sánh được.
+
+      ### Doanh nghiệp có thể tùy biến SaaS đến mức nào?
+
+      Thường chỉ trong phạm vi cấu hình nhà cung cấp cho phép: trường dữ liệu, quy trình, mẫu in, báo cáo. Thay đổi logic lõi thường không thể hoặc rất tốn kém.
+
+      ### Nếu nhà cung cấp SaaS ngừng dịch vụ thì sao?
+
+      Đây là rủi ro cần đưa vào hợp đồng: quyền xuất toàn bộ dữ liệu, thời gian thông báo trước, hỗ trợ chuyển đổi. Kiểm tra định kỳ rằng việc xuất dữ liệu thực sự hoạt động.
+
+      ### Hệ thống xây riêng có bị lỗi thời nhanh không?
+
+      Có nếu không được bảo trì. Cần ngân sách bảo trì hằng năm, tài liệu kỹ thuật đầy đủ và kiến trúc cho phép thay thế từng phần.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê các mảng nghiệp vụ đang cần hệ thống, đánh dấu mảng nào là quy trình chuẩn và mảng nào tạo khác biệt, rồi áp dụng khung năm bước cho từng mảng. Nếu bạn cần một góc nhìn độc lập để quyết định mua, xây hay kết hợp, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) cùng xFlow AI.
+  en:
+    slug: saas-vs-custom-software
+    title: "Buy SaaS or build your own system: a decision framework for leadership"
+    seoTitle: "Buy SaaS or build your own system"
+    seoDescription: "A framework for deciding whether to buy SaaS or build your own system: process differentiation, data, integration, multi-year cost and vendor dependency."
+    summary: "SaaS deploys fast; your own system can be a competitive edge. A five-step framework to decide for each business area, and how to combine both approaches in one architecture."
+    tags: "SaaS, Custom software, Build or buy, Digital transformation, System architecture"
+    figure:
+      type: steps
+      title: "Five steps to decide between buying SaaS and building"
+      alt: "Five-step diagram for deciding to buy SaaS or build your own system: classify the process, test SaaS, data and integration, total cost, decide"
+      caption: "The decision is made per business area, not once for the whole company."
+      items:
+        - { title: "Classify the process", text: "Industry-standard process or one that sets you apart" }
+        - { title: "Test SaaS options", text: "Run real business scenarios in trials and log every gap" }
+        - { title: "Data and integration", text: "Data location, data export, connections to other systems" }
+        - { title: "Total cost", text: "Compare multi-year costs, including the cost of leaving" }
+        - { title: "Decide", text: "Buy, build, or buy the core and build extensions" }
+    body: |
+      When a company needs a new system for sales, HR, projects or logistics, the first question leadership usually faces is whether to **buy SaaS or build your own system**. SaaS (software as a service, paid by subscription) promises immediate use and low upfront cost. A system of your own promises a perfect process fit and full control. Both promises hold, but only under certain conditions.
+
+      This article sets out a five-step framework applied to each business area rather than a single choice for the whole company. Where to run software (cloud or your own servers) is a separate question that is often confused with this one; see [cloud or on-premise](/en/insights/cloud-vs-on-premise).
+
+      ![Five-step diagram for deciding to buy SaaS or build your own system, from classifying the process to the final decision](/images/blog/saas-vs-custom-software-en.webp)
+
+      ## Step 1 – Classify the process: standard or differentiating
+
+      The key question is not technical. It is: **does this process set us apart from competitors?**
+
+      - **Standard processes:** accounting, timekeeping, document management, email. Most companies work the same way, often guided by regulation. SaaS is usually sensible here, and the company should adapt to the software rather than the reverse.
+      - **Differentiating processes:** how you price, dispatch a fleet, manage project sales policies or control site costs. This is where you outperform competitors, and forcing it into generic software can erase the advantage.
+      - **Industry-specific processes:** in between. Specialist software may cover most of it, with extensions needed.
+
+      ## Step 2 – Test SaaS against real scenarios
+
+      Do not judge SaaS by the vendor's standard demo. Prepare three to five real scenarios, such as "an order delivered in several shipments and paid in several installments", and run them in a trial account.
+
+      - Record every gap: missing features, steps handled outside the system.
+      - Classify each gap: acceptable, solvable through configuration, or a must-have.
+      - Ask about the roadmap: is the missing feature planned, when, and is it committed?
+      - Check flexibility: extra fields, approval flows, print templates, reports.
+
+      If there are few must-have gaps and configuration covers them, SaaS is a strong candidate.
+
+      ## Step 3 – Data, integration and control
+
+      | Question | Signal toward SaaS | Signal toward building |
+      |---|---|---|
+      | Where is data stored? | Vendor infrastructure is acceptable | Internal or regulatory requirements on location |
+      | How is data exported? | Full export in open formats | Limited export, proprietary formats |
+      | Integration with other systems? | Standard APIs, ready connectors to your systems | Deep, two-way, real-time sync needed |
+      | Permissions? | The SaaS model is sufficient | Permissions by project, branch and fine-grained data |
+      | Version changes? | Updates on the vendor's schedule are fine | You must control timing because operations depend on it |
+
+      For groups with several subsidiaries, [system integration through APIs](/en/insights/system-integration-with-apis) and consolidated data are often the deciding factors.
+
+      ## Step 4 – Compare multi-year total cost
+
+      SaaS and custom systems have very different cost structures, so compare them over the same horizon, typically three to five years.
+
+      **For SaaS, include:**
+
+      - Subscription per user or plan, and expected increases as headcount grows.
+      - Implementation, configuration, training and data migration.
+      - Premium feature tiers, storage and API access.
+      - The cost of manual workarounds or add-on tools.
+      - Exit costs: exporting data and moving to another system.
+
+      **For your own system, include:**
+
+      - Analysis, design, development and testing.
+      - Hosting and monitoring.
+      - Annual maintenance, bug fixes and security updates.
+      - New features as processes change.
+
+      [ERP total cost of ownership](/en/insights/erp-total-cost-of-ownership) lists the items most often missed, and applies to both routes.
+
+      ## Step 5 – Decide: buy, build or combine
+
+      Outcomes usually fall into one of three options:
+
+      1. **Buy SaaS:** standard process, few gaps, acceptable data terms. Focus on a good implementation and adapting internal processes.
+      2. **Build:** differentiating process, large gaps, high control needs. Invest in requirements and a capable development partner.
+      3. **Combine:** an existing platform as the core for standard parts, custom modules for the specific parts, connected by APIs. This is common for mid-sized and large companies.
+
+      An "existing platform" need not be generic SaaS. Industry products such as [ConBase](/en/products/conbase) for construction or [LandBase](/en/products/landbase) for real estate can serve as the core, then be extended through [custom enterprise software](/en/solutions/custom-enterprise-software) development.
+
+      ## Common mistakes in the decision
+
+      - **Deciding on a polished demo:** an attractive interface proves nothing about how the software handles your hardest scenario.
+      - **Wanting to build everything:** developing standard processes such as timekeeping or document management rarely adds value.
+      - **Buying SaaS, then over-customizing it:** when customization outweighs standard use, you pay a subscription and still carry the cost of building.
+      - **Leaving out end users:** the decision is made by leadership and IT alone, without key users testing real scenarios.
+      - **Ignoring growth:** an option that is just enough today may not cope when branches or transaction volumes increase.
+      - **Treating the decision as permanent:** review it when the business changes. A SaaS tool that fit a single company may not fit a group of five, and a custom system built for one market may be overtaken by a mature product later.
+
+      A short written decision record for each area, listing the scenarios tested, gaps found and costs compared, makes it much easier to revisit the choice later and explain it to new members of the leadership team.
+
+      ## Frequently asked questions
+
+      ### Is SaaS cheaper than building?
+
+      Usually in year one. Over the long term it depends on user numbers, price increases and the cost of filling gaps. Only a comparison over the same multi-year horizon is meaningful.
+
+      ### How far can SaaS be customized?
+
+      Usually only within what the vendor allows: fields, workflows, print templates, reports. Changing core logic is typically impossible or very expensive.
+
+      ### What if the SaaS vendor shuts down the service?
+
+      Cover it in the contract: the right to export all data, a notice period and migration support. Test periodically that the export really works.
+
+      ### Do custom systems become outdated quickly?
+
+      They do if nobody maintains them. Budget for annual maintenance, keep technical documentation complete and choose an architecture that allows parts to be replaced.
+
+      ## Next steps
+
+      List the business areas that need a system, mark each as standard or differentiating, and apply the five steps to each one. If you want an independent view on whether to buy, build or combine, [book a consultation](/en/consultation) with xFlow AI.
+- type: post
+  postKind: knowledge
+  key: blog-mobile-apps-for-field-staff
+  category: digital-transformation
+  date: "2026-05-24"
+  sort: 197
+  cover: /images/blog/mobile-apps-for-field-staff.webp
+  coverIcon: Route
+  vi:
+    slug: ung-dung-di-dong-cho-nhan-vien-hien-truong
+    title: "Ứng dụng di động cho nhân viên hiện trường: bán hàng, kỹ thuật, giao nhận"
+    seoTitle: "Ứng dụng di động cho nhân viên hiện trường"
+    seoDescription: "Thiết kế ứng dụng di động cho nhân viên hiện trường: chức năng theo vai trò, làm việc khi mất mạng, ảnh và định vị làm bằng chứng, tích hợp hệ thống lõi."
+    summary: "Nhân viên bán hàng thị trường, kỹ thuật viên và tài xế giao hàng cần công cụ khác với nhân viên văn phòng. Hướng dẫn chọn chức năng, thiết kế trải nghiệm và kiến trúc để ứng dụng được dùng thật."
+    tags: "Ứng dụng di động, Nhân viên hiện trường, Bán hàng thị trường, Giao nhận, Chuyển đổi số"
+    figure:
+      type: layers
+      title: "Kiến trúc ứng dụng di động cho nhân viên hiện trường"
+      alt: "Sơ đồ các lớp ứng dụng di động cho nhân viên hiện trường: giao diện theo vai trò, lưu trữ ngoại tuyến và đồng bộ, API, hệ thống lõi"
+      caption: "Ứng dụng hiện trường hiệu quả khi giao diện đơn giản theo vai trò, làm việc được khi mất mạng và đồng bộ chặt với hệ thống lõi."
+      items:
+        - { title: "Giao diện theo vai trò", text: "Màn hình riêng cho bán hàng, kỹ thuật, giao nhận; ít bước, chữ lớn" }
+        - { title: "Ngoại tuyến và đồng bộ", text: "Lưu dữ liệu trên máy khi mất sóng, tự đồng bộ khi có mạng" }
+        - { title: "Lớp API và bảo mật", text: "Xác thực, phân quyền, mã hóa, quản lý thiết bị" }
+        - { title: "Hệ thống lõi", text: "CRM, DMS, quản lý vận tải, dự án, nhân sự làm nguồn dữ liệu chung" }
+    body: |
+      Ở nhiều doanh nghiệp, phần lớn giá trị được tạo ra bên ngoài văn phòng: nhân viên bán hàng ghé điểm bán, kỹ thuật viên sửa chữa tại nhà khách hàng, tài xế giao hàng đến kho đối tác, giám sát viên đi công trường. Thế nhưng những người này lại thường làm việc với giấy tờ, tin nhắn và cuộc gọi. Một **ứng dụng di động cho nhân viên hiện trường** được thiết kế đúng giúp dữ liệu từ hiện trường về hệ thống ngay lập tức, và giúp quản lý nhìn thấy điều đang xảy ra thay vì chờ báo cáo cuối ngày.
+
+      Bài viết này tập trung vào ba nhóm phổ biến: bán hàng thị trường, kỹ thuật dịch vụ và giao nhận, với các nguyên tắc thiết kế chung để ứng dụng thực sự được dùng.
+
+      ![Sơ đồ kiến trúc ứng dụng di động cho nhân viên hiện trường gồm giao diện theo vai trò, lưu trữ ngoại tuyến, lớp API và hệ thống lõi](/images/blog/mobile-apps-for-field-staff-vi.webp)
+
+      ## Vì sao nhân viên hiện trường cần ứng dụng riêng
+
+      Đưa nguyên phần mềm quản trị trên máy tính lên điện thoại hiếm khi hiệu quả. Điều kiện làm việc ở hiện trường rất khác:
+
+      - Một tay cầm điện thoại, tay kia cầm hàng hoặc dụng cụ.
+      - Ánh nắng mạnh, màn hình nhỏ, găng tay bảo hộ.
+      - Sóng di động chập chờn ở tầng hầm, kho, vùng ven.
+      - Thời gian thao tác tính bằng giây giữa hai điểm đến.
+      - Người dùng có trình độ công nghệ không đồng đều.
+
+      Vì vậy ứng dụng hiện trường cần ít màn hình hơn, ít trường nhập hơn và tận dụng tối đa khả năng của điện thoại: máy ảnh, định vị, quét mã, chữ ký trên màn hình.
+
+      ## Chức năng cốt lõi theo từng vai trò
+
+      | Vai trò | Chức năng chính | Dữ liệu ghi nhận làm bằng chứng |
+      |---|---|---|
+      | Bán hàng thị trường | Tuyến viếng thăm, check-in điểm bán, đặt hàng, tồn kho tại điểm bán, trưng bày, công nợ | Vị trí check-in, ảnh trưng bày, đơn hàng |
+      | Kỹ thuật dịch vụ | Danh sách phiếu công việc, lịch sử thiết bị, vật tư sử dụng, biên bản nghiệm thu | Ảnh trước và sau, chữ ký khách hàng, thời gian bắt đầu và kết thúc |
+      | Giao nhận | Danh sách điểm giao, lộ trình, xác nhận giao, thu tiền, báo sự cố | Ảnh hàng hóa, chữ ký người nhận, vị trí giao |
+      | Giám sát công trường | Nhật ký thi công, kiểm tra chất lượng, an toàn, khối lượng | Ảnh hiện trường gắn thời gian, vị trí |
+
+      Với từng nhóm, đã có các bài viết chuyên sâu: [nhật ký công trường số](/vi/kien-thuc/nhat-ky-cong-truong-so) cho giám sát công trình, [theo dõi giao hàng và ePOD](/vi/kien-thuc/theo-doi-giao-hang-va-epod) cho giao nhận. Bài này tập trung vào các nguyên tắc chung khi xây dựng ứng dụng cho cả lực lượng hiện trường.
+
+      ## Năm nguyên tắc thiết kế để ứng dụng được dùng thật
+
+      ### 1. Một việc, một màn hình
+
+      Mỗi màn hình phục vụ một hành động chính: check-in, chụp ảnh, xác nhận giao. Nút bấm lớn, đặt ở vùng ngón cái dễ chạm. Hạn chế nhập văn bản; dùng lựa chọn sẵn, quét mã, giọng nói.
+
+      ### 2. Làm việc được khi mất mạng
+
+      Đây là yêu cầu bắt buộc, không phải tính năng bổ sung. Ứng dụng phải lưu dữ liệu trên máy khi mất sóng, hiển thị rõ bản ghi nào chưa đồng bộ và tự đồng bộ khi có mạng. Cần thiết kế trước cách xử lý xung đột, ví dụ hai người cùng cập nhật một phiếu công việc.
+
+      ### 3. Bằng chứng tự động thay vì báo cáo thủ công
+
+      Ảnh chụp gắn thời gian và vị trí, chữ ký trên màn hình, mã vạch đã quét là bằng chứng khách quan, giảm tranh cãi với khách hàng và giảm việc nhân viên phải viết báo cáo cuối ngày. Ảnh nên được nén hợp lý để không làm chậm đồng bộ.
+
+      ### 4. Chỉ hiển thị dữ liệu người dùng cần
+
+      Nhân viên bán hàng chỉ thấy khách hàng trong tuyến của mình; kỹ thuật viên chỉ thấy phiếu được giao. Điều này vừa giúp màn hình gọn, vừa giảm rủi ro lộ dữ liệu khi mất điện thoại.
+
+      ### 5. Phản hồi ngay cho người dùng
+
+      Nhân viên hiện trường sẽ dùng ứng dụng nhiều hơn khi ứng dụng cũng giúp họ: xem doanh số cá nhân trong ngày, hoa hồng tạm tính, số điểm giao còn lại, lộ trình tối ưu. Ứng dụng chỉ để "báo cáo cho sếp" sẽ bị đối phó.
+
+      ## Định vị và quyền riêng tư của người lao động
+
+      Định vị là công cụ mạnh nhưng nhạy cảm. Nên có quy tắc rõ ràng:
+
+      - Chỉ ghi nhận vị trí trong giờ làm việc và tại các sự kiện cần thiết như check-in, xác nhận giao, thay vì theo dõi liên tục khi không cần.
+      - Thông báo rõ cho người lao động dữ liệu nào được thu thập, dùng vào mục đích gì, ai được xem.
+      - Tuân thủ quy định hiện hành về bảo vệ dữ liệu cá nhân và có ý kiến bộ phận pháp chế.
+
+      Với chấm công bằng định vị tại nhiều địa điểm, bài [chấm công đa chi nhánh](/vi/kien-thuc/cham-cong-da-chi-nhanh) phân tích các phương án chi tiết hơn.
+
+      ## Kiến trúc và tích hợp với hệ thống lõi
+
+      Ứng dụng hiện trường không nên là một hệ thống đứng riêng với dữ liệu riêng. Nó là "cánh tay" của hệ thống lõi:
+
+      - **Nguồn dữ liệu chung:** khách hàng, sản phẩm, giá, phiếu công việc, đơn vận chuyển lấy từ CRM, DMS, hệ thống vận tải hay quản lý dự án.
+      - **Lớp API** xác thực người dùng, kiểm tra quyền và ghi nhật ký mọi giao dịch.
+      - **Quản lý thiết bị:** khả năng đăng xuất từ xa, xóa dữ liệu khi mất máy, bắt buộc mã khóa màn hình.
+      - **Phát hành và cập nhật:** quy trình cập nhật phiên bản để toàn bộ lực lượng hiện trường dùng cùng một phiên bản.
+
+      Các sản phẩm như [CrmLogistics](/vi/san-pham/crmlogistics) cho giao nhận hay [ConBase](/vi/san-pham/conbase) cho công trường đã có sẵn lớp nghiệp vụ lõi, nên ứng dụng di động chỉ cần tập trung vào trải nghiệm hiện trường. Với quy trình đặc thù hơn, ứng dụng có thể được xây dựng theo yêu cầu trên nền dữ liệu sẵn có.
+
+      ## Triển khai theo từng bước
+
+      1. Đi theo nhân viên hiện trường vài ngày để quan sát công việc thật, không chỉ phỏng vấn trong văn phòng.
+      2. Chọn một vai trò và một khu vực để thử nghiệm.
+      3. Đo những điều đơn giản: số giao dịch ghi nhận trên ứng dụng, thời gian từ hiện trường đến hệ thống, số lần đồng bộ lỗi.
+      4. Thu phản hồi hằng tuần và điều chỉnh nhanh.
+      5. Mở rộng sang khu vực và vai trò khác khi tỷ lệ sử dụng ổn định.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên làm ứng dụng gốc (native) hay ứng dụng web?
+
+      Ứng dụng gốc thường xử lý tốt hơn việc làm việc ngoại tuyến, máy ảnh, định vị và quét mã. Ứng dụng web phù hợp khi chức năng đơn giản và luôn có mạng. Nhiều doanh nghiệp chọn công nghệ đa nền tảng để cân bằng chi phí và trải nghiệm.
+
+      ### Nhân viên dùng điện thoại cá nhân có được không?
+
+      Có thể, nhưng cần quy định rõ về bảo mật, tách dữ liệu công việc, hỗ trợ chi phí dữ liệu di động và quyền xóa dữ liệu công việc khi nghỉ việc.
+
+      ### Làm sao để nhân viên lớn tuổi chịu dùng?
+
+      Giao diện đơn giản, chữ lớn, ít bước, đào tạo trực tiếp theo nhóm nhỏ và có người hỗ trợ tại chỗ trong những tuần đầu.
+
+      ### Ứng dụng có thay thế được giấy tờ hoàn toàn không?
+
+      Phần lớn có thể, nhưng một số chứng từ vẫn cần bản giấy theo yêu cầu của khách hàng hoặc quy định. Nên rà soát từng loại chứng từ trước khi bỏ giấy.
+
+      ## Bước tiếp theo
+
+      Chọn nhóm nhân viên hiện trường có nhiều giấy tờ và cuộc gọi nhất, quan sát một ngày làm việc của họ và liệt kê các thông tin đang bị chậm về văn phòng. Nếu bạn muốn xây dựng ứng dụng hiện trường gắn với hệ thống lõi của doanh nghiệp, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) cùng xFlow AI.
+  en:
+    slug: mobile-apps-for-field-staff
+    title: "Mobile apps for field staff: sales reps, technicians and delivery teams"
+    seoTitle: "Mobile apps for field staff: what to build"
+    seoDescription: "Design mobile apps for field staff: role-based features, offline working, photos and location as proof of work, privacy rules and integration with core systems."
+    summary: "Field sales reps, service technicians and delivery drivers need different tools from office staff. A guide to features, user experience and architecture that make field apps actually get used."
+    tags: "Mobile apps, Field staff, Field sales, Delivery, Digital transformation"
+    figure:
+      type: layers
+      title: "Architecture of a mobile app for field staff"
+      alt: "Layered diagram of a mobile app for field staff: role-based interface, offline storage and sync, API and security, core systems"
+      caption: "Field apps work when the interface is simple and role-based, work without signal and stay tightly synced with core systems."
+      items:
+        - { title: "Role-based interface", text: "Screens for sales, service and delivery; few steps, large text" }
+        - { title: "Offline and sync", text: "Store data on the device without signal, sync when back online" }
+        - { title: "API and security layer", text: "Authentication, permissions, encryption, device management" }
+        - { title: "Core systems", text: "CRM, DMS, transport, projects and HR as the shared data source" }
+    body: |
+      In many companies, most of the value is created outside the office: sales reps visiting outlets, technicians repairing equipment at customer sites, drivers delivering to partner warehouses, supervisors walking construction sites. Yet these people often work with paper, chat messages and phone calls. A well-designed **mobile app for field staff** gets data from the field into the system immediately, and lets managers see what is happening instead of waiting for end-of-day reports.
+
+      This article covers three common groups, field sales, field service and delivery, along with design principles that make an app something people actually use.
+
+      ![Layered architecture of a mobile app for field staff: role-based interface, offline storage and sync, API and security, and core systems](/images/blog/mobile-apps-for-field-staff-en.webp)
+
+      ## Why field staff need their own app
+
+      Shrinking desktop management software onto a phone rarely works. Field conditions are different:
+
+      - One hand on the phone, the other holding goods or tools.
+      - Bright sunlight, small screens, protective gloves.
+      - Patchy signal in basements, warehouses and rural areas.
+      - Seconds, not minutes, between stops.
+      - Uneven comfort with technology.
+
+      Field apps therefore need fewer screens, fewer input fields and full use of the phone itself: camera, location, barcode scanning and on-screen signatures.
+
+      ## Core features by role
+
+      | Role | Main features | Captured as proof |
+      |---|---|---|
+      | Field sales | Visit routes, outlet check-in, ordering, outlet stock, merchandising, receivables | Check-in location, display photos, orders |
+      | Field service | Job list, equipment history, parts used, completion report | Before and after photos, customer signature, start and end times |
+      | Delivery | Drop list, route, delivery confirmation, cash collection, incident reports | Goods photos, recipient signature, delivery location |
+      | Site supervision | Site diary, quality and safety checks, quantities | Time- and location-stamped site photos |
+
+      Detailed articles exist for some of these: [digital site diary](/en/insights/digital-site-diary) for construction supervision and [delivery tracking and ePOD](/en/insights/proof-of-delivery-and-tracking) for delivery. This article focuses on principles shared across the whole field workforce.
+
+      ## Five design principles for real adoption
+
+      ### 1. One task, one screen
+
+      Each screen serves one main action: check in, take a photo, confirm delivery. Buttons are large and within thumb reach. Avoid typing; use pick lists, scanning and voice input.
+
+      ### 2. Work without signal
+
+      Offline working is a requirement, not an extra. The app stores data on the device, shows clearly which records have not synced, and syncs automatically when the connection returns. Decide up front how conflicts are resolved, for example two people updating the same job.
+
+      ### 3. Automatic proof instead of manual reports
+
+      Time- and location-stamped photos, on-screen signatures and scanned barcodes are objective evidence. They reduce disputes with customers and spare staff from writing end-of-day reports. Compress photos sensibly so sync stays fast.
+
+      ### 4. Show only what each user needs
+
+      Sales reps see only customers on their route; technicians see only jobs assigned to them. Screens stay simple and less data is exposed if a phone is lost.
+
+      ### 5. Give something back to the user
+
+      Field staff use an app more when it helps them too: today's personal sales, estimated commission, remaining drops, an optimized route. An app that exists only to report to the boss will be used grudgingly.
+
+      ## Location tracking and employee privacy
+
+      Location is powerful but sensitive. Set clear rules:
+
+      - Record location during working hours and at meaningful events such as check-in or delivery confirmation, rather than continuous tracking when it is not needed.
+      - Tell employees what is collected, why, and who can see it.
+      - Follow current personal data protection regulations and involve legal.
+
+      For location-based attendance across many sites, [multi-branch timekeeping](/en/insights/multi-branch-timekeeping) looks at the options in more depth.
+
+      ## Architecture and integration with core systems
+
+      A field app should not be a standalone system with its own data. It is the arm of your core systems:
+
+      - **Shared data source:** customers, products, prices, jobs and shipments come from CRM, DMS, transport or project systems.
+      - **An API layer** authenticates users, checks permissions and logs every transaction.
+      - **Device management:** remote sign-out, remote wipe when a phone is lost, mandatory screen lock.
+      - **Release management:** a process that keeps the whole field force on the same app version.
+
+      Products such as [CrmLogistics](/en/products/crmlogistics) for delivery or [ConBase](/en/products/conbase) for construction sites already provide the core business layer, so the mobile app can focus on the field experience. For more specific processes, an app can be custom-built on top of existing data.
+
+      ## Roll it out step by step
+
+      1. Spend a few days alongside field staff to observe real work, not just interview them in the office.
+      2. Pilot with one role in one region.
+      3. Measure simple things: transactions captured in the app, time from field to system, failed syncs.
+      4. Collect feedback weekly and adjust quickly.
+      5. Expand to other regions and roles once usage is stable.
+
+      During the pilot, retire the old channel deliberately. If orders can still be sent by chat message or phone, many people will keep doing so, and the app will look unused even when it works well. Agree a cut-over date with team leaders, make sure managers themselves read data only from the system, and keep a short list of exceptions for genuine emergencies.
+
+      ## Frequently asked questions
+
+      ### Native app or web app?
+
+      Native apps usually handle offline work, camera, location and scanning better. Web apps suit simple functions with reliable connectivity. Many companies choose a cross-platform framework to balance cost and experience.
+
+      ### Can staff use their own phones?
+
+      They can, with clear rules on security, separating work data, a mobile data allowance and the right to wipe work data when someone leaves.
+
+      ### How do we get older employees on board?
+
+      Simple screens, large text, few steps, hands-on training in small groups and someone on hand to help during the first weeks.
+
+      ### Can the app replace paper completely?
+
+      Mostly, but some documents may still need a paper copy because of customer requirements or regulations. Review each document type before dropping paper.
+
+      ## Next steps
+
+      Pick the field team with the most paperwork and phone calls, shadow them for a day and list the information that reaches the office too late. If you want a field app connected to your core systems, [book a consultation](/en/consultation) with xFlow AI.
+- type: post
+  postKind: knowledge
+  key: blog-backup-and-disaster-recovery
+  category: enterprise-technology
+  date: "2026-05-27"
+  sort: 198
+  cover: /images/blog/backup-and-disaster-recovery.webp
+  coverIcon: Server
+  vi:
+    slug: sao-luu-va-khoi-phuc-du-lieu
+    title: "Sao lưu và khôi phục dữ liệu doanh nghiệp: kế hoạch cần có trước khi sự cố xảy ra"
+    seoTitle: "Sao lưu và khôi phục dữ liệu doanh nghiệp"
+    seoDescription: "Lập kế hoạch sao lưu và khôi phục dữ liệu doanh nghiệp: phân loại hệ thống, xác định RPO và RTO, quy tắc 3-2-1, bảo vệ bản sao lưu, diễn tập khôi phục."
+    summary: "Sao lưu chỉ có giá trị khi khôi phục được. Hướng dẫn xây dựng kế hoạch sao lưu và khôi phục sau thảm họa: mục tiêu thời gian, nơi lưu bản sao, chống mã độc tống tiền và diễn tập."
+    tags: "Sao lưu dữ liệu, Khôi phục sau thảm họa, RPO RTO, Bảo mật dữ liệu, Hạ tầng CNTT"
+    figure:
+      type: steps
+      title: "Sáu bước xây dựng kế hoạch sao lưu và khôi phục"
+      alt: "Sơ đồ sáu bước kế hoạch sao lưu và khôi phục dữ liệu doanh nghiệp: kiểm kê hệ thống, đặt RPO RTO, thiết kế sao lưu, bảo vệ bản sao, diễn tập, cập nhật"
+      caption: "Kế hoạch sao lưu và khôi phục là một quy trình sống, được kiểm tra bằng diễn tập thật chứ không chỉ bằng báo cáo sao lưu thành công."
+      items:
+        - { title: "Kiểm kê hệ thống", text: "Liệt kê hệ thống, dữ liệu, chủ sở hữu và mức độ quan trọng" }
+        - { title: "Đặt RPO và RTO", text: "Mất tối đa bao nhiêu dữ liệu, dừng tối đa bao lâu cho từng hệ thống" }
+        - { title: "Thiết kế sao lưu", text: "Tần suất, loại sao lưu, nơi lưu theo nguyên tắc 3-2-1" }
+        - { title: "Bảo vệ bản sao lưu", text: "Tách biệt, không thể sửa xóa, mã hóa, phân quyền riêng" }
+        - { title: "Diễn tập khôi phục", text: "Khôi phục thật theo lịch, đo thời gian, ghi nhận vướng mắc" }
+        - { title: "Cập nhật kế hoạch", text: "Điều chỉnh khi có hệ thống mới, thay đổi hạ tầng hoặc nhân sự" }
+    body: |
+      Hầu hết doanh nghiệp đều nói "chúng tôi có sao lưu". Nhưng khi hỏi tiếp "lần gần nhất khôi phục thử là khi nào, mất bao lâu?", câu trả lời thường là im lặng. Ổ cứng hỏng, nhân viên xóa nhầm, mã độc tống tiền mã hóa máy chủ, sự cố tại trung tâm dữ liệu: những tình huống này không hiếm, và chúng phân biệt rất rõ doanh nghiệp có **kế hoạch sao lưu và khôi phục dữ liệu** thật sự với doanh nghiệp chỉ có một tác vụ sao lưu chạy tự động mà không ai kiểm tra.
+
+      Bài viết này hướng dẫn ban lãnh đạo và trưởng bộ phận CNTT xây dựng kế hoạch theo sáu bước, từ kiểm kê hệ thống đến diễn tập khôi phục định kỳ.
+
+      ![Sơ đồ sáu bước xây dựng kế hoạch sao lưu và khôi phục dữ liệu doanh nghiệp từ kiểm kê hệ thống đến diễn tập và cập nhật](/images/blog/backup-and-disaster-recovery-vi.webp)
+
+      ## Sao lưu khác khôi phục sau thảm họa như thế nào
+
+      - **Sao lưu (backup)** là việc tạo bản sao dữ liệu tại một thời điểm để có thể lấy lại khi cần.
+      - **Khôi phục sau thảm họa (disaster recovery)** là toàn bộ kế hoạch đưa hệ thống trở lại hoạt động: hạ tầng thay thế, thứ tự khôi phục, người chịu trách nhiệm, cách liên lạc, cách thông báo cho khách hàng.
+
+      Có bản sao lưu nhưng không có máy chủ để khôi phục, không ai biết mật khẩu giải mã, hoặc không biết phải khôi phục hệ thống nào trước, thì doanh nghiệp vẫn có thể dừng hoạt động nhiều ngày.
+
+      ## Bước 1 – Kiểm kê hệ thống và dữ liệu
+
+      Bắt đầu bằng danh sách đầy đủ: phần mềm kế toán, ERP, CRM, nhân sự, máy chủ tệp, email, cơ sở dữ liệu của ứng dụng riêng, dữ liệu trên dịch vụ đám mây. Với mỗi hệ thống, ghi lại:
+
+      - Chủ sở hữu nghiệp vụ và người phụ trách kỹ thuật.
+      - Nơi dữ liệu đang nằm: máy chủ nội bộ, trung tâm dữ liệu thuê, dịch vụ SaaS.
+      - Mức độ quan trọng: nếu hệ thống dừng, hoạt động nào bị ảnh hưởng.
+      - Sự phụ thuộc: hệ thống nào cần hệ thống nào để chạy.
+
+      Đừng quên dữ liệu trên SaaS. Nhiều doanh nghiệp mặc định nhà cung cấp đã sao lưu, nhưng cam kết của nhà cung cấp thường chỉ bảo vệ hạ tầng của họ, không bảo vệ trường hợp người dùng xóa nhầm. Hãy đọc kỹ điều khoản và cân nhắc xuất dữ liệu định kỳ.
+
+      ## Bước 2 – Xác định RPO và RTO cho từng hệ thống
+
+      Hai chỉ số này biến câu hỏi "sao lưu thế nào là đủ" thành con số mà ban lãnh đạo quyết định được:
+
+      - **RPO (Recovery Point Objective):** doanh nghiệp chấp nhận mất tối đa bao nhiêu dữ liệu tính theo thời gian. Ví dụ RPO một giờ nghĩa là chấp nhận nhập lại tối đa một giờ giao dịch.
+      - **RTO (Recovery Time Objective):** doanh nghiệp chấp nhận hệ thống dừng tối đa bao lâu.
+
+      | Nhóm hệ thống | Ví dụ | Gợi ý cách đặt mục tiêu |
+      |---|---|---|
+      | Trọng yếu | Bán hàng, đơn hàng, điều phối vận tải, thanh toán | RPO và RTO ngắn; cân nhắc bản sao gần thời gian thực và hạ tầng dự phòng |
+      | Quan trọng | Kế toán, ERP, nhân sự, quản lý dự án | Sao lưu nhiều lần trong ngày, khôi phục trong thời gian làm việc |
+      | Hỗ trợ | Kho tài liệu lưu trữ, hệ thống báo cáo | Sao lưu hằng ngày, chấp nhận khôi phục chậm hơn |
+
+      RPO và RTO càng ngắn thì chi phí càng cao. Đây là quyết định kinh doanh, không chỉ là quyết định kỹ thuật, nên cần chủ sở hữu nghiệp vụ tham gia.
+
+      ## Bước 3 – Thiết kế sao lưu theo nguyên tắc 3-2-1
+
+      Nguyên tắc 3-2-1 là thông lệ được dùng rộng rãi trong ngành:
+
+      - **3 bản dữ liệu:** bản đang dùng và hai bản sao lưu.
+      - **2 loại phương tiện lưu trữ khác nhau**, ví dụ thiết bị lưu trữ nội bộ và lưu trữ đám mây.
+      - **1 bản nằm ở địa điểm khác**, tách khỏi trụ sở hoặc trung tâm dữ liệu chính.
+
+      Kèm theo đó, quyết định:
+
+      - Tần suất sao lưu đầy đủ và sao lưu gia tăng cho từng hệ thống, theo RPO đã đặt.
+      - Thời gian giữ bản sao lưu: theo ngày, tuần, tháng, và yêu cầu lưu trữ chứng từ theo quy định hiện hành.
+      - Sao lưu ở mức cơ sở dữ liệu nhất quán, không chỉ sao chép tệp khi ứng dụng đang ghi dữ liệu.
+
+      ## Bước 4 – Bảo vệ chính bản sao lưu
+
+      Mã độc tống tiền ngày nay thường tìm và mã hóa cả bản sao lưu trước khi tấn công hệ thống chính. Vì vậy:
+
+      - Giữ ít nhất một bản sao **không thể sửa hoặc xóa** trong thời gian lưu giữ, hoặc tách biệt hoàn toàn khỏi mạng.
+      - Tài khoản quản trị sao lưu tách riêng khỏi tài khoản quản trị hệ thống, bật xác thực nhiều lớp.
+      - Mã hóa bản sao lưu và lưu khóa giải mã ở nơi an toàn, có ít nhất hai người biết cách truy cập.
+      - Theo dõi cảnh báo khi tác vụ sao lưu thất bại hoặc dung lượng thay đổi bất thường.
+
+      Các nguyên tắc bảo mật rộng hơn như phân quyền, giám sát truy cập được trình bày trong bài [bảo mật dữ liệu doanh nghiệp](/vi/kien-thuc/bao-mat-du-lieu-doanh-nghiep).
+
+      ## Bước 5 – Diễn tập khôi phục định kỳ
+
+      Một bản sao lưu chưa từng được khôi phục thử thì chưa thể coi là đáng tin. Kế hoạch diễn tập nên gồm:
+
+      - **Khôi phục tệp đơn lẻ** thường xuyên, mô phỏng tình huống xóa nhầm.
+      - **Khôi phục toàn bộ một hệ thống** vào môi trường thử nghiệm theo lịch, đo thời gian thực tế so với RTO.
+      - **Diễn tập kịch bản thảm họa** ở mức tổ chức: ai gọi cho ai, khôi phục theo thứ tự nào, thông báo cho khách hàng ra sao.
+      - Ghi lại vướng mắc sau mỗi lần diễn tập và sửa kế hoạch.
+
+      ## Bước 6 – Cập nhật kế hoạch khi doanh nghiệp thay đổi
+
+      Kế hoạch cần được rà soát khi có hệ thống mới, khi chuyển từ máy chủ nội bộ lên đám mây, khi thay đổi nhà cung cấp hoặc khi nhân sự chủ chốt nghỉ việc. Nếu doanh nghiệp đang cân nhắc mô hình triển khai, bài [cloud hay on-premise](/vi/kien-thuc/cloud-hay-on-premise) phân tích ảnh hưởng của từng mô hình đến trách nhiệm sao lưu.
+
+      Khi xây dựng hoặc đặt làm phần mềm mới, hãy đưa yêu cầu sao lưu, RPO, RTO và quyền xuất dữ liệu vào hợp đồng ngay từ đầu, như một phần của dịch vụ [chuyển đổi số](/vi/giai-phap/chuyen-doi-so) toàn diện.
+
+      ## Câu hỏi thường gặp
+
+      ### Dùng phần mềm trên đám mây thì có cần tự sao lưu không?
+
+      Nên kiểm tra kỹ cam kết của nhà cung cấp. Nhiều trường hợp nhà cung cấp chỉ bảo vệ hạ tầng của họ; việc người dùng xóa nhầm hoặc dữ liệu bị ghi đè có thể không được khôi phục. Xuất dữ liệu định kỳ là biện pháp bổ sung hợp lý.
+
+      ### Bao lâu nên diễn tập khôi phục một lần?
+
+      Khôi phục tệp đơn lẻ có thể làm thường xuyên; khôi phục toàn hệ thống nên làm theo lịch định kỳ, đặc biệt sau mỗi thay đổi hạ tầng lớn.
+
+      ### Doanh nghiệp vừa có cần hạ tầng dự phòng riêng không?
+
+      Không nhất thiết. Với nhiều doanh nghiệp, dùng hạ tầng đám mây làm nơi khôi phục khi cần là lựa chọn tiết kiệm hơn duy trì một trung tâm dữ liệu dự phòng.
+
+      ### Ai chịu trách nhiệm kế hoạch sao lưu và khôi phục?
+
+      Bộ phận CNTT vận hành, nhưng ban lãnh đạo phê duyệt RPO, RTO và ngân sách, còn chủ sở hữu nghiệp vụ xác nhận thứ tự ưu tiên khôi phục.
+
+      ## Bước tiếp theo
+
+      Hãy lập danh sách hệ thống, đặt RPO và RTO cho ba hệ thống quan trọng nhất và lên lịch một lần khôi phục thử trong tháng này. Nếu bạn cần rà soát kiến trúc dữ liệu và phương án sao lưu cho hệ thống quản trị, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) cùng xFlow AI.
+  en:
+    slug: backup-and-disaster-recovery
+    title: "Enterprise backup and disaster recovery: the plan you need before it happens"
+    seoTitle: "Enterprise backup and disaster recovery plan"
+    seoDescription: "Build an enterprise backup and disaster recovery plan: inventory systems, set RPO and RTO, apply the 3-2-1 rule, protect backups and rehearse restores."
+    summary: "A backup only matters if you can restore it. A guide to a backup and disaster recovery plan: recovery targets, where copies live, ransomware protection and regular restore drills."
+    tags: "Data backup, Disaster recovery, RPO and RTO, Data security, IT infrastructure"
+    figure:
+      type: steps
+      title: "Six steps to a backup and recovery plan"
+      alt: "Six-step diagram of an enterprise backup and disaster recovery plan: inventory, set RPO and RTO, design backups, protect copies, rehearse, update"
+      caption: "A backup and recovery plan is a living process, proven by real restore drills rather than by successful backup reports."
+      items:
+        - { title: "Inventory systems", text: "List systems, data, owners and business criticality" }
+        - { title: "Set RPO and RTO", text: "Maximum data loss and downtime acceptable for each system" }
+        - { title: "Design backups", text: "Frequency, backup type and locations following 3-2-1" }
+        - { title: "Protect backups", text: "Isolated, immutable, encrypted, with separate access" }
+        - { title: "Rehearse restores", text: "Real restores on a schedule, timed, with issues logged" }
+        - { title: "Update the plan", text: "Revise for new systems, infrastructure or staff changes" }
+    body: |
+      Nearly every company says "we have backups". Ask "when did you last test a restore, and how long did it take?" and the answer is often silence. Failed disks, accidental deletions, ransomware encrypting servers, an outage at a data center: these are not rare events, and they separate companies with a real **backup and disaster recovery plan** from companies with a scheduled backup job that nobody checks.
+
+      This article guides leadership and IT heads through a six-step plan, from system inventory to regular restore drills.
+
+      ![Six-step diagram of an enterprise backup and disaster recovery plan, from system inventory to restore drills and plan updates](/images/blog/backup-and-disaster-recovery-en.webp)
+
+      ## Backup versus disaster recovery
+
+      - **Backup** is a copy of data at a point in time that you can retrieve later.
+      - **Disaster recovery** is the whole plan for getting systems running again: replacement infrastructure, restore order, owners, communication and how customers are informed.
+
+      If you have backups but no server to restore to, nobody knows the decryption key, or nobody knows which system to restore first, the business can still be down for days.
+
+      ## Step 1 – Inventory systems and data
+
+      Start with a complete list: accounting, ERP, CRM, HR, file servers, email, databases of custom applications and data in cloud services. For each, record:
+
+      - The business owner and the technical owner.
+      - Where the data lives: in-house servers, a rented data center, a SaaS provider.
+      - Criticality: which activities stop if this system stops.
+      - Dependencies: which systems need which others to run.
+
+      Do not forget SaaS data. Many companies assume the provider backs it up, but provider commitments often cover their infrastructure, not a user deleting records by mistake. Read the terms and consider regular exports.
+
+      ## Step 2 – Set RPO and RTO for each system
+
+      These two targets turn "how much backup is enough?" into numbers that leadership can decide on:
+
+      - **RPO (Recovery Point Objective):** how much data, measured in time, you can afford to lose. An RPO of one hour means accepting that up to an hour of transactions may need re-entering.
+      - **RTO (Recovery Time Objective):** how long the system may be down.
+
+      | System tier | Examples | How to set targets |
+      |---|---|---|
+      | Critical | Sales, orders, transport dispatch, payments | Short RPO and RTO; consider near real-time replication and standby infrastructure |
+      | Important | Accounting, ERP, HR, project management | Several backups a day, restore within business hours |
+      | Supporting | Document archives, reporting systems | Daily backups, slower restore acceptable |
+
+      Shorter targets cost more. This is a business decision, not only a technical one, so business owners must take part.
+
+      ## Step 3 – Design backups around the 3-2-1 rule
+
+      The 3-2-1 rule is a widely used industry practice:
+
+      - **Three copies of data:** the live copy and two backups.
+      - **Two different storage types**, such as on-site storage and cloud storage.
+      - **One copy off-site**, away from the main office or data center.
+
+      Then decide:
+
+      - Full and incremental backup frequency per system, based on its RPO.
+      - Retention: daily, weekly and monthly copies, plus record-keeping requirements under current regulations.
+      - Consistent database-level backups, not file copies taken while the application is writing.
+
+      ## Step 4 – Protect the backups themselves
+
+      Modern ransomware often looks for backups and encrypts them before attacking production systems. So:
+
+      - Keep at least one copy that **cannot be changed or deleted** during its retention period, or that is fully disconnected from the network.
+      - Separate backup administrator accounts from system administrator accounts, with multi-factor authentication.
+      - Encrypt backups and store the keys securely, with at least two people able to access them.
+      - Alert on failed backup jobs and unusual changes in backup size.
+
+      Broader principles such as access control and monitoring are covered in [enterprise data security essentials](/en/insights/enterprise-data-security-essentials).
+
+      ## Step 5 – Rehearse restores regularly
+
+      A backup that has never been restored cannot be trusted. A drill plan should include:
+
+      - **Single-file restores** on a frequent basis, simulating accidental deletion.
+      - **Full system restores** into a test environment on a schedule, timed against the RTO.
+      - **Organization-wide disaster scenarios:** who calls whom, restore order, how customers are informed.
+      - A log of problems after each drill, fed back into the plan.
+
+      Write the restore procedure as a step-by-step runbook that someone other than the usual administrator could follow. Real incidents tend to happen at night, on holidays or while the one person who knows the system is unavailable. The runbook should list where backups are stored, how to obtain the decryption keys, which credentials are needed, the restore order for dependent systems and how to confirm that data is complete before users are allowed back in. Keep a printed or offline copy, because the document itself may be unreachable during an outage. Review the runbook after every drill.
+
+      ## Step 6 – Update the plan as the business changes
+
+      Review the plan when new systems arrive, when moving from in-house servers to the cloud, when changing providers or when key staff leave. If you are weighing deployment models, [cloud or on-premise](/en/insights/cloud-vs-on-premise) explains how each one shifts responsibility for backups.
+
+      When building or commissioning new software, put backup requirements, RPO, RTO and data export rights into the contract from the start, as part of a broader [digital transformation](/en/solutions/digital-transformation) program.
+
+      ## Frequently asked questions
+
+      ### If our software runs in the cloud, do we still need our own backups?
+
+      Check the provider's commitments carefully. Often they protect their infrastructure only; user deletions or overwritten data may not be recoverable. Regular data exports are a sensible extra safeguard.
+
+      ### How often should we rehearse restores?
+
+      Single-file restores can be frequent; full system restores should follow a regular schedule, especially after major infrastructure changes.
+
+      ### Does a mid-sized company need its own standby site?
+
+      Not necessarily. For many companies, restoring into cloud infrastructure when needed costs less than maintaining a secondary data center.
+
+      ### Who owns the backup and recovery plan?
+
+      IT runs it, but leadership approves RPO, RTO and budget, and business owners confirm the restore priority.
+
+      ## Next steps
+
+      List your systems, set RPO and RTO for the three most important ones and schedule a test restore this month. If you want a review of the data architecture and backup approach behind your management systems, [book a consultation](/en/consultation) with xFlow AI.
+- type: post
+  postKind: knowledge
+  key: blog-role-based-access-control
+  category: enterprise-technology
+  date: "2026-05-30"
+  sort: 199
+  cover: /images/blog/role-based-access-control.webp
+  coverIcon: KeyRound
+  vi:
+    slug: phan-quyen-theo-vai-tro
+    title: "Phân quyền theo vai trò (RBAC) trong phần mềm quản trị: thiết kế và vận hành"
+    seoTitle: "Phân quyền theo vai trò (RBAC) trong phần mềm"
+    seoDescription: "Thiết kế phân quyền theo vai trò (RBAC) trong phần mềm quản trị: ma trận vai trò, phạm vi dữ liệu, tách biệt nhiệm vụ, tránh bùng nổ vai trò và rà soát định kỳ."
+    summary: "Phân quyền từng người một sẽ sớm mất kiểm soát. Hướng dẫn thiết kế RBAC: xác định vai trò, quyền chức năng, phạm vi dữ liệu theo công ty, chi nhánh, dự án và cách duy trì gọn gàng."
+    tags: "Phân quyền theo vai trò, RBAC, Bảo mật, Kiểm soát nội bộ, Phần mềm quản trị"
+    figure:
+      type: layers
+      title: "Các lớp của mô hình phân quyền theo vai trò"
+      alt: "Sơ đồ các lớp phân quyền theo vai trò RBAC: người dùng, vai trò, quyền chức năng, phạm vi dữ liệu và nhật ký kiểm tra"
+      caption: "Người dùng được gán vai trò; vai trò mang quyền chức năng; phạm vi dữ liệu giới hạn quyền đó áp dụng ở đâu; mọi thao tác được ghi nhật ký."
+      items:
+        - { title: "Người dùng", text: "Nhân viên, quản lý, đối tác; mỗi người có thể giữ một hoặc vài vai trò" }
+        - { title: "Vai trò", text: "Gắn với chức danh công việc: kế toán công nợ, trưởng kho, giám đốc dự án" }
+        - { title: "Quyền chức năng", text: "Xem, tạo, sửa, duyệt, xóa, xuất dữ liệu trên từng chức năng" }
+        - { title: "Phạm vi dữ liệu", text: "Công ty, chi nhánh, phòng ban, dự án, khách hàng được phép truy cập" }
+        - { title: "Nhật ký và rà soát", text: "Ghi lại thao tác, rà soát quyền định kỳ, thu hồi kịp thời" }
+    body: |
+      Khi phần mềm quản trị mới có vài chục người dùng, việc cấp quyền từng người một còn xoay xở được. Khi lên vài trăm người, nhiều chi nhánh, nhiều công ty con, cách làm này nhanh chóng mất kiểm soát: nhân viên chuyển bộ phận vẫn giữ quyền cũ, người nghỉ việc chưa bị khóa tài khoản, không ai trả lời được "ai đang xem được bảng lương?". **Phân quyền theo vai trò (RBAC – Role-Based Access Control)** giải quyết vấn đề này bằng cách gán quyền cho vai trò, rồi gán vai trò cho người.
+
+      Bài viết này đi sâu vào cách thiết kế và vận hành RBAC trong phần mềm quản trị doanh nghiệp. Bức tranh rộng hơn về kiểm soát nội bộ, gồm phê duyệt nhiều cấp và nhật ký kiểm tra, được trình bày trong bài [kiểm soát nội bộ trên hệ thống phần mềm](/vi/kien-thuc/kiem-soat-noi-bo-tren-he-thong).
+
+      ![Sơ đồ các lớp phân quyền theo vai trò RBAC gồm người dùng, vai trò, quyền chức năng, phạm vi dữ liệu và nhật ký rà soát](/images/blog/role-based-access-control-vi.webp)
+
+      ## RBAC hoạt động như thế nào
+
+      Mô hình RBAC có ba thành phần cơ bản và một thành phần mà phần mềm quản trị doanh nghiệp gần như luôn cần thêm:
+
+      1. **Người dùng:** tài khoản đăng nhập của nhân viên, quản lý, đối tác.
+      2. **Vai trò:** tập hợp quyền gắn với một chức năng công việc, ví dụ "Kế toán công nợ phải thu".
+      3. **Quyền chức năng:** hành động được phép trên từng màn hình hoặc chức năng: xem, tạo, sửa, duyệt, xóa, xuất dữ liệu.
+      4. **Phạm vi dữ liệu:** giới hạn quyền đó áp dụng cho dữ liệu nào: công ty nào, chi nhánh nào, dự án nào.
+
+      Thành phần thứ tư thường bị xem nhẹ nhưng lại quan trọng nhất trong doanh nghiệp nhiều đơn vị. Hai trưởng kho có cùng vai trò "Trưởng kho" nhưng mỗi người chỉ được thao tác trên kho của mình. Nếu thiếu phạm vi dữ liệu, doanh nghiệp buộc phải tạo vai trò "Trưởng kho Hà Nội", "Trưởng kho Đà Nẵng"... và số vai trò tăng không kiểm soát.
+
+      ## Bước 1 – Xác định vai trò từ công việc thật
+
+      Đừng bắt đầu từ danh sách người, hãy bắt đầu từ công việc:
+
+      - Liệt kê các chức danh và nhiệm vụ chính theo từng quy trình nghiệp vụ: mua hàng, bán hàng, kho, kế toán, nhân sự, dự án.
+      - Gom các nhiệm vụ giống nhau thành một vai trò, đặt tên theo chức năng, không theo tên người.
+      - Phân biệt vai trò nghiệp vụ (làm việc hằng ngày) với vai trò quản trị hệ thống (cấu hình, cấp quyền).
+      - Xác định vai trò mặc định tối thiểu cho mọi nhân viên, ví dụ xem thông tin cá nhân, gửi đơn từ.
+
+      ## Bước 2 – Xây dựng ma trận vai trò và quyền
+
+      Ma trận là tài liệu trung tâm, được chủ sở hữu quy trình ký duyệt. Ví dụ rút gọn cho quy trình mua hàng:
+
+      | Chức năng | Nhân viên đề xuất | Nhân viên mua hàng | Trưởng phòng mua hàng | Kế toán thanh toán | Ban giám đốc |
+      |---|---|---|---|---|---|
+      | Đề nghị mua hàng | Tạo, xem của mình | Xem | Xem, duyệt | Xem | Xem, duyệt theo hạn mức |
+      | Đơn đặt hàng | Không | Tạo, sửa | Duyệt | Xem | Xem |
+      | Nhà cung cấp | Không | Xem, đề xuất mới | Duyệt thêm mới | Xem | Xem |
+      | Thanh toán | Không | Không | Xem | Tạo, sửa | Duyệt |
+      | Xuất dữ liệu | Không | Có giới hạn | Có | Có | Có |
+
+      Nguyên tắc khi lập ma trận:
+
+      - **Quyền tối thiểu:** mỗi vai trò chỉ có đúng quyền cần cho công việc, không cấp "cho tiện".
+      - **Quyền xuất dữ liệu và xóa** được xem xét riêng, vì đây là hai hành động rủi ro cao.
+      - **Hạn mức phê duyệt** gắn với vai trò, kết nối với luồng [số hóa quy trình mua hàng và phê duyệt](/vi/kien-thuc/quy-trinh-mua-hang-va-phe-duyet).
+
+      ## Bước 3 – Thiết kế phạm vi dữ liệu
+
+      Với doanh nghiệp nhiều đơn vị, quyết định cho từng vai trò:
+
+      - **Theo pháp nhân:** chỉ thấy dữ liệu của công ty con mình làm việc, hay thấy toàn tập đoàn.
+      - **Theo chi nhánh hoặc kho:** phổ biến với bán lẻ, phân phối, logistics.
+      - **Theo dự án:** phổ biến với xây dựng và bất động sản; người dùng thấy dữ liệu của dự án mình tham gia.
+      - **Theo người phụ trách:** nhân viên kinh doanh chỉ thấy khách hàng của mình, quản lý thấy của cả nhóm.
+      - **Theo trường dữ liệu nhạy cảm:** ẩn giá vốn, lương, thông tin cá nhân với vai trò không cần.
+
+      Các sản phẩm như [ConBase](/vi/san-pham/conbase) với phạm vi theo dự án hay [HrOnline](/vi/san-pham/hronline) với phạm vi theo đơn vị và cấp quản lý là ví dụ về việc phạm vi dữ liệu cần được thiết kế ngay trong lõi hệ thống, không phải thêm vào sau.
+
+      ## Bước 4 – Tách biệt nhiệm vụ để giảm rủi ro gian lận
+
+      Một số tổ hợp quyền không nên nằm trong tay cùng một người. Ví dụ:
+
+      - Tạo nhà cung cấp mới và duyệt thanh toán cho nhà cung cấp đó.
+      - Tạo đơn đặt hàng và xác nhận nhập kho cho chính đơn đó.
+      - Sửa bảng lương và duyệt chi lương.
+      - Cấp quyền cho người khác và tự thực hiện nghiệp vụ tài chính.
+
+      Hệ thống nên cảnh báo hoặc chặn khi một người được gán đồng thời các vai trò xung đột. Ở doanh nghiệp nhỏ, khi buộc phải kiêm nhiệm, cần biện pháp bù đắp như rà soát định kỳ bởi người thứ ba.
+
+      ## Bước 5 – Vận hành: tránh bùng nổ vai trò và rà soát định kỳ
+
+      Mô hình phân quyền tốt có thể xuống cấp nhanh nếu không được vận hành:
+
+      - **Quy trình cấp quyền chính thức:** đề nghị qua hệ thống, quản lý trực tiếp duyệt, chủ sở hữu dữ liệu duyệt với quyền nhạy cảm.
+      - **Liên kết với vòng đời nhân sự:** khi nhân viên chuyển bộ phận, vai trò cũ được thu hồi; khi nghỉ việc, tài khoản bị khóa ngay ngày cuối.
+      - **Rà soát định kỳ:** trưởng bộ phận xác nhận danh sách người và vai trò của bộ phận mình theo chu kỳ.
+      - **Kiểm soát số lượng vai trò:** trước khi tạo vai trò mới, kiểm tra xem có thể dùng vai trò sẵn có kết hợp phạm vi dữ liệu không.
+      - **Quyền tạm thời:** cấp có thời hạn cho trường hợp đi công tác thay, tự động hết hạn.
+      - **Nhật ký:** ghi lại ai cấp quyền gì cho ai, khi nào, và các thao tác nhạy cảm.
+
+      RBAC là một phần trong bức tranh [bảo mật dữ liệu doanh nghiệp](/vi/kien-thuc/bao-mat-du-lieu-doanh-nghiep), cùng với xác thực nhiều lớp, mã hóa và sao lưu.
+
+      ## Câu hỏi thường gặp
+
+      ### RBAC khác gì phân quyền theo từng người dùng?
+
+      Phân quyền theo người gán quyền trực tiếp cho từng tài khoản, dễ sai sót và khó rà soát. RBAC gán quyền cho vai trò, nên khi thay đổi chính sách chỉ cần sửa vai trò, và rà soát chỉ cần kiểm tra ai giữ vai trò nào.
+
+      ### Một người có thể giữ nhiều vai trò không?
+
+      Có, ví dụ một trưởng chi nhánh vừa là quản lý bán hàng vừa duyệt chi phí. Cần kiểm tra để các vai trò này không tạo ra tổ hợp xung đột về tách biệt nhiệm vụ.
+
+      ### Bao nhiêu vai trò là hợp lý?
+
+      Không có con số chuẩn. Dấu hiệu cần xem lại là khi số vai trò gần bằng số người dùng, hoặc khi có nhiều vai trò chỉ khác nhau ở chi nhánh, việc đó nên do phạm vi dữ liệu đảm nhận.
+
+      ### Khi chuyển sang phần mềm mới, có nên giữ nguyên phân quyền cũ không?
+
+      Nên nhân dịp này thiết kế lại theo vai trò, vì quyền trong hệ thống cũ thường đã tích tụ nhiều ngoại lệ không còn cần thiết.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một quy trình có rủi ro cao như mua hàng hoặc thanh toán, lập ma trận vai trò và quyền, rồi đối chiếu với quyền thực tế trên hệ thống hiện tại. Nếu bạn cần thiết kế mô hình phân quyền cho hệ thống quản trị nhiều công ty, nhiều chi nhánh, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van) cùng xFlow AI.
+  en:
+    slug: role-based-access-control
+    title: "Role-based access control (RBAC) in management software: design and upkeep"
+    seoTitle: "Role-based access control (RBAC) in software"
+    seoDescription: "Design role-based access control (RBAC) in management software: role matrix, data scope, segregation of duties, avoiding role explosion and periodic reviews."
+    summary: "Granting permissions person by person soon gets out of hand. How to design RBAC: define roles, functional permissions, data scope by company, branch or project, and keep it tidy over time."
+    tags: "Role-based access control, RBAC, Security, Internal control, Management software"
+    figure:
+      type: layers
+      title: "Layers of a role-based access control model"
+      alt: "Layered diagram of role-based access control: users, roles, functional permissions, data scope, and audit logs with reviews"
+      caption: "Users hold roles; roles carry permissions; data scope limits where those permissions apply; every action is logged."
+      items:
+        - { title: "Users", text: "Employees, managers and partners; each may hold one or several roles" }
+        - { title: "Roles", text: "Tied to job functions: receivables clerk, warehouse lead, project director" }
+        - { title: "Functional permissions", text: "View, create, edit, approve, delete and export for each function" }
+        - { title: "Data scope", text: "Companies, branches, departments, projects and customers in reach" }
+        - { title: "Logs and reviews", text: "Record actions, review access periodically, revoke promptly" }
+    body: |
+      With a few dozen users, granting permissions one person at a time is manageable. With several hundred users across branches and subsidiaries it quickly gets out of hand: people who change departments keep old rights, leavers are not locked out, and nobody can say who is able to see payroll. **Role-based access control (RBAC)** solves this by assigning permissions to roles, and roles to people.
+
+      This article looks at how to design and run RBAC in enterprise management software. The wider picture of internal control, including multi-level approvals and audit trails, is covered in [internal control in business systems](/en/insights/internal-control-in-systems).
+
+      ![Layered diagram of role-based access control: users, roles, functional permissions, data scope, and audit logs with periodic reviews](/images/blog/role-based-access-control-en.webp)
+
+      ## How RBAC works
+
+      RBAC has three basic parts, plus a fourth that management software almost always needs:
+
+      1. **Users:** sign-in accounts for employees, managers and partners.
+      2. **Roles:** sets of permissions tied to a job function, such as "Accounts receivable clerk".
+      3. **Functional permissions:** allowed actions on each screen or function: view, create, edit, approve, delete, export.
+      4. **Data scope:** which data those permissions apply to: which company, branch or project.
+
+      The fourth part is often overlooked but matters most in multi-entity businesses. Two warehouse leads share the role "Warehouse lead", yet each should act only on their own warehouse. Without data scope you end up creating "Warehouse lead Hanoi", "Warehouse lead Da Nang" and so on, and roles multiply out of control.
+
+      ## Step 1 – Derive roles from real work
+
+      Start from the work, not from the list of people:
+
+      - List job titles and key tasks along each business process: purchasing, sales, warehouse, finance, HR, projects.
+      - Group similar tasks into one role, named after the function, never after a person.
+      - Separate business roles (daily work) from system administration roles (configuration, granting access).
+      - Define a minimal default role for every employee, such as viewing their own profile and submitting requests.
+
+      ## Step 2 – Build the role and permission matrix
+
+      The matrix is the central document, signed off by process owners. A shortened purchasing example:
+
+      | Function | Requester | Buyer | Purchasing manager | Payables accountant | Leadership |
+      |---|---|---|---|---|---|
+      | Purchase request | Create, view own | View | View, approve | View | View, approve within limit |
+      | Purchase order | None | Create, edit | Approve | View | View |
+      | Supplier master | None | View, propose new | Approve new | View | View |
+      | Payment | None | None | View | Create, edit | Approve |
+      | Data export | None | Limited | Yes | Yes | Yes |
+
+      Principles for the matrix:
+
+      - **Least privilege:** each role gets exactly what the job needs, nothing granted "just in case".
+      - **Export and delete** are reviewed separately because both are high-risk.
+      - **Approval limits** attach to roles and connect to [purchasing and multi-level approval workflows](/en/insights/purchase-approval-workflow).
+
+      ## Step 3 – Design data scope
+
+      In multi-entity businesses, decide for each role:
+
+      - **By legal entity:** see only the subsidiary you work for, or the whole group.
+      - **By branch or warehouse:** common in retail, distribution and logistics.
+      - **By project:** common in construction and real estate; users see projects they belong to.
+      - **By owner:** sales reps see their own customers, managers see their team's.
+      - **By sensitive field:** hide cost prices, salaries and personal data from roles that do not need them.
+
+      Products such as [ConBase](/en/products/conbase), with project-based scope, and [HrOnline](/en/products/hronline), with scope by unit and management line, illustrate why data scope must be designed into the core of a system rather than bolted on later.
+
+      ## Step 4 – Segregate duties to reduce fraud risk
+
+      Some combinations of rights should never sit with one person, for example:
+
+      - Creating a new supplier and approving payments to that supplier.
+      - Raising a purchase order and confirming goods receipt for the same order.
+      - Editing payroll and approving the payroll payment.
+      - Granting access to others and performing financial transactions.
+
+      The system should warn or block when conflicting roles are assigned to the same user. In small teams where people must cover several jobs, add compensating controls such as periodic review by a third person.
+
+      ## Step 5 – Operate it: avoid role explosion and review regularly
+
+      A good model degrades quickly without upkeep:
+
+      - **A formal access request process:** requested in the system, approved by the line manager, and by the data owner for sensitive rights.
+      - **Linked to the employee lifecycle:** old roles are removed on transfer, accounts are locked on the last working day.
+      - **Periodic reviews:** department heads confirm who holds which role in their area.
+      - **Role count control:** before creating a role, check whether an existing role plus data scope would do.
+      - **Temporary access:** time-limited grants for cover during leave or travel, expiring automatically.
+      - **Logging:** who granted what to whom and when, plus sensitive actions.
+
+      Partners and external users deserve particular care. Distributors, agencies, subcontractors or auditors may need access to a narrow slice of data for a limited time. Give them dedicated roles with tight data scope, set an expiry date on every external account, and review them more often than internal accounts. Never share one login between several outside users.
+
+      RBAC is one part of [enterprise data security](/en/insights/enterprise-data-security-essentials), alongside multi-factor authentication, encryption and backups.
+
+      ## Frequently asked questions
+
+      ### How is RBAC different from per-user permissions?
+
+      Per-user permissions are granted account by account, which is error-prone and hard to review. RBAC assigns permissions to roles, so a policy change means editing a role, and a review means checking who holds which role.
+
+      ### Can one person hold several roles?
+
+      Yes, for example a branch manager who manages sales and approves expenses. Check that the combination does not break segregation of duties.
+
+      ### How many roles is reasonable?
+
+      There is no standard number. Warning signs are a role count close to the user count, or many roles that differ only by branch, which data scope should handle instead.
+
+      ### Should we copy old permissions into new software?
+
+      Use the move as a chance to redesign around roles. Permissions in old systems usually carry years of exceptions that are no longer needed.
+
+      ## Next steps
+
+      Pick one high-risk process such as purchasing or payments, build its role and permission matrix, and compare it with the access people actually have today. If you need an access model for a multi-company, multi-branch management system, [book a consultation](/en/consultation) with xFlow AI.

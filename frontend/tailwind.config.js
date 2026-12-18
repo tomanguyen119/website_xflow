@@ -9,7 +9,7 @@ export default {
         violet: { DEFAULT: '#8B5CF6', 50: '#F4F0FF', 100: '#E9E1FE', 300: '#BBA0FA', 400: '#A47EF8', 500: '#8B5CF6', 600: '#7342E8', 700: '#5B2FC7' },
         navy: { DEFAULT: '#07152F', 800: '#0B1D3F', 700: '#102850', 600: '#1A3561' },
         surface: '#F5F8FF',
-        ink: { DEFAULT: '#07152F', soft: '#33415C', muted: '#5B6B8C', faint: '#8A97B1' },
+        ink: { DEFAULT: '#07152F', soft: '#33415C', muted: '#5B6B8C', faint: '#66738F' },
         line: '#E3E9F7',
       },
       fontFamily: {

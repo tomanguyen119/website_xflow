@@ -187,7 +187,7 @@ export function Header() {
   return (
     <header className={cn('sticky top-0 z-50 transition-all duration-300', scrolled ? 'bg-white/90 shadow-[0_1px_0_rgba(11,61,145,0.08),0_8px_30px_-12px_rgba(11,61,145,0.18)] backdrop-blur-xl' : 'bg-white/70 backdrop-blur-md')}>
       <Container className="flex h-[72px] items-center justify-between gap-4">
-        <Link to={`/${lang}`} className="shrink-0" aria-label="xFlow AI">
+        <Link to={`/${lang}`} className="shrink-0">
           <Logo src={setting('logo_dark_url') || undefined} className="h-8" />
         </Link>
 

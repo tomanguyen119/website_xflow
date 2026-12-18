@@ -639,7 +639,7 @@ export function PostCard({ c }: { c: Card }) {
     <Link to={c.url} className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift">
       <div className="relative aspect-[16/9] overflow-hidden bg-navy">
         {c.coverImage ? (
-          <img src={c.coverImage} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          <img src={c.coverImage} alt="" width={1200} height={630} loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-hero-dark">
             <Icon name={c.icon ?? 'sparkles'} className="h-12 w-12 text-cyan-300/80" />

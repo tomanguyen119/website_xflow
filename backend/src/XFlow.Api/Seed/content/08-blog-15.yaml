@@ -1,0 +1,1335 @@
+- type: post
+  postKind: knowledge
+  key: blog-okr-implementation-guide
+  category: hrm
+  date: "2026-03-04"
+  sort: 170
+  cover: /images/blog/okr-implementation-guide.webp
+  coverIcon: Target
+  vi:
+    slug: trien-khai-okr
+    title: "Triển khai OKR trong doanh nghiệp: từ mục tiêu đến theo dõi hằng tuần"
+    seoTitle: "Triển khai OKR: từ mục tiêu đến check-in hằng tuần"
+    seoDescription: "Hướng dẫn triển khai OKR thực tế: viết mục tiêu và kết quả then chốt, căn chỉnh giữa các cấp, check-in hằng tuần và tổng kết quý mà không biến OKR thành KPI."
+    summary: "Cách triển khai OKR từng bước: chọn phạm vi thí điểm, viết Objective và Key Result đúng, căn chỉnh liên phòng ban, duy trì nhịp check-in hằng tuần và rút kinh nghiệm cuối chu kỳ."
+    tags: "OKR, Quản trị mục tiêu, Quản lý hiệu suất, HrOnline"
+    figure:
+      type: cycle
+      title: "Chu kỳ vận hành OKR trong một quý"
+      alt: "Sơ đồ chu kỳ triển khai OKR gồm đặt mục tiêu, căn chỉnh, check-in hằng tuần, đánh giá giữa kỳ và tổng kết quý"
+      caption: "OKR chỉ tạo giá trị khi vòng lặp được duy trì đều đặn; bài học cuối quý trở thành đầu vào cho chu kỳ tiếp theo."
+      items:
+        - { title: "Đặt mục tiêu", text: "Ban lãnh đạo chốt 2–3 Objective ưu tiên của công ty cho quý" }
+        - { title: "Căn chỉnh", text: "Phòng ban đề xuất OKR riêng và đối chiếu với OKR công ty" }
+        - { title: "Check-in hằng tuần", text: "Cập nhật tiến độ, độ tự tin và vật cản trong 15 phút" }
+        - { title: "Rà soát giữa kỳ", text: "Điều chỉnh hoặc bỏ Key Result không còn phù hợp" }
+        - { title: "Tổng kết quý", text: "Chấm điểm, rút bài học và chuẩn bị chu kỳ mới" }
+    body: |
+      Nhiều doanh nghiệp từng thử **triển khai OKR** và bỏ cuộc sau một hai quý. Lý do hiếm khi nằm ở phương pháp. Thường là OKR được viết ra trong một buổi họp đầu quý, lưu vào một file trình chiếu, rồi không ai nhắc lại cho đến cuối quý. Khi đó OKR chỉ là một danh sách mong muốn, không phải công cụ điều hành.
+
+      Bài viết này đi theo đúng hành trình của một chu kỳ OKR: chuẩn bị, viết mục tiêu, căn chỉnh giữa các cấp, theo dõi hằng tuần và tổng kết. Trọng tâm là những việc cụ thể mà ban lãnh đạo, phòng nhân sự và trưởng bộ phận phải làm để OKR sống được trong vận hành thường ngày.
+
+      ![Sơ đồ chu kỳ triển khai OKR trong một quý từ đặt mục tiêu, căn chỉnh, check-in hằng tuần đến tổng kết](/images/blog/okr-implementation-guide-vi.webp)
+
+      ## OKR khác KPI ở điểm nào và vì sao cần phân biệt
+
+      Trước khi triển khai, cần thống nhất một điều: OKR không thay thế KPI. Hai công cụ phục vụ hai mục đích khác nhau, và nhầm lẫn giữa chúng là nguyên nhân phổ biến khiến OKR thất bại.
+
+      | Tiêu chí | KPI | OKR |
+      |---|---|---|
+      | Mục đích | Đo sức khỏe vận hành ổn định | Tạo bước tiến cho ưu tiên mới |
+      | Mức tham vọng | Đạt đủ chỉ tiêu là tốt | Đặt cao, đạt phần lớn đã là thành công |
+      | Chu kỳ | Thường xuyên, liên tục | Theo quý, có điểm đầu và điểm cuối |
+      | Gắn với thưởng | Thường gắn trực tiếp | Nên tách khỏi thưởng trực tiếp |
+      | Số lượng | Có thể nhiều | Ít, tập trung vào vài ưu tiên |
+
+      Nếu OKR được dùng để chấm thưởng trực tiếp, mọi người sẽ đặt mục tiêu an toàn để chắc chắn đạt. Khi đó tinh thần thách thức của OKR biến mất. Cách làm hợp lý hơn là giữ KPI cho đánh giá hiệu suất và thưởng, còn OKR là đầu vào tham khảo trong cuộc trò chuyện đánh giá. Bạn có thể xem cách thiết kế khung đánh giá trong bài [quy trình đánh giá hiệu suất](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat).
+
+      ## Chuẩn bị: chọn phạm vi thí điểm và người dẫn dắt
+
+      Triển khai OKR đồng loạt cho toàn công ty ngay quý đầu tiên là con đường nhanh nhất dẫn đến hình thức. Một lộ trình an toàn hơn:
+
+      - **Quý thí điểm:** chỉ áp dụng cho ban lãnh đạo và một đến hai khối có ưu tiên rõ ràng, ví dụ khối kinh doanh và khối vận hành.
+      - **Người dẫn dắt OKR (OKR champion):** mỗi khối có một người hiểu phương pháp, hỗ trợ viết OKR và nhắc nhịp check-in. Đây thường là trưởng nhóm có uy tín, không nhất thiết là người phòng nhân sự.
+      - **Đào tạo ngắn:** một buổi workshop thực hành viết OKR bằng chính ưu tiên của công ty, thay vì giảng lý thuyết chung chung.
+      - **Công cụ theo dõi:** chốt nơi lưu OKR và cập nhật tiến độ ngay từ đầu. Nếu mỗi phòng một file, sau vài tuần sẽ không ai biết bản nào là bản mới nhất.
+
+      ## Viết Objective và Key Result đúng cách
+
+      ### Objective: định hướng, ngắn gọn, truyền cảm hứng
+
+      Objective trả lời câu hỏi "chúng ta muốn đi đến đâu trong quý này". Nó nên mang tính định tính, dễ nhớ và đủ quan trọng để mọi người thấy đáng nỗ lực. Ví dụ: "Biến dịch vụ sau bán thành lý do khách hàng quay lại".
+
+      ### Key Result: đo được, có mốc, nói về kết quả
+
+      Key Result trả lời "làm sao biết chúng ta đã đến nơi". Mỗi Objective nên có 2 đến 4 Key Result. Lỗi thường gặp nhất là viết Key Result thành danh sách công việc.
+
+      - Chưa tốt: "Triển khai phần mềm chăm sóc khách hàng".
+      - Tốt hơn: "Thời gian phản hồi yêu cầu bảo hành giảm từ 3 ngày xuống còn 1 ngày làm việc".
+      - Chưa tốt: "Tổ chức 4 buổi đào tạo kỹ năng".
+      - Tốt hơn: "Tỷ lệ khách hàng hài lòng sau xử lý khiếu nại đạt mức mục tiêu ban lãnh đạo đặt ra".
+
+      Công việc cụ thể (initiative) vẫn cần thiết, nhưng nên ghi riêng bên dưới Key Result. Như vậy nhóm có thể đổi cách làm nếu sáng kiến không hiệu quả mà không phải đổi mục tiêu.
+
+      ### Checklist kiểm tra một bộ OKR
+
+      - Mỗi cấp tối đa 3 Objective.
+      - Mỗi Key Result có giá trị đầu kỳ, giá trị mục tiêu và người chịu trách nhiệm.
+      - Có thể đo được bằng dữ liệu sẵn có, không cần đi hỏi từng người.
+      - Không có Key Result nào chỉ là "hoàn thành dự án X".
+      - Đọc lên, người ngoài phòng ban cũng hiểu.
+
+      ## Căn chỉnh giữa các cấp mà không áp đặt từ trên xuống
+
+      OKR không phải là chia nhỏ chỉ tiêu từ trên xuống như cách giao KPI truyền thống. Một tỷ lệ hợp lý là khoảng một nửa OKR của phòng ban xuất phát từ OKR công ty, phần còn lại do chính phòng ban đề xuất dựa trên hiểu biết của mình.
+
+      Quy trình căn chỉnh gợi ý:
+
+      1. Ban lãnh đạo công bố OKR công ty và giải thích lý do chọn các ưu tiên này.
+      2. Mỗi phòng ban có một tuần để đề xuất OKR riêng, ghi rõ OKR nào đóng góp cho mục tiêu nào của công ty.
+      3. Tổ chức buổi căn chỉnh liên phòng ban để phát hiện phụ thuộc, ví dụ Key Result của kinh doanh phụ thuộc vào năng lực giao hàng của vận hành.
+      4. Chốt và công khai toàn bộ OKR để ai cũng nhìn thấy mục tiêu của người khác.
+
+      Tính minh bạch là điểm mạnh của OKR. Khi nhân viên kho thấy Key Result của phòng kinh doanh, họ hiểu vì sao đơn hàng gấp quan trọng.
+
+      ## Check-in hằng tuần: nhịp tim của OKR
+
+      Không có check-in đều đặn, OKR sẽ bị lãng quên trước giữa quý. Check-in không cần dài, nhưng phải đều và có cấu trúc:
+
+      - **Tiến độ:** giá trị hiện tại của từng Key Result.
+      - **Độ tự tin:** người phụ trách tự đánh giá khả năng đạt mục tiêu theo thang đơn giản, ví dụ xanh, vàng, đỏ.
+      - **Vật cản:** điều gì đang cản trở và cần ai hỗ trợ.
+      - **Ưu tiên tuần tới:** 2 đến 3 việc quan trọng nhất phục vụ Key Result.
+
+      Một cuộc họp nhóm 15 đến 20 phút mỗi đầu tuần là đủ, miễn mọi người đã cập nhật số liệu trước. Trưởng bộ phận nên tập trung vào những Key Result chuyển sang vàng hoặc đỏ, thay vì nghe báo cáo lần lượt từng mục. Khi dữ liệu tiến độ nằm sẵn trên hệ thống, ban lãnh đạo có thể xem toàn cảnh trên một [dashboard điều hành](/vi/kien-thuc/thiet-ke-dashboard-dieu-hanh) mà không phải chờ tổng hợp thủ công.
+
+      ## Rà soát giữa kỳ và tổng kết quý
+
+      Giữa quý là thời điểm hợp lý để hỏi: Key Result nào không còn ý nghĩa vì bối cảnh đã thay đổi? Được phép điều chỉnh, nhưng phải ghi lại lý do để tránh việc hạ mục tiêu chỉ vì khó.
+
+      Cuối quý, mỗi nhóm thực hiện ba việc:
+
+      1. **Chấm điểm** từng Key Result theo mức độ hoàn thành.
+      2. **Phản tư:** điều gì giúp đạt, điều gì cản trở, giả định nào sai.
+      3. **Chuyển tiếp:** quyết định Objective nào tiếp tục, Objective nào đóng lại.
+
+      Buổi tổng kết nên là cuộc trò chuyện học hỏi, không phải buổi phê bình. Nếu người đặt mục tiêu tham vọng bị phạt vì chưa đạt hết, quý sau sẽ không còn ai dám đặt mục tiêu tham vọng.
+
+      ## Những sai lầm thường gặp khi triển khai OKR
+
+      - **Quá nhiều OKR:** mỗi người ôm 5 Objective và 20 Key Result, cuối cùng không tập trung vào đâu.
+      - **OKR cá nhân cho tất cả mọi người ngay từ đầu:** nên dừng ở cấp nhóm cho đến khi văn hóa check-in ổn định.
+      - **Lãnh đạo không tham gia check-in:** nhân viên sẽ hiểu rằng OKR không thật sự quan trọng.
+      - **Dữ liệu nằm rải rác:** mất thời gian đi xin số liệu, check-in trở thành gánh nặng.
+      - **Gắn trực tiếp vào thưởng:** mục tiêu bị đặt thấp để an toàn.
+
+      Phần mềm quản trị nhân sự như [HrOnline](/vi/san-pham/hronline) có phân hệ KPI/OKR giúp lưu bộ mục tiêu, cập nhật tiến độ và liên kết với kỳ đánh giá, để OKR và KPI cùng nằm trên một nền dữ liệu thống nhất.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhỏ và vừa có nên dùng OKR không?
+
+      Có, nếu doanh nghiệp đang có vài ưu tiên thay đổi cần cả tổ chức tập trung. Với quy mô vừa, nên bắt đầu ở cấp công ty và cấp phòng ban, chưa cần xuống cá nhân.
+
+      ### Chu kỳ OKR nên là quý hay năm?
+
+      Phổ biến là Objective định hướng theo năm và OKR thực thi theo quý. Chu kỳ quý đủ dài để tạo kết quả và đủ ngắn để điều chỉnh khi thị trường thay đổi.
+
+      ### Ai chịu trách nhiệm vận hành OKR?
+
+      Ban lãnh đạo sở hữu OKR công ty, trưởng bộ phận sở hữu OKR phòng ban. Phòng nhân sự đóng vai trò thiết kế quy trình, đào tạo và nhắc nhịp, không phải người viết OKR thay các phòng.
+
+      ### Có cần phần mềm riêng để quản lý OKR?
+
+      Quý thí điểm có thể dùng bảng tính dùng chung. Khi mở rộng ra nhiều phòng ban, một hệ thống tập trung giúp giữ một phiên bản duy nhất, lưu lịch sử check-in và liên kết với đánh giá hiệu suất.
+
+      ## Bước tiếp theo
+
+      Hãy chọn hai ưu tiên quan trọng nhất của quý tới, viết thử chúng thành Objective và Key Result theo checklist ở trên, rồi thử một tháng check-in hằng tuần với một nhóm thí điểm. Nếu doanh nghiệp muốn đưa OKR, KPI và đánh giá hiệu suất lên cùng một hệ thống, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline) để cùng xây dựng lộ trình phù hợp.
+  en:
+    slug: okr-implementation-guide
+    title: "Implementing OKRs: from objectives to weekly check-ins"
+    seoTitle: "Implementing OKRs: objectives to weekly check-ins"
+    seoDescription: "A practical guide to implementing OKRs: write sound objectives and key results, align teams, run weekly check-ins and close the quarter without KPI confusion."
+    summary: "A step-by-step approach to implementing OKRs: pick a pilot scope, write sound objectives and key results, align across teams, keep a weekly check-in rhythm and learn at quarter end."
+    tags: "OKR, Goal management, Performance management, HrOnline"
+    figure:
+      type: cycle
+      title: "The quarterly OKR operating cycle"
+      alt: "Cycle diagram of implementing OKRs: set objectives, align, weekly check-ins, mid-quarter review and quarter-end retrospective"
+      caption: "OKRs only create value when the loop keeps running; lessons from the quarter feed the next cycle."
+      items:
+        - { title: "Set objectives", text: "Leadership agrees two or three company priorities for the quarter" }
+        - { title: "Align", text: "Teams propose their own OKRs and link them to company OKRs" }
+        - { title: "Weekly check-in", text: "Update progress, confidence and blockers in fifteen minutes" }
+        - { title: "Mid-quarter review", text: "Adjust or drop key results that no longer make sense" }
+        - { title: "Quarter close", text: "Score, reflect and prepare the next cycle" }
+    body: |
+      Many companies try **implementing OKRs** and give up after a quarter or two. The method is rarely the problem. More often, OKRs are written in a kickoff meeting, saved in a slide deck and not mentioned again until the quarter ends. At that point they are a wish list, not a management tool.
+
+      This guide follows one full OKR cycle: preparation, writing objectives, aligning across levels, weekly tracking and closing the quarter. The focus is on what leadership, HR and team leads actually have to do to keep OKRs alive in day-to-day operations.
+
+      ![Cycle diagram of implementing OKRs in one quarter, from setting objectives and aligning to weekly check-ins and the quarter close](/images/blog/okr-implementation-guide-en.webp)
+
+      ## OKRs versus KPIs: why the difference matters
+
+      Agree on one point before you start: OKRs do not replace KPIs. They serve different purposes, and confusing them is one of the most common reasons OKRs fail.
+
+      | Aspect | KPI | OKR |
+      |---|---|---|
+      | Purpose | Monitor the health of steady operations | Drive progress on new priorities |
+      | Ambition | Hitting the target is success | Set high; reaching most of it is success |
+      | Cadence | Continuous | Quarterly, with a start and an end |
+      | Link to bonus | Often direct | Best kept separate from direct pay |
+      | Number | Can be many | Few, focused on a handful of priorities |
+
+      When OKRs drive bonuses directly, people set safe goals they know they can hit, and the stretch disappears. A more workable approach keeps KPIs for performance ratings and pay, and uses OKRs as context in the review conversation. Our article on the [performance review process](/en/insights/performance-review-process) covers how to design that framework.
+
+      ## Preparation: choose a pilot scope and champions
+
+      Rolling OKRs out to the whole company in the first quarter is the fastest route to box-ticking. A safer path:
+
+      - **Pilot quarter:** apply OKRs only to the leadership team and one or two units with clear priorities, such as sales and operations.
+      - **OKR champions:** each unit has one person who understands the method, helps teams draft OKRs and keeps the check-in rhythm. This is usually a respected team lead, not necessarily someone from HR.
+      - **Hands-on training:** a workshop where people draft OKRs from the company's real priorities, rather than a generic lecture.
+      - **One place to track:** decide from day one where OKRs and progress live. If every team keeps its own spreadsheet, nobody will know which version is current within a few weeks.
+
+      ## Writing objectives and key results
+
+      ### Objectives: directional, short, motivating
+
+      An objective answers "where do we want to be this quarter?". It should be qualitative, memorable and important enough to be worth the effort. For example: "Make after-sales service the reason customers come back".
+
+      ### Key results: measurable, time-bound, outcome-focused
+
+      A key result answers "how will we know we got there?". Each objective usually has two to four. The most common mistake is writing key results as a task list.
+
+      - Weak: "Roll out customer service software".
+      - Better: "Cut response time on warranty requests from three working days to one".
+      - Weak: "Run four skills workshops".
+      - Better: "Raise post-complaint customer satisfaction to the level leadership has set".
+
+      Initiatives still matter, but list them under the key result. That way a team can change its approach when an initiative is not working, without changing the goal.
+
+      ### Quick quality check for an OKR set
+
+      - No more than three objectives per level.
+      - Every key result has a baseline, a target and an owner.
+      - Progress can be measured from existing data, without chasing people for numbers.
+      - No key result simply says "complete project X".
+      - Someone outside the team can understand it on first read.
+
+      ## Aligning levels without pure top-down cascading
+
+      OKRs are not about slicing targets from the top down like traditional KPI allocation. A healthy balance is roughly half of a team's OKRs linked directly to company OKRs, with the rest proposed by the team from its own knowledge.
+
+      A suggested alignment routine:
+
+      1. Leadership publishes company OKRs and explains why these priorities were chosen.
+      2. Each team has a week to propose its OKRs and state which company objective each one supports.
+      3. Hold a cross-team alignment session to surface dependencies, for instance a sales key result that depends on delivery capacity.
+      4. Finalize and publish all OKRs so everyone can see everyone else's goals.
+
+      Transparency is a core strength of OKRs. When warehouse staff can see the sales team's key results, they understand why urgent orders matter.
+
+      ## Weekly check-ins: the heartbeat of OKRs
+
+      Without a steady check-in rhythm, OKRs are forgotten before mid-quarter. Check-ins should be short, regular and structured:
+
+      - **Progress:** the current value of each key result.
+      - **Confidence:** the owner's own rating of the chance of success, using a simple green, amber, red scale.
+      - **Blockers:** what is in the way and who can help.
+      - **Next week's priorities:** the two or three most important actions.
+
+      A 15 to 20 minute team meeting at the start of the week is enough, as long as numbers are updated beforehand. Leads should focus on key results that turned amber or red instead of walking through every line. When progress data lives in one system, leadership can see the whole picture on an [executive dashboard](/en/insights/executive-dashboard-design) without waiting for manual consolidation.
+
+      ## Mid-quarter review and quarter close
+
+      Mid-quarter is the right moment to ask which key results no longer make sense because the context has changed. Adjusting is allowed, but record the reason so goals are not lowered simply because they are hard.
+
+      At quarter end each team does three things:
+
+      1. **Score** each key result by degree of completion.
+      2. **Reflect** on what helped, what got in the way and which assumptions were wrong.
+      3. **Carry forward** by deciding which objectives continue and which close.
+
+      Keep the retrospective a learning conversation, not a blame session. If people who set ambitious goals are punished for falling short, nobody will set ambitious goals next quarter.
+
+      ## Common OKR implementation mistakes
+
+      - **Too many OKRs:** five objectives and twenty key results per person means no focus at all.
+      - **Individual OKRs for everyone from day one:** stay at team level until the check-in habit is stable.
+      - **Leaders skipping check-ins:** staff quickly conclude that OKRs do not really matter.
+      - **Scattered data:** chasing numbers turns check-ins into a chore.
+      - **Direct bonus links:** goals get sandbagged.
+
+      An HR platform such as [HrOnline](/en/products/hronline) includes a KPI/OKR module to store goal sets, update progress and link them to review cycles, so OKRs and KPIs share one data foundation.
+
+      ## Frequently asked questions
+
+      ### Do OKRs suit mid-sized companies?
+
+      Yes, when the company has a few changing priorities that need organization-wide focus. Start at company and team level; individual OKRs can wait.
+
+      ### Should the OKR cycle be quarterly or annual?
+
+      A common pattern is annual directional objectives with quarterly OKRs for execution. A quarter is long enough to deliver results and short enough to adjust.
+
+      ### Who owns the OKR process?
+
+      Leadership owns company OKRs and team leads own team OKRs. HR designs the process, trains people and keeps the rhythm, but does not write OKRs on behalf of teams.
+
+      ### Do we need dedicated software for OKRs?
+
+      A shared spreadsheet can work for the pilot quarter. Once several teams are involved, a central system keeps one version of the truth, stores check-in history and links OKRs to performance reviews.
+
+      ## Next steps
+
+      Pick your two most important priorities for next quarter, draft them as objectives and key results using the checklist above, and run a month of weekly check-ins with one pilot team. If you want OKRs, KPIs and performance reviews on one system, [book a consultation with xFlow AI](/en/consultation?product=hronline) and we will help you shape a realistic roadmap.
+- type: post
+  postKind: knowledge
+  key: blog-employee-self-service-portal
+  category: hrm
+  date: "2026-03-07"
+  sort: 171
+  cover: /images/blog/employee-self-service-portal.webp
+  coverIcon: UserCheck
+  vi:
+    slug: cong-nhan-vien-tu-phuc-vu
+    title: "Cổng nhân viên tự phục vụ: đơn từ, phiếu lương và thông tin cá nhân"
+    seoTitle: "Cổng nhân viên tự phục vụ (ESS): đơn từ và phiếu lương"
+    seoDescription: "Cổng nhân viên tự phục vụ giúp nhân viên tự gửi đơn, xem phiếu lương, cập nhật hồ sơ trên di động, giảm việc giấy tờ cho phòng nhân sự. Xem cách triển khai."
+    summary: "Cổng nhân viên tự phục vụ (ESS) gồm những chức năng gì, nên số hóa loại đơn từ nào trước, cách bảo mật phiếu lương, kiểm soát việc tự cập nhật hồ sơ và đưa nhân viên vào sử dụng."
+    tags: "Employee Self-Service, ESS, Quản trị nhân sự, Phiếu lương điện tử, HrOnline"
+    figure:
+      type: layers
+      title: "Các lớp của một cổng nhân viên tự phục vụ"
+      alt: "Sơ đồ các lớp của cổng nhân viên tự phục vụ: giao diện di động, đơn từ và phê duyệt, phiếu lương và hồ sơ, dữ liệu nhân sự tập trung"
+      caption: "Nhân viên chỉ thấy lớp giao diện, nhưng chất lượng trải nghiệm phụ thuộc vào luồng phê duyệt và dữ liệu nhân sự bên dưới."
+      items:
+        - { title: "Giao diện di động và web", text: "Một điểm truy cập cho đơn từ, phiếu lương, thông báo và hồ sơ" }
+        - { title: "Đơn từ và phê duyệt", text: "Nghỉ phép, tăng ca, công tác, giải trình công theo luồng cấu hình" }
+        - { title: "Phiếu lương và hồ sơ", text: "Xem phiếu lương bảo mật, đề xuất cập nhật thông tin cá nhân" }
+        - { title: "Dữ liệu nhân sự tập trung", text: "Hồ sơ, chấm công, quỹ phép, lương liên kết trên một hệ thống" }
+    body: |
+      Ở nhiều doanh nghiệp, phòng nhân sự vẫn dành một phần lớn thời gian để trả lời những câu hỏi lặp lại: "Em còn bao nhiêu ngày phép?", "Sao lương tháng này lệch?", "Mẫu đơn công tác ở đâu?". **Cổng nhân viên tự phục vụ** (Employee Self-Service, gọi tắt là ESS) chuyển những việc này sang cho chính nhân viên, trên điện thoại của họ, với dữ liệu lấy trực tiếp từ hệ thống nhân sự.
+
+      Bài viết này giúp trưởng phòng nhân sự và ban lãnh đạo hiểu một cổng ESS nên có gì, nên bắt đầu từ chức năng nào, cách bảo mật phiếu lương và thông tin cá nhân, và làm thế nào để nhân viên thật sự dùng thay vì quay lại gửi tin nhắn cho phòng nhân sự.
+
+      ![Sơ đồ các lớp của cổng nhân viên tự phục vụ từ giao diện di động, đơn từ, phiếu lương đến dữ liệu nhân sự tập trung](/images/blog/employee-self-service-portal-vi.webp)
+
+      ## Cổng nhân viên tự phục vụ giải quyết vấn đề gì
+
+      Giá trị của ESS không nằm ở việc "có app cho nhân viên", mà ở chỗ loại bỏ các bước trung gian không tạo giá trị:
+
+      - **Đơn từ giấy hoặc qua tin nhắn:** dễ thất lạc, khó biết đơn đang chờ ai duyệt, cuối tháng phải đối chiếu lại với bảng công.
+      - **Phiếu lương gửi qua email hàng loạt:** dễ gửi nhầm người, khó kiểm soát ai đã xem, khó tra cứu lại các tháng trước.
+      - **Thông tin cá nhân lỗi thời:** số tài khoản, địa chỉ, người phụ thuộc thay đổi nhưng phòng nhân sự không được báo.
+      - **Câu hỏi lặp lại:** quỹ phép, lịch làm việc, chính sách công ty được hỏi đi hỏi lại.
+
+      Khi nhân viên tự tra cứu và tự gửi yêu cầu, phòng nhân sự có thêm thời gian cho tuyển dụng, đào tạo và phát triển con người.
+
+      ## Những nhóm chức năng cốt lõi của ESS
+
+      | Nhóm chức năng | Ví dụ cụ thể | Người được lợi nhiều nhất |
+      |---|---|---|
+      | Đơn từ | Nghỉ phép, tăng ca, công tác, đi muộn về sớm, giải trình chấm công | Nhân viên, quản lý trực tiếp |
+      | Chấm công và lịch | Xem bảng công, lịch ca, chấm công trên di động nếu áp dụng | Nhân viên khối vận hành |
+      | Phiếu lương | Xem phiếu lương từng tháng, chi tiết thu nhập và khấu trừ | Nhân viên, bộ phận C&B |
+      | Hồ sơ cá nhân | Xem hồ sơ, đề xuất cập nhật địa chỉ, tài khoản, người phụ thuộc | Phòng nhân sự |
+      | Thông báo và tài liệu | Chính sách, quy trình, thông báo nội bộ, sổ tay nhân viên | Toàn công ty |
+      | Phúc lợi và đào tạo | Đăng ký khóa học, xem lịch đào tạo, đăng ký phúc lợi | Nhân viên, phòng đào tạo |
+
+      Không cần triển khai tất cả cùng lúc. Thứ tự hợp lý thường là đơn từ và chấm công trước, phiếu lương sau, cuối cùng là các chức năng mở rộng.
+
+      ## Số hóa đơn từ: thiết kế luồng duyệt trước khi bấm nút
+
+      Đơn từ là chức năng được dùng nhiều nhất, và cũng là nơi dễ sai nhất nếu luồng duyệt không được thiết kế kỹ. Trước khi cấu hình hệ thống, hãy trả lời:
+
+      1. **Ai duyệt?** Quản lý trực tiếp, trưởng bộ phận hay cả hai? Nghỉ dài ngày có cần thêm cấp duyệt không?
+      2. **Khi người duyệt vắng mặt thì sao?** Cần cơ chế ủy quyền hoặc tự chuyển cấp sau một khoảng thời gian.
+      3. **Đơn ảnh hưởng đến đâu?** Đơn nghỉ phép được duyệt phải tự trừ quỹ phép và cập nhật bảng công, không để nhân sự nhập lại.
+      4. **Hạn gửi đơn là khi nào?** Ví dụ đơn giải trình chấm công phải gửi trước ngày chốt công của tháng.
+
+      Một luồng duyệt rõ ràng giúp cuối tháng không còn cảnh đi tìm chữ ký. Nếu doanh nghiệp đã có quy trình phê duyệt ở các mảng khác, có thể tham khảo nguyên tắc chung trong bài [tự động hóa quy trình phê duyệt](/vi/kien-thuc/tu-dong-hoa-quy-trinh-phe-duyet).
+
+      ## Phiếu lương điện tử: bảo mật là yêu cầu số một
+
+      Phiếu lương là dữ liệu nhạy cảm. Một lỗi gửi nhầm có thể gây mất lòng tin lớn hơn nhiều so với lợi ích tiết kiệm thời gian. Một số nguyên tắc cần áp dụng:
+
+      - **Xác thực đăng nhập:** mỗi nhân viên có tài khoản riêng; với thông tin lương, nên có thêm lớp xác thực như mã PIN hoặc mã OTP.
+      - **Chỉ công bố sau khi chốt:** phiếu lương chỉ hiển thị khi kỳ lương đã được phê duyệt, tránh nhân viên thấy số liệu nháp.
+      - **Phân quyền chặt ở phía quản trị:** chỉ bộ phận C&B được xem lương toàn công ty; quản lý trực tiếp không mặc định thấy lương của nhân viên.
+      - **Nhật ký truy cập:** ghi lại ai xem, khi nào, để xử lý khi có thắc mắc.
+      - **Kênh phản hồi:** nhân viên có thể gửi thắc mắc về phiếu lương ngay trên cổng, gắn với kỳ lương cụ thể.
+
+      Phiếu lương điện tử phát huy tác dụng tốt nhất khi lương được tính tự động từ dữ liệu chấm công và đơn từ đã duyệt. Bạn có thể xem cách làm trong bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Cho nhân viên tự cập nhật hồ sơ nhưng vẫn kiểm soát
+
+      Cho phép nhân viên tự sửa thông tin cá nhân là con dao hai lưỡi. Cách làm an toàn là chia thông tin thành ba nhóm:
+
+      - **Nhân viên tự sửa, có hiệu lực ngay:** số điện thoại liên hệ, email cá nhân, người liên hệ khẩn cấp.
+      - **Nhân viên đề xuất, nhân sự duyệt:** số tài khoản ngân hàng, địa chỉ thường trú, người phụ thuộc, trình độ học vấn. Các thông tin này ảnh hưởng đến chi lương, thuế, bảo hiểm nên cần giấy tờ chứng minh.
+      - **Chỉ nhân sự được sửa:** chức danh, phòng ban, mức lương, ngày vào làm, loại hợp đồng.
+
+      Mỗi thay đổi cần được lưu lịch sử. Đồng thời, doanh nghiệp cần tuân thủ quy định hiện hành về bảo vệ dữ liệu cá nhân, thông báo rõ cho nhân viên mục đích thu thập và sử dụng dữ liệu, và nên tham vấn bộ phận pháp chế khi thiết kế.
+
+      ## Đưa nhân viên vào sử dụng: những việc không thể bỏ qua
+
+      Một cổng ESS dù tốt đến đâu cũng thất bại nếu nhân viên vẫn có thể gửi đơn qua tin nhắn như cũ. Các bước gợi ý:
+
+      - **Chọn ngày chuyển đổi rõ ràng:** sau ngày này, đơn giấy không còn được tiếp nhận, trừ trường hợp đặc biệt.
+      - **Hướng dẫn ngắn bằng hình ảnh hoặc video:** đăng nhập lần đầu, gửi một đơn nghỉ phép, xem phiếu lương.
+      - **Đại sứ tại từng bộ phận:** một người hỗ trợ đồng nghiệp trong vài tuần đầu, đặc biệt ở công trường, nhà máy, cửa hàng.
+      - **Quản lý phải duyệt trên hệ thống:** nếu quản lý vẫn duyệt miệng, nhân viên sẽ không thấy lý do dùng.
+      - **Theo dõi mức độ sử dụng:** số đơn gửi qua hệ thống, số nhân viên đã kích hoạt tài khoản, câu hỏi nào vẫn đổ về phòng nhân sự.
+
+      Với doanh nghiệp nhiều chi nhánh, ESS kết hợp chấm công di động giúp dữ liệu từ các điểm làm việc về một nơi; chi tiết có trong bài [chấm công đa chi nhánh](/vi/kien-thuc/cham-cong-da-chi-nhanh).
+
+      ## Checklist chọn giải pháp cổng nhân viên
+
+      - Có ứng dụng di động thân thiện cho nhân viên không ngồi văn phòng.
+      - Luồng duyệt cấu hình được theo phòng ban, chức danh, loại đơn.
+      - Đơn duyệt tự cập nhật bảng công, quỹ phép và dữ liệu tính lương.
+      - Phiếu lương có lớp bảo mật riêng và chỉ công bố sau khi chốt.
+      - Phân quyền theo vai trò và lưu nhật ký thay đổi.
+      - Hỗ trợ tiếng Việt đầy đủ và dễ mở rộng sang tuyển dụng, đào tạo, đánh giá.
+
+      Các nền tảng như [HrOnline](/vi/san-pham/hronline) tích hợp ESS với hồ sơ, chấm công và tính lương trên cùng một dữ liệu, tránh tình trạng cổng nhân viên là một ứng dụng rời phải đồng bộ thủ công.
+
+      ## Câu hỏi thường gặp
+
+      ### Nhân viên không có máy tính có dùng được ESS không?
+
+      Được, nếu cổng có ứng dụng di động hoặc giao diện web tối ưu cho điện thoại. Với nhóm nhân viên ít quen công nghệ, nên chuẩn bị hướng dẫn trực quan và người hỗ trợ tại chỗ.
+
+      ### Có nên bỏ hẳn đơn giấy?
+
+      Nên đặt mục tiêu bỏ đơn giấy cho các loại đơn phổ biến. Một số trường hợp đặc biệt vẫn có thể giữ quy trình giấy trong giai đoạn chuyển tiếp, nhưng cần có ngày kết thúc rõ ràng.
+
+      ### Phiếu lương điện tử có giá trị như phiếu lương giấy không?
+
+      Về mặt thông tin, phiếu lương điện tử thể hiện đầy đủ các khoản thu nhập và khấu trừ. Về các yêu cầu pháp lý liên quan, doanh nghiệp nên đối chiếu với quy định hiện hành và tham vấn chuyên gia.
+
+      ### Triển khai ESS mất bao lâu?
+
+      Phụ thuộc vào mức độ sẵn sàng của dữ liệu hồ sơ, chấm công và lương. Nếu dữ liệu nền đã chuẩn, việc mở cổng cho nhân viên chủ yếu là cấu hình luồng duyệt và đào tạo.
+
+      ## Bước tiếp theo
+
+      Hãy liệt kê năm câu hỏi và năm loại đơn mà phòng nhân sự nhận nhiều nhất mỗi tháng. Đó chính là phạm vi giai đoạn đầu của cổng nhân viên tự phục vụ. Nếu cần một giải pháp ESS gắn liền với chấm công và tính lương, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline) để được demo và tư vấn lộ trình.
+  en:
+    slug: employee-self-service-portal
+    title: "Employee self-service portals: requests, payslips and personal data"
+    seoTitle: "Employee self-service portal: requests and payslips"
+    seoDescription: "An employee self-service portal lets staff submit requests, view payslips and update records on mobile, cutting HR paperwork. Learn how to roll one out well."
+    summary: "What an employee self-service (ESS) portal should include, which requests to digitize first, how to secure payslips, how to control profile updates and how to get staff to actually use it."
+    tags: "Employee self-service, ESS, HR management, Digital payslips, HrOnline"
+    figure:
+      type: layers
+      title: "The layers of an employee self-service portal"
+      alt: "Layered diagram of an employee self-service portal: mobile interface, requests and approvals, payslips and profiles, central HR data"
+      caption: "Employees only see the top layer, but the experience depends on the approval flows and HR data underneath."
+      items:
+        - { title: "Mobile and web interface", text: "One entry point for requests, payslips, notices and profiles" }
+        - { title: "Requests and approvals", text: "Leave, overtime, business trips and attendance fixes on set flows" }
+        - { title: "Payslips and profiles", text: "Secure payslip access and proposed updates to personal data" }
+        - { title: "Central HR data", text: "Records, attendance, leave balances and payroll on one system" }
+    body: |
+      In many companies HR still spends a large part of its week answering the same questions: "How many leave days do I have left?", "Why is my pay different this month?", "Where is the travel request form?". An **employee self-service portal** (ESS) hands these tasks to employees themselves, on their phones, using data drawn straight from the HR system.
+
+      This article helps HR managers and leadership understand what an ESS portal should contain, where to start, how to protect payslips and personal data, and how to get employees to use it instead of messaging HR as before.
+
+      ![Layered diagram of an employee self-service portal, from the mobile interface and requests to payslips and central HR data](/images/blog/employee-self-service-portal-en.webp)
+
+      ## What problems an ESS portal solves
+
+      The value of ESS is not "having an app for staff". It is removing steps that add nothing:
+
+      - **Paper or chat-based requests** get lost, nobody knows who is holding an approval, and month-end means reconciling them against timesheets.
+      - **Payslips sent by mass email** can reach the wrong person, offer no view of who opened them and are hard to look up later.
+      - **Outdated personal data**: bank accounts, addresses and dependants change without HR being told.
+      - **Repeated questions** about leave balances, schedules and policies.
+
+      When employees look things up and submit requests themselves, HR gains time for hiring, training and developing people.
+
+      ## Core ESS functions
+
+      | Function | Examples | Who benefits most |
+      |---|---|---|
+      | Requests | Leave, overtime, business trips, late arrival, attendance corrections | Employees, line managers |
+      | Attendance and schedules | Timesheets, shift rosters, mobile check-in where used | Operations staff |
+      | Payslips | Monthly payslips with earnings and deductions | Employees, compensation team |
+      | Personal profile | View records, propose changes to address, bank account, dependants | HR |
+      | Notices and documents | Policies, procedures, announcements, handbook | Whole company |
+      | Benefits and training | Course sign-up, training calendar, benefit enrollment | Employees, L&D |
+
+      You do not need everything at once. A sensible order is requests and attendance first, payslips next, then the extended features.
+
+      ## Digitizing requests: design the flow before the button
+
+      Requests are the most used feature and the easiest to get wrong without a well-designed approval flow. Before configuring anything, answer:
+
+      1. **Who approves?** The line manager, the department head, or both? Do long absences need another level?
+      2. **What if the approver is away?** You need delegation or automatic escalation after a set time.
+      3. **What does the request affect?** An approved leave request should deduct the balance and update the timesheet automatically, with no re-entry by HR.
+      4. **What is the deadline?** For example, attendance corrections must be submitted before the monthly cut-off.
+
+      Clear flows end the month-end hunt for signatures. If you already run approvals in other areas, the principles in our article on [approval workflow automation](/en/insights/approval-workflow-automation) apply here too.
+
+      ## Digital payslips: security comes first
+
+      Payslips are sensitive. One misdirected payslip can cost far more trust than the time it saves. Apply these principles:
+
+      - **Strong sign-in:** every employee has a personal account, with an extra factor such as a PIN or one-time code for pay data.
+      - **Publish only after sign-off:** payslips appear only once the payroll run is approved, so nobody sees draft figures.
+      - **Tight admin permissions:** only the compensation team sees company-wide pay; line managers do not see their staff's pay by default.
+      - **Access logs:** record who viewed what and when.
+      - **Query channel:** employees raise payslip questions inside the portal, tied to the specific pay period.
+
+      Digital payslips work best when pay is calculated automatically from attendance and approved requests. See how in our guide to [payroll automation](/en/insights/payroll-automation).
+
+      ## Letting staff update their profile, with control
+
+      Self-editing personal data cuts both ways. A safe approach splits information into three groups:
+
+      - **Employee edits, effective immediately:** contact phone, personal email, emergency contact.
+      - **Employee proposes, HR approves:** bank account, permanent address, dependants, education. These affect pay, tax and insurance, so supporting documents are needed.
+      - **HR only:** job title, department, salary, start date, contract type.
+
+      Keep a history of every change. Comply with current personal data protection regulations, tell employees clearly why data is collected and how it is used, and involve your legal team in the design.
+
+      ## Driving adoption
+
+      Even a good portal fails if employees can still send requests by chat. Suggested steps:
+
+      - **Set a clear switchover date** after which paper requests are no longer accepted, except in defined exceptions.
+      - **Short visual guides** for first login, submitting a leave request and viewing a payslip.
+      - **Champions in each unit** to help colleagues in the first weeks, especially on sites, in plants and in stores.
+      - **Managers approve in the system:** if they keep approving verbally, staff see no reason to switch.
+      - **Track usage:** requests submitted through the portal, activated accounts and which questions still land on HR.
+
+      For multi-site companies, ESS combined with mobile attendance brings data from every location into one place; see [multi-branch timekeeping](/en/insights/multi-branch-timekeeping).
+
+      ## Checklist for choosing an ESS solution
+
+      - A friendly mobile app for staff who do not sit at desks.
+      - Approval flows configurable by department, role and request type.
+      - Approved requests update timesheets, leave balances and payroll data automatically.
+      - Payslips with an extra security layer, published only after sign-off.
+      - Role-based permissions and change logs.
+      - Room to grow into recruitment, training and performance reviews.
+
+      Platforms such as [HrOnline](/en/products/hronline) combine ESS with employee records, attendance and payroll on one data set, so the portal is not a separate app that needs manual syncing.
+
+      ## Frequently asked questions
+
+      ### Can staff without computers use ESS?
+
+      Yes, if the portal offers a mobile app or a phone-friendly web interface. For less tech-savvy groups, prepare visual guides and on-site helpers.
+
+      ### Should we eliminate paper requests entirely?
+
+      Aim to remove paper for common request types. Some special cases can stay on paper during a transition, but set a clear end date.
+
+      ### Are digital payslips equivalent to paper ones?
+
+      In content, a digital payslip shows all earnings and deductions. For any legal requirements, check current regulations and consult specialists.
+
+      ### How long does an ESS rollout take?
+
+      It depends on how ready your employee, attendance and payroll data are. With clean underlying data, opening the portal is mostly about configuring approval flows and training.
+
+      ## Next steps
+
+      List the five questions and five request types HR receives most often each month. That is the scope of your first ESS phase. If you need a self-service portal tied directly to attendance and payroll, [book a consultation with xFlow AI](/en/consultation?product=hronline) for a demo and a rollout plan.
+- type: post
+  postKind: knowledge
+  key: blog-internal-training-management
+  category: hrm
+  date: "2026-03-10"
+  sort: 172
+  cover: /images/blog/internal-training-management.webp
+  coverIcon: Award
+  vi:
+    slug: quan-ly-dao-tao-noi-bo
+    title: "Quản lý đào tạo nội bộ: kế hoạch, khóa học và đánh giá hiệu quả"
+    seoTitle: "Quản lý đào tạo nội bộ: kế hoạch đến đánh giá"
+    seoDescription: "Quản lý đào tạo nội bộ bài bản: xác định nhu cầu, lập kế hoạch năm, xây thư viện khóa học, quản lý giảng viên nội bộ và đánh giá hiệu quả sau đào tạo."
+    summary: "Khung quản lý đào tạo nội bộ từ phân tích nhu cầu, kế hoạch năm, danh mục khóa học, tổ chức lớp đến đánh giá hiệu quả bốn cấp độ, kèm bảng vai trò và chỉ số theo dõi."
+    tags: "Đào tạo nội bộ, L&D, Quản trị nhân sự, Phát triển năng lực, HrOnline"
+    figure:
+      type: steps
+      title: "5 bước quản lý đào tạo nội bộ"
+      alt: "Sơ đồ 5 bước quản lý đào tạo nội bộ: xác định nhu cầu, lập kế hoạch, xây khóa học, tổ chức lớp và đánh giá hiệu quả"
+      caption: "Kết quả đánh giá ở bước cuối quay lại làm đầu vào cho việc xác định nhu cầu của kỳ tiếp theo."
+      items:
+        - { title: "Xác định nhu cầu", text: "Từ chiến lược, khung năng lực, kết quả đánh giá và đề xuất của quản lý" }
+        - { title: "Lập kế hoạch năm", text: "Ưu tiên chương trình, ngân sách, đối tượng và lịch dự kiến" }
+        - { title: "Xây thư viện khóa học", text: "Nội dung, giảng viên nội bộ, tài liệu và bài kiểm tra" }
+        - { title: "Tổ chức và ghi nhận", text: "Đăng ký, điểm danh, hoàn thành, chi phí theo từng lớp" }
+        - { title: "Đánh giá hiệu quả", text: "Phản hồi, kiến thức, hành vi và tác động đến công việc" }
+    body: |
+      Hầu hết doanh nghiệp đều có hoạt động đào tạo, nhưng không phải doanh nghiệp nào cũng **quản lý đào tạo nội bộ** một cách có hệ thống. Dấu hiệu dễ thấy: lớp học được mở khi có người đề xuất, danh sách học viên nằm trong file Excel của từng phòng, cuối năm không ai trả lời được câu hỏi "chúng ta đã chi bao nhiêu cho đào tạo và nhận lại được gì".
+
+      Bài viết này đưa ra một khung quản lý đào tạo nội bộ gồm năm bước, từ xác định nhu cầu đến đánh giá hiệu quả, cùng các mẫu bảng và chỉ số mà phòng nhân sự có thể áp dụng ngay. Khung này phù hợp với doanh nghiệp vừa và lớn, đặc biệt là doanh nghiệp có nhiều chi nhánh hoặc nhiều khối nghiệp vụ khác nhau.
+
+      ![Sơ đồ 5 bước quản lý đào tạo nội bộ từ xác định nhu cầu, lập kế hoạch, xây khóa học, tổ chức lớp đến đánh giá hiệu quả](/images/blog/internal-training-management-vi.webp)
+
+      ## Bước 1: Xác định nhu cầu đào tạo từ nhiều nguồn
+
+      Đào tạo hiệu quả bắt đầu từ việc trả lời đúng câu hỏi "ai cần học gì, để làm gì". Nhu cầu nên được tổng hợp từ bốn nguồn:
+
+      - **Chiến lược kinh doanh:** mở thị trường mới, triển khai hệ thống mới, thay đổi mô hình bán hàng đều kéo theo nhu cầu kỹ năng mới.
+      - **Khung năng lực theo vị trí:** so sánh năng lực yêu cầu với năng lực hiện tại để tìm khoảng trống.
+      - **Kết quả đánh giá hiệu suất:** những điểm cần cải thiện được thống nhất trong buổi đánh giá. Xem thêm bài [quy trình đánh giá hiệu suất](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat).
+      - **Đề xuất của quản lý và yêu cầu bắt buộc:** an toàn lao động, quy trình nội bộ, các chứng chỉ nghề theo quy định hiện hành.
+
+      Mỗi nhu cầu nên được ghi theo một mẫu thống nhất: nhóm đối tượng, năng lực cần phát triển, lý do, mức độ ưu tiên và người đề xuất. Nhờ vậy phòng nhân sự có thể gộp các nhu cầu tương tự thay vì mở nhiều lớp trùng nhau.
+
+      ## Bước 2: Lập kế hoạch đào tạo năm
+
+      Kế hoạch năm biến danh sách nhu cầu thành cam kết có ngân sách và lịch cụ thể. Một bảng kế hoạch tối thiểu nên có:
+
+      | Chương trình | Đối tượng | Hình thức | Thời điểm | Ngân sách dự kiến | Người phụ trách |
+      |---|---|---|---|---|---|
+      | Hội nhập nhân viên mới | Nhân viên mới toàn công ty | Kết hợp trực tuyến và trực tiếp | Hằng tháng | Theo định mức nội bộ | Phòng nhân sự |
+      | Kỹ năng quản lý cấp trung | Trưởng nhóm mới bổ nhiệm | Lớp tập trung và kèm cặp | Quý 2 | Theo phê duyệt | Giám đốc khối |
+      | Quy trình bán hàng mới | Đội kinh doanh | Workshop và thực hành | Trước mùa cao điểm | Chủ yếu nội bộ | Trưởng phòng kinh doanh |
+      | An toàn lao động | Nhân viên hiện trường | Lớp bắt buộc định kỳ | Theo quy định | Theo quy định | Phụ trách an toàn |
+
+      Khi phân bổ ngân sách, nên tách rõ phần bắt buộc (tuân thủ, an toàn) và phần phát triển (kỹ năng, lãnh đạo). Phần bắt buộc ít khi cắt giảm được, còn phần phát triển cần ưu tiên theo chiến lược.
+
+      ## Bước 3: Xây dựng thư viện khóa học và đội ngũ giảng viên nội bộ
+
+      Kiến thức quý nhất của doanh nghiệp thường nằm trong đầu những người giỏi nhất. Đào tạo nội bộ là cách để kiến thức đó không mất đi khi họ chuyển việc.
+
+      ### Thư viện khóa học
+
+      Mỗi khóa học nên được chuẩn hóa thành một "hồ sơ khóa học" gồm: mục tiêu đầu ra, đối tượng, thời lượng, tài liệu, bài kiểm tra và tiêu chí hoàn thành. Khi có thư viện, việc mở lại một khóa học chỉ mất vài thao tác thay vì soạn lại từ đầu.
+
+      - Ưu tiên nội dung ngắn, chia nhỏ theo từng tình huống công việc.
+      - Lưu video bài giảng và tài liệu ở một nơi có phân quyền.
+      - Định kỳ rà soát để cập nhật khi quy trình thay đổi.
+
+      ### Giảng viên nội bộ
+
+      - Chọn người vừa giỏi chuyên môn vừa sẵn lòng chia sẻ, không chỉ dựa vào chức danh.
+      - Đào tạo kỹ năng giảng dạy cơ bản: thiết kế bài, đặt câu hỏi, tổ chức thực hành.
+      - Ghi nhận đóng góp bằng chế độ phù hợp và đưa vào tiêu chí đánh giá, nếu không phong trào sẽ nhanh chóng nguội.
+
+      ## Bước 4: Tổ chức lớp học và ghi nhận dữ liệu
+
+      Đây là phần vận hành, nơi dữ liệu thường bị thất lạc nhiều nhất. Mỗi lớp học cần ghi nhận đầy đủ:
+
+      - Danh sách đăng ký và người phê duyệt cho đi học.
+      - Điểm danh từng buổi, kết quả bài kiểm tra, trạng thái hoàn thành.
+      - Chi phí thực tế: giảng viên, địa điểm, tài liệu, thời gian nghỉ việc để học.
+      - Cam kết đào tạo, nếu có, đối với các chương trình chi phí lớn.
+
+      Khi dữ liệu này nằm trong hồ sơ nhân viên, quản lý có thể biết ngay ai đã hoàn thành khóa bắt buộc, ai sắp hết hạn chứng chỉ, ai đủ điều kiện cho vị trí cao hơn. Cổng nhân viên tự phục vụ cũng giúp học viên tự đăng ký và xem lịch học; xem bài [cổng nhân viên tự phục vụ](/vi/kien-thuc/cong-nhan-vien-tu-phuc-vu).
+
+      ## Bước 5: Đánh giá hiệu quả đào tạo theo bốn cấp độ
+
+      Đánh giá đào tạo thường dừng ở phiếu khảo sát cảm nhận cuối buổi. Một khung bốn cấp độ phổ biến giúp đi xa hơn:
+
+      | Cấp độ | Câu hỏi cần trả lời | Cách đo gợi ý | Thời điểm |
+      |---|---|---|---|
+      | Phản hồi | Học viên có thấy khóa học hữu ích? | Phiếu phản hồi ngắn | Ngay sau khóa |
+      | Kiến thức | Học viên có nắm được nội dung? | Bài kiểm tra trước và sau | Cuối khóa |
+      | Hành vi | Học viên có áp dụng vào công việc? | Quan sát, phản hồi của quản lý | Sau vài tuần đến vài tháng |
+      | Kết quả | Công việc có cải thiện? | Chỉ số vận hành liên quan | Theo chu kỳ kinh doanh |
+
+      Không phải khóa học nào cũng cần đánh giá đủ bốn cấp. Khóa bắt buộc có thể dừng ở cấp kiến thức; chương trình phát triển quản lý hoặc khóa gắn với mục tiêu kinh doanh nên được đánh giá đến cấp hành vi và kết quả. Điều quan trọng là xác định cách đo ngay từ lúc thiết kế khóa học, không phải đến cuối mới nghĩ.
+
+      ## Chỉ số theo dõi và phân vai trò
+
+      Một số chỉ số mà phòng nhân sự có thể báo cáo định kỳ cho ban lãnh đạo:
+
+      - Mức độ hoàn thành kế hoạch đào tạo theo chương trình và theo đơn vị.
+      - Số giờ đào tạo bình quân theo nhóm vị trí.
+      - Chi phí đào tạo thực tế so với ngân sách.
+      - Tỷ lệ nhân viên hoàn thành các khóa bắt buộc đúng hạn.
+      - Mức độ áp dụng sau đào tạo theo phản hồi của quản lý.
+
+      Về vai trò: ban lãnh đạo duyệt ưu tiên và ngân sách; phòng nhân sự thiết kế khung, điều phối và đo lường; quản lý trực tiếp đề xuất nhu cầu và theo dõi việc áp dụng; giảng viên nội bộ xây dựng nội dung. Khi đào tạo gắn với một hệ thống mới, ví dụ ERP, nên tham khảo thêm bài [đào tạo người dùng ERP](/vi/kien-thuc/dao-tao-nguoi-dung-erp).
+
+      Phân hệ đào tạo trong [HrOnline](/vi/san-pham/hronline) giúp lưu kế hoạch, khóa học, lớp học, kết quả và chi phí ngay trong hồ sơ nhân viên, để dữ liệu đào tạo liên kết với đánh giá và lộ trình phát triển.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp vừa có cần một bộ phận đào tạo riêng?
+
+      Không bắt buộc. Nhiều doanh nghiệp giao một chuyên viên trong phòng nhân sự phụ trách điều phối, còn nội dung do giảng viên nội bộ từ các phòng ban đảm nhận.
+
+      ### Nên tự đào tạo hay thuê đơn vị bên ngoài?
+
+      Kiến thức về sản phẩm, quy trình và văn hóa nên đào tạo nội bộ. Kỹ năng chuyên sâu hoặc chương trình cần chứng nhận có thể thuê ngoài, nhưng vẫn cần ghi nhận và đánh giá như khóa nội bộ.
+
+      ### Làm sao để nhân viên chủ động học?
+
+      Gắn học tập với lộ trình phát triển và cơ hội thăng tiến, cho phép đăng ký dễ dàng trên di động và để quản lý trực tiếp nhắc đến kết quả học tập trong các cuộc trao đổi định kỳ.
+
+      ### Có nên áp dụng cam kết đào tạo?
+
+      Với chương trình chi phí lớn, nhiều doanh nghiệp áp dụng cam kết làm việc sau đào tạo. Nội dung cam kết cần tuân thủ quy định lao động hiện hành, nên tham vấn bộ phận pháp chế.
+
+      ## Bước tiếp theo
+
+      Bắt đầu bằng việc gom toàn bộ dữ liệu đào tạo của năm qua về một nơi và trả lời ba câu hỏi: ai đã học gì, tốn bao nhiêu, có áp dụng được không. Khoảng trống trong câu trả lời chính là nơi cần cải thiện đầu tiên. Nếu muốn số hóa trọn vòng quản lý đào tạo cùng hồ sơ nhân sự, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline).
+  en:
+    slug: internal-training-management
+    title: "Internal training management: plans, courses and effectiveness"
+    seoTitle: "Internal training management: plan to evaluation"
+    seoDescription: "Run internal training management properly: identify needs, build an annual plan, maintain a course library, manage in-house trainers and measure effectiveness."
+    summary: "A practical framework for internal training management, from needs analysis and the annual plan to the course library, class delivery and four-level evaluation, with roles and metrics."
+    tags: "Internal training, L&D, HR management, Capability development, HrOnline"
+    figure:
+      type: steps
+      title: "Five steps of internal training management"
+      alt: "Diagram of five internal training management steps: identify needs, plan, build courses, deliver classes and evaluate effectiveness"
+      caption: "Evaluation results feed back into the needs analysis for the next cycle."
+      items:
+        - { title: "Identify needs", text: "From strategy, competency frameworks, reviews and manager requests" }
+        - { title: "Annual plan", text: "Prioritized programs, budget, audiences and tentative schedule" }
+        - { title: "Build a course library", text: "Content, in-house trainers, materials and assessments" }
+        - { title: "Deliver and record", text: "Enrollment, attendance, completion and cost per class" }
+        - { title: "Evaluate impact", text: "Reaction, learning, behavior and effect on the job" }
+    body: |
+      Almost every company trains its people, but far fewer run **internal training management** as a system. The symptoms are familiar: classes are opened when someone asks, attendee lists live in each department's spreadsheet, and at year end nobody can say how much was spent on training or what it achieved.
+
+      This article sets out a five-step framework, from needs analysis to evaluation, with tables and metrics HR can use right away. It fits mid-sized and large companies, especially those with several branches or business units.
+
+      ![Diagram of five internal training management steps from needs analysis and planning to course building, delivery and evaluation](/images/blog/internal-training-management-en.webp)
+
+      ## Step 1: Identify training needs from several sources
+
+      Effective training starts by answering "who needs to learn what, and why". Gather needs from four sources:
+
+      - **Business strategy:** new markets, new systems or a new sales model all create new skill needs.
+      - **Role competency frameworks:** compare required and current competencies to find gaps.
+      - **Performance reviews:** development areas agreed in review conversations. See our [performance review process](/en/insights/performance-review-process) guide.
+      - **Manager requests and mandatory items:** safety, internal procedures and professional certificates required under current regulations.
+
+      Record each need in one template: audience, competency, reason, priority and requester. HR can then merge similar needs instead of running overlapping classes.
+
+      ## Step 2: Build the annual training plan
+
+      The annual plan turns a list of needs into commitments with budgets and dates. A minimum plan looks like this:
+
+      | Program | Audience | Format | Timing | Budget | Owner |
+      |---|---|---|---|---|---|
+      | New hire induction | All new joiners | Blended online and in person | Monthly | Internal norm | HR |
+      | Middle management skills | Newly promoted team leads | Classroom plus coaching | Q2 | As approved | Division head |
+      | New sales process | Sales team | Workshop and practice | Before peak season | Mostly internal | Sales manager |
+      | Workplace safety | Field staff | Mandatory recurring class | As required | As required | Safety officer |
+
+      Separate mandatory spend (compliance, safety) from development spend (skills, leadership). Mandatory spend is rarely cut; development spend should follow strategic priorities.
+
+      ## Step 3: Build a course library and in-house trainers
+
+      A company's most valuable knowledge usually sits in the heads of its best people. Internal training keeps that knowledge from walking out the door.
+
+      ### The course library
+
+      Standardize each course as a "course profile": learning outcomes, audience, duration, materials, assessment and completion criteria. With a library, rerunning a course takes a few clicks instead of starting from scratch.
+
+      - Favor short content broken down by work situation.
+      - Store recordings and materials in one place with access control.
+      - Review regularly and update when processes change.
+
+      ### In-house trainers
+
+      - Pick people who are both expert and willing to share, not just those with senior titles.
+      - Teach basic facilitation: lesson design, questioning, running practice.
+      - Recognize their contribution and include it in their reviews, or enthusiasm fades quickly.
+
+      ## Step 4: Deliver classes and capture the data
+
+      This is where data most often gets lost. For every class, record:
+
+      - Enrollments and who approved attendance.
+      - Attendance per session, test results and completion status.
+      - Actual cost: trainer, venue, materials and time away from work.
+      - Training bonds, where used for expensive programs.
+
+      When this data sits in the employee record, managers can see who completed mandatory courses, whose certificates are about to expire and who is ready for a bigger role. A self-service portal also lets learners enroll and see their schedule; see [employee self-service portals](/en/insights/employee-self-service-portal).
+
+      ## Step 5: Evaluate effectiveness on four levels
+
+      Evaluation often stops at an end-of-class feedback form. A widely used four-level model goes further:
+
+      | Level | Question | Suggested measure | When |
+      |---|---|---|---|
+      | Reaction | Did learners find it useful? | Short feedback form | Right after |
+      | Learning | Did they understand the content? | Pre and post tests | End of course |
+      | Behavior | Do they apply it at work? | Observation, manager feedback | Weeks to months later |
+      | Results | Did work outcomes improve? | Related operating metrics | Over the business cycle |
+
+      Not every course needs all four levels. Mandatory courses can stop at learning; leadership programs or courses tied to business goals should reach behavior and results. Decide how you will measure when you design the course, not afterwards.
+
+      ## Common pitfalls in internal training
+
+      - **Training as an event, not a process:** a class runs, a photo is posted, and nobody checks whether anything changed at work.
+      - **No link to the budget owner:** departments request courses without seeing their cost, so demand has no natural limit.
+      - **Trainers without time:** experts are asked to teach on top of a full workload, and quality drops after the first session.
+      - **Records outside the HR system:** completion data sits in personal files, so certificates expire unnoticed.
+
+      ## Metrics and roles
+
+      Metrics HR can report to leadership on a regular basis:
+
+      - Plan completion by program and by unit.
+      - Average training hours by job group.
+      - Actual training cost against budget.
+      - Share of staff completing mandatory courses on time.
+      - Application after training, based on manager feedback.
+
+      Roles: leadership approves priorities and budget; HR designs the framework, coordinates and measures; line managers raise needs and follow up on application; in-house trainers build content. When training supports a new system such as ERP, see also [ERP user training](/en/insights/erp-user-training).
+
+      The training module in [HrOnline](/en/products/hronline) keeps plans, courses, classes, results and costs inside the employee record, linking training data to reviews and career paths.
+
+      ## Frequently asked questions
+
+      ### Does a mid-sized company need a dedicated training team?
+
+      Not necessarily. Many companies assign one HR specialist to coordinate, while in-house trainers from each department provide the content.
+
+      ### Should we train internally or hire external providers?
+
+      Product, process and culture knowledge is best taught internally. Specialist skills or certified programs can be outsourced, but should still be recorded and evaluated like internal courses.
+
+      ### How do we get employees to learn proactively?
+
+      Link learning to career paths and promotion, make enrollment easy on mobile, and have line managers discuss learning progress in regular one-to-ones.
+
+      ### Should we use training bonds?
+
+      For costly programs, many companies use post-training service commitments. Their terms must comply with current labor regulations, so involve your legal team.
+
+      ## Next steps
+
+      Start by bringing last year's training data into one place and answering three questions: who learned what, what it cost and whether it was applied. The gaps in those answers are where to improve first. To digitize the whole training cycle alongside employee records, [book a consultation with xFlow AI](/en/consultation?product=hronline).
+- type: post
+  postKind: knowledge
+  key: blog-hr-reports-for-leadership
+  category: hrm
+  date: "2026-03-13"
+  sort: 173
+  cover: /images/blog/hr-reports-for-leadership.webp
+  coverIcon: ChartColumn
+  vi:
+    slug: bao-cao-nhan-su-cho-ban-lanh-dao
+    title: "Báo cáo nhân sự cho ban lãnh đạo: chỉ số nào thật sự cần"
+    seoTitle: "Báo cáo nhân sự cho ban lãnh đạo: chỉ số cốt lõi"
+    seoDescription: "Báo cáo nhân sự cho ban lãnh đạo nên có chỉ số nào: biến động nhân sự, chi phí lao động, tuyển dụng, năng suất và rủi ro. Kèm mẫu cấu trúc báo cáo hằng tháng."
+    summary: "Gợi ý bộ chỉ số nhân sự mà CEO và CFO thật sự cần, cách định nghĩa thống nhất, tần suất báo cáo, cấu trúc một trang và những lỗi khiến báo cáo nhân sự dày nhưng không dùng được."
+    tags: "Báo cáo nhân sự, HR Analytics, Chỉ số nhân sự, Quản trị nhân sự, HrOnline"
+    figure:
+      type: layers
+      title: "Bốn tầng của báo cáo nhân sự cho ban lãnh đạo"
+      alt: "Sơ đồ bốn tầng báo cáo nhân sự cho ban lãnh đạo: quy mô và cơ cấu, chi phí lao động, dòng nhân sự, năng suất và rủi ro"
+      caption: "Mỗi tầng trả lời một câu hỏi quản trị; ban lãnh đạo đọc từ trên xuống và chỉ đi sâu khi có tín hiệu bất thường."
+      items:
+        - { title: "Quy mô và cơ cấu", text: "Định biên, số lượng thực tế, cơ cấu theo khối, chi nhánh, cấp bậc" }
+        - { title: "Chi phí lao động", text: "Quỹ lương, tăng ca, chi phí trên doanh thu hoặc trên đơn vị sản lượng" }
+        - { title: "Dòng nhân sự", text: "Tuyển mới, nghỉ việc, thời gian tuyển, nghỉ việc sớm" }
+        - { title: "Năng suất và rủi ro", text: "Hiệu suất, vị trí then chốt, kế thừa, tuân thủ" }
+    body: |
+      Nhiều phòng nhân sự gửi ban lãnh đạo một báo cáo hằng tháng dài hàng chục trang: danh sách nhân viên mới, danh sách nghỉ việc, bảng chấm công tổng hợp, chi tiết các khoản phụ cấp. Báo cáo dày nhưng CEO đọc xong vẫn không biết nên quyết định gì. Một **báo cáo nhân sự cho ban lãnh đạo** tốt không trình bày mọi dữ liệu có được, mà chọn đúng vài chỉ số giúp trả lời các câu hỏi quản trị.
+
+      Bài viết này đề xuất một bộ chỉ số cốt lõi chia theo bốn tầng, cách định nghĩa để các chi nhánh tính giống nhau, tần suất báo cáo phù hợp và một cấu trúc báo cáo một trang mà ban điều hành có thể đọc trong vài phút.
+
+      ![Sơ đồ bốn tầng báo cáo nhân sự cho ban lãnh đạo gồm quy mô cơ cấu, chi phí lao động, dòng nhân sự, năng suất và rủi ro](/images/blog/hr-reports-for-leadership-vi.webp)
+
+      ## Bắt đầu từ câu hỏi của ban lãnh đạo, không từ dữ liệu sẵn có
+
+      Trước khi chọn chỉ số, hãy hỏi CEO, CFO và các giám đốc khối: "Về con người, điều gì khiến anh chị lo nhất?". Câu trả lời thường rơi vào vài nhóm:
+
+      - Chúng ta có đang tuyển đủ người cho kế hoạch kinh doanh không?
+      - Chi phí lao động có tăng nhanh hơn doanh thu không?
+      - Người giỏi có đang rời đi không, và ở bộ phận nào?
+      - Những vị trí then chốt có người kế thừa chưa?
+      - Có rủi ro tuân thủ nào về lao động, bảo hiểm, an toàn không?
+
+      Mỗi chỉ số trong báo cáo phải gắn với ít nhất một câu hỏi như vậy. Chỉ số nào không trả lời câu hỏi nào thì nên đưa xuống phần phụ lục hoặc bỏ đi.
+
+      ## Tầng 1: Quy mô và cơ cấu nhân sự
+
+      Đây là tầng nền, cho biết tổ chức đang có bao nhiêu người, ở đâu, so với kế hoạch.
+
+      - **Số lượng nhân sự thực tế so với định biên** theo khối, chi nhánh. Chênh lệch lớn cho thấy thiếu người ảnh hưởng vận hành hoặc dư người làm tăng chi phí.
+      - **Cơ cấu theo loại hợp đồng và hình thức làm việc:** chính thức, thời vụ, thuê ngoài.
+      - **Cơ cấu theo cấp bậc:** tỷ lệ quản lý trên nhân viên, giúp phát hiện tổ chức quá nhiều tầng.
+
+      ## Tầng 2: Chi phí lao động
+
+      Đây là tầng CFO quan tâm nhất. Chi phí lao động thường là một trong những khoản chi lớn nhất, nhưng lại hay được báo cáo tách rời khỏi kết quả kinh doanh.
+
+      - **Tổng chi phí lao động** gồm lương, thưởng, phụ cấp, bảo hiểm phần doanh nghiệp đóng, phúc lợi, không chỉ quỹ lương cơ bản.
+      - **Chi phí lao động so với doanh thu hoặc so với sản lượng:** ví dụ chi phí nhân công trên mỗi đơn hàng giao, trên mỗi mét vuông thi công.
+      - **Chi phí tăng ca:** tăng ca kéo dài ở một bộ phận thường là tín hiệu thiếu người hoặc quy trình kém, đồng thời có rủi ro tuân thủ.
+      - **Thực hiện so với ngân sách nhân sự** theo tháng và lũy kế.
+
+      Để số liệu này chính xác, dữ liệu lương phải được tính từ hệ thống thay vì tổng hợp thủ công; bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong) trình bày cách làm.
+
+      ## Tầng 3: Dòng nhân sự vào và ra
+
+      - **Tỷ lệ nghỉ việc** chia theo nghỉ tự nguyện và không tự nguyện, theo bộ phận và theo thâm niên.
+      - **Nghỉ việc sớm:** nhân viên nghỉ trong thời gian ngắn sau khi vào làm. Chỉ số này phản ánh chất lượng tuyển chọn và hội nhập.
+      - **Nghỉ việc của nhóm hiệu suất cao:** quan trọng hơn con số nghỉ việc chung.
+      - **Thời gian tuyển dụng** từ khi duyệt nhu cầu đến khi ứng viên nhận việc, và số vị trí đang mở quá hạn.
+
+      ## Tầng 4: Năng suất, phát triển và rủi ro
+
+      - **Phân bố kết quả đánh giá hiệu suất** theo đơn vị, để phát hiện nơi chấm quá dễ hoặc quá khắt khe.
+      - **Vị trí then chốt và mức độ sẵn sàng kế thừa.**
+      - **Hoàn thành đào tạo bắt buộc** và chứng chỉ sắp hết hạn.
+      - **Các vấn đề tuân thủ:** hợp đồng sắp hết hạn chưa xử lý, hồ sơ bảo hiểm tồn đọng, vi phạm giờ làm thêm theo quy định hiện hành.
+
+      ## Định nghĩa thống nhất: phần việc ít ai làm nhưng quan trọng nhất
+
+      Cùng một chỉ số "tỷ lệ nghỉ việc", mỗi chi nhánh có thể tính một cách khác nhau: có nơi tính trên số đầu kỳ, có nơi tính trên số bình quân, có nơi tính cả nhân viên thời vụ. Khi đó so sánh giữa các chi nhánh không còn ý nghĩa.
+
+      | Chỉ số | Cần thống nhất | Ví dụ định nghĩa |
+      |---|---|---|
+      | Số lượng nhân sự | Tính ai, tại thời điểm nào | Nhân viên đang có hợp đồng tại ngày cuối tháng, không gồm thuê ngoài |
+      | Tỷ lệ nghỉ việc | Mẫu số, phạm vi | Số nghỉ trong kỳ chia cho số nhân sự bình quân kỳ |
+      | Chi phí lao động | Gồm những khoản nào | Lương, thưởng, phụ cấp, bảo hiểm phần doanh nghiệp, phúc lợi |
+      | Thời gian tuyển dụng | Mốc bắt đầu, mốc kết thúc | Từ ngày duyệt nhu cầu đến ngày ứng viên ký nhận việc |
+      | Nghỉ việc sớm | Ngưỡng thời gian | Nghỉ trong một khoảng thời gian doanh nghiệp tự quy định sau khi vào làm |
+
+      Hãy viết các định nghĩa này thành một "từ điển chỉ số" được ban lãnh đạo phê duyệt và cấu hình chúng trong hệ thống. Đây là nền móng để báo cáo đáng tin cậy.
+
+      ## Cấu trúc báo cáo một trang và tần suất
+
+      Một báo cáo nhân sự hằng tháng gợi ý:
+
+      1. **Ba điểm cần chú ý** ở đầu trang, viết bằng câu: điều gì thay đổi, vì sao, đề xuất gì.
+      2. **Thẻ chỉ số chính** của bốn tầng, mỗi thẻ có giá trị kỳ này, so với kỳ trước và so với kế hoạch.
+      3. **Biểu đồ xu hướng** cho hai đến ba chỉ số quan trọng nhất.
+      4. **Danh sách hành động** đã cam kết kỳ trước và tình trạng thực hiện.
+
+      Về tần suất: chi phí lao động và số lượng nhân sự nên xem hằng tháng; nghỉ việc và tuyển dụng có thể xem hằng tháng nhưng đánh giá xu hướng theo quý; kế thừa và năng lực xem theo quý hoặc nửa năm. Nếu doanh nghiệp đã có dashboard điều hành chung, nên đưa các chỉ số nhân sự cốt lõi vào cùng nơi, theo các nguyên tắc trong bài [thiết kế dashboard điều hành](/vi/kien-thuc/thiet-ke-dashboard-dieu-hanh).
+
+      ## Những lỗi khiến báo cáo nhân sự không được dùng
+
+      - **Quá nhiều chỉ số:** ba mươi con số không ai nhớ nổi.
+      - **Chỉ có số, không có diễn giải:** ban lãnh đạo không biết con số tốt hay xấu.
+      - **Số liệu chậm:** báo cáo tháng trước gửi vào giữa tháng sau thì đã mất giá trị.
+      - **Không khớp với kế toán:** chi phí lao động trong báo cáo nhân sự khác số của phòng tài chính, dẫn đến tranh luận thay vì quyết định.
+
+      Một hệ thống quản trị nhân sự như [HrOnline](/vi/san-pham/hronline) giữ hồ sơ, chấm công, lương, tuyển dụng và đánh giá trên cùng một dữ liệu, nên các chỉ số được tính tự động theo một định nghĩa duy nhất.
+
+      ## Câu hỏi thường gặp
+
+      ### Báo cáo nhân sự cho ban lãnh đạo nên có bao nhiêu chỉ số?
+
+      Trang chính nên giữ khoảng mười chỉ số trở xuống. Các chỉ số chi tiết hơn đặt ở trang phụ để tra cứu khi cần.
+
+      ### Ai nên chịu trách nhiệm về số liệu?
+
+      Phòng nhân sự sở hữu dữ liệu nhân sự, phòng tài chính xác nhận số liệu chi phí. Hai bên nên đối chiếu trước khi báo cáo được gửi đi.
+
+      ### Có nên so sánh với doanh nghiệp khác trong ngành?
+
+      So sánh bên ngoài chỉ có ý nghĩa khi định nghĩa giống nhau. Trước hết hãy so sánh với chính mình theo thời gian và giữa các đơn vị nội bộ.
+
+      ### AI có giúp gì cho báo cáo nhân sự?
+
+      AI có thể hỗ trợ tóm tắt biến động và gợi ý điểm bất thường, nhưng chỉ hiệu quả khi dữ liệu nền đã sạch và định nghĩa thống nhất.
+
+      ## Bước tiếp theo
+
+      Hãy mang bộ câu hỏi ở đầu bài đến buổi họp ban điều hành tới, chọn ra mười chỉ số quan trọng nhất và viết định nghĩa cho từng chỉ số. Nếu doanh nghiệp muốn các chỉ số đó được tính tự động từ dữ liệu nhân sự, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=hronline) để xem cách triển khai.
+  en:
+    slug: hr-reports-for-leadership
+    title: "HR reports for leadership: the metrics that really matter"
+    seoTitle: "HR reports for leadership: the metrics that matter"
+    seoDescription: "Which metrics belong in HR reports for leadership: headcount, labor cost, hiring and attrition, productivity and risk, plus a one-page monthly report structure."
+    summary: "A core set of HR metrics that CEOs and CFOs actually use, how to define them consistently, how often to report, a one-page structure and the mistakes that make HR reports thick but useless."
+    tags: "HR reporting, HR analytics, HR metrics, HR management, HrOnline"
+    figure:
+      type: layers
+      title: "Four layers of an HR report for leadership"
+      alt: "Layered diagram of HR reports for leadership: headcount and structure, labor cost, people flow, productivity and risk"
+      caption: "Each layer answers one management question; leaders read top-down and drill in only when something looks unusual."
+      items:
+        - { title: "Headcount and structure", text: "Approved positions, actual headcount, mix by unit, branch and grade" }
+        - { title: "Labor cost", text: "Payroll, overtime, cost per unit of revenue or output" }
+        - { title: "People flow", text: "Hires, leavers, time to hire, early attrition" }
+        - { title: "Productivity and risk", text: "Performance, key roles, succession and compliance" }
+    body: |
+      Many HR teams send leadership a monthly report running to dozens of pages: new joiners, leavers, attendance summaries, allowance details. It is thick, yet after reading it the CEO still does not know what to decide. Good **HR reports for leadership** do not show every piece of data available. They pick the few metrics that answer real management questions.
+
+      This article proposes a core metric set organized in four layers, how to define each metric so every branch calculates it the same way, sensible reporting frequency and a one-page structure executives can read in minutes.
+
+      ![Layered diagram of HR reports for leadership covering headcount and structure, labor cost, people flow, productivity and risk](/images/blog/hr-reports-for-leadership-en.webp)
+
+      ## Start from leadership questions, not available data
+
+      Before choosing metrics, ask the CEO, CFO and division heads: "When it comes to people, what worries you most?". The answers usually fall into a few groups:
+
+      - Are we hiring enough people for the business plan?
+      - Is labor cost growing faster than revenue?
+      - Are strong performers leaving, and from where?
+      - Do key roles have successors?
+      - Are there compliance risks around labor, insurance or safety?
+
+      Every metric in the report must answer at least one such question. Anything that answers none belongs in an appendix, or nowhere.
+
+      ## Layer 1: Headcount and structure
+
+      The foundation: how many people the organization has, where, and against plan.
+
+      - **Actual headcount against approved positions** by division and branch. Large gaps signal understaffing that hurts operations or overstaffing that inflates cost.
+      - **Mix by contract type:** permanent, seasonal, outsourced.
+      - **Mix by grade:** the ratio of managers to staff reveals overly layered structures.
+
+      ## Layer 2: Labor cost
+
+      This is the CFO's layer. Labor is usually one of the largest costs, yet it is often reported in isolation from business results.
+
+      - **Total labor cost** including salary, bonus, allowances, employer insurance contributions and benefits, not just base payroll.
+      - **Labor cost against revenue or output:** for example labor cost per delivered order or per square meter built.
+      - **Overtime cost:** persistent overtime in one unit usually signals understaffing or weak processes, and carries compliance risk.
+      - **Actual against people budget**, monthly and year to date.
+
+      For these numbers to be accurate, payroll must be calculated in a system rather than compiled by hand; see [payroll automation](/en/insights/payroll-automation).
+
+      ## Layer 3: People flow
+
+      - **Attrition rate**, split into voluntary and involuntary, by unit and by tenure.
+      - **Early attrition:** people who leave soon after joining. It reflects the quality of selection and onboarding.
+      - **Attrition among high performers:** more telling than the overall figure.
+      - **Time to hire** from approved requisition to accepted offer, plus the number of overdue open positions.
+
+      ## Layer 4: Productivity, development and risk
+
+      - **Distribution of performance ratings** by unit, to spot units rating too leniently or too harshly.
+      - **Key roles and succession readiness.**
+      - **Mandatory training completion** and certificates about to expire.
+      - **Compliance items:** expiring contracts not yet handled, pending insurance paperwork, overtime beyond limits set by current regulations.
+
+      ## Consistent definitions: the unglamorous part that matters most
+
+      The same "attrition rate" can be calculated differently by each branch: on opening headcount, on average headcount, with or without seasonal staff. Then cross-branch comparison means nothing.
+
+      | Metric | What to agree | Example definition |
+      |---|---|---|
+      | Headcount | Who counts, and when | Employees under contract on the last day of the month, excluding outsourced staff |
+      | Attrition rate | Denominator and scope | Leavers in the period divided by average headcount in the period |
+      | Labor cost | Which items | Salary, bonus, allowances, employer insurance, benefits |
+      | Time to hire | Start and end points | From requisition approval to signed offer |
+      | Early attrition | Time threshold | Leaving within a period the company defines after joining |
+
+      Write these definitions into a metric dictionary approved by leadership and configure them in your system. That is the foundation of a report people trust.
+
+      ## A one-page structure and cadence
+
+      A suggested monthly HR report:
+
+      1. **Three things to note** at the top, written as sentences: what changed, why, and what is proposed.
+      2. **Key metric cards** for the four layers, each with this period, prior period and plan.
+      3. **Trend charts** for the two or three most important metrics.
+      4. **Action list** committed last period and its status.
+
+      Cadence: labor cost and headcount monthly; attrition and hiring monthly, with trends judged quarterly; succession and capability quarterly or half-yearly. If you already have an executive dashboard, put the core HR metrics in the same place, following the principles in [executive dashboard design](/en/insights/executive-dashboard-design).
+
+      ## Turning metrics into decisions
+
+      A metric earns its place when it triggers a conversation. For each core metric, agree in advance what counts as a signal and who acts on it. For example, if early attrition rises in one branch for two consecutive months, the branch manager and HR review hiring sources and onboarding there and report back at the next meeting. If overtime cost in a unit stays above plan, operations reviews staffing and scheduling before approving more overtime. Written rules like these turn the report from a status update into a management tool.
+
+      ## Mistakes that make HR reports go unread
+
+      - **Too many metrics:** thirty numbers nobody remembers.
+      - **Numbers without interpretation:** leaders cannot tell whether a figure is good or bad.
+      - **Late data:** last month's report arriving mid-month has lost its value.
+      - **No match with finance:** labor cost in the HR report differs from the finance figure, so the meeting debates numbers instead of deciding.
+
+      An HR system such as [HrOnline](/en/products/hronline) keeps records, attendance, payroll, recruitment and reviews on one data set, so metrics are calculated automatically from a single definition.
+
+      ## Frequently asked questions
+
+      ### How many metrics should a leadership HR report contain?
+
+      Keep the main page to around ten metrics or fewer. Put detailed metrics on supporting pages for reference.
+
+      ### Who is accountable for the numbers?
+
+      HR owns people data and finance confirms cost figures. The two should reconcile before the report goes out.
+
+      ### Should we benchmark against other companies?
+
+      External comparison only works when definitions match. Compare against yourself over time and across internal units first.
+
+      ### Can AI help with HR reporting?
+
+      AI can summarize changes and flag anomalies, but only when the underlying data is clean and definitions are consistent.
+
+      ## Next steps
+
+      Take the questions at the top of this article to your next executive meeting, choose the ten metrics that matter most and write a definition for each. If you want those metrics calculated automatically from HR data, [book a consultation with xFlow AI](/en/consultation?product=hronline) to see how.
+- type: post
+  postKind: knowledge
+  key: blog-construction-cost-estimation-control
+  category: construction-technology
+  date: "2026-03-16"
+  sort: 174
+  cover: /images/blog/construction-cost-estimation-control.webp
+  coverIcon: Calculator
+  vi:
+    slug: du-toan-va-kiem-soat-chi-phi-du-an
+    title: "Lập dự toán và kiểm soát chi phí dự án xây dựng"
+    seoTitle: "Dự toán và kiểm soát chi phí dự án xây dựng"
+    seoDescription: "Cách lập dự toán và kiểm soát chi phí dự án xây dựng: cấu trúc mã chi phí, ngân sách thi công, chi phí cam kết, chi phí thực tế và dự báo chi phí hoàn thành."
+    summary: "Từ dự toán dự thầu đến ngân sách thi công, chi phí cam kết, chi phí thực tế và dự báo chi phí hoàn thành: khung kiểm soát chi phí giúp nhà thầu biết lãi lỗ từng công trình trước khi quá muộn."
+    tags: "Dự toán xây dựng, Kiểm soát chi phí, Quản lý dự án xây dựng, ConBase"
+    figure:
+      type: steps
+      title: "Từ dự toán đến kiểm soát chi phí công trình"
+      alt: "Sơ đồ các bước lập dự toán và kiểm soát chi phí dự án xây dựng: dự toán dự thầu, ngân sách thi công, cam kết, thực tế, dự báo hoàn thành"
+      caption: "Mỗi bước dùng chung một cấu trúc mã chi phí, nhờ vậy có thể so sánh dự toán, cam kết và thực tế theo từng hạng mục."
+      items:
+        - { title: "Dự toán dự thầu", text: "Khối lượng, đơn giá, chi phí gián tiếp và lợi nhuận kỳ vọng" }
+        - { title: "Ngân sách thi công", text: "Dự toán giao khoán theo hạng mục, mã chi phí và đội thi công" }
+        - { title: "Chi phí cam kết", text: "Hợp đồng thầu phụ, đơn mua vật tư, thuê máy đã ký" }
+        - { title: "Chi phí thực tế", text: "Nghiệm thu, xuất vật tư, nhân công, chi phí chung phát sinh" }
+        - { title: "Dự báo hoàn thành", text: "Ước tính chi phí đến khi xong và chênh lệch so với ngân sách" }
+    body: |
+      Với nhà thầu, lợi nhuận của một công trình thường không mất vì một sai lầm lớn, mà vì hàng trăm khoản chênh lệch nhỏ không ai nhìn thấy kịp: vật tư hao hụt, khối lượng phát sinh chưa được xác nhận, thầu phụ thanh toán vượt khối lượng, máy móc nằm chờ. **Lập dự toán và kiểm soát chi phí dự án xây dựng** là hệ thống giúp nhìn thấy những chênh lệch đó khi vẫn còn xử lý được.
+
+      Bài viết này trình bày một khung kiểm soát chi phí theo năm lớp số liệu: dự toán dự thầu, ngân sách thi công, chi phí cam kết, chi phí thực tế và dự báo chi phí hoàn thành. Trọng tâm là cách tổ chức dữ liệu để giám đốc dự án và kế toán công trình nói cùng một ngôn ngữ.
+
+      ![Sơ đồ các bước lập dự toán và kiểm soát chi phí dự án xây dựng từ dự toán dự thầu đến dự báo chi phí hoàn thành](/images/blog/construction-cost-estimation-control-vi.webp)
+
+      ## Nền móng: cấu trúc mã chi phí thống nhất
+
+      Lỗi phổ biến nhất là dự toán được lập theo một cấu trúc, còn kế toán ghi nhận chi phí theo một cấu trúc khác. Cuối dự án, không ai đối chiếu được hạng mục nào lãi, hạng mục nào lỗ.
+
+      Một cấu trúc mã chi phí tốt thường kết hợp hai chiều:
+
+      - **Chiều công việc (WBS):** hạng mục, công tác, ví dụ móng, khung, hoàn thiện, cơ điện.
+      - **Chiều loại chi phí:** vật tư, nhân công, máy thi công, thầu phụ, chi phí chung công trường.
+
+      Ví dụ, mã "Khung – Bê tông – Vật tư" cho phép biết chi phí bê tông phần khung so với dự toán. Cấu trúc này phải dùng chung cho dự toán, mua hàng, hợp đồng thầu phụ, xuất kho và kế toán. Đây là phần việc nên chốt trước khi triển khai bất kỳ phần mềm nào, tương tự như nguyên tắc trong bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc).
+
+      ## Lớp 1: Dự toán dự thầu
+
+      Dự toán dự thầu xác định giá chào và lợi nhuận kỳ vọng. Một dự toán dự thầu tốt cần:
+
+      - Bóc tách khối lượng từ bản vẽ, ghi rõ giả định khi bản vẽ chưa đủ chi tiết.
+      - Đơn giá dựa trên giá thị trường gần nhất và báo giá nhà cung cấp, thầu phụ, không chỉ dùng định mức chung.
+      - Chi phí gián tiếp: ban chỉ huy công trường, lán trại, điện nước, bảo hiểm, bảo lãnh, chi phí tài chính.
+      - Dự phòng rủi ro được tách riêng và có lý do, không "nhét" vào đơn giá.
+
+      Dự toán dự thầu nên được lưu lại nguyên bản. Nó là mốc tham chiếu để sau này đánh giá chất lượng dự toán của chính doanh nghiệp.
+
+      ## Lớp 2: Ngân sách thi công (dự toán giao khoán)
+
+      Khi trúng thầu, dự toán dự thầu cần được chuyển thành ngân sách thi công, tức là con số mà ban chỉ huy công trường được giao để thực hiện. Ngân sách thi công thường khác dự toán dự thầu vì:
+
+      - Biện pháp thi công được tối ưu sau khi khảo sát hiện trường.
+      - Một số hạng mục quyết định giao thầu phụ thay vì tự làm.
+      - Doanh nghiệp giữ lại một phần lợi nhuận và dự phòng ở cấp công ty.
+
+      Ngân sách thi công phải được phê duyệt chính thức và khóa lại. Mọi thay đổi sau đó đi qua quy trình điều chỉnh có lý do và người duyệt.
+
+      ## Lớp 3: Chi phí cam kết, lớp số liệu hay bị bỏ qua
+
+      Nhiều doanh nghiệp chỉ so sánh ngân sách với chi phí thực tế đã hạch toán. Cách làm này luôn đến chậm, vì khi hóa đơn về thì tiền đã cam kết từ lâu.
+
+      **Chi phí cam kết** là các khoản doanh nghiệp đã ký nhưng chưa phát sinh hết: hợp đồng thầu phụ, đơn đặt mua vật tư, hợp đồng thuê máy. Kiểm soát ở lớp này cho phép chặn vượt ngân sách trước khi ký:
+
+      - Đơn mua hàng hoặc hợp đồng thầu phụ được kiểm tra với ngân sách còn lại của mã chi phí tương ứng.
+      - Nếu vượt, hệ thống yêu cầu duyệt bổ sung ở cấp cao hơn và ghi lý do.
+      - Ban chỉ huy thấy ngay "còn được phép chi bao nhiêu" cho từng hạng mục.
+
+      Việc này gắn chặt với quy trình mua hàng và quản lý thầu phụ; xem thêm [quản lý vật tư công trình](/vi/kien-thuc/quan-ly-vat-tu-cong-trinh) và [quản lý thầu phụ](/vi/kien-thuc/quan-ly-thau-phu).
+
+      ## Lớp 4: Chi phí thực tế
+
+      Chi phí thực tế được ghi nhận từ nhiều nguồn và phải được gắn đúng mã chi phí ngay từ chứng từ gốc:
+
+      | Nguồn | Chứng từ | Lưu ý kiểm soát |
+      |---|---|---|
+      | Vật tư | Phiếu xuất kho cho công trình | So sánh với định mức theo khối lượng thực hiện |
+      | Thầu phụ | Biên bản nghiệm thu khối lượng | Không thanh toán vượt khối lượng nghiệm thu |
+      | Nhân công tự làm | Bảng chấm công đội thi công | Phân bổ theo hạng mục thực hiện |
+      | Máy thi công | Nhật trình, giờ máy | Phân biệt giờ hoạt động và giờ chờ |
+      | Chi phí chung | Chứng từ chi công trường | Phân bổ theo tiêu thức đã thống nhất |
+
+      Chi phí thực tế chỉ có ý nghĩa khi đi kèm **khối lượng thực hiện**. Đã chi một nửa ngân sách nhưng mới làm được một phần ba khối lượng là tín hiệu cảnh báo, dù tổng chi vẫn còn trong ngân sách.
+
+      ## Lớp 5: Dự báo chi phí hoàn thành
+
+      Câu hỏi quan trọng nhất với giám đốc không phải "đã chi bao nhiêu", mà là "khi xong công trình sẽ tốn bao nhiêu". Dự báo chi phí hoàn thành được tính bằng:
+
+      - Chi phí thực tế đến nay, cộng
+      - Chi phí cam kết còn lại chưa phát sinh, cộng
+      - Ước tính chi phí cho phần việc chưa cam kết, dựa trên hiệu suất thực tế đến nay chứ không chỉ dựa trên dự toán ban đầu.
+
+      Chênh lệch giữa dự báo hoàn thành và ngân sách cho biết công trình đang có xu hướng lãi hay lỗ. Dự báo nên được ban chỉ huy cập nhật định kỳ, ví dụ hằng tháng, kèm giải thích cho từng chênh lệch lớn.
+
+      ## Phát sinh và điều chỉnh: hai dòng phải tách bạch
+
+      Có hai loại thay đổi cần quản lý riêng:
+
+      - **Phát sinh với chủ đầu tư:** khối lượng tăng do thay đổi thiết kế hoặc yêu cầu. Cần ghi nhận ngay, theo dõi trạng thái xác nhận và đưa vào hồ sơ thanh toán; xem bài [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong).
+      - **Điều chỉnh ngân sách nội bộ:** chuyển ngân sách giữa các hạng mục hoặc dùng dự phòng. Cần người duyệt và lý do.
+
+      Khi hai dòng này bị trộn lẫn, doanh nghiệp vừa dễ bỏ sót doanh thu phát sinh, vừa che mất các khoản vượt chi thật sự.
+
+      ## Báo cáo chi phí công trình cho giám đốc
+
+      Một báo cáo chi phí công trình gọn gàng nên có các cột: ngân sách, cam kết, thực tế, dự báo hoàn thành, chênh lệch, tiến độ khối lượng, theo từng hạng mục lớn. Kèm theo đó là danh sách năm hạng mục chênh lệch lớn nhất và hành động khắc phục. Phần mềm ERP xây dựng như [ConBase](/vi/san-pham/conbase) quản lý dự toán, mua hàng, thầu phụ, kho và chi phí trên cùng cấu trúc mã chi phí, nên báo cáo này được tổng hợp tự động thay vì ghép từ nhiều file.
+
+      ## Câu hỏi thường gặp
+
+      ### Dự toán và ngân sách thi công khác nhau thế nào?
+
+      Dự toán dự thầu phục vụ việc chào giá. Ngân sách thi công là con số được giao cho công trường để thực hiện, sau khi đã tối ưu biện pháp và tách phần lợi nhuận, dự phòng.
+
+      ### Bao lâu nên cập nhật dự báo chi phí hoàn thành?
+
+      Tối thiểu hằng tháng, gắn với kỳ nghiệm thu. Với công trình lớn hoặc giai đoạn có nhiều biến động, có thể cập nhật thường xuyên hơn cho các hạng mục trọng yếu.
+
+      ### Kế toán hay ban chỉ huy chịu trách nhiệm về chi phí công trình?
+
+      Ban chỉ huy chịu trách nhiệm kiểm soát và dự báo; kế toán chịu trách nhiệm ghi nhận đúng và đầy đủ. Hai bên dùng chung mã chi phí và đối chiếu định kỳ.
+
+      ### Đơn giá trong dự toán nên lấy từ đâu?
+
+      Kết hợp định mức tham chiếu theo quy định hiện hành, báo giá thực tế từ nhà cung cấp, thầu phụ và dữ liệu đơn giá từ các công trình đã làm của chính doanh nghiệp.
+
+      ## Bước tiếp theo
+
+      Chọn một công trình đang thi công và thử lập bảng năm cột: ngân sách, cam kết, thực tế, dự báo, chênh lệch cho các hạng mục chính. Nếu khó lấy đủ số liệu, đó là dấu hiệu cần chuẩn hóa mã chi phí và quy trình. Để trao đổi về giải pháp kiểm soát chi phí công trình, [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-cost-estimation-control
+    title: "Construction cost estimation and project cost control"
+    seoTitle: "Construction cost estimation and cost control"
+    seoDescription: "How to handle construction cost estimation and project cost control: cost codes, execution budgets, committed cost, actual cost and forecast cost at completion."
+    summary: "From the bid estimate to the execution budget, committed cost, actual cost and forecast at completion: a cost control framework that shows contractors each project's margin before it is too late."
+    tags: "Construction estimating, Cost control, Construction project management, ConBase"
+    figure:
+      type: steps
+      title: "From estimate to project cost control"
+      alt: "Diagram of construction cost estimation and control steps: bid estimate, execution budget, committed cost, actual cost and forecast at completion"
+      caption: "Every step uses one cost code structure, so estimate, commitments and actuals can be compared item by item."
+      items:
+        - { title: "Bid estimate", text: "Quantities, unit rates, indirect costs and target margin" }
+        - { title: "Execution budget", text: "Budget handed to the site, by work item, cost code and crew" }
+        - { title: "Committed cost", text: "Signed subcontracts, purchase orders and equipment hire" }
+        - { title: "Actual cost", text: "Certified work, material issues, labor and site overheads" }
+        - { title: "Forecast at completion", text: "Estimated cost to finish and variance against budget" }
+    body: |
+      For a contractor, margin on a project is rarely lost to one big mistake. It leaks away through hundreds of small variances nobody sees in time: material wastage, unapproved extra quantities, subcontractors paid beyond certified work, idle equipment. **Construction cost estimation and project cost control** is the system that makes those variances visible while they can still be fixed.
+
+      This article sets out a cost control framework with five layers of numbers: bid estimate, execution budget, committed cost, actual cost and forecast cost at completion. The focus is on organizing data so project directors and site accountants speak the same language.
+
+      ![Diagram of construction cost estimation and project cost control steps from the bid estimate to forecast at completion](/images/blog/construction-cost-estimation-control-en.webp)
+
+      ## The foundation: one cost code structure
+
+      The most common mistake is estimating in one structure while accounting records costs in another. At project end, nobody can tell which items made money and which lost it.
+
+      A good cost code structure usually combines two dimensions:
+
+      - **Work breakdown (WBS):** work packages such as foundations, structure, finishes, MEP.
+      - **Cost type:** materials, labor, equipment, subcontract, site overheads.
+
+      For example, a code for "Structure – Concrete – Materials" shows the cost of structural concrete against the estimate. The same structure must be used by estimating, purchasing, subcontracts, stores and accounting. Settle it before implementing any software, in line with the principles in [master data governance](/en/insights/master-data-governance).
+
+      ## Layer 1: The bid estimate
+
+      The bid estimate sets the tender price and target margin. A sound one includes:
+
+      - Quantity take-off from drawings, with assumptions recorded where drawings lack detail.
+      - Unit rates based on recent market prices and supplier and subcontractor quotes, not only standard norms.
+      - Indirect costs: site management, temporary facilities, utilities, insurance, bonds and financing.
+      - A risk contingency shown separately with a rationale, not buried in unit rates.
+
+      Keep the original bid estimate unchanged. It is the baseline for judging the quality of your own estimating later.
+
+      ## Layer 2: The execution budget
+
+      Once the contract is won, the bid estimate becomes an execution budget: the figure the site team is given to deliver the work. It usually differs from the bid because:
+
+      - Construction methods are optimized after visiting the site.
+      - Some packages are subcontracted instead of self-performed.
+      - The company holds back part of the margin and contingency at head-office level.
+
+      The execution budget must be formally approved and locked. Any later change goes through a revision process with a reason and an approver.
+
+      ## Layer 3: Committed cost, the layer most often ignored
+
+      Many companies compare budget only with costs already posted. That is always too late, because by the time an invoice arrives the money was committed long ago.
+
+      **Committed cost** covers what has been signed but not yet fully incurred: subcontracts, purchase orders and equipment hire. Controlling at this layer stops overruns before the signature:
+
+      - Each purchase order or subcontract is checked against the remaining budget for its cost code.
+      - If it exceeds the budget, the system requires higher-level approval and a reason.
+      - The site team sees at once how much is still available for each work item.
+
+      This ties closely to purchasing and subcontractor processes; see [construction materials management](/en/insights/construction-materials-management) and [subcontractor management](/en/insights/subcontractor-management).
+
+      ## Layer 4: Actual cost
+
+      Actual cost comes from several sources and must carry the right cost code from the source document:
+
+      | Source | Document | Control point |
+      |---|---|---|
+      | Materials | Store issue to site | Compare with norms for quantities completed |
+      | Subcontract | Certified quantity record | Never pay beyond certified quantities |
+      | Direct labor | Crew timesheets | Allocate to the work items performed |
+      | Equipment | Logbooks, machine hours | Separate working hours from idle hours |
+      | Site overheads | Site expense documents | Allocate on an agreed basis |
+
+      Actual cost only means something next to **work completed**. Spending half the budget with a third of the work done is a warning, even if total spend is still within budget.
+
+      ## Layer 5: Forecast cost at completion
+
+      The question that matters most to a director is not "what have we spent" but "what will this project cost when it is finished". Forecast at completion is:
+
+      - Actual cost to date, plus
+      - Remaining committed cost not yet incurred, plus
+      - An estimate for uncommitted work, based on actual performance so far rather than only the original estimate.
+
+      The gap between the forecast and the budget shows whether the project is trending toward profit or loss. Site teams should update forecasts regularly, for example monthly, with an explanation for every significant variance.
+
+      ## Variations and budget transfers: keep them apart
+
+      Two kinds of change need separate tracking:
+
+      - **Client variations:** extra quantities due to design changes or client requests. Record them immediately, track confirmation status and include them in payment claims; see [progress measurement and payment](/en/insights/construction-progress-payment).
+      - **Internal budget transfers:** moving budget between items or drawing on contingency. These need an approver and a reason.
+
+      When the two are mixed, a company both misses variation revenue and hides genuine overspending.
+
+      ## A project cost report for directors
+
+      A clean project cost report shows, for each major work item: budget, committed, actual, forecast at completion, variance and progress. Add the five largest variances and the corrective actions. A construction ERP such as [ConBase](/en/products/conbase) manages estimates, purchasing, subcontracts, stores and costs on one cost code structure, so this report is produced automatically rather than stitched together from spreadsheets.
+
+      ## Frequently asked questions
+
+      ### How does a bid estimate differ from an execution budget?
+
+      The bid estimate supports pricing. The execution budget is what the site is given to deliver, after methods are optimized and margin and contingency are set aside.
+
+      ### How often should we update the forecast at completion?
+
+      At least monthly, aligned with the measurement cycle. On large projects or volatile phases, update critical items more often.
+
+      ### Who owns project cost: the site team or accounting?
+
+      The site team controls and forecasts; accounting records costs completely and correctly. Both use the same cost codes and reconcile regularly.
+
+      ### Where should unit rates come from?
+
+      Combine reference norms under current regulations, real quotes from suppliers and subcontractors, and rate history from your own completed projects.
+
+      ## Next steps
+
+      Pick one live project and try to fill a five-column table: budget, committed, actual, forecast and variance for the main work items. If the data is hard to gather, your cost codes and processes need standardizing. To discuss project cost control, [book a consultation with xFlow AI](/en/consultation?product=conbase).
