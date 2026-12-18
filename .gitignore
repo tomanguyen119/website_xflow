@@ -21,3 +21,5 @@ appsettings.*.local.json
 # Tests
 frontend/test-results/
 frontend/playwright-report/
+__pycache__/
+*.pyc
