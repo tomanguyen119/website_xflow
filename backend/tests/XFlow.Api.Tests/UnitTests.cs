@@ -153,14 +153,26 @@ public class SeedContentTests
     }
 
     [Fact]
-    public void Demo_projects_are_flagged() =>
-        Assert.All(Items.Where(i => i.Type == "project"), p => Assert.True(p.Demo, $"Project {p.Key} must be flagged demo"));
+    public void Sample_projects_are_flagged_demo_and_published_case_studies_are_customer_stories()
+    {
+        foreach (var p in Items.Where(i => i.Type == "project"))
+        {
+            if (p.Key?.StartsWith("demo-") == true) Assert.True(p.Demo, $"Sample project {p.Key} must be flagged demo");
+            else
+            {
+                // Real case studies are only HrOnline customer stories rewritten from published sources (see backend/tools/customers).
+                Assert.False(p.Demo);
+                Assert.StartsWith("customer-", p.Key);
+                Assert.Equal("hronline", p.Related);
+            }
+        }
+    }
 }
 
 public class BlogContentTests
 {
     private static readonly string FrontendPublic = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", "..", "..", "frontend", "public"));
-    private static readonly List<SeedItem> Posts = Seeder.LoadContent().Where(i => i.Type == "post").ToList();
+    private static readonly List<SeedItem> Posts = Seeder.LoadContent().Where(i => i.Type is "post" or "project").ToList();
 
     [Fact]
     public void Every_post_cover_and_inline_image_exists_in_the_repository()
@@ -184,6 +196,26 @@ public class BlogContentTests
             Assert.InRange(t.SeoTitle!.Length, 30, 60);
             Assert.InRange(t.SeoDescription!.Length, 120, 160);
             Assert.InRange(PublicContentService.MarkdownFaq(t.Body).Count, 3, 6);
+        }
+    }
+
+    [Fact]
+    public void Customer_stories_have_seo_fields_cover_and_faq_in_both_languages()
+    {
+        var stories = Posts.Where(p => p.Key?.StartsWith("customer-") == true).ToList();
+        Assert.Equal(24, stories.Count);
+        Assert.Equal(stories.Count, stories.Select(s => s.Vi!.Slug).Distinct().Count());
+        foreach (var s in stories)
+        {
+            Assert.Equal($"/images/customers/{s.Key!["customer-".Length..]}.webp", s.Cover);
+            foreach (var t in new[] { s.Vi!, s.En! })
+            {
+                Assert.Contains("HrOnline", t.Title);
+                Assert.InRange(t.SeoTitle!.Length, 30, 60);
+                Assert.InRange(t.SeoDescription!.Length, 120, 160);
+                Assert.InRange(PublicContentService.MarkdownFaq(t.Body).Count, 3, 4);
+                Assert.Contains("https://hronline.vn/", t.Body);
+            }
         }
     }
 }

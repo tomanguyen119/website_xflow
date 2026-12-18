@@ -34,6 +34,7 @@ Thao tác khác:
 
 Dự án:
 - Đánh dấu **Demo** cho dự án minh họa. Dự án demo chỉ xem được qua **Xem trước** trong CMS. Website công khai và sitemap không hiển thị dự án demo.
+- Câu chuyện khách hàng HrOnline (khóa `customer-*`) là dự án thật đã được công bố trên hronline.vn. Ngành nghề nằm ở trường Phụ đề và hiển thị trên thẻ dự án. Nếu khách hàng yêu cầu gỡ, chuyển bài về Nháp hoặc xóa trong CMS; lần khởi động sau API sẽ không nạp lại.
 - **Chỉ nhập khách hàng thật khi đã có sự đồng ý của khách hàng.**
 
 ## Lead

@@ -1,4 +1,5 @@
-// Generates the images for blog articles seeded from backend/src/XFlow.Api/Seed/content/08-blog-*.yaml:
+// Generates the images for blog articles (Seed/content/07-08-*.yaml) and customer stories (09-customers-*.yaml).
+// Output folder follows the item's `cover` path (/images/blog/... or /images/customers/...):
 //   public/images/blog/<name>.webp        language-neutral cover (also used as Open Graph image), 1200x630
 //   public/images/blog/<name>-vi.webp     explanatory diagram rendered from the article's `figure` spec (VI)
 //   public/images/blog/<name>-en.webp     same diagram in English
@@ -21,9 +22,8 @@ const lucide = require('lucide-react')
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
 const seedDir = path.join(root, '..', 'backend', 'src', 'XFlow.Api', 'Seed', 'content')
-const outDir = path.join(root, 'public', 'images', 'blog')
+const publicDir = path.join(root, 'public')
 const tmpDir = path.join(os.tmpdir(), 'xflow-blog-images')
-mkdirSync(outDir, { recursive: true })
 rmSync(tmpDir, { recursive: true, force: true })
 mkdirSync(tmpDir, { recursive: true })
 
@@ -68,7 +68,7 @@ const logo = `<svg viewBox="0 0 236 60" width="150" height="38" xmlns="http://ww
   <text x="0" y="40" font-family="Montserrat" font-weight="800" font-style="italic" font-size="42" letter-spacing="-1.5" fill="#fff">xFlow<tspan dx="8" letter-spacing="-1" fill="url(#lg)">AI</tspan></text></svg>`
 
 function coverHtml(item) {
-  const th = THEMES[item.category] ?? THEMES['enterprise-technology']
+  const th = THEMES[item.theme ?? item.category] ?? THEMES['enterprise-technology']
   const r = rng(item.key)
   const W = 1200, H = 630, cx = 820 + (r() - 0.5) * 60, cy = 315 + (r() - 0.5) * 40
   const sats = th.icons.filter((n) => n !== item.coverIcon).sort(() => r() - 0.5).slice(0, 4)
@@ -103,7 +103,7 @@ function coverHtml(item) {
 }
 
 function figureHtml(fig, lang, item) {
-  const th = THEMES[item.category] ?? THEMES['enterprise-technology']
+  const th = THEMES[item.theme ?? item.category] ?? THEMES['enterprise-technology']
   const W = 1200
   const card = 'background:#fff;border:1px solid #E3E9F6;border-radius:22px;box-shadow:0 10px 30px rgba(11,61,145,.08)'
   let inner = ''
@@ -175,10 +175,10 @@ function figureHtml(fig, lang, item) {
 }
 
 const filter = process.argv[2]
-const items = readdirSync(seedDir).filter((f) => /^0[78]-.*\.yaml$/.test(f)).sort()
+const items = readdirSync(seedDir).filter((f) => /^0[789]-.*\.yaml$/.test(f)).sort()
   .flatMap((f) => yaml.load(readFileSync(path.join(seedDir, f), 'utf8')) ?? [])
-  .filter((it) => it?.type === 'post' && it.cover?.startsWith('/images/blog/') && it.coverIcon)
-  .map((it) => ({ ...it, key: it.key ?? `post-${it.en?.slug}`, name: path.basename(it.cover, '.webp') }))
+  .filter((it) => (it?.type === 'post' || it?.type === 'project') && /^\/images\/(blog|customers)\//.test(it.cover ?? '') && it.coverIcon)
+  .map((it) => ({ ...it, key: it.key ?? `post-${it.en?.slug}`, name: path.basename(it.cover, '.webp'), dir: path.dirname(it.cover).slice(1) }))
   .filter((it) => !filter || it.name.includes(filter))
 
 const browser = await chromium.launch(process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {})
@@ -186,6 +186,7 @@ const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, dev
 const render = async (body, file, selector) => {
   await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${fontCss} *{box-sizing:border-box} body{margin:0}</style></head><body>${body}</body></html>`, { waitUntil: 'load' })
   await page.evaluate(() => document.fonts.ready)
+  mkdirSync(path.dirname(path.join(tmpDir, file)), { recursive: true })
   const png = path.join(tmpDir, file.replace(/\.webp$/, '.png'))
   if (selector) await page.locator(selector).screenshot({ path: png })
   else await page.screenshot({ path: png, clip: { x: 0, y: 0, width: 1200, height: 630 } })
@@ -194,22 +195,23 @@ const render = async (body, file, selector) => {
 const pngs = []
 for (const it of items) {
   const name = it.name
-  pngs.push(await render(coverHtml(it), `${name}.webp`))
+  pngs.push(await render(coverHtml(it), `${it.dir}/${name}.webp`))
   for (const lang of ['vi', 'en']) {
     const fig = it[lang]?.figure
-    if (fig) pngs.push(await render(figureHtml(fig, lang, it), `${name}-${lang}.webp`, '#fig'))
+    if (fig) pngs.push(await render(figureHtml(fig, lang, it), `${it.dir}/${name}-${lang}.webp`, '#fig'))
   }
 }
 await browser.close()
 
-// PNG -> WebP (quality 82, best compression), written to public/images/blog
+// PNG -> WebP (quality 82, best compression), written to public/<same relative path>
 const py = `import sys, os
 from PIL import Image
-out = sys.argv[1]
-for p in sys.argv[2:]:
-    im = Image.open(p).convert('RGB')
-    im.save(os.path.join(out, os.path.basename(p)[:-4] + '.webp'), 'WEBP', quality=82, method=6)
+tmp, out = sys.argv[1], sys.argv[2]
+for p in sys.argv[3:]:
+    dst = os.path.join(out, os.path.relpath(p, tmp)[:-4] + '.webp')
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    Image.open(p).convert('RGB').save(dst, 'WEBP', quality=82, method=6)
 `
 writeFileSync(path.join(tmpDir, 'conv.py'), py)
-execFileSync('python3', [path.join(tmpDir, 'conv.py'), outDir, ...pngs], { stdio: 'inherit' })
-console.log(`Generated ${pngs.length} images for ${items.length} articles in ${path.relative(root, outDir)}`)
+execFileSync('python3', [path.join(tmpDir, 'conv.py'), tmpDir, publicDir, ...pngs], { stdio: 'inherit' })
+console.log(`Generated ${pngs.length} images for ${items.length} articles in ${path.relative(root, publicDir)}/images`)

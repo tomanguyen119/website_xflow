@@ -137,7 +137,28 @@ cd frontend && npm run blog-images           # sinh lại ảnh bìa và sơ đ�
 
 Quy tắc viết bài nằm trong `backend/tools/blog/WRITING_BRIEF.md`.
 
-## 6. Tài liệu khác
+## 6. Câu chuyện khách hàng HrOnline (case study)
+
+Có 24 câu chuyện khách hàng song ngữ VI/EN, biên tập lại theo chuẩn SEO từ mục "Khách hàng" của hronline.vn. Chúng được hiển thị dưới dạng Dự án tại `/vi/du-an/...` và `/en/projects/...`, đồng thời được liệt kê ở trang `/vi/du-an`.
+
+Nguyên tắc nội dung:
+- chỉ dùng dữ kiện có trong bài gốc, không thêm số liệu, kết quả hay trích dẫn;
+- cuối mỗi bài có link ghi nguồn tới bài gốc trên hronline.vn;
+- ảnh bìa và sơ đồ được tạo mới theo nhận diện xFlow AI, không dùng logo hay ảnh của khách hàng.
+
+Nơi lưu:
+- danh sách: `backend/tools/customers/stories.tsv`;
+- nội dung: `backend/src/XFlow.Api/Seed/content/09-customers-*.yaml`;
+- ảnh WebP: `frontend/public/images/customers/`.
+
+```bash
+python3 backend/tools/customers/check_customers.py   # kiểm tra SEO, link, ghi nguồn, không số liệu/trích dẫn tự tạo
+cd frontend && npm run blog-images                    # sinh ảnh cho cả blog và câu chuyện khách hàng
+```
+
+Quy tắc viết nằm trong `backend/tools/customers/WRITING_BRIEF.md`. Trước khi xuất bản, nên xác nhận khách hàng vẫn đồng ý cho công bố.
+
+## 7. Tài liệu khác
 
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): Docker, Nginx, IIS, cập nhật phiên bản.
 - [docs/SECURITY.md](docs/SECURITY.md): các biện pháp bảo mật, sao lưu và khôi phục.

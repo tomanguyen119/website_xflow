@@ -1,0 +1,1034 @@
+- type: project
+  key: customer-pv-coating
+  sort: 216
+  demo: false
+  icon: factory
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-25"
+  source: https://hronline.vn/so-hoa-doanh-nghiep-quan-ly-nhan-su-dua-tren-nen-tang-cong-nghe-moi
+  cover: /images/customers/pv-coating.webp
+  coverIcon: Factory
+  vi:
+    slug: pv-coating-so-hoa-quan-ly-nhan-su-hronline
+    title: "PVCOATING triển khai HrOnline: số hóa quản lý nhân sự trong ngành bọc ống dầu khí"
+    subtitle: "Dầu khí (bọc ống)"
+    seoTitle: "PVCOATING số hóa quản lý nhân sự với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 của PVCOATING, đơn vị bọc ống dầu khí thuộc PV Gas, khi chuyển công tác nhân sự từ giấy tờ thủ công sang phần mềm HrOnline."
+    summary: "Theo câu chuyện được chia sẻ năm 2020, PVCOATING – thành viên của PV Gas – áp dụng HrOnline để số hóa quản lý nhân sự và công việc, thay cho cách làm nhiều giấy tờ, hồ sơ, đơn từ."
+    tags: "PVCOATING, quản lý nhân sự, số hóa doanh nghiệp, dầu khí, HrOnline"
+    figure:
+      type: compare
+      title: "PVCOATING: công tác nhân sự trước và sau khi áp dụng HrOnline"
+      alt: "Sơ đồ so sánh công tác nhân sự tại PVCOATING khi dựa vào giấy tờ và khi thực hiện trên phần mềm HrOnline, theo câu chuyện năm 2020"
+      caption: "Tóm tắt theo câu chuyện được chia sẻ năm 2020; không phải số liệu đo lường."
+      left:
+        title: "Cách làm truyền thống"
+        points:
+          - "Nhiều giấy tờ, hồ sơ, đơn từ phức tạp"
+          - "Tốn thời gian và công sức xử lý"
+          - "Quản lý nhân sự theo cách thủ công"
+      right:
+        title: "Trên phần mềm HrOnline"
+        points:
+          - "Công tác nhân sự thực hiện qua phần mềm"
+          - "Quản lý công việc tập trung một nơi"
+          - "Doanh nghiệp được ghi nhận là hiệu quả hơn"
+    body: |
+      Công ty Cổ phần Bọc ống Dầu khí Việt Nam (PVCOATING) là đơn vị thành viên của Tổng Công ty Khí Việt Nam (PV Gas), trực thuộc Tập đoàn Dầu khí Quốc gia Việt Nam (PVN), chuyên cung cấp dịch vụ bọc ống và kiểm tra thử nghiệm vật liệu cho ngành dầu khí. Theo câu chuyện được chia sẻ năm 2020, PVCOATING đã tìm hiểu và áp dụng [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) để số hóa quản lý nhân sự và quản lý công việc, thay cho cách vận hành dựa nhiều vào giấy tờ, hồ sơ và đơn từ.
+
+      Bài viết dưới đây tóm tắt hồ sơ doanh nghiệp, những khó khăn được nêu trong câu chuyện gốc, cách HrOnline được dùng và một số gợi ý chung cho các doanh nghiệp sản xuất, kỹ thuật đang cân nhắc số hóa công tác nhân sự.
+
+      ![Sơ đồ so sánh công tác nhân sự tại PVCOATING trước và sau khi áp dụng phần mềm HrOnline](/images/customers/pv-coating-vi.webp)
+
+      ## Về PVCOATING
+
+      Theo bài viết gốc, PVCOATING có quá trình hình thành như sau:
+
+      - Ngày 31/08/2007: công ty được PVN thành lập.
+      - Ngày 24/06/2009: tại Đại hội đồng cổ đông thường niên, công ty trở thành đơn vị thành viên của PV Gas với tên Công ty Cổ phần Đầu tư & Xây lắp Khí (PVID).
+      - Ngày 18/04/2013: Đại hội đồng cổ đông thông qua việc đổi tên thành Công ty Cổ phần Bọc ống Dầu khí Việt Nam (PVCOATING).
+
+      Trụ sở chính đặt tại Đường số 2B, khu công nghiệp Phú Mỹ I, thị trấn Phú Mỹ, huyện Tân Thành, tỉnh Bà Rịa - Vũng Tàu (theo địa danh nêu trong bài năm 2020). Nhà máy bọc ống có tổng vốn đầu tư khoảng 30 triệu USD, được xây dựng từ tháng 8/2009 trên diện tích 70.000 m2 tại khu công nghiệp Phú Mỹ 1, đưa vào vận hành từ đầu tháng 6/2010. Nhà máy sử dụng công nghệ và thiết bị bọc ống do nhà thầu Bauhuis International B.V. (Hà Lan) cung cấp, với công suất tối đa 500 km ống bọc mỗi năm. Bài viết cho biết đến thời điểm đó, nhà máy đã thực hiện dịch vụ bọc ống cho hơn 30 dự án của các chủ đầu tư trong và ngoài nước, với tổng chiều dài ống bọc khoảng 600 km.
+
+      Hệ thống quản lý An toàn – Chất lượng – Môi trường của công ty được tổ chức DNV công nhận phù hợp các tiêu chuẩn ISO 9001:2008, ISO 14001:2004 và OHSAS 18001:2007. Các dịch vụ chính gồm:
+
+      - Bọc chống ăn mòn (FBE/3LPE/3LPP) và bọc bê tông gia trọng (CWC).
+      - Bọc bảo ôn Polyurethane Foam (PUF) và Multilayer Polypropylene (MLPP).
+      - Bọc chống ăn mòn và bảo ôn cho fittings & bends, bọc mối nối (field joint coating), bọc bằng phương pháp quấn.
+      - Kiểm tra và thử nghiệm vật liệu – sản phẩm bọc ống.
+
+      Danh sách dự án trong bài gồm bọc ống và bend cho dự án Nam Côn Sơn 2 – giai đoạn 1, bọc mối nối cho Nhà máy Lọc hóa dầu Nghi Sơn và dự án Sư Tử Nâu, cùng một số dự án EPC đường ống phân phối khí cho các khu công nghiệp.
+
+      ## Thách thức trong quản lý nhân sự
+
+      Câu chuyện gốc nêu hai khó khăn chính của PVCOATING trước khi số hóa:
+
+      - Doanh nghiệp phải vận hành nhiều giấy tờ, hồ sơ, đơn từ phức tạp, vừa tốn thời gian vừa tốn công sức.
+      - Việc quản lý nhân sự diễn ra theo cách thức truyền thống, được mô tả là thiếu thuận lợi và chưa hiệu quả.
+
+      Đây là tình trạng khá phổ biến ở các doanh nghiệp kỹ thuật vận hành nhà máy: hồ sơ người lao động, đơn nghỉ phép, đề xuất và các biểu mẫu nội bộ thường đi qua nhiều cấp ký duyệt bằng giấy, khiến bộ phận nhân sự mất nhiều thời gian tổng hợp và tra cứu.
+
+      ## Giải pháp HrOnline tại PVCOATING
+
+      Theo câu chuyện, PVCOATING đã sớm tìm hiểu và áp dụng HrOnline vào quản lý công việc và các vấn đề liên quan đến nhân sự tại công ty, với mục tiêu thực hiện các công tác này trên phần mềm thay vì trên giấy. Bài viết gốc không liệt kê chi tiết từng phân hệ được sử dụng; bảng dưới đây chỉ là gợi ý chung về các phân hệ HrOnline thường phù hợp với những nhu cầu được nêu.
+
+      | Bài toán nêu trong câu chuyện | Phân hệ HrOnline thường dùng |
+      |---|---|
+      | Hồ sơ nhân sự lưu bằng giấy | Hồ sơ nhân viên, sơ đồ tổ chức |
+      | Đơn từ, đề xuất phải ký tay | Quản lý nghỉ phép, cổng tự phục vụ cho nhân viên |
+      | Tổng hợp công và lương thủ công | Chấm công, tính lương, bảo hiểm và thuế TNCN |
+      | Khó theo dõi tình hình nhân sự | Báo cáo nhân sự |
+
+      ## Giá trị ghi nhận
+
+      Trong bài viết, Chủ tịch HĐQT PVCOATING chia sẻ rằng việc áp dụng các tính năng từ phần mềm giúp công ty hoàn tất các vấn đề nhân sự và quản lý công việc hiệu quả hơn, các công việc đều được thực hiện qua phần mềm và hướng tới số hóa công tác doanh nghiệp. Câu chuyện không đưa ra số liệu đo lường riêng cho phần nhân sự, vì vậy chúng tôi chỉ ghi nhận đánh giá định tính này.
+
+      ## Bài học cho doanh nghiệp sản xuất, kỹ thuật
+
+      - Bắt đầu từ các quy trình nhiều giấy tờ nhất, như đơn nghỉ phép hay đề xuất, vì đây là nơi số hóa thấy rõ tác dụng sớm.
+      - Chuẩn hóa dữ liệu hồ sơ nhân viên trước khi chuyển lên phần mềm để tránh mang lỗi cũ sang hệ thống mới.
+      - Kết nối chấm công với tính lương để giảm thao tác tổng hợp thủ công cuối tháng; tham khảo thêm bài [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+      - Lập lộ trình theo từng giai đoạn, xem gợi ý trong bài [lộ trình số hóa quản trị nhân sự](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su).
+
+      Các doanh nghiệp cùng nhóm có thể tham khảo thêm trang [giải pháp cho ngành sản xuất](/vi/nganh-nghe/san-xuat).
+
+      ## Câu hỏi thường gặp
+
+      ### PVCOATING là doanh nghiệp nào?
+      Đó là Công ty Cổ phần Bọc ống Dầu khí Việt Nam, đơn vị thành viên của PV Gas, cung cấp dịch vụ bọc ống và kiểm tra thử nghiệm vật liệu cho ngành dầu khí.
+
+      ### PVCOATING dùng HrOnline cho việc gì?
+      Theo câu chuyện năm 2020, công ty dùng HrOnline để quản lý công việc và các vấn đề liên quan đến nhân sự, thay cho cách làm nhiều giấy tờ.
+
+      ### Doanh nghiệp sản xuất nên số hóa phần nào trước?
+      Thông thường nên bắt đầu với hồ sơ nhân viên, đơn từ và chấm công, sau đó mở rộng sang tính lương, đánh giá và báo cáo.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn cũng đang xử lý nhiều hồ sơ, đơn từ nhân sự bằng giấy, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi về quy trình phù hợp.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/so-hoa-doanh-nghiep-quan-ly-nhan-su-dua-tren-nen-tang-cong-nghe-moi); nội dung đã được biên tập lại.*
+  en:
+    slug: pv-coating-hr-digitalization-hronline
+    title: "PVCOATING adopts HrOnline to digitalize HR management in oil and gas pipe coating"
+    subtitle: "Oil and gas (pipe coating)"
+    seoTitle: "PVCOATING digitalizes HR management with HrOnline"
+    seoDescription: "How PVCOATING, a PV Gas member company in oil and gas pipe coating, moved HR work from paper forms to HrOnline, in a customer story shared in 2020."
+    summary: "In a story shared in 2020, PVCOATING, a member company of PV Gas, adopted HrOnline to run HR and work management in software instead of piles of paper records and request forms."
+    tags: "PVCOATING, HR management, digital transformation, oil and gas, HrOnline"
+    figure:
+      type: compare
+      title: "PVCOATING: HR work before and after HrOnline"
+      alt: "Comparison diagram of HR work at PVCOATING when it relied on paper and after it moved to HrOnline, based on a story shared in 2020"
+      caption: "Summary based on the story shared in 2020; not measured results."
+      left:
+        title: "Traditional approach"
+        points:
+          - "Many complex papers, records and request forms"
+          - "Time and effort spent on handling them"
+          - "HR managed the traditional, manual way"
+      right:
+        title: "On HrOnline"
+        points:
+          - "HR tasks handled through the software"
+          - "Work management in one place"
+          - "Described as more efficient by the company"
+    body: |
+      Vietnam Oil and Gas Pipe Coating Joint Stock Company (PVCOATING) is a member company of Vietnam Gas Corporation (PV Gas), part of the Vietnam National Oil and Gas Group (PVN). It provides pipe coating and coating material testing services for the oil and gas industry. In a story shared in 2020, PVCOATING explained that it had adopted [HrOnline HR management software](/en/products/hronline) to digitalize HR and work management, replacing a way of working that depended heavily on paper records and request forms.
+
+      This case study summarizes the company profile, the challenges described in the original story, how HrOnline was used, and some general lessons for manufacturing and engineering companies.
+
+      ![Comparison diagram of HR work at PVCOATING before and after adopting HrOnline](/images/customers/pv-coating-en.webp)
+
+      ## About PVCOATING
+
+      The original story outlines the company's history:
+
+      - 31 August 2007: the company was established by PVN.
+      - 24 June 2009: at its annual general meeting, it became a member company of PV Gas under the name Gas Investment and Construction JSC (PVID).
+      - 18 April 2013: shareholders approved the new name, PVCOATING.
+
+      The head office is in Phu My I Industrial Park, Tan Thanh district, Ba Ria - Vung Tau province (as named in the 2020 article). The pipe coating plant represents an investment of about USD 30 million, was built from August 2009 on a 70,000 m2 site in the same industrial park, and started operating in early June 2010. It uses coating technology and equipment supplied by Bauhuis International B.V. of the Netherlands, with a maximum capacity of 500 km of coated pipe per year. The article states that, by then, the plant had coated pipe for more than 30 projects for domestic and international owners, about 600 km in total.
+
+      The company's safety, quality and environment management system was certified by DNV against ISO 9001:2008, ISO 14001:2004 and OHSAS 18001:2007. Its main services include:
+
+      - Anti-corrosion coating (FBE/3LPE/3LPP) and concrete weight coating (CWC).
+      - Thermal insulation coating with polyurethane foam (PUF) and multilayer polypropylene (MLPP).
+      - Coating for fittings and bends, field joint coating, and wrapping coating.
+      - Testing of coating materials and coated products.
+
+      Projects listed in the article include pipe and bend coating for Nam Con Son 2 (phase 1), field joint coating for the Nghi Son refinery and the Su Tu Nau project, and several EPC gas distribution pipelines for industrial parks.
+
+      ## The challenge
+
+      The story describes two main problems before the company digitalized HR:
+
+      - Staff had to process a large volume of complex papers, records and request forms, which took time and effort.
+      - HR was managed in the traditional way, which the story describes as cumbersome and ineffective.
+
+      This is common in engineering and plant-based businesses. Employee files, leave requests and internal forms often pass through several paper approval steps, so the HR team spends much of its time compiling and searching documents.
+
+      ## The HrOnline solution
+
+      The story says PVCOATING looked into HrOnline early and applied it to work management and all HR-related matters, so that this work would run in software rather than on paper. The article does not list the specific modules used. The table below is general guidance on which HrOnline modules usually address the needs described, not a record of the company's configuration.
+
+      | Need described in the story | HrOnline module typically used |
+      |---|---|
+      | Paper employee files | Employee records, org chart |
+      | Hand-signed requests | Leave management, employee self-service |
+      | Manual time and pay compilation | Attendance, payroll, social insurance and PIT |
+      | Limited visibility of HR data | HR reports |
+
+      ## Reported value
+
+      In the article, the chairman of PVCOATING's board said that using the software's features helped the company complete HR matters and manage work more efficiently, with everything done through the software as part of digitalizing the business. The story gives no separate measurements for HR, so we only report this qualitative assessment.
+
+      ## Lessons for manufacturing and engineering companies
+
+      - Start with the most paper-heavy processes, such as leave and other requests, where the benefit of going digital shows early.
+      - Clean up employee master data before migration so old errors do not move into the new system.
+      - Link attendance to payroll to reduce manual month-end work; see our guide to [payroll automation](/en/insights/payroll-automation).
+      - Plan the rollout in phases; the [HR digitalization roadmap](/en/insights/hr-digitalization-roadmap) offers a framework.
+
+      More resources for similar companies are on our [manufacturing industry page](/en/industries/manufacturing).
+
+      ## Frequently asked questions
+
+      ### What does PVCOATING do?
+      It is Vietnam Oil and Gas Pipe Coating JSC, a PV Gas member company providing pipe coating and coating material testing for the oil and gas industry.
+
+      ### What did PVCOATING use HrOnline for?
+      In the story shared in 2020, the company used HrOnline for work management and HR-related matters instead of paper-based processes.
+
+      ### Where should a manufacturer start with HR digitalization?
+      Usually with employee records, requests and attendance, then payroll, performance reviews and reporting.
+
+      ## Next steps
+
+      If your company still handles HR records and requests on paper, [book an HrOnline consultation](/en/consultation?product=hronline) to discuss a suitable process.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/so-hoa-doanh-nghiep-quan-ly-nhan-su-dua-tren-nen-tang-cong-nghe-moi) (in Vietnamese).*
+- type: project
+  key: customer-cuong-thinh
+  sort: 217
+  demo: false
+  icon: home
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-25"
+  source: https://hronline.vn/bat-dong-san-cuong-thinh-va-con-duong-di-den-thanh-cong
+  cover: /images/customers/cuong-thinh.webp
+  coverIcon: Home
+  vi:
+    slug: cuong-thinh-bat-dong-san-quan-ly-nhan-su-hronline
+    title: "Cường Thịnh Corp triển khai HrOnline: đồng bộ quản lý nhân sự bất động sản"
+    subtitle: "Bất động sản"
+    seoTitle: "Cường Thịnh Corp quản lý nhân sự với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 của Cường Thịnh Corp: chấm công GPS, tính lương, KPI và quản lý giỏ hàng, giữ chỗ bất động sản trên phần mềm HrOnline."
+    summary: "Theo câu chuyện được chia sẻ năm 2020, Cường Thịnh Corp đưa công tác nhân sự tại các chi nhánh lên HrOnline, dùng chấm công GPS, tính lương, KPI và quản lý giỏ hàng, giữ chỗ."
+    tags: "Cường Thịnh Corp, bất động sản, chấm công GPS, quản lý KPI, HrOnline"
+    figure:
+      type: layers
+      title: "Các nhóm tính năng HrOnline được nhắc đến tại Cường Thịnh Corp"
+      alt: "Sơ đồ các lớp tính năng HrOnline mà Cường Thịnh Corp nhắc đến: giỏ hàng và giữ chỗ, chấm công GPS, tính lương, KPI và báo cáo"
+      caption: "Tổng hợp từ câu chuyện được chia sẻ năm 2020; gói Enterprise được đăng ký còn gồm nhiều tính năng khác."
+      items:
+        - { title: "Giỏ hàng và giữ chỗ", text: "Quản lý giỏ hàng và giữ chỗ sản phẩm bất động sản" }
+        - { title: "Chấm công GPS", text: "Nhân viên chấm công trên smartphone khi đi thị trường" }
+        - { title: "Tổng hợp công, tính lương", text: "Tự động tổng hợp công và tính lương" }
+        - { title: "Quản lý KPI", text: "Theo dõi và đánh giá chỉ tiêu KPI của nhân viên" }
+        - { title: "Báo cáo", text: "Xuất báo cáo làm cơ sở cho các quyết định quản lý" }
+    body: |
+      Cường Thịnh Corp là doanh nghiệp hoạt động trong lĩnh vực đầu tư và phân phối dự án bất động sản, được thành lập ngày 07/05/2016. Theo câu chuyện được chia sẻ năm 2020, doanh nghiệp đã đăng ký sử dụng [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) để đồng bộ công tác nhân sự tại công ty và các chi nhánh, đồng thời dùng các tính năng chấm công định vị GPS, tính lương, quản lý KPI và quản lý giỏ hàng, giữ chỗ sản phẩm bất động sản.
+
+      Bài viết dưới đây tóm tắt những thông tin được nêu trong câu chuyện gốc và bổ sung một số gợi ý chung cho doanh nghiệp bất động sản có đội ngũ kinh doanh thường xuyên làm việc bên ngoài.
+
+      ![Sơ đồ các nhóm tính năng HrOnline được Cường Thịnh Corp nhắc đến trong câu chuyện năm 2020](/images/customers/cuong-thinh-vi.webp)
+
+      ## Về Cường Thịnh Corp
+
+      Theo bài viết gốc, Cường Thịnh Corp được thành lập ngày 07/05/2016 với đội ngũ nhân viên có kinh nghiệm trong lĩnh vực bất động sản và từng bước tạo dựng uy tín, đặc biệt tại thị trường phía Nam. Đến năm 2020, doanh nghiệp đã mở rộng với:
+
+      - 03 công ty thành viên hoạt động ở các lĩnh vực khác nhau trong chuỗi cung ứng bất động sản.
+      - Hệ thống khối kinh doanh, khối văn phòng và sàn kinh doanh.
+      - Trọng tâm hoạt động là đầu tư và phân phối dự án bất động sản.
+
+      Bài viết cũng cho biết qua việc tìm hiểu ý kiến khách hàng, doanh nghiệp nhận thấy ngoài giá cả, khả năng sinh lời và vị trí, khách hàng rất quan tâm đến việc giữ chỗ bất động sản và cách quản lý giỏ hàng sản phẩm.
+
+      ## Thách thức trong quản lý nhân sự
+
+      Câu chuyện nêu các khó khăn sau:
+
+      - Do đặc thù công việc, nhân viên phải đi thị trường, gặp khách hàng và tham gia nhiều sự kiện, nên việc quản lý nhân viên rất khó khăn.
+      - Việc tính lương cho nhân viên thường xuyên bị sai.
+      - Doanh nghiệp cần quản lý giỏ hàng và giữ chỗ sản phẩm một cách chi tiết để tạo niềm tin với khách hàng, điều khó làm tốt nếu chỉ dùng cách truyền thống.
+      - Công tác nhân sự giữa công ty và các chi nhánh cần được đồng bộ.
+
+      Với đội ngũ kinh doanh bất động sản, giờ làm việc thường linh hoạt và gắn với lịch hẹn khách hàng, nên chấm công bằng máy cố định tại văn phòng thường không phản ánh đúng thời gian làm việc thực tế. Đây là lý do nhiều doanh nghiệp trong ngành tìm đến chấm công trên thiết bị di động.
+
+      ## Giải pháp HrOnline tại Cường Thịnh Corp
+
+      Theo câu chuyện, Trưởng phòng nhân sự của Cường Thịnh Corp tình cờ đọc một bài viết về giải pháp quản lý nhân sự dành cho ngành bất động sản của HrOnline và nhận thấy các tính năng phù hợp với nhu cầu của doanh nghiệp. Sau khi trao đổi với ban lãnh đạo và được phê duyệt, giám đốc Cường Thịnh Corp đã thống nhất ký hợp đồng sử dụng gói Enterprise đầy đủ tính năng.
+
+      Bài viết liệt kê các tính năng trong gói này, trong đó có quản lý giỏ hàng, giữ chỗ sản phẩm, quản lý nhân sự, hợp đồng lao động, bảo hiểm, đơn từ, chấm công, tính lương, đánh giá, tuyển dụng, công việc, tài liệu, truyền thông nội bộ, cùng ứng dụng di động và web.
+
+      | Bài toán | Tính năng HrOnline được nhắc đến |
+      |---|---|
+      | Nhân viên đi thị trường, khó quản lý | Chấm công định vị GPS trên smartphone |
+      | Tính lương hay sai | Tự động tổng hợp công và tính lương |
+      | Tạo niềm tin với khách hàng | Quản lý giỏ hàng, giữ chỗ sản phẩm |
+      | Tạo động lực cho nhân viên kinh doanh | Quản lý và đánh giá KPI |
+      | Ra quyết định quản lý | Xuất báo cáo |
+
+      ## Giá trị ghi nhận
+
+      Theo chia sẻ từ phía Cường Thịnh Corp trong câu chuyện:
+
+      - Công tác nhân sự tại các chi nhánh trở nên đồng bộ, được thực hiện trên cùng một phần mềm.
+      - Việc quản lý nhân viên chi tiết và chính xác hơn so với trước đây.
+      - Nhân viên có thể chấm công mọi lúc, mọi nơi trên smartphone nhờ định vị GPS; công được tổng hợp và lương được tính nhanh chóng.
+      - Báo cáo từ phần mềm được dùng làm căn cứ cho các quyết định quan trọng.
+
+      Doanh nghiệp đánh giá cao nhất ba tính năng: quản lý giỏ hàng, giữ chỗ sản phẩm và quản lý KPI. Theo chia sẻ, giỏ hàng và giữ chỗ là cơ sở để khách hàng tin tưởng lựa chọn sản phẩm, còn việc đánh giá KPI chính xác là động lực để nhân viên kinh doanh tự tin đạt chỉ tiêu.
+
+      ## Bài học cho doanh nghiệp bất động sản
+
+      - Với đội ngũ làm việc ngoài văn phòng, nên chọn hình thức chấm công di động có xác thực vị trí thay vì chỉ dùng máy chấm công cố định.
+      - Liên kết dữ liệu chấm công với tính lương để giảm sai sót do nhập liệu thủ công.
+      - Xây dựng bộ KPI rõ ràng, minh bạch cho nhân viên kinh doanh; xem thêm [quy trình đánh giá hiệu suất định kỳ](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat).
+      - Khi có nhiều chi nhánh, đưa toàn bộ dữ liệu nhân sự về một hệ thống để thống nhất cách quản lý.
+
+      Tham khảo thêm các giải pháp tại trang [ngành bất động sản](/vi/nganh-nghe/bat-dong-san).
+
+      ## Câu hỏi thường gặp
+
+      ### Cường Thịnh Corp hoạt động trong lĩnh vực nào?
+      Doanh nghiệp hoạt động trong lĩnh vực đầu tư và phân phối dự án bất động sản, thành lập ngày 07/05/2016 và có 03 công ty thành viên theo bài viết năm 2020.
+
+      ### Chấm công GPS giúp gì cho nhân viên kinh doanh bất động sản?
+      Nhân viên có thể chấm công trên smartphone tại nơi gặp khách hàng, dữ liệu được ghi nhận kèm vị trí và chuyển thẳng sang bảng công.
+
+      ### Cường Thịnh Corp dùng gói HrOnline nào?
+      Theo câu chuyện, doanh nghiệp ký hợp đồng sử dụng gói Enterprise đầy đủ tính năng.
+
+      ## Bước tiếp theo
+
+      Doanh nghiệp bất động sản muốn đồng bộ chấm công, tính lương và KPI cho đội ngũ kinh doanh có thể [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/bat-dong-san-cuong-thinh-va-con-duong-di-den-thanh-cong); nội dung đã được biên tập lại.*
+  en:
+    slug: cuong-thinh-real-estate-hr-management-hronline
+    title: "Cuong Thinh Corp adopts HrOnline to unify HR management across its real estate branches"
+    subtitle: "Real estate"
+    seoTitle: "Cuong Thinh Corp manages real estate HR with HrOnline"
+    seoDescription: "In a story shared in 2020, Cuong Thinh Corp moved HR to HrOnline, using GPS attendance, payroll, KPI and property inventory and reservation tools."
+    summary: "In a story shared in 2020, Vietnamese real estate firm Cuong Thinh Corp put HR for its branches on HrOnline, using GPS attendance, payroll, KPI tracking and property inventory and reservation features."
+    tags: "Cuong Thinh Corp, real estate, GPS attendance, KPI management, HrOnline"
+    figure:
+      type: layers
+      title: "HrOnline features highlighted by Cuong Thinh Corp"
+      alt: "Layered diagram of the HrOnline features Cuong Thinh Corp highlighted: inventory and reservations, GPS attendance, payroll, KPI tracking and reports"
+      caption: "Compiled from the story shared in 2020; the Enterprise plan the company signed up for included many other features."
+      items:
+        - { title: "Inventory and reservations", text: "Managing the property inventory and unit reservations" }
+        - { title: "GPS attendance", text: "Staff clock in on smartphones while out in the field" }
+        - { title: "Timesheets and payroll", text: "Automatic timesheet consolidation and pay calculation" }
+        - { title: "KPI management", text: "Tracking and evaluating sales staff KPIs" }
+        - { title: "Reports", text: "Reports used as a basis for management decisions" }
+    body: |
+      Cuong Thinh Corp is a Vietnamese real estate company focused on investing in and distributing property projects, founded on 7 May 2016. In a story shared in 2020, the company described how it signed up for [HrOnline HR management software](/en/products/hronline) to unify HR work across the company and its branches, using GPS-based attendance, payroll, KPI management and tools for managing the property inventory and unit reservations.
+
+      This case study summarizes what the original story says and adds general guidance for real estate businesses whose sales teams spend much of their time outside the office.
+
+      ![Layered diagram of the HrOnline features highlighted by Cuong Thinh Corp in its 2020 story](/images/customers/cuong-thinh-en.webp)
+
+      ## About Cuong Thinh Corp
+
+      The original story says Cuong Thinh Corp was founded on 7 May 2016 by a team experienced in real estate and gradually built a reputation, particularly in the southern Vietnamese market. By 2020 it had grown to include:
+
+      - Three member companies working in different parts of the real estate supply chain.
+      - A sales division, an office division and a property trading floor.
+      - A core focus on investing in and distributing real estate projects.
+
+      The story also notes that, from listening to its customers, the company learned that besides price, expected returns and location, buyers cared a great deal about how units are reserved and how the available inventory is managed.
+
+      ## The challenge
+
+      The story describes these problems:
+
+      - Sales staff spend much of their time in the field, meeting customers and attending events, which made managing them difficult.
+      - Payroll calculations were frequently wrong.
+      - The company needed detailed management of its property inventory and reservations to earn customer trust, which is hard to do well with traditional methods.
+      - HR work across the company and its branches needed to be consistent.
+
+      In real estate sales, working hours are often flexible and driven by client appointments, so a fixed time clock at the office rarely reflects actual working time. That is why many firms in the sector look at mobile attendance.
+
+      ## The HrOnline solution
+
+      The story says Cuong Thinh Corp's head of HR came across an article about HrOnline's HR solution for real estate companies and found that its features matched what the business needed. After he discussed it with management and received approval, the company director signed a contract for the full-featured Enterprise plan.
+
+      The article lists the features in that plan, including inventory management, unit reservations, employee records, labor contracts, insurance, requests, attendance, payroll, performance reviews, recruitment, task management, documents, internal communication, and mobile and web apps.
+
+      | Need | HrOnline feature mentioned |
+      |---|---|
+      | Field staff are hard to manage | GPS attendance on smartphones |
+      | Frequent payroll errors | Automatic timesheets and payroll |
+      | Earning customer trust | Inventory and reservation management |
+      | Motivating sales staff | KPI tracking and evaluation |
+      | Management decisions | Exportable reports |
+
+      ## Reported value
+
+      As shared by Cuong Thinh Corp in the story:
+
+      - HR work at its branches became consistent, running on a single software platform.
+      - Employee management became more detailed and accurate than before.
+      - Staff could clock in anytime and anywhere on their smartphones using GPS, and timesheets and pay were compiled quickly.
+      - Reports from the software served as a basis for important decisions.
+
+      The company valued three features most: inventory management, unit reservations and KPI management. In its view, inventory and reservations give customers confidence to choose its products, while accurate KPI evaluation motivates sales staff to reach their targets.
+
+      ## Lessons for real estate companies
+
+      - For teams that work outside the office, choose mobile attendance with location verification rather than relying only on a fixed time clock.
+      - Feed attendance data directly into payroll to cut errors from manual data entry.
+      - Define clear, transparent KPIs for sales staff; see our guide to a [transparent performance review process](/en/insights/performance-review-process).
+      - With several branches, bring all HR data into one system so every unit follows the same rules.
+
+      Explore more on our [real estate industry page](/en/industries/real-estate).
+
+      ## Frequently asked questions
+
+      ### What does Cuong Thinh Corp do?
+      It invests in and distributes real estate projects. It was founded on 7 May 2016 and had three member companies at the time of the 2020 story.
+
+      ### How does GPS attendance help real estate sales staff?
+      Staff can clock in on a smartphone wherever they meet clients; the record includes the location and flows straight into the timesheet.
+
+      ### Which HrOnline plan did Cuong Thinh Corp choose?
+      The story says the company signed up for the full-featured Enterprise plan.
+
+      ## Next steps
+
+      Real estate companies that want consistent attendance, payroll and KPI tracking for their sales teams can [book an HrOnline consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/bat-dong-san-cuong-thinh-va-con-duong-di-den-thanh-cong) (in Vietnamese).*
+- type: project
+  key: customer-phu-quoc-tours
+  sort: 218
+  demo: false
+  icon: map
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-25"
+  source: https://hronline.vn/bi-quyet-giup-phu-quoc-tours-dat-top-cac-cong-ty-du-lich-co-dich-vu-tot-nhat-viet-nam
+  cover: /images/customers/phu-quoc-tours.webp
+  coverIcon: Map
+  vi:
+    slug: phu-quoc-tours-quan-ly-nhan-su-hronline
+    title: "Phú Quốc Tours ứng dụng HrOnline: quản lý nhân sự và công việc cho doanh nghiệp du lịch"
+    subtitle: "Du lịch"
+    seoTitle: "Phú Quốc Tours quản lý nhân sự với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 của Phú Quốc Tours: đối mặt cạnh tranh và nhân sự nghỉ việc, doanh nghiệp du lịch áp dụng HrOnline để quản lý nhân sự, công việc."
+    summary: "Theo câu chuyện được chia sẻ năm 2020, Phú Quốc Tours áp dụng HrOnline để quản lý nhân sự và công việc trong bối cảnh cạnh tranh gay gắt và nhân sự rời bỏ doanh nghiệp."
+    tags: "Phú Quốc Tours, du lịch, quản lý nhân sự, quản lý công việc, HrOnline"
+    figure:
+      type: steps
+      title: "Hành trình của Phú Quốc Tours với HrOnline"
+      alt: "Sơ đồ các bước Phú Quốc Tours đi từ khó khăn nhân sự đến áp dụng HrOnline và những thay đổi được ghi nhận, theo câu chuyện năm 2020"
+      caption: "Tóm tắt theo câu chuyện được chia sẻ năm 2020; không phải số liệu đo lường."
+      items:
+        - { title: "Cạnh tranh gay gắt", text: "Nhiều doanh nghiệp du lịch ra đời, cạnh tranh về khách hàng" }
+        - { title: "Nhân sự rời đi", text: "Nhân viên rời doanh nghiệp để tìm nơi làm việc mới" }
+        - { title: "Tìm giải pháp", text: "Tìm cách gỡ bài toán nhân sự và quản lý tour hiệu quả" }
+        - { title: "Áp dụng HrOnline", text: "Quản lý hệ thống, nhân sự và công việc trên phần mềm" }
+        - { title: "Thay đổi ghi nhận", text: "Công tác nhân sự nhanh hơn, khách được hỗ trợ tận tâm hơn" }
+    body: |
+      Phú Quốc Tours là doanh nghiệp kinh doanh tour du lịch Phú Quốc, từ tour trọn gói nhiều ngày đến các tour biển và tour bộ hằng ngày. Theo câu chuyện được chia sẻ năm 2020, trước sức ép cạnh tranh và tình trạng nhân sự rời bỏ doanh nghiệp, Phú Quốc Tours đã tìm đến [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) để quản lý hệ thống, nhân sự và công việc.
+
+      Bài viết dưới đây tóm tắt những gì câu chuyện gốc nêu về doanh nghiệp, bài toán nhân sự và các thay đổi được ghi nhận, kèm một số gợi ý chung cho doanh nghiệp lữ hành.
+
+      ![Sơ đồ hành trình của Phú Quốc Tours từ khó khăn nhân sự đến áp dụng HrOnline](/images/customers/phu-quoc-tours-vi.webp)
+
+      ## Về Phú Quốc Tours
+
+      Theo bài viết gốc, danh mục sản phẩm của doanh nghiệp gồm:
+
+      - Tour Phú Quốc trọn gói 3 ngày 2 đêm, 4 ngày 3 đêm, 5 ngày 4 đêm.
+      - Tour tuần trăng mật tại Phú Quốc với các lịch trình tương tự và tour cắm trại trên đảo 2 ngày 1 đêm.
+      - Tour biển hằng ngày: câu cá và lặn ngắm san hô, tour 2 đảo, 3 đảo, 4 đảo bằng tàu hoặc cano, cáp treo kết hợp công viên nước, câu mực đêm, ngắm hoàng hôn.
+      - Tour bộ hằng ngày: tham quan Nam đảo, Đông đảo, Bắc đảo, chèo kayak và khám phá Rạch Vẹm.
+
+      Với danh mục nhiều tour chạy song song mỗi ngày, công việc của đội ngũ điều hành, bán hàng và hướng dẫn viên phải được phối hợp chặt chẽ.
+
+      ## Thách thức trong quản lý nhân sự
+
+      Câu chuyện gốc nêu bối cảnh khó khăn của Phú Quốc Tours như sau:
+
+      - Thị trường có quá nhiều doanh nghiệp du lịch ra đời, cạnh tranh về dịch vụ và khách hàng diễn ra gay gắt, nhiều nơi sẵn sàng hạ giá để thu hút khách.
+      - Nhân sự rời bỏ doanh nghiệp để tìm nơi làm việc mới.
+      - Doanh nghiệp cần giải pháp để gỡ bài toán nhân sự và quản lý tour hiệu quả.
+
+      Theo chia sẻ từ bộ phận nhân sự của Phú Quốc Tours, ngoài giá và uy tín, yếu tố quyết định để khách chọn một doanh nghiệp du lịch là tác phong, sự nhiệt tình của nhân viên trong quá trình đặt vé, giữ chỗ, booking và hỗ trợ khách làm thủ tục, hồ sơ. Việc thường xuyên chăm sóc khách đã trải nghiệm dịch vụ cũng giúp doanh nghiệp có thêm khách qua giới thiệu mà không phải tốn chi phí quảng cáo.
+
+      Nói chung, ngành du lịch có tính mùa vụ, khối lượng công việc thay đổi mạnh giữa mùa cao điểm và thấp điểm, nên việc giữ chân nhân viên và chuẩn hóa quy trình phục vụ là thách thức thường gặp.
+
+      ## Giải pháp HrOnline tại Phú Quốc Tours
+
+      Câu chuyện cho biết Phú Quốc Tours dùng HrOnline vào quản lý hệ thống, quản lý nhân sự và công việc. Bài viết không nêu chi tiết từng phân hệ; bảng sau là gợi ý chung về các phân hệ HrOnline thường phù hợp với những nhu cầu được mô tả.
+
+      | Nhu cầu nêu trong câu chuyện | Phân hệ HrOnline thường dùng |
+      |---|---|
+      | Quản lý thông tin đội ngũ | Hồ sơ nhân viên, sơ đồ tổ chức |
+      | Giữ chân nhân viên | Đánh giá hiệu suất, KPI, đào tạo |
+      | Phối hợp công việc đặt chỗ, hỗ trợ khách | Quản lý công việc, cổng tự phục vụ |
+      | Quản lý công và lương theo mùa vụ | Chấm công, ca làm, tính lương |
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện, chỉ sau một khoảng thời gian ngắn sử dụng HrOnline:
+
+      - Công tác nhân sự tại Phú Quốc Tours trở nên nhanh chóng hơn và nhân viên làm việc hiệu quả hơn.
+      - Khách hàng được chăm sóc, hỗ trợ tận tâm hơn.
+      - Các thao tác và chiến dịch quảng cáo, marketing được đồng bộ trong doanh nghiệp.
+
+      Đây là đánh giá định tính trong bài viết gốc; câu chuyện không đưa ra số liệu đo lường cụ thể.
+
+      ## Bài học cho doanh nghiệp du lịch
+
+      - Chuẩn hóa quy trình đặt chỗ, hỗ trợ và chăm sóc khách, rồi giao việc và theo dõi trên một hệ thống chung.
+      - Dùng đánh giá hiệu suất minh bạch và lộ trình đào tạo để tạo động lực, góp phần giữ chân nhân viên.
+      - Chuẩn bị quy trình tuyển dụng nhanh cho mùa cao điểm; tham khảo bài [quản lý tuyển dụng trên phần mềm](/vi/kien-thuc/phan-mem-quan-ly-tuyen-dung).
+      - Kết nối chấm công theo ca với tính lương để xử lý biến động nhân sự theo mùa.
+
+      Xem thêm các giải pháp cho ngành dịch vụ tại trang [nhà hàng, khách sạn và du lịch](/vi/nganh-nghe/nha-hang-khach-san).
+
+      ## Câu hỏi thường gặp
+
+      ### Phú Quốc Tours cung cấp những dịch vụ gì?
+      Theo bài viết, doanh nghiệp cung cấp tour Phú Quốc trọn gói, tour tuần trăng mật, tour cắm trại, các tour biển và tour bộ hằng ngày.
+
+      ### Vì sao doanh nghiệp du lịch cần phần mềm quản lý nhân sự?
+      Ngành có tính mùa vụ và phụ thuộc nhiều vào chất lượng phục vụ của nhân viên, nên cần dữ liệu nhân sự, công việc và lương thưởng được quản lý tập trung.
+
+      ### Phú Quốc Tours ghi nhận thay đổi gì sau khi dùng HrOnline?
+      Theo câu chuyện năm 2020, công tác nhân sự nhanh hơn, nhân viên làm việc hiệu quả hơn và khách hàng được hỗ trợ tận tâm hơn.
+
+      ## Bước tiếp theo
+
+      Doanh nghiệp lữ hành đang tìm cách quản lý đội ngũ tốt hơn có thể [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/bi-quyet-giup-phu-quoc-tours-dat-top-cac-cong-ty-du-lich-co-dich-vu-tot-nhat-viet-nam); nội dung đã được biên tập lại.*
+  en:
+    slug: phu-quoc-tours-hr-management-hronline
+    title: "Phu Quoc Tours uses HrOnline to manage HR and daily work in a competitive travel market"
+    subtitle: "Travel and tourism"
+    seoTitle: "Phu Quoc Tours manages HR with HrOnline"
+    seoDescription: "In a story shared in 2020, tour operator Phu Quoc Tours faced tough competition and staff turnover and turned to HrOnline to manage its people and work."
+    summary: "In a story shared in 2020, Phu Quoc Tours adopted HrOnline to manage its staff and daily work at a time of fierce competition among travel companies and employees leaving for other jobs."
+    tags: "Phu Quoc Tours, travel and tourism, HR management, task management, HrOnline"
+    figure:
+      type: steps
+      title: "Phu Quoc Tours' path to HrOnline"
+      alt: "Step diagram of how Phu Quoc Tours moved from HR difficulties to adopting HrOnline and the changes it reported, based on a story shared in 2020"
+      caption: "Summary based on the story shared in 2020; not measured results."
+      items:
+        - { title: "Fierce competition", text: "Many new travel companies competing for the same customers" }
+        - { title: "Staff turnover", text: "Employees leaving to look for new workplaces" }
+        - { title: "Search for a solution", text: "Looking for a way to fix HR problems and run tours well" }
+        - { title: "HrOnline adopted", text: "System, people and work managed in the software" }
+        - { title: "Reported changes", text: "Faster HR work and more attentive customer support" }
+    body: |
+      Phu Quoc Tours sells tours on Phu Quoc island in Vietnam, from multi-day packages to daily sea and land excursions. In a story shared in 2020, the company explained that, under strong competitive pressure and with employees leaving, it turned to [HrOnline HR management software](/en/products/hronline) to manage its systems, people and work.
+
+      This case study summarizes what the original story says about the business, its HR problems and the changes it reported, and adds general guidance for tour operators.
+
+      ![Step diagram of Phu Quoc Tours' path from HR difficulties to adopting HrOnline](/images/customers/phu-quoc-tours-en.webp)
+
+      ## About Phu Quoc Tours
+
+      The original article lists the company's products:
+
+      - Phu Quoc package tours of 3 days/2 nights, 4 days/3 nights and 5 days/4 nights.
+      - Honeymoon packages with similar itineraries, plus a 2-day/1-night island camping tour.
+      - Daily sea trips: fishing and snorkeling, two-, three- and four-island tours by boat or speedboat, cable car and water park combinations, night squid fishing and sunset trips.
+      - Daily land tours: the south, east and north of the island, kayaking and exploring Rach Vem.
+
+      With many tours running in parallel every day, booking, operations and guiding staff need to work in close coordination.
+
+      ## The challenge
+
+      The original story describes the situation this way:
+
+      - Many new travel companies had entered the market, and competition for services and customers was fierce, with some players willing to cut prices to the minimum.
+      - Employees were leaving the company for other jobs.
+      - The company needed a way to solve its HR problems and manage tours effectively.
+
+      Phu Quoc Tours' HR team said in the story that, apart from price and reputation, what makes customers choose a travel company is how staff behave and how helpful they are during ticketing, reservations, bookings and paperwork. Keeping in touch with past customers also brings referral bookings without advertising spend.
+
+      More generally, tourism is seasonal, with workloads swinging between peak and low seasons, so retaining staff and standardizing service processes are common challenges.
+
+      ## The HrOnline solution
+
+      The story says Phu Quoc Tours used HrOnline to manage its system, its people and its work. The article does not name the specific modules, so the table below is general guidance on which HrOnline modules usually fit the needs described, not a record of the company's setup.
+
+      | Need described in the story | HrOnline module typically used |
+      |---|---|
+      | Keeping staff information organized | Employee records, org chart |
+      | Retaining employees | Performance reviews, KPIs, training |
+      | Coordinating bookings and support | Task management, employee self-service |
+      | Seasonal attendance and pay | Attendance, shifts, payroll |
+
+      ## Reported value
+
+      The story says that after only a short time using HrOnline:
+
+      - HR work at Phu Quoc Tours became faster and staff worked more efficiently.
+      - Customers received more attentive care and support.
+      - Advertising and marketing activities were better coordinated across the company.
+
+      These are qualitative statements from the original article; it gives no specific measurements.
+
+      ## Lessons for tour operators
+
+      - Standardize booking, support and after-sales care, then assign and track that work in one shared system.
+      - Use transparent performance reviews and training paths to motivate staff and help retain them.
+      - Prepare a fast hiring process for peak season; see our guide to [recruitment management software](/en/insights/recruitment-management-system).
+      - Link shift-based attendance to payroll to handle seasonal staffing changes.
+
+      Find more resources on our [hospitality and tourism industry page](/en/industries/hospitality).
+
+      ## Frequently asked questions
+
+      ### What does Phu Quoc Tours offer?
+      The article lists Phu Quoc package tours, honeymoon packages, an island camping tour, and daily sea and land tours.
+
+      ### Why do travel companies need HR software?
+      Tourism is seasonal and depends heavily on service quality, so staff data, tasks and pay benefit from being managed in one place.
+
+      ### What changes did Phu Quoc Tours report?
+      In the 2020 story, HR work became faster, staff more efficient and customer support more attentive.
+
+      ## Next steps
+
+      Tour operators looking for better ways to manage their teams can [book an HrOnline consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/bi-quyet-giup-phu-quoc-tours-dat-top-cac-cong-ty-du-lich-co-dich-vu-tot-nhat-viet-nam) (in Vietnamese).*
+- type: project
+  key: customer-khanh-an-law
+  sort: 219
+  demo: false
+  icon: scale
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-26"
+  source: https://hronline.vn/goc-khuat-dan-den-su-thanh-cong-cua-khanh-an-law
+  cover: /images/customers/khanh-an-law.webp
+  coverIcon: Scale
+  vi:
+    slug: khanh-an-law-quan-ly-nhan-su-hronline
+    title: "Khánh An Law ứng dụng HrOnline: số hóa hồ sơ và quản lý nhân sự cho công ty tư vấn luật"
+    subtitle: "Tư vấn pháp luật"
+    seoTitle: "Khánh An Law số hóa quản lý nhân sự với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 của Khánh An Law: từ quá tải công việc, hồ sơ giấy và nhân viên nghỉ việc đến số hóa quy trình nhân sự trên phần mềm HrOnline."
+    summary: "Theo câu chuyện được chia sẻ năm 2020, công ty tư vấn luật Khánh An Law dùng HrOnline để quản lý hồ sơ, đơn từ, chấm công, tính lương, bảo hiểm, tuyển dụng và báo cáo nhân sự."
+    tags: "Khánh An Law, tư vấn pháp luật, số hóa hồ sơ, quản lý nhân sự, HrOnline"
+    figure:
+      type: compare
+      title: "Khánh An Law: trước và sau khi áp dụng HrOnline"
+      alt: "Sơ đồ so sánh công tác nhân sự tại Khánh An Law khi dựa vào hồ sơ giấy và khi chuyển sang phần mềm HrOnline, theo câu chuyện năm 2020"
+      caption: "Tóm tắt theo câu chuyện được chia sẻ năm 2020; không phải số liệu đo lường."
+      left:
+        title: "Trước khi số hóa"
+        points:
+          - "Hồ sơ, tài liệu chủ yếu bằng giấy, khó tìm"
+          - "Việc nhiều, người ít, nhân viên quá tải"
+          - "Một số nhân viên trẻ nghỉ việc"
+          - "Khách phản ánh hồ sơ thủ tục chậm trễ"
+      right:
+        title: "Sau khi áp dụng HrOnline"
+        points:
+          - "Quản lý công việc, hồ sơ, đơn từ trên phần mềm"
+          - "Chấm công, lương, bảo hiểm, tuyển dụng"
+          - "Doanh nghiệp ổn định hơn, nhân sự đỡ vất vả"
+          - "Dự án thường xong sớm hơn dự kiến"
+    body: |
+      Khánh An Law là doanh nghiệp hoạt động trong lĩnh vực tư vấn pháp luật và các dịch vụ liên quan đến luật, thành lập ngày 13/7/2017 và được khách hàng tại khu vực phía Bắc biết đến. Theo câu chuyện được chia sẻ năm 2020, sau giai đoạn quá tải công việc, hồ sơ giấy khó quản lý và nhân viên nghỉ việc, giám đốc doanh nghiệp đã quyết định áp dụng [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) để số hóa quy trình và vận hành.
+
+      Bài viết dưới đây tóm tắt những gì câu chuyện gốc nêu và bổ sung các gợi ý chung cho công ty dịch vụ chuyên môn.
+
+      ![Sơ đồ so sánh công tác nhân sự tại Khánh An Law trước và sau khi áp dụng HrOnline](/images/customers/khanh-an-law-vi.webp)
+
+      ## Về Khánh An Law
+
+      Theo bài viết gốc, Khánh An Law được thành lập ngày 13/7/2017 và tổ chức kỷ niệm 3 năm thành lập vào ngày 13/7/2020. Doanh nghiệp cung cấp các giải pháp về cập nhật giấy tờ doanh nghiệp, giấy phép, hồ sơ thành lập công ty, hồ sơ đất đai và đăng ký sở hữu trí tuệ. Các mảng tư vấn chính gồm:
+
+      - Pháp luật doanh nghiệp Việt Nam (bao gồm doanh nghiệp có vốn đầu tư nước ngoài) và giấy phép con.
+      - Sở hữu trí tuệ, thuế – kế toán.
+      - Dân sự, hình sự, bảo hiểm, lao động, đất đai, hôn nhân và gia đình.
+
+      Phương châm kinh doanh được nêu trong bài là uy tín, chất lượng và hiệu quả cao.
+
+      ## Thách thức trong quản lý nhân sự
+
+      Câu chuyện mô tả giai đoạn khó khăn của doanh nghiệp trước khi số hóa:
+
+      - Doanh nghiệp từng trải qua khủng hoảng nhân sự và nhận phản hồi tiêu cực từ khách hàng: dịch vụ bị cho là thiếu chuyên nghiệp, không đồng bộ, việc cung cấp hồ sơ, thủ tục, giấy tờ chậm trễ.
+      - Công việc nhiều trong khi nhân sự ít, việc dồn lại làm không xuể, ảnh hưởng đến hiệu quả và tiến độ.
+      - Đa số tài liệu, hồ sơ là giấy nên khó sắp xếp, khó tìm; việc giao giấy tờ cho khách bị giới hạn bởi khoảng cách địa lý và yêu cầu bảo mật thông tin.
+      - Nhân viên, phần lớn là người trẻ, phải xử lý quá nhiều việc, không có thời gian nghỉ ngơi; không ít người đã nghỉ việc để tìm môi trường mới.
+
+      Theo chia sẻ, chính những thực tế này là lý do giám đốc doanh nghiệp đi tìm giải pháp phần mềm cho bài toán nhân sự. Nhìn chung, ngành luật đòi hỏi nhân sự có chuyên môn cao và phải thường xuyên cập nhật quy định mới, nên khi khối lượng việc tăng nhanh, áp lực lên đội ngũ rất lớn.
+
+      ## Giải pháp HrOnline tại Khánh An Law
+
+      Theo câu chuyện, giám đốc Khánh An Law biết đến HrOnline qua một video trên YouTube, nhận thấy các tính năng phù hợp với vấn đề của doanh nghiệp và nhanh chóng liên hệ để triển khai. Các công việc được nêu là đã thực hiện trên phần mềm gồm:
+
+      | Bài toán | Phân hệ HrOnline được nhắc đến |
+      |---|---|
+      | Hồ sơ giấy khó quản lý | Hồ sơ nhân viên, quản lý hồ sơ và đơn từ |
+      | Việc dồn, khó theo dõi | Quản lý công việc chi tiết |
+      | Tổng hợp công và lương | Chấm công, tính lương |
+      | Chế độ cho người lao động | Quản lý bảo hiểm |
+      | Thiếu người | Tuyển dụng |
+      | Cần số liệu để điều hành | Xuất báo cáo khi cần |
+
+      ## Giá trị ghi nhận
+
+      Theo chia sẻ của giám đốc Khánh An Law trong câu chuyện năm 2020:
+
+      - Phần mềm giải quyết được hầu hết các công việc nhân sự của doanh nghiệp.
+      - Doanh nghiệp đã ổn định hơn nhiều, nhân sự đỡ vất vả hơn trong công việc.
+      - Các dự án của khách hàng thường hoàn thành nhanh hơn so với thời gian dự kiến.
+
+      Đây là đánh giá định tính từ phía doanh nghiệp; bài viết không đưa ra số liệu đo lường.
+
+      ## Bài học cho công ty dịch vụ chuyên môn
+
+      - Số hóa hồ sơ sớm giúp việc tra cứu và bàn giao tài liệu bớt phụ thuộc vào giấy tờ.
+      - Theo dõi khối lượng công việc của từng người để phát hiện quá tải trước khi nhân viên nghỉ việc.
+      - Chuẩn hóa quy trình tuyển dụng và onboarding để người mới bắt nhịp nhanh; xem bài [onboarding nhân viên mới trên nền tảng số](/vi/kien-thuc/onboarding-nhan-vien-moi).
+      - Dùng báo cáo nhân sự định kỳ để lãnh đạo ra quyết định dựa trên dữ liệu.
+
+      Xem thêm các giải pháp tại trang [ngành dịch vụ chuyên nghiệp](/vi/nganh-nghe/dich-vu-chuyen-nghiep).
+
+      ## Câu hỏi thường gặp
+
+      ### Khánh An Law hoạt động trong lĩnh vực nào?
+      Doanh nghiệp tư vấn pháp luật về doanh nghiệp, giấy phép, sở hữu trí tuệ, thuế – kế toán, đất đai, lao động, dân sự và các lĩnh vực liên quan.
+
+      ### Khánh An Law biết đến HrOnline bằng cách nào?
+      Theo câu chuyện, giám đốc doanh nghiệp biết đến phần mềm qua một video trên YouTube rồi liên hệ để áp dụng.
+
+      ### Những phân hệ nào được nhắc đến?
+      Quản lý công việc, hồ sơ, đơn từ, chấm công, tính lương, bảo hiểm, tuyển dụng, hồ sơ nhân viên và báo cáo.
+
+      ## Bước tiếp theo
+
+      Công ty dịch vụ chuyên môn muốn giảm tải cho đội ngũ và quản lý hồ sơ tốt hơn có thể [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/goc-khuat-dan-den-su-thanh-cong-cua-khanh-an-law); nội dung đã được biên tập lại.*
+  en:
+    slug: khanh-an-law-hr-management-hronline
+    title: "Khanh An Law adopts HrOnline to digitalize records and HR management at a law firm"
+    subtitle: "Legal services"
+    seoTitle: "Khanh An Law digitalizes HR management with HrOnline"
+    seoDescription: "In a story shared in 2020, law firm Khanh An Law moved from paper files, overload and staff departures to running its HR processes on HrOnline."
+    summary: "In a story shared in 2020, legal consultancy Khanh An Law used HrOnline to manage tasks, records, requests, attendance, payroll, insurance, recruitment and HR reports."
+    tags: "Khanh An Law, legal services, document digitalization, HR management, HrOnline"
+    figure:
+      type: compare
+      title: "Khanh An Law: before and after HrOnline"
+      alt: "Comparison diagram of HR work at Khanh An Law when it relied on paper files and after it moved to HrOnline, based on a story shared in 2020"
+      caption: "Summary based on the story shared in 2020; not measured results."
+      left:
+        title: "Before digitalization"
+        points:
+          - "Mostly paper files, hard to find"
+          - "Too much work, too few people"
+          - "Some young employees left"
+          - "Clients complained about slow paperwork"
+      right:
+        title: "After adopting HrOnline"
+        points:
+          - "Tasks, records and requests in software"
+          - "Attendance, payroll, insurance, hiring"
+          - "More stable firm, less strain on staff"
+          - "Client projects often done ahead of plan"
+    body: |
+      Khanh An Law is a Vietnamese firm providing legal consulting and related services, founded on 13 July 2017 and known to clients in northern Vietnam. In a story shared in 2020, its director explained how, after a period of work overload, hard-to-manage paper files and employees leaving, the firm adopted [HrOnline HR management software](/en/products/hronline) to digitalize its processes and operations.
+
+      This case study summarizes what the original story says and adds general guidance for professional services firms.
+
+      ![Comparison diagram of HR work at Khanh An Law before and after adopting HrOnline](/images/customers/khanh-an-law-en.webp)
+
+      ## About Khanh An Law
+
+      The original article says Khanh An Law was founded on 13 July 2017 and celebrated its third anniversary on 13 July 2020. The firm helps clients with corporate document updates, licenses, company formation files, land records and intellectual property registration. Its main advisory areas are:
+
+      - Vietnamese corporate law (including foreign-invested companies) and sub-licenses.
+      - Intellectual property, tax and accounting.
+      - Civil, criminal, insurance, labor, land, and marriage and family law.
+
+      The article gives the firm's motto as reputation, quality and high effectiveness.
+
+      ## The challenge
+
+      The story describes a difficult period before the firm digitalized:
+
+      - It went through an HR crisis and received negative client feedback: services were seen as unprofessional and inconsistent, and documents and procedures were delivered late.
+      - There was a lot of work and too few people, so tasks piled up, hurting efficiency and deadlines.
+      - Most documents and files were on paper, making them hard to organize and find; delivering papers to clients was limited by distance and confidentiality requirements.
+      - Employees, most of them young, had too much to handle and no time to rest; quite a few left for new workplaces.
+
+      The director said these realities were why she looked for a software solution to the firm's HR problems. More generally, legal work demands highly qualified staff who must keep up with new regulations, so a fast-growing workload puts heavy pressure on the team.
+
+      ## The HrOnline solution
+
+      The story says the director discovered HrOnline through a YouTube video, saw that its features matched the firm's problems and quickly contacted the HrOnline team to roll it out. The work the article says was handled in the software includes:
+
+      | Need | HrOnline module mentioned |
+      |---|---|
+      | Paper files hard to manage | Employee records, records and request management |
+      | Piled-up, untracked tasks | Detailed task management |
+      | Compiling time and pay | Attendance, payroll |
+      | Employee benefits | Social insurance management |
+      | Shortage of staff | Recruitment |
+      | Data for decisions | On-demand reports |
+
+      ## Reported value
+
+      In the 2020 story, Khanh An Law's director said:
+
+      - The software handled most of the firm's HR work.
+      - The firm had become much more stable, and staff were under less strain.
+      - Client projects were often completed ahead of the planned schedule.
+
+      These are the firm's own qualitative assessments; the article gives no measurements.
+
+      ## Lessons for professional services firms
+
+      - Digitalizing files early makes searching and handing over documents less dependent on paper.
+      - Track each person's workload to spot overload before employees decide to leave.
+      - Standardize hiring and onboarding so new staff get up to speed quickly; see our guide to [digital employee onboarding](/en/insights/digital-employee-onboarding).
+      - Use regular HR reports so leaders can make data-based decisions.
+
+      Find more resources on our [professional services industry page](/en/industries/professional-services).
+
+      ## Frequently asked questions
+
+      ### What does Khanh An Law do?
+      It advises on corporate law, licenses, intellectual property, tax and accounting, land, labor, civil matters and related areas.
+
+      ### How did Khanh An Law find HrOnline?
+      The story says the director came across the software in a YouTube video and then contacted the team to adopt it.
+
+      ### Which modules are mentioned?
+      Task management, records and requests, attendance, payroll, insurance, recruitment, employee records and reports.
+
+      ## Next steps
+
+      Professional services firms that want to ease the load on their teams and manage records better can [book an HrOnline consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/goc-khuat-dan-den-su-thanh-cong-cua-khanh-an-law) (in Vietnamese).*
+- type: project
+  key: customer-nha-do
+  sort: 220
+  demo: false
+  icon: store
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-26"
+  source: https://hronline.vn/giai-ma-cau-chuyen-kinh-doanh-noi-that
+  cover: /images/customers/nha-do.webp
+  coverIcon: Store
+  vi:
+    slug: noi-that-nha-do-quan-ly-nhan-su-hronline
+    title: "Nội thất Nhà Đỏ ứng dụng HrOnline: quản lý nhân sự theo phòng ban khi mở rộng quy mô"
+    subtitle: "Kinh doanh nội thất"
+    seoTitle: "Nội thất Nhà Đỏ quản lý nhân sự với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 của Nhà Đỏ: doanh nghiệp nội thất hơn 30 nhân viên dùng HrOnline để quản lý nhân sự theo phòng ban, chấm công, tính lương và hồ sơ."
+    summary: "Theo câu chuyện được chia sẻ năm 2020, doanh nghiệp nội thất Nhà Đỏ với hơn 30 nhân viên áp dụng HrOnline để quản lý nhân sự theo phòng ban, chấm công, tính lương và lưu trữ tài liệu."
+    tags: "Nội thất Nhà Đỏ, kinh doanh nội thất, chấm công tính lương, quản lý nhân sự, HrOnline"
+    figure:
+      type: layers
+      title: "Các nhu cầu nhân sự của Nhà Đỏ được đưa lên HrOnline"
+      alt: "Sơ đồ các lớp công việc Nhà Đỏ quản lý trên HrOnline: nhân sự theo phòng ban, chấm công và tính lương, theo dõi công việc, tài liệu khách hàng"
+      caption: "Tổng hợp từ câu chuyện được chia sẻ năm 2020; không phải số liệu đo lường."
+      items:
+        - { title: "Nhân sự theo phòng ban", text: "Quản lý nhân sự chi tiết, cụ thể theo từng phòng ban" }
+        - { title: "Chấm công, tính lương", text: "Chấm công và tính lương nhân viên chính xác" }
+        - { title: "Theo dõi công việc", text: "Nắm được nhân viên đang làm việc gì, ở đâu" }
+        - { title: "Tài liệu khách hàng", text: "Tài liệu về khách hàng được lưu trữ đồng bộ" }
+    body: |
+      Công ty Cổ phần Thiết kế - Xây dựng - TM - TTNT Nhà Đỏ (Nội thất Nhà Đỏ) là doanh nghiệp kinh doanh nội thất do Phó Giám đốc công ty cùng chồng gây dựng. Theo câu chuyện được chia sẻ năm 2020, khi công ty đã phát triển lên hơn 30 nhân viên, bài toán quản trị nhân sự trở thành gánh nặng mới, và doanh nghiệp đã áp dụng [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) để quản lý nhân sự, chấm công, tính lương và tài liệu.
+
+      Bài viết dưới đây tóm tắt những gì câu chuyện gốc nêu và bổ sung một số gợi ý chung cho doanh nghiệp nội thất, bán lẻ đang mở rộng quy mô.
+
+      ![Sơ đồ các nhu cầu nhân sự của Nội thất Nhà Đỏ được quản lý trên HrOnline](/images/customers/nha-do-vi.webp)
+
+      ## Về Nội thất Nhà Đỏ
+
+      Theo bài viết gốc, vợ chồng nhà sáng lập bắt đầu kinh doanh nội thất khi người chồng đã có kinh nghiệm trong ngành, còn kiến thức kinh doanh và thị trường ban đầu rất hạn chế. Giai đoạn đầu, khách hàng chủ yếu là người quen; sau đó doanh thu sụt giảm và các hình thức quảng cáo ban đầu không mang lại nhiều hiệu quả. Doanh nghiệp đã kiên trì, đẩy mạnh quảng bá thương hiệu, nhập thêm nhiều mẫu mã mới và áp dụng phương châm bán hàng gồm giá rẻ, cam kết chất lượng, giao hàng tận nơi, hỗ trợ trả góp và miễn phí vận chuyển, nhờ đó có thêm khách hàng qua giới thiệu.
+
+      Đến năm 2020, theo bài viết:
+
+      - Công ty có hơn 30 nhân viên và xưởng sản xuất riêng phục vụ sản xuất, kinh doanh.
+      - Ngoài kinh doanh nội thất tại showroom, doanh nghiệp đẩy mạnh các gói nội thất cho nhà ở, căn hộ cao cấp, tòa nhà và công trình gắn liền với nhà ở.
+      - Doanh nghiệp đang mở rộng sang xây dựng công trình dân dụng, công nghiệp, giao thông, cấp thoát nước, điện chiếu sáng, cùng kinh doanh nhà ở, dịch vụ nhà đất, môi giới bất động sản, san lấp mặt bằng và thiết kế kiến trúc.
+
+      ## Thách thức trong quản lý nhân sự
+
+      Câu chuyện cho biết khi công ty đã ổn định, gánh nặng doanh số giảm bớt thì khó khăn chuyển sang quản trị nhân sự:
+
+      - Cách thức làm việc giữa nhân sự các phòng ban khác nhau.
+      - Nhiều đầu việc cần quản lý cùng lúc: chấm công, tính lương, nhân sự, quản lý công việc, quản lý hồ sơ khách hàng, bảo hiểm.
+      - Phó Giám đốc luôn bận rộn, gần như không có thời gian dành cho gia đình.
+
+      Đây là tình huống thường gặp khi doanh nghiệp nội thất mở rộng từ showroom sang cả xưởng sản xuất và thi công: nhân sự làm việc ở nhiều địa điểm, theo nhiều kiểu công việc khác nhau, khiến việc quản lý thủ công nhanh chóng quá tải.
+
+      ## Giải pháp HrOnline tại Nhà Đỏ
+
+      Theo câu chuyện, sau khi được chuyên gia tư vấn, Phó Giám đốc đã nhanh chóng liên hệ áp dụng HrOnline. Bài viết cho biết chỉ sau khoảng một tháng triển khai, phần mềm đã được đưa vào hệ thống.
+
+      | Bài toán | Cách xử lý trên HrOnline được nêu |
+      |---|---|
+      | Cách làm việc khác nhau giữa phòng ban | Quản lý nhân sự chi tiết theo từng phòng ban |
+      | Chấm công, tính lương | Chấm công và tính lương trên phần mềm |
+      | Khó nắm tình hình công việc | Theo dõi nhân viên đang làm gì, ở đâu |
+      | Hồ sơ khách hàng phân tán | Lưu trữ tài liệu khách hàng đồng bộ |
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện năm 2020, sau khi áp dụng phần mềm:
+
+      - Công việc được sắp xếp đâu vào đấy, nhân sự được quản lý chi tiết theo từng phòng ban.
+      - Chấm công và tính lương nhân viên chính xác.
+      - Lãnh đạo nắm được cụ thể nhân viên đang làm gì, ở đâu.
+      - Tài liệu về khách hàng được lưu trữ đồng bộ, nhờ vậy Phó Giám đốc có thể yên tâm đi công tác hay đi chơi cùng gia đình.
+
+      Đây là đánh giá định tính từ phía doanh nghiệp; bài viết không đưa ra số liệu đo lường.
+
+      ## Bài học cho doanh nghiệp nội thất, bán lẻ
+
+      - Khi mở rộng từ cửa hàng sang xưởng và thi công, hãy chuẩn hóa cơ cấu phòng ban và quy tắc làm việc trước khi số hóa.
+      - Kết nối chấm công với tính lương để tránh sai sót khi nhân sự làm việc ở nhiều địa điểm; xem thêm [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+      - Lưu tài liệu khách hàng trên hệ thống chung thay vì máy tính cá nhân.
+      - Giao quyền phê duyệt cho trưởng bộ phận để lãnh đạo không phải xử lý mọi việc.
+
+      Tham khảo thêm các giải pháp tại trang [ngành bán lẻ và phân phối](/vi/nganh-nghe/ban-le-phan-phoi).
+
+      ## Câu hỏi thường gặp
+
+      ### Nội thất Nhà Đỏ là doanh nghiệp như thế nào?
+      Theo bài viết năm 2020, đây là doanh nghiệp kinh doanh nội thất có hơn 30 nhân viên, có showroom và xưởng sản xuất riêng, đang mở rộng sang thi công xây dựng.
+
+      ### Nhà Đỏ triển khai HrOnline trong bao lâu?
+      Câu chuyện cho biết sau khoảng một tháng triển khai, phần mềm đã được áp dụng vào hệ thống.
+
+      ### Doanh nghiệp nội thất nên số hóa phần nào trước?
+      Thường nên bắt đầu với hồ sơ nhân viên theo phòng ban, chấm công và tính lương, sau đó mở rộng sang quản lý công việc và tài liệu.
+
+      ## Bước tiếp theo
+
+      Doanh nghiệp nội thất, bán lẻ đang mở rộng quy mô có thể [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được tư vấn quy trình quản lý nhân sự phù hợp.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/giai-ma-cau-chuyen-kinh-doanh-noi-that); nội dung đã được biên tập lại.*
+  en:
+    slug: nha-do-furniture-hr-management-hronline
+    title: "Nha Do Furniture adopts HrOnline to manage HR by department as the business grows"
+    subtitle: "Furniture retail"
+    seoTitle: "Nha Do Furniture manages HR with HrOnline"
+    seoDescription: "In a story shared in 2020, furniture business Nha Do, with more than 30 employees, used HrOnline for HR by department, attendance, payroll and records."
+    summary: "In a story shared in 2020, furniture business Nha Do, with more than 30 employees, adopted HrOnline to manage staff by department, attendance, payroll and customer documents."
+    tags: "Nha Do Furniture, furniture retail, attendance and payroll, HR management, HrOnline"
+    figure:
+      type: layers
+      title: "Nha Do's HR needs handled in HrOnline"
+      alt: "Layered diagram of the work Nha Do manages in HrOnline: staff by department, attendance and payroll, task visibility and customer documents"
+      caption: "Compiled from the story shared in 2020; not measured results."
+      items:
+        - { title: "Staff by department", text: "Detailed HR management for each department" }
+        - { title: "Attendance and payroll", text: "Accurate attendance and pay calculation" }
+        - { title: "Task visibility", text: "Knowing what each employee is working on, and where" }
+        - { title: "Customer documents", text: "Customer files stored in one consistent place" }
+    body: |
+      Nha Do Furniture (registered as a design and construction joint stock company, Nha Do) is a Vietnamese furniture business built by its deputy director and her husband. In a story shared in 2020, she explained that once the company had grown to more than 30 employees, HR management became a new burden, and the business adopted [HrOnline HR management software](/en/products/hronline) to handle staff, attendance, payroll and documents.
+
+      This case study summarizes what the original story says and adds general guidance for growing furniture and retail businesses.
+
+      ![Layered diagram of Nha Do Furniture's HR needs managed in HrOnline](/images/customers/nha-do-en.webp)
+
+      ## About Nha Do Furniture
+
+      The original article says the founding couple started out with the husband's experience in furniture but little knowledge of business or the market. Early customers were mostly people they knew; sales then dropped and the first rounds of advertising brought little return. They persevered, invested in brand promotion, brought in many new designs and adopted a sales approach built on low prices, quality commitments, home delivery, installment plans and free shipping, which brought in more customers through referrals.
+
+      By 2020, the article says:
+
+      - The company had more than 30 employees and its own production workshop.
+      - Besides showroom sales, it was expanding into furniture packages for houses, high-end apartments, buildings and other residential projects.
+      - It was also moving into civil and industrial construction, transport, water supply and drainage, lighting, residential property, real estate brokerage, site leveling and architectural design.
+
+      ## The challenge
+
+      The story says that once the company had stabilized and sales pressure eased, the difficulty shifted to HR management:
+
+      - Departments had different ways of working.
+      - Many things needed managing at once: attendance, payroll, staff, tasks, customer records and insurance.
+      - The deputy director was constantly busy, with almost no time for her family.
+
+      This is a common pattern when a furniture business grows from a showroom into production and installation work: people work in different places and roles, and manual management soon becomes overwhelming.
+
+      ## The HrOnline solution
+
+      The story says that, after receiving advice from an expert, the deputy director quickly contacted HrOnline. The article states that it took about one month of rollout before the software was in use across the business.
+
+      | Need | How HrOnline was used, as described |
+      |---|---|
+      | Different ways of working across departments | Detailed HR management by department |
+      | Attendance and payroll | Attendance and payroll in the software |
+      | Little visibility of daily work | Seeing what staff are doing, and where |
+      | Scattered customer files | Customer documents stored consistently |
+
+      ## Reported value
+
+      In the 2020 story, the company reported that after adopting the software:
+
+      - Work was well organized, and staff were managed in detail by department.
+      - Attendance and payroll were accurate.
+      - Management could see what each employee was doing and where.
+      - Customer documents were stored consistently, so the deputy director could travel for work or with her family without worrying.
+
+      These are the company's own qualitative assessments; the article gives no measurements.
+
+      ## Lessons for furniture and retail businesses
+
+      - When expanding from a store into a workshop and installation, standardize departments and working rules before going digital.
+      - Link attendance to payroll to avoid errors when staff work in several locations; see our guide to [payroll automation](/en/insights/payroll-automation).
+      - Keep customer documents in a shared system rather than on personal computers.
+      - Delegate approvals to department heads so leaders do not have to handle everything themselves.
+
+      Find more resources on our [retail and distribution industry page](/en/industries/retail-distribution).
+
+      ## Frequently asked questions
+
+      ### What kind of company is Nha Do Furniture?
+      In the 2020 article, it is a furniture business with more than 30 employees, a showroom and its own workshop, expanding into construction work.
+
+      ### How long did the HrOnline rollout take?
+      The story says the software was in use after about one month of rollout.
+
+      ### Where should a furniture business start?
+      Usually with employee records by department, attendance and payroll, then task and document management.
+
+      ## Next steps
+
+      Growing furniture and retail businesses can [book an HrOnline consultation](/en/consultation?product=hronline) to discuss an HR process that fits.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/giai-ma-cau-chuyen-kinh-doanh-noi-that) (in Vietnamese).*

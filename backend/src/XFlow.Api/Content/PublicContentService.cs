@@ -310,10 +310,12 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
                 ["@context"] = "https://schema.org", ["@type"] = "BreadcrumbList",
                 ["itemListElement"] = crumbs.Select((c, i) => new Dictionary<string, object> { ["@type"] = "ListItem", ["position"] = i + 1, ["name"] = c.Title, ["item"] = BaseUrl + c.Url }).ToArray(),
             });
-        if (row.Type == ContentTypes.Post)
+        // Posts are articles; published case studies (projects) are described as articles too.
+        if (row.Type == ContentTypes.Post || (row.Type == ContentTypes.Project && !row.IsDemo))
             jsonLd.Add(new Dictionary<string, object?>
             {
-                ["@context"] = "https://schema.org", ["@type"] = row.PostKind == "news" ? "NewsArticle" : "BlogPosting",
+                ["@context"] = "https://schema.org",
+                ["@type"] = row.Type == ContentTypes.Project ? "Article" : row.PostKind == "news" ? "NewsArticle" : "BlogPosting",
                 ["headline"] = row.Title, ["description"] = desc, ["inLanguage"] = row.Lang, ["mainEntityOfPage"] = canonical,
                 ["datePublished"] = (row.PublishAt ?? row.PublishedAt ?? row.UpdatedAt).ToString("o"), ["dateModified"] = row.UpdatedAt.ToString("o"),
                 ["image"] = og,
@@ -336,7 +338,7 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
         var faq = dto.Sections.FirstOrDefault(s => s.Type == "faq" && s.Items is { Count: > 0 });
         var faqPairs = faq is not null
             ? faq.Items!.Select(i => (Q: i.Title ?? "", A: i.Description ?? "")).ToList()
-            : row.Type == ContentTypes.Post ? MarkdownFaq(row.Body) : [];
+            : row.Type is ContentTypes.Post or ContentTypes.Project ? MarkdownFaq(row.Body) : [];
         if (faqPairs.Count > 0)
             jsonLd.Add(new Dictionary<string, object>
             {

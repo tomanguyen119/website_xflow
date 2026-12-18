@@ -1,0 +1,1132 @@
+- type: project
+  key: customer-ttcl-vietnam
+  sort: 206
+  demo: false
+  icon: hard-hat
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/ttcl-viet-nam-khac-phuc-thach-thuc-voi-phan-mem-quan-ly-du-an-hronline
+  cover: /images/customers/ttcl-vietnam.webp
+  coverIcon: HardHat
+  vi:
+    slug: ttcl-viet-nam-quan-ly-nhan-su-du-an-hronline
+    title: "TTCL Việt Nam và HrOnline: quản lý dự án, nguồn lực và tiến độ minh bạch hơn"
+    subtitle: "Thiết kế, kỹ thuật và mua sắm (EPC)"
+    seoTitle: "TTCL Việt Nam quản lý dự án với HrOnline"
+    seoDescription: "Câu chuyện TTCL Việt Nam (TVC) dùng HrOnline để phân bổ nguồn lực dự án, đồng bộ thông tin giữa các bộ phận và theo dõi tiến độ minh bạch hơn."
+    summary: "TTCL Việt Nam (TVC), đơn vị thiết kế, kỹ thuật và mua sắm, ứng dụng HrOnline để giải bài toán phân bổ nguồn lực, đồng bộ thông tin và theo dõi tiến độ dự án."
+    tags: "HrOnline, quản lý dự án, phân bổ nguồn lực, EPC, TTCL Việt Nam"
+    figure:
+      type: steps
+      title: "Ba bài toán quản lý dự án tại TTCL Việt Nam và hướng xử lý"
+      alt: "Sơ đồ ba bước: xác định mục tiêu và phạm vi, kết nối các bộ phận, theo dõi và đánh giá tiến độ dự án trên HrOnline"
+      caption: "Các bài toán và hướng xử lý được tóm lược theo câu chuyện khách hàng đăng trên hronline.vn."
+      items:
+        - { title: "Mục tiêu và phạm vi", text: "Xác định rõ mục tiêu, phạm vi dự án từ đầu để phân bổ nguồn lực" }
+        - { title: "Kết nối các bộ phận", text: "Công cụ cộng tác giúp đồng bộ thông tin giữa các thành viên dự án" }
+        - { title: "Theo dõi tiến độ", text: "Cập nhật tiến độ từng công việc và từng dự án ở một nơi" }
+        - { title: "Ra quyết định", text: "Dữ liệu tiến độ hỗ trợ quyết định quản lý kịp thời" }
+    body: |
+      TTCL Việt Nam (TVC) là doanh nghiệp cung cấp dịch vụ thiết kế và kỹ thuật tổng hợp, cùng với mua sắm thiết bị và vật liệu. Theo câu chuyện khách hàng được đăng trên hronline.vn, TVC đã tìm đến phần mềm HrOnline để xử lý ba bài toán quen thuộc của doanh nghiệp làm dự án: phân bổ nguồn lực, đồng bộ thông tin giữa các bộ phận và theo dõi tiến độ dự án một cách minh bạch.
+
+      Bài viết này tóm lược lại câu chuyện đó, đồng thời bổ sung một số lưu ý chung cho các doanh nghiệp thiết kế, kỹ thuật và mua sắm (EPC) đang cân nhắc số hóa quản lý nhân sự và quản lý dự án.
+
+      ![Sơ đồ ba bước xác định phạm vi, kết nối bộ phận và theo dõi tiến độ dự án của TTCL Việt Nam trên HrOnline](/images/customers/ttcl-vietnam-vi.webp)
+
+      ## Về TTCL Việt Nam (TVC)
+
+      Theo câu chuyện được chia sẻ, TTCL Việt Nam là một doanh nghiệp tại Việt Nam chuyên về:
+
+      - dịch vụ thiết kế và kỹ thuật tổng hợp;
+      - mua sắm thiết bị và vật liệu cho dự án.
+
+      Doanh nghiệp đặt mục tiêu mang lại giải pháp toàn diện cho khách hàng. Bên cạnh việc triển khai dự án chính xác và hiệu quả, TVC chú trọng quản lý dự án một cách khoa học và linh hoạt. Đây cũng chính là lý do doanh nghiệp cần một công cụ quản lý dự án hiện đại, đa chiều, thay vì dựa vào các cách làm rời rạc.
+
+      Trong lĩnh vực EPC, một dự án thường kéo theo nhiều nhóm chuyên môn cùng tham gia: thiết kế, kỹ thuật, mua sắm, quản lý dự án và các bộ phận hỗ trợ. Mỗi nhóm có nhịp làm việc và dữ liệu riêng, nên việc giữ cho mọi người cùng nhìn một bức tranh là không dễ. Đây là bối cảnh chung của ngành, giúp giải thích vì sao các vấn đề dưới đây xuất hiện ở nhiều doanh nghiệp tương tự.
+
+      ## Thách thức trong quản lý dự án tại TTCL Việt Nam
+
+      Câu chuyện khách hàng nêu ba nhóm khó khăn chính mà TVC gặp phải:
+
+      - **Phân bổ nguồn lực:** hoạt động trong một ngành phức tạp và đa dạng, TVC gặp thách thức trong việc tổ chức và phân bổ nhân lực, vật liệu và thiết bị cho các dự án. Phân bổ chưa hiệu quả có thể gây lãng phí và ảnh hưởng đến tiến độ, chất lượng dự án.
+      - **Đồng bộ thông tin giữa các bộ phận:** thiếu kết nối giữa các bộ phận có thể dẫn đến mất mát thông tin, cách làm thiếu nhất quán và chậm tiến độ.
+      - **Theo dõi và đánh giá tiến độ:** khi thiếu tính minh bạch và thiếu cập nhật định kỳ về tiến độ, ban quản lý khó đưa ra quyết định đúng thời điểm.
+
+      Ba vấn đề này liên quan chặt chẽ với nhau. Khi thông tin không đồng bộ, việc phân bổ nguồn lực dễ dựa trên dữ liệu cũ; khi tiến độ không được cập nhật, cũng khó biết nơi nào đang thiếu người hay thừa người.
+
+      ## Giải pháp HrOnline cho quản lý dự án
+
+      Theo bài viết gốc, TVC sử dụng chức năng quản lý dự án trong HrOnline, với giao diện thân thiện và tính năng linh hoạt. Có thể tóm lược cách tiếp cận như sau:
+
+      | Bài toán | Chức năng HrOnline được nêu trong câu chuyện |
+      |---|---|
+      | Tổ chức và phân bổ nguồn lực | Quản lý dự án: xác định rõ mục tiêu và phạm vi dự án ngay từ đầu |
+      | Thiếu đồng bộ giữa các bộ phận | Công cụ kết nối và cộng tác giữa các thành viên dự án |
+      | Khó theo dõi, đánh giá tiến độ | Công cụ theo dõi và cập nhật tiến độ từng công việc, từng dự án |
+
+      **Xác định mục tiêu và phạm vi dự án.** Câu chuyện cho biết HrOnline giúp TVC xác định rõ mục tiêu và phạm vi của từng dự án từ đầu. Khi phạm vi rõ ràng, việc lên kế hoạch nhân lực, vật liệu và thiết bị có cơ sở chắc chắn hơn.
+
+      **Kết nối và hợp tác.** Các công cụ cộng tác trong phần mềm được mô tả là giúp tạo môi trường làm việc cộng tác và minh bạch giữa các thành viên, qua đó xử lý vấn đề đồng bộ hoạt động và thông tin.
+
+      **Theo dõi và đánh giá tiến độ.** Doanh nghiệp có thể theo dõi tiến độ của từng công việc và từng dự án, làm cơ sở cho các quyết định quản lý kịp thời.
+
+      Nói chung, khi dữ liệu dự án nằm trên cùng một nền tảng với dữ liệu nhân sự của [HrOnline](/vi/san-pham/hronline) (hồ sơ nhân viên, sơ đồ tổ chức, chấm công), nhà quản lý dễ nhìn thấy ai đang tham gia dự án nào và khối lượng công việc phân bổ ra sao.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ trên hronline.vn, phần mềm đã giúp TTCL Việt Nam tăng cường tính minh bạch, hiệu suất và sự kết nối trong quản lý dự án. Bài viết gốc không công bố số liệu định lượng cụ thể, vì vậy chúng tôi chỉ ghi nhận các giá trị ở mức định tính như trên.
+
+      Với doanh nghiệp làm dự án, các lợi ích định tính này thường thể hiện ở những điểm như: cuộc họp tiến độ dựa trên cùng một nguồn dữ liệu, ít phải tổng hợp thủ công từ nhiều bảng tính, và trách nhiệm từng đầu việc được thể hiện rõ hơn.
+
+      ## Bài học cho doanh nghiệp EPC và thiết kế kỹ thuật
+
+      Từ câu chuyện của TVC, các doanh nghiệp trong [ngành xây dựng và EPC](/vi/nganh-nghe/xay-dung) có thể tham khảo một số nguyên tắc chung:
+
+      1. **Bắt đầu từ phạm vi dự án.** Chuẩn hóa cách khai báo mục tiêu, phạm vi, mốc thời gian trước khi phân bổ nguồn lực.
+      2. **Một nguồn dữ liệu cho mọi bộ phận.** Thiết kế, mua sắm và quản lý dự án nên cập nhật trên cùng một hệ thống để tránh lệch thông tin.
+      3. **Cập nhật tiến độ định kỳ.** Quy định rõ tần suất và người chịu trách nhiệm cập nhật, để báo cáo luôn phản ánh tình hình thực tế.
+      4. **Gắn dự án với dữ liệu nhân sự.** Liên kết thành viên dự án với hồ sơ, chấm công và đánh giá giúp việc điều phối nhân lực có cơ sở hơn.
+      5. **Triển khai theo giai đoạn.** Bắt đầu với một vài dự án thí điểm, rút kinh nghiệm rồi mới mở rộng.
+
+      Bạn có thể đọc thêm về [quản lý tiến độ công trình theo thời gian thực](/vi/kien-thuc/quan-ly-tien-do-cong-trinh) để có thêm góc nhìn về theo dõi tiến độ trong các dự án kỹ thuật.
+
+      ## Câu hỏi thường gặp
+
+      ### TTCL Việt Nam gặp những khó khăn gì trong quản lý dự án?
+
+      Theo câu chuyện được chia sẻ, đó là phân bổ nguồn lực cho các dự án, đồng bộ thông tin giữa các bộ phận, và theo dõi, đánh giá tiến độ dự án một cách minh bạch.
+
+      ### HrOnline hỗ trợ TVC ở những điểm nào?
+
+      Bài viết gốc nêu ba nhóm chức năng: quản lý dự án (xác định mục tiêu, phạm vi), công cụ kết nối và cộng tác giữa các thành viên, và công cụ theo dõi, cập nhật tiến độ từng công việc và dự án.
+
+      ### Câu chuyện có công bố số liệu kết quả không?
+
+      Không. Câu chuyện chỉ mô tả kết quả ở mức định tính: minh bạch hơn, hiệu suất hơn và kết nối tốt hơn trong quản lý dự án.
+
+      ### Doanh nghiệp EPC nên bắt đầu số hóa từ đâu?
+
+      Thông thường nên bắt đầu từ việc chuẩn hóa cách khai báo dự án và dữ liệu nhân sự, sau đó mới mở rộng sang theo dõi tiến độ và báo cáo.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn đang gặp các bài toán tương tự về nguồn lực và tiến độ dự án, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi về nhu cầu cụ thể.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/ttcl-viet-nam-khac-phuc-thach-thuc-voi-phan-mem-quan-ly-du-an-hronline); nội dung đã được biên tập lại.*
+  en:
+    slug: ttcl-vietnam-project-workforce-management-hronline
+    title: "TTCL Vietnam and HrOnline: clearer project resourcing and progress tracking"
+    subtitle: "Engineering, procurement and construction (EPC)"
+    seoTitle: "TTCL Vietnam project management with HrOnline"
+    seoDescription: "How TTCL Vietnam (TVC) used HrOnline to allocate project resources, keep departments in sync and track project progress more transparently."
+    summary: "TTCL Vietnam (TVC), an engineering and procurement services company, turned to HrOnline to tackle resource allocation, cross-team information flow and project progress tracking."
+    tags: "HrOnline, project management, resource allocation, EPC, TTCL Vietnam"
+    figure:
+      type: steps
+      title: "Three project management challenges at TTCL Vietnam"
+      alt: "Diagram of steps: define goals and scope, connect departments, track and assess project progress in HrOnline"
+      caption: "Challenges and approach summarized from the customer story published on hronline.vn."
+      items:
+        - { title: "Goals and scope", text: "Define project goals and scope up front to allocate resources" }
+        - { title: "Connect departments", text: "Collaboration tools keep information in sync across the team" }
+        - { title: "Track progress", text: "Update progress for each task and each project in one place" }
+        - { title: "Decide on time", text: "Progress data supports timely management decisions" }
+    body: |
+      TTCL Vietnam (TVC) provides integrated design and engineering services along with procurement of equipment and materials. As described in the customer story published on hronline.vn, TVC turned to HrOnline to address three problems that are familiar to any project-based business: allocating resources, keeping departments in sync, and tracking project progress transparently.
+
+      This case study summarizes that story and adds general guidance for engineering, procurement and construction (EPC) firms that are considering digital tools for project and workforce management.
+
+      ![Diagram of TTCL Vietnam's steps: define project scope, connect departments and track progress in HrOnline](/images/customers/ttcl-vietnam-en.webp)
+
+      ## About TTCL Vietnam (TVC)
+
+      The published story describes TTCL Vietnam as a company in Vietnam that specializes in:
+
+      - integrated design and engineering services;
+      - procurement of equipment and materials for projects.
+
+      Its stated mission is to deliver complete solutions to clients. Beyond executing projects accurately and efficiently, TVC puts emphasis on managing projects in a structured yet flexible way, which is why it was looking for a modern, multi-dimensional project management tool.
+
+      In EPC work, a single project usually involves several specialist teams: design, engineering, procurement, project control and support functions. Each team has its own rhythm and its own data, so keeping everyone looking at the same picture is hard. That general industry context helps explain why the challenges below are so common.
+
+      ## The challenge
+
+      The story lists three main difficulties at TVC:
+
+      - **Resource allocation:** operating in a complex and diverse industry, TVC found it challenging to organize and allocate people, materials and equipment across projects. Inefficient allocation risks waste and can hurt schedules and quality.
+      - **Keeping departments in sync:** weak connections between departments can lead to lost information, inconsistent ways of working and project delays.
+      - **Tracking and assessing progress:** without transparency and regular progress updates, management struggles to make the right decisions at the right time.
+
+      These issues reinforce each other. When information is out of sync, resources get allocated on stale data; when progress is not updated, it is hard to see where a project is short of people.
+
+      ## The HrOnline solution
+
+      In the original story, TVC used the project management capabilities of HrOnline, described as having a friendly interface and flexible features. The approach can be summarized as follows:
+
+      | Need | HrOnline capability named in the story |
+      |---|---|
+      | Organizing and allocating resources | Project management: defining clear goals and scope from the start |
+      | Departments out of sync | Connection and collaboration tools for project members |
+      | Hard to track and assess progress | Tools to track and update progress per task and per project |
+
+      **Clear goals and scope.** The story says HrOnline helped TVC define each project's goals and scope from the outset, giving resource planning a firmer basis.
+
+      **Connection and collaboration.** Collaboration tools are described as creating a more cooperative and transparent working environment, addressing the problem of unsynchronized activities and information.
+
+      **Progress tracking.** The company can follow progress for individual tasks and whole projects, supporting timely management decisions.
+
+      In general, when project data sits on the same platform as [HrOnline](/en/products/hronline) workforce data (employee records, org chart, attendance), managers can more easily see who is working on which project and how workload is spread.
+
+      ## Reported value
+
+      The published story reports that the software helped TTCL Vietnam strengthen transparency, efficiency and connection in project management. The original story does not publish any quantitative figures, so we report these benefits only in the qualitative terms it uses.
+
+      For project-based firms, qualitative gains like these typically show up as progress meetings based on one shared data source, less manual consolidation from spreadsheets and clearer ownership of each task.
+
+      ## Lessons for EPC and engineering firms
+
+      Companies in [construction and EPC](/en/industries/construction) can take a few general principles from this story:
+
+      1. **Start with project scope.** Standardize how goals, scope and milestones are recorded before allocating resources.
+      2. **One data source for all teams.** Design, procurement and project control should update the same system.
+      3. **Regular progress updates.** Define update frequency and owners so reports reflect reality.
+      4. **Link projects to people data.** Connecting project members with records, attendance and reviews makes staffing decisions better informed.
+      5. **Roll out in phases.** Pilot on a few projects, learn, then expand.
+
+      For more on this topic, see our article on [real-time construction schedule tracking](/en/insights/construction-schedule-tracking).
+
+      ## Frequently asked questions
+
+      ### What project management problems did TTCL Vietnam face?
+
+      The story names resource allocation across projects, keeping information in sync between departments, and tracking and assessing project progress transparently.
+
+      ### Which HrOnline capabilities did TVC rely on?
+
+      The story names project management (defining goals and scope), collaboration tools for project members, and tools for tracking and updating task and project progress.
+
+      ### Does the story publish quantitative results?
+
+      No. It describes the outcome qualitatively: more transparency, efficiency and connection in project management.
+
+      ### Where should an EPC firm start its digital journey?
+
+      Usually by standardizing how projects and employee data are recorded, then extending to progress tracking and reporting.
+
+      ## Next steps
+
+      If your company faces similar resourcing and scheduling challenges, [request an HrOnline consultation](/en/consultation?product=hronline) to discuss your specific needs.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/ttcl-viet-nam-khac-phuc-thach-thuc-voi-phan-mem-quan-ly-du-an-hronline) (in Vietnamese).*
+- type: project
+  key: customer-pi-group
+  sort: 207
+  demo: false
+  icon: building-2
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/hien-dai-hoa-quan-ly-dao-tao-pi-group-tim-kiem-giai-phap-cung-hronline
+  cover: /images/customers/pi-group.webp
+  coverIcon: Building2
+  vi:
+    slug: pi-group-quan-ly-dao-tao-hronline
+    title: "Pi Group hiện đại hóa quản lý đào tạo với HrOnline"
+    subtitle: "Bất động sản"
+    seoTitle: "Pi Group quản lý đào tạo nhân viên với HrOnline"
+    seoDescription: "Câu chuyện Pi Group, doanh nghiệp bất động sản hơn 10 năm hoạt động, tìm đến HrOnline để số hóa đào tạo, theo dõi lộ trình học và kiểm tra hiệu quả."
+    summary: "Pi Group, doanh nghiệp đầu tư và phát triển bất động sản, tìm đến HrOnline để xây dựng mô hình đào tạo số, theo dõi lộ trình học và kiểm tra hiệu quả đào tạo cho đội ngũ nhiều chi nhánh."
+    tags: "HrOnline, quản lý đào tạo, bất động sản, đào tạo số, Pi Group"
+    figure:
+      type: layers
+      title: "Các lớp chức năng đào tạo HrOnline trong câu chuyện Pi Group"
+      alt: "Sơ đồ các lớp: nội dung và khóa học, học trên nhiều thiết bị, bài kiểm tra, theo dõi tiến độ và lộ trình phát triển"
+      caption: "Các chức năng được tóm lược theo câu chuyện khách hàng Pi Group đăng trên hronline.vn."
+      items:
+        - { title: "Nội dung và khóa học", text: "Quản lý nội dung và khóa đào tạo tập trung" }
+        - { title: "Học đa thiết bị", text: "Truy cập khóa học trên laptop, máy tính bảng, smartphone" }
+        - { title: "Bài kiểm tra", text: "Kiểm tra nhanh hiệu quả đào tạo và lưu kết quả" }
+        - { title: "Tiến độ và lộ trình", text: "Theo dõi tiến độ học và lộ trình phát triển từng người" }
+    body: |
+      Pi Group là doanh nghiệp đầu tư và phát triển bất động sản với hơn 10 năm hình thành và phát triển, theo câu chuyện khách hàng được đăng trên hronline.vn. Khi quy mô và số chi nhánh tăng lên, quản lý đào tạo trở thành một trong những bài toán lớn của doanh nghiệp, và Pi Group đã tìm kiếm giải pháp cùng phần mềm HrOnline để hiện đại hóa hoạt động này.
+
+      Bài viết tóm lược câu chuyện, đồng thời bổ sung các gợi ý chung cho doanh nghiệp bất động sản đang muốn số hóa đào tạo nội bộ.
+
+      ![Sơ đồ các lớp chức năng đào tạo HrOnline: nội dung, học đa thiết bị, bài kiểm tra, tiến độ và lộ trình của Pi Group](/images/customers/pi-group-vi.webp)
+
+      ## Về Pi Group
+
+      Theo câu chuyện được chia sẻ, Pi Group hoạt động trong lĩnh vực đầu tư và phát triển bất động sản, với các thông tin chính:
+
+      - hơn 10 năm hình thành và phát triển;
+      - danh mục dự án đa dạng, từ đất nền, biệt thự, căn hộ đến dịch vụ xây dựng và thiết kế;
+      - hoạt động với nhiều chi nhánh và quy mô nhân sự lớn.
+
+      Giống nhiều doanh nghiệp trong ngành, Pi Group cần tối ưu hóa quy trình quản lý đào tạo để nâng cao hiệu suất làm việc và đáp ứng nhu cầu phát triển bền vững.
+
+      ## Thách thức về đào tạo và nhân sự tại Pi Group
+
+      Câu chuyện khách hàng nêu ba nhóm thách thức:
+
+      - **Quản lý nhân sự quy mô lớn, nhiều chi nhánh:** cần điều phối và đảm bảo chính sách, quy trình nhân sự được áp dụng nhất quán ở các địa điểm khác nhau. Doanh nghiệp càng phát triển, việc này càng phức tạp.
+      - **Cải thiện chương trình đào tạo:** nhân viên bất động sản cần cả kiến thức, kỹ năng chuyên môn lẫn kỹ năng mềm. Thiết kế và triển khai chương trình đào tạo phù hợp là việc khó, nhất là khi các chi nhánh phân tán.
+      - **Chọn đúng phần mềm quản lý đào tạo:** để theo kịp các xu hướng học tập mới, Pi Group cần một công cụ đáp ứng yêu cầu hiện tại và mang lại lợi ích lâu dài cho tổ chức.
+
+      Đây là bối cảnh khá phổ biến: ở ngành bất động sản, đội ngũ kinh doanh thường thay đổi theo dự án và cần được cập nhật thông tin sản phẩm, chính sách bán hàng liên tục, nên đào tạo tập trung theo kiểu lớp học truyền thống khó theo kịp.
+
+      ## Giải pháp đào tạo HrOnline cho Pi Group
+
+      Câu chuyện mô tả cách phân hệ đào tạo của [HrOnline](/vi/san-pham/hronline) đáp ứng các nhu cầu trên:
+
+      | Bài toán | Phân hệ / chức năng HrOnline |
+      |---|---|
+      | Nhân viên ở nhiều chi nhánh, khó học tập trung | Mô hình đào tạo số, học trên laptop, máy tính bảng và smartphone |
+      | Quản lý khó nắm việc học của từng người | Theo dõi tiến độ và lộ trình đào tạo của từng nhân viên |
+      | Khó đo hiệu quả đào tạo | Hệ thống bài kiểm tra đánh giá nhanh |
+      | Nhân viên thiếu thông tin về việc học của mình | Quản lý nội dung, khóa học, bài kiểm tra, kết quả và lộ trình phát triển |
+
+      **Mô hình đào tạo số.** Theo bài viết gốc, HrOnline cho phép Pi Group xây dựng và quản lý khóa đào tạo trên nhiều nền tảng và thiết bị điện tử, để nhân viên có thể tiếp cận khóa học linh hoạt ở bất kỳ đâu và bất kỳ lúc nào.
+
+      **Theo dõi tiến độ và lộ trình.** Quản lý có cái nhìn tổng quan về việc học của nhân viên, đồng thời kiểm tra nhanh hiệu quả đào tạo qua bài kiểm tra để xác nhận nhân viên đã nắm kiến thức và kỹ năng.
+
+      **Nhiều chức năng trên một nền tảng.** Nhân viên có thể tự xem thông tin về nội dung, khóa học, bài kiểm tra, kết quả và lộ trình phát triển của mình, từ đó chủ động hơn trong việc học.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ, giải pháp tạo điều kiện cho sự chủ động và tự học của đội ngũ, giúp quản lý nắm được tổng quan việc học của nhân viên và hướng tới nâng cao hiệu suất làm việc. Bài viết gốc không công bố số liệu kết quả cụ thể, vì vậy các giá trị trên chỉ được ghi nhận ở mức định tính.
+
+      Nói chung, khi dữ liệu đào tạo được lưu cùng hồ sơ nhân viên, doanh nghiệp có thêm cơ sở cho đánh giá năng lực, quy hoạch và luân chuyển nhân sự giữa các chi nhánh.
+
+      ## Bài học cho doanh nghiệp bất động sản
+
+      Các doanh nghiệp trong [ngành bất động sản](/vi/nganh-nghe/bat-dong-san) có thể tham khảo một số nguyên tắc chung khi số hóa đào tạo:
+
+      1. **Chuẩn hóa chương trình khung** cho từng vị trí (kinh doanh, pháp lý, kỹ thuật, hỗ trợ) trước khi đưa lên hệ thống.
+      2. **Ưu tiên học trên di động** cho đội ngũ thường xuyên di chuyển giữa văn phòng và dự án.
+      3. **Gắn bài kiểm tra với từng khóa học** để có dữ liệu khách quan về mức độ nắm kiến thức.
+      4. **Xây dựng lộ trình phát triển** để nhân viên thấy rõ con đường học tập của mình.
+      5. **Áp dụng nhất quán giữa các chi nhánh** để cùng một tiêu chuẩn đào tạo được áp dụng ở mọi nơi.
+
+      Tham khảo thêm [lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su).
+
+      ## Câu hỏi thường gặp
+
+      ### Pi Group gặp thách thức gì trong quản lý đào tạo?
+
+      Theo câu chuyện, đó là quản lý nhân sự quy mô lớn ở nhiều chi nhánh, nhu cầu cải thiện chương trình đào tạo và việc lựa chọn phần mềm quản lý đào tạo phù hợp.
+
+      ### HrOnline hỗ trợ đào tạo trên những thiết bị nào?
+
+      Bài viết gốc nêu laptop, máy tính bảng và smartphone, giúp nhân viên học linh hoạt về thời gian và địa điểm.
+
+      ### Làm sao đo hiệu quả đào tạo trên phần mềm?
+
+      Cách thường dùng là gắn bài kiểm tra với khóa học, lưu kết quả vào hồ sơ và theo dõi tiến độ theo lộ trình của từng người. Câu chuyện Pi Group cũng nhắc đến bài kiểm tra đánh giá nhanh.
+
+      ### Câu chuyện có số liệu kết quả không?
+
+      Không, kết quả chỉ được mô tả định tính.
+
+      ## Bước tiếp theo
+
+      Muốn xây dựng mô hình đào tạo số cho đội ngũ nhiều chi nhánh? Hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi chi tiết.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/hien-dai-hoa-quan-ly-dao-tao-pi-group-tim-kiem-giai-phap-cung-hronline); nội dung đã được biên tập lại.*
+  en:
+    slug: pi-group-training-management-hronline
+    title: "Pi Group modernizes training management with HrOnline"
+    subtitle: "Real estate"
+    seoTitle: "Pi Group training management with HrOnline"
+    seoDescription: "How Pi Group, a real estate developer with more than 10 years in business, turned to HrOnline to digitize training, track learning paths and test results."
+    summary: "Pi Group, a real estate investment and development company, turned to HrOnline to build a digital training model, track learning paths and check training effectiveness across its branches."
+    tags: "HrOnline, training management, real estate, digital learning, Pi Group"
+    figure:
+      type: layers
+      title: "HrOnline training layers in the Pi Group story"
+      alt: "Layered diagram: content and courses, multi-device learning, tests, progress tracking and development paths"
+      caption: "Capabilities summarized from the Pi Group customer story published on hronline.vn."
+      items:
+        - { title: "Content and courses", text: "Manage training content and courses in one place" }
+        - { title: "Any-device learning", text: "Access courses on laptops, tablets and smartphones" }
+        - { title: "Tests", text: "Quickly check training effectiveness and keep results" }
+        - { title: "Progress and paths", text: "Track each employee's progress and development path" }
+    body: |
+      Pi Group is a real estate investment and development company with more than 10 years in business, as described in a customer story published on hronline.vn. As its scale and branch network grew, training management became one of its major challenges, and Pi Group looked to HrOnline to modernize it.
+
+      This case study summarizes that story and adds general guidance for real estate companies that want to digitize internal training.
+
+      ![Layered diagram of HrOnline training capabilities for Pi Group: content, any-device learning, tests, progress and paths](/images/customers/pi-group-en.webp)
+
+      ## About Pi Group
+
+      The published story describes Pi Group as follows:
+
+      - more than 10 years of operation in real estate investment and development;
+      - a diverse portfolio ranging from land plots, villas and apartments to construction and design services;
+      - a large workforce spread across multiple branches.
+
+      Like many companies in the sector, Pi Group needed to streamline training management to raise productivity and support sustainable growth.
+
+      ## The challenge
+
+      The story lists three challenges:
+
+      - **Managing a large, multi-branch workforce:** HR policies and processes had to be coordinated and applied consistently across locations, which grows harder as the business expands.
+      - **Improving training programs:** real estate staff need professional knowledge and skills as well as soft skills. Designing and delivering suitable programs is difficult, especially with dispersed branches.
+      - **Choosing the right training software:** to keep up with new learning trends, Pi Group needed a tool that meets current requirements and brings long-term value.
+
+      This is a common picture in real estate: sales teams often shift between projects and need constant updates on products and sales policies, so classroom-only training struggles to keep pace.
+
+      ## The HrOnline solution
+
+      The story explains how the training capabilities of [HrOnline](/en/products/hronline) address these needs:
+
+      | Need | HrOnline module / capability |
+      |---|---|
+      | Staff spread across branches | Digital training model on laptops, tablets and smartphones |
+      | Managers lack visibility into learning | Progress and learning path tracking per employee |
+      | Hard to measure training effectiveness | Quick assessment tests |
+      | Employees lack information about their learning | Content, courses, tests, results and development paths in one place |
+
+      **Digital training model.** In the original story, HrOnline lets Pi Group build and manage courses across platforms and devices, so employees can access training flexibly, wherever and whenever they are.
+
+      **Progress and learning paths.** Managers get an overview of each employee's learning and can quickly check training effectiveness through tests, confirming that knowledge and skills have been absorbed.
+
+      **Many functions on one platform.** Employees can see their content, courses, tests, results and development path themselves, encouraging self-directed learning.
+
+      ## Reported value
+
+      The published story reports that the solution supports a more proactive, self-learning workforce, gives managers an overview of employee learning and aims to raise productivity. The original story does not publish quantitative results, so these benefits are reported only in qualitative terms.
+
+      In general, when training data is stored alongside employee records, companies gain a better basis for competency reviews, succession planning and moving staff between branches.
+
+      ## Lessons for real estate companies
+
+      Firms in [real estate](/en/industries/real-estate) can apply a few general principles when digitizing training:
+
+      1. **Standardize a core curriculum** for each role (sales, legal, technical, support) before moving it online.
+      2. **Prioritize mobile learning** for teams that move between offices and project sites.
+      3. **Attach a test to every course** to get objective data on knowledge retention.
+      4. **Define development paths** so employees can see where their learning leads.
+      5. **Apply one standard across branches** so training quality is consistent everywhere.
+
+      See also our [HR digitalization roadmap for multi-branch companies](/en/insights/hr-digitalization-roadmap).
+
+      ## Frequently asked questions
+
+      ### What training challenges did Pi Group face?
+
+      The story names managing a large multi-branch workforce, the need to improve training programs, and choosing suitable training management software.
+
+      ### On which devices can employees learn in HrOnline?
+
+      The original story mentions laptops, tablets and smartphones, allowing flexible learning in time and place.
+
+      ### How can training effectiveness be measured in software?
+
+      A common approach is to attach tests to courses, store results in the employee record and track progress along each person's path. The Pi Group story also mentions quick assessment tests.
+
+      ### Does the story include quantitative results?
+
+      No, the outcome is described qualitatively only.
+
+      ## Next steps
+
+      Want to build a digital training model for a multi-branch team? [Request an HrOnline consultation](/en/consultation?product=hronline) to discuss the details.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/hien-dai-hoa-quan-ly-dao-tao-pi-group-tim-kiem-giai-phap-cung-hronline) (in Vietnamese).*
+- type: project
+  key: customer-ql-vietnam
+  sort: 208
+  demo: false
+  icon: factory
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/ql-vietnam-vuot-qua-thach-thuc-quan-ly-nhan-su-voi-phan-mem-quan-ly-hien-dai
+  cover: /images/customers/ql-vietnam.webp
+  coverIcon: Factory
+  vi:
+    slug: ql-vietnam-quan-ly-nhan-su-hronline
+    title: "QL Vietnam và HrOnline: hiện đại hóa quản lý nhân sự trong sản xuất trứng gà"
+    subtitle: "Nông nghiệp và sản xuất trứng gà"
+    seoTitle: "QL Vietnam quản lý nhân sự với phần mềm HrOnline"
+    seoDescription: "Câu chuyện QL Vietnam, thành viên tập đoàn QL Malaysia, với bài toán tuyển dụng liên tục, đào tạo, chấm công và tính lương, cùng hướng giải pháp HrOnline."
+    summary: "QL Vietnam, thành viên tập đoàn QL Malaysia trong lĩnh vực nông nghiệp và sản xuất trứng gà, đối mặt với tuyển dụng liên tục, đào tạo lỏng lẻo và chấm công phức tạp. Câu chuyện mô tả hướng giải quyết với HrOnline."
+    tags: "HrOnline, quản lý nhân sự, sản xuất, chấm công tính lương, QL Vietnam"
+    figure:
+      type: compare
+      title: "QL Vietnam: mô hình quản lý truyền thống và hướng số hóa với HrOnline"
+      alt: "So sánh hai cột: khó khăn của mô hình quản lý nhân sự truyền thống và các chức năng HrOnline được đề xuất cho QL Vietnam"
+      caption: "Nội dung so sánh được tóm lược từ câu chuyện khách hàng QL Vietnam đăng trên hronline.vn."
+      left:
+        title: "Mô hình truyền thống"
+        points:
+          - "Tuyển dụng liên tục, nhiều thủ tục giấy tờ"
+          - "Đơn từ, nghỉ phép xử lý thủ công"
+          - "Hệ thống đào tạo lỏng lẻo"
+          - "Chấm công, tính lương thiếu hệ thống"
+      right:
+        title: "Hướng giải pháp HrOnline"
+        points:
+          - "Hồ sơ nhân sự và phân ca tập trung"
+          - "Quản lý hồ sơ ứng viên, lộ trình đào tạo"
+          - "Chấm công và tính lương trên hệ thống"
+          - "Chat, hòm thư góp ý tăng gắn kết"
+    body: |
+      QL Vietnam là một phần của tập đoàn QL Malaysia, tập đoàn kinh doanh đa ngành hoạt động chủ yếu trong lĩnh vực nông nghiệp và sản xuất trứng gà. Theo câu chuyện khách hàng được đăng trên hronline.vn, cùng với quá trình mở rộng, QL Vietnam gặp nhiều thách thức trong quản lý nhân sự, và bài viết mô tả cách phần mềm quản lý nhân sự HrOnline được đề xuất để giải quyết các bài toán này.
+
+      Dưới đây là phần tóm lược câu chuyện, kèm các gợi ý chung cho doanh nghiệp sản xuất có lực lượng lao động lớn.
+
+      ![Sơ đồ so sánh mô hình quản lý nhân sự truyền thống và hướng giải pháp HrOnline tại QL Vietnam](/images/customers/ql-vietnam-vi.webp)
+
+      ## Về QL Vietnam
+
+      Theo câu chuyện được chia sẻ:
+
+      - QL Vietnam thuộc tập đoàn QL Malaysia, hoạt động chủ yếu trong lĩnh vực nông nghiệp và sản xuất trứng gà;
+      - tại Việt Nam, QL có ba công ty hoàn toàn vốn nước ngoài;
+      - doanh nghiệp phát triển nhanh và trở thành một nhà sản xuất trứng gà tại Việt Nam, với hai trang trại chăn nuôi gà kỹ thuật cao.
+
+      Đi cùng tốc độ mở rộng là lực lượng lao động lớn và phức tạp, khiến việc tuyển dụng, quản lý và đào tạo nhân sự trở nên khó khăn. Từ đó, doanh nghiệp cần một giải pháp phần mềm quản lý nhân sự hiện đại để đáp ứng nhu cầu phát triển.
+
+      ## Thách thức quản lý nhân sự tại QL Vietnam
+
+      Câu chuyện khách hàng nêu các khó khăn chính sau:
+
+      - **Tuyển dụng liên tục, khối lượng thủ tục lớn:** đặc thù sản xuất là số lượng nhân sự đông và phân bổ phức tạp. Doanh nghiệp liên tục phải tuyển dụng để đáp ứng nhu cầu lao động, kéo theo nhiều thủ tục về đơn từ, nghỉ phép và các quy trình hành chính khác.
+      - **Hệ thống đào tạo lỏng lẻo:** đào tạo và phát triển nhân sự đang dần lỏng lẻo, phân bổ chưa hợp lý, dẫn đến thiếu hụt nhân sự chất lượng.
+      - **Chấm công và tính lương phức tạp:** do chưa có hệ thống hợp lý, quy trình trở nên rối rắm và tốn nhiều thời gian.
+
+      Bài viết gốc cũng chỉ ra nguyên nhân gốc rễ: doanh nghiệp vẫn sử dụng mô hình quản lý nhân sự truyền thống. Câu chuyện nhận định rằng nhiều chủ doanh nghiệp sản xuất ngại thay đổi vì lo tốn thời gian, chi phí, và thường ưu tiên đầu tư cho thiết bị sản xuất hơn là công nghệ quản lý nhân sự. Hệ quả là hiệu suất quản lý nhân sự không cao, ảnh hưởng trực tiếp đến hiệu quả hoạt động.
+
+      ## Giải pháp HrOnline cho doanh nghiệp sản xuất
+
+      Câu chuyện mô tả các nhóm chức năng của [HrOnline](/vi/san-pham/hronline) được đề xuất cho QL Vietnam:
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Hồ sơ nhân sự, phân ca, theo dõi công việc | Hồ sơ nhân viên, quản lý ca làm việc, theo dõi tiến độ công việc |
+      | Tuyển dụng liên tục | Quản lý hồ sơ ứng viên |
+      | Đào tạo lỏng lẻo | Xây dựng lộ trình đào tạo và phát triển nhân sự |
+      | Chấm công, tính lương phức tạp | Chấm công và tính lương |
+      | Gắn kết nhân viên | Chat và hòm thư góp ý |
+
+      **Quản lý hồ sơ nhân sự.** HrOnline cung cấp nền tảng để nhà quản trị theo dõi tiến độ công việc, quản lý hồ sơ nhân sự và phân ca làm việc, nhằm giảm gánh nặng cho bộ phận nhân sự.
+
+      **Tuyển dụng và đào tạo.** Phần mềm hỗ trợ quản lý hồ sơ ứng viên và xây dựng lộ trình đào tạo, phát triển nhân sự, giúp đơn giản hóa thủ tục.
+
+      **Chấm công và tính lương.** Hệ thống chấm công, tính lương giúp theo dõi công của nhân viên, tối ưu quy trình tính lương và hướng tới giảm sai sót khi tính toán.
+
+      **Tăng cường gắn kết.** Các tính năng tương tác như Chat và hòm thư góp ý được nêu là cách tạo môi trường làm việc có văn hóa và tăng gắn kết giữa nhân viên với doanh nghiệp.
+
+      ## Giá trị ghi nhận
+
+      Bài viết gốc trình bày lợi ích ở dạng kỳ vọng: việc áp dụng HrOnline được mô tả là giúp QL Vietnam vượt qua các thách thức quản lý nhân sự, giảm thủ tục rườm rà, tiết kiệm thời gian và giảm sai sót tính lương. Câu chuyện không công bố số liệu kết quả, thời gian triển khai hay số người dùng, vì vậy chúng tôi chỉ ghi nhận các giá trị này ở mức định tính và theo đúng cách bài viết gốc trình bày.
+
+      ## Bài học cho doanh nghiệp sản xuất
+
+      Với các doanh nghiệp [sản xuất](/vi/nganh-nghe/san-xuat) có lực lượng lao động lớn, một số nguyên tắc chung đáng tham khảo:
+
+      1. **Coi quản lý nhân sự là khoản đầu tư vận hành**, tương tự đầu tư thiết bị, vì nhân sự ảnh hưởng trực tiếp đến năng suất.
+      2. **Số hóa đơn từ và nghỉ phép trước** để giảm khối lượng thủ tục hành chính lặp lại.
+      3. **Chuẩn hóa dữ liệu ca, công** trước khi tự động hóa tính lương, để tránh sai sót dây chuyền.
+      4. **Gắn tuyển dụng với đào tạo**: nhân viên mới cần lộ trình đào tạo rõ ràng ngay từ đầu.
+      5. **Mở kênh phản hồi** như hòm thư góp ý để nắm tâm tư người lao động ở trang trại, nhà máy.
+
+      Xem thêm: [tự động hóa tính lương từ chấm công đến phiếu lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong) và [quản lý tuyển dụng trên phần mềm](/vi/kien-thuc/phan-mem-quan-ly-tuyen-dung).
+
+      ## Câu hỏi thường gặp
+
+      ### QL Vietnam gặp khó khăn gì trong quản lý nhân sự?
+
+      Theo câu chuyện, đó là tuyển dụng liên tục với khối lượng thủ tục lớn, hệ thống đào tạo lỏng lẻo và chấm công, tính lương phức tạp, bắt nguồn từ mô hình quản lý truyền thống.
+
+      ### Những phân hệ HrOnline nào được nhắc đến?
+
+      Hồ sơ nhân sự và phân ca, quản lý hồ sơ ứng viên, lộ trình đào tạo, chấm công và tính lương, cùng các tính năng Chat và hòm thư góp ý.
+
+      ### Vì sao doanh nghiệp sản xuất thường chậm số hóa nhân sự?
+
+      Câu chuyện nêu hai lý do: ngại thay đổi vì lo tốn thời gian, chi phí, và ưu tiên đầu tư thiết bị sản xuất hơn công nghệ quản lý.
+
+      ### Câu chuyện có số liệu kết quả không?
+
+      Không. Lợi ích chỉ được mô tả định tính.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp sản xuất của bạn đang gặp bài toán tương tự, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi chi tiết.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/ql-vietnam-vuot-qua-thach-thuc-quan-ly-nhan-su-voi-phan-mem-quan-ly-hien-dai); nội dung đã được biên tập lại.*
+  en:
+    slug: ql-vietnam-hr-management-hronline
+    title: "QL Vietnam and HrOnline: modernizing HR management in egg production"
+    subtitle: "Agriculture and egg production"
+    seoTitle: "QL Vietnam HR management with HrOnline"
+    seoDescription: "The story of QL Vietnam, part of QL Malaysia, facing constant hiring, weak training, complex attendance and payroll, and the HrOnline approach to them."
+    summary: "QL Vietnam, part of the QL Malaysia group in agriculture and egg production, faced constant hiring, loose training and complex attendance and payroll. The story outlines an HrOnline-based approach."
+    tags: "HrOnline, HR management, manufacturing, attendance and payroll, QL Vietnam"
+    figure:
+      type: compare
+      title: "QL Vietnam: traditional HR model vs the HrOnline approach"
+      alt: "Two-column comparison: pain points of the traditional HR model and the HrOnline capabilities proposed for QL Vietnam"
+      caption: "Comparison summarized from the QL Vietnam customer story published on hronline.vn."
+      left:
+        title: "Traditional model"
+        points:
+          - "Constant hiring, heavy paperwork"
+          - "Requests and leave handled manually"
+          - "Loose training system"
+          - "Attendance and payroll lack a system"
+      right:
+        title: "HrOnline approach"
+        points:
+          - "Central employee records and shifts"
+          - "Candidate records, training paths"
+          - "Attendance and payroll in one system"
+          - "Chat and suggestion box for engagement"
+    body: |
+      QL Vietnam is part of the QL Malaysia group, a diversified business that operates mainly in agriculture and egg production. As described in the customer story published on hronline.vn, QL Vietnam faced growing HR management challenges as it expanded, and the story explains how the HrOnline HR management software was proposed to address them.
+
+      Below is a summary of that story, with general guidance for manufacturers that manage a large workforce.
+
+      ![Comparison diagram of the traditional HR model and the HrOnline approach at QL Vietnam](/images/customers/ql-vietnam-en.webp)
+
+      ## About QL Vietnam
+
+      The published story describes the company as follows:
+
+      - QL Vietnam belongs to the QL Malaysia group, which works mainly in agriculture and egg production;
+      - in Vietnam the group has three wholly foreign-owned companies;
+      - it grew quickly to become an egg producer in Vietnam with two high-tech poultry farms.
+
+      Rapid growth came with a large and complex workforce, which made hiring, managing and training people difficult. That created the need for modern HR software that could keep up with the company's development.
+
+      ## The challenge
+
+      The story lists these main difficulties:
+
+      - **Constant hiring and heavy paperwork:** manufacturing means a large headcount and complex staff allocation. The company had to hire continuously to meet labor needs, generating a lot of paperwork for requests, leave and other administrative processes.
+      - **A loose training system:** training and development had become loose and poorly allocated, leading to a shortage of qualified staff.
+      - **Complex attendance and payroll:** without a proper system, the process became messy and time-consuming.
+
+      The original story also points to a root cause: the company was still using a traditional HR management model. It notes that many manufacturing business owners hesitate to change for fear of the time and cost involved, and tend to invest in production equipment rather than HR technology. The result is low HR efficiency that directly affects business performance.
+
+      ## The HrOnline solution
+
+      The story describes the [HrOnline](/en/products/hronline) capabilities proposed for QL Vietnam:
+
+      | Need | HrOnline module |
+      |---|---|
+      | Records, shifts, work tracking | Employee records, shift management, task progress tracking |
+      | Constant hiring | Candidate record management |
+      | Loose training | Training and development paths |
+      | Complex attendance and payroll | Attendance and payroll |
+      | Employee engagement | Chat and suggestion box |
+
+      **Employee records.** HrOnline gives managers one platform to track work progress, manage employee records and assign shifts, easing the load on the HR team.
+
+      **Recruitment and training.** The software supports candidate record management and the design of training and development paths, simplifying paperwork.
+
+      **Attendance and payroll.** The attendance and payroll system helps track employee time, streamline payroll and aims to reduce calculation errors.
+
+      **Engagement.** Interactive features such as Chat and a suggestion box are presented as a way to build a stronger workplace culture and closer ties between staff and the company.
+
+      ## Reported value
+
+      The original story presents the benefits as expectations: adopting HrOnline is described as helping QL Vietnam overcome its HR challenges, cut cumbersome paperwork, save time and reduce payroll errors. The story does not publish results, rollout timelines or user counts, so we report these benefits only qualitatively and in the way the source frames them.
+
+      ## Lessons for manufacturers
+
+      [Manufacturing](/en/industries/manufacturing) companies with a large workforce can consider a few general principles:
+
+      1. **Treat HR management as an operational investment**, just like equipment, because people drive productivity.
+      2. **Digitize requests and leave first** to cut repetitive administrative work.
+      3. **Standardize shift and time data** before automating payroll, to avoid knock-on errors.
+      4. **Link hiring to training** so new hires get a clear learning path from day one.
+      5. **Open feedback channels** such as a suggestion box to hear from farm and plant workers.
+
+      Further reading: [payroll automation from attendance to payslip](/en/insights/payroll-automation) and [recruitment management software](/en/insights/recruitment-management-system).
+
+      ## Frequently asked questions
+
+      ### What HR challenges did QL Vietnam face?
+
+      The story names constant hiring with heavy paperwork, a loose training system and complex attendance and payroll, all rooted in a traditional management model.
+
+      ### Which HrOnline modules are mentioned?
+
+      Employee records and shifts, candidate management, training paths, attendance and payroll, plus Chat and a suggestion box.
+
+      ### Why are manufacturers often slow to digitize HR?
+
+      The story gives two reasons: reluctance to change for fear of time and cost, and a tendency to prioritize production equipment over management technology.
+
+      ### Does the story include quantitative results?
+
+      No. Benefits are described qualitatively only.
+
+      ## Next steps
+
+      If your manufacturing business faces similar challenges, [request an HrOnline consultation](/en/consultation?product=hronline) to discuss the details.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/ql-vietnam-vuot-qua-thach-thuc-quan-ly-nhan-su-voi-phan-mem-quan-ly-hien-dai) (in Vietnamese).*
+- type: project
+  key: customer-sushi-tei
+  sort: 209
+  demo: false
+  icon: calendar-check
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/giai-phap-quan-ly-cham-cong-hieu-qua-cho-sushi-tei-voi-phan-mem-hronline
+  cover: /images/customers/sushi-tei.webp
+  coverIcon: CalendarCheck
+  vi:
+    slug: sushi-tei-quan-ly-cham-cong-hronline
+    title: "Sushi Tei và HrOnline: quản lý chấm công, ca làm việc cho chuỗi nhà hàng"
+    subtitle: "Chuỗi nhà hàng"
+    seoTitle: "Sushi Tei quản lý chấm công với HrOnline"
+    seoDescription: "Câu chuyện Sushi Tei, chuỗi nhà hàng Nhật với hơn 80 nhà hàng tại 9 quốc gia, và cách HrOnline hỗ trợ phân ca, chấm công đa hình thức và tính lương."
+    summary: "Sushi Tei, thương hiệu nhà hàng Nhật Bản với hơn 80 nhà hàng tại 9 quốc gia, đối mặt với biến động nhân sự theo mùa và chấm công nhiều chi nhánh. Câu chuyện mô tả cách HrOnline hỗ trợ."
+    tags: "HrOnline, chấm công, phân ca, chuỗi nhà hàng, F&B, Sushi Tei"
+    figure:
+      type: steps
+      title: "Luồng chấm công đến tính lương tại Sushi Tei với HrOnline"
+      alt: "Sơ đồ bốn bước: phân ca theo chi nhánh, chấm công bằng camera, GPS, máy chấm công, quản lý phép năm, tính lương tự động"
+      caption: "Luồng xử lý được tóm lược theo câu chuyện khách hàng Sushi Tei đăng trên hronline.vn."
+      items:
+        - { title: "Phân ca theo chi nhánh", text: "Thiết lập ca làm việc phù hợp đặc thù từng nhà hàng" }
+        - { title: "Chấm công đa hình thức", text: "Camera, GPS và máy chấm công, cập nhật theo thời gian thực" }
+        - { title: "Phép năm tự động", text: "Hệ thống tự quản lý số phép năm của nhân viên" }
+        - { title: "Tính lương tự động", text: "Tính lương cho nhiều phòng ban và chi nhánh từ dữ liệu công" }
+    body: |
+      Sushi Tei là thương hiệu nhà hàng Nhật Bản với hơn 80 nhà hàng tại 9 quốc gia, theo câu chuyện khách hàng được đăng trên hronline.vn. Quá trình phát triển và mở rộng của chuỗi kéo theo nhiều thách thức quản lý nhân sự, đặc biệt là quản lý ca làm việc, chấm công và tính lương. Câu chuyện mô tả cách phần mềm HrOnline hỗ trợ Sushi Tei giải các bài toán này.
+
+      Bài viết dưới đây tóm lược câu chuyện và bổ sung những gợi ý chung cho các chuỗi nhà hàng nhiều chi nhánh.
+
+      ![Sơ đồ luồng phân ca, chấm công đa hình thức, phép năm và tính lương tự động của Sushi Tei trên HrOnline](/images/customers/sushi-tei-vi.webp)
+
+      ## Về Sushi Tei
+
+      Theo câu chuyện được chia sẻ:
+
+      - Sushi Tei là thương hiệu nhà hàng Nhật Bản;
+      - chuỗi có hơn 80 nhà hàng trải dài trên 9 quốc gia;
+      - thương hiệu đặt chất lượng dịch vụ lên hàng đầu, từ món sushi đến không gian nhà hàng.
+
+      Trong môi trường F&B cạnh tranh và biến động, việc duy trì chất lượng nhân viên ngày càng khó. Số lượng nhân sự thay đổi thường xuyên cùng tính thời vụ của ngành tạo ra nhiều vấn đề phức tạp, từ quản lý ca làm việc đến chấm công và tính lương.
+
+      ## Thách thức chấm công tại chuỗi Sushi Tei
+
+      Câu chuyện khách hàng nêu hai nhóm thách thức lớn:
+
+      - **Cạnh tranh và mở rộng chi nhánh:** mở thêm chi nhánh đồng nghĩa với tăng số nhân viên và quy trình quản lý phức tạp hơn. Doanh nghiệp cần điều hành đồng đều giữa các chi nhánh, đồng thời giữ chất lượng dịch vụ. Chấm công trở nên khó hơn khi phải theo dõi thời gian làm việc và sự hiện diện của nhân viên ở nhiều địa điểm.
+      - **Tính thời vụ và biến động nhân sự:** doanh nghiệp phải tăng nhân sự vào dịp lễ, tết và sự kiện đặc biệt, rồi giảm bớt khi ít khách để tránh lãng phí. Việc quản lý số buổi nghỉ, số ca làm thêm giờ và dữ liệu chấm công vì thế phức tạp hơn, gây khó cho bộ phận tính lương và dễ dẫn đến nhầm lẫn, sai sót.
+
+      Câu chuyện nhấn mạnh rằng quản lý chấm công hiệu quả là yếu tố then chốt để đảm bảo tính chính xác và minh bạch trong tính lương và quản lý nhân sự.
+
+      ## Giải pháp chấm công HrOnline cho chuỗi nhà hàng
+
+      Câu chuyện mô tả các chức năng của [HrOnline](/vi/san-pham/hronline) được áp dụng cho bài toán của Sushi Tei:
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Ca làm việc khác nhau giữa các chi nhánh | Quản lý ca làm việc linh hoạt theo từng chi nhánh |
+      | Theo dõi phép năm, ngày nghỉ | Tự động quản lý số phép năm |
+      | Chấm công nhiều địa điểm | Chấm công bằng camera, GPS và máy chấm công, cập nhật theo thời gian thực |
+      | Chất lượng nhân viên | Đánh giá và đào tạo nhân sự |
+      | Tính lương cho nhiều phòng ban, chi nhánh | Tính lương tự động |
+
+      **Quản lý ca linh hoạt.** HrOnline cho phép thiết lập và phân ca phù hợp với đặc thù từng chi nhánh, để phân công nhân viên hợp lý và giữ chất lượng dịch vụ đồng đều.
+
+      **Chấm công chuyên nghiệp.** Hệ thống tự động quản lý số phép năm và tích hợp nhiều hình thức chấm công như camera, GPS, máy chấm công. Dữ liệu được ghi nhận và cập nhật chi tiết theo thời gian thực, hướng tới giảm sai sót và tranh chấp liên quan đến công và lương.
+
+      **Đánh giá và đào tạo.** Tính năng đánh giá và đào tạo nhân sự hỗ trợ cải thiện chất lượng nhân viên.
+
+      **Tính lương tự động.** Tính lương cho các phòng ban và chi nhánh khác nhau trở nên đơn giản và chính xác hơn khi lấy trực tiếp từ dữ liệu công.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ, HrOnline giúp Sushi Tei theo dõi và tổng hợp dữ liệu công thuận tiện hơn, tiết kiệm thời gian, công sức trong theo dõi phép năm, và hỗ trợ duy trì sự minh bạch, công bằng trong chính sách lương thưởng, từ đó góp phần giữ chân nhân sự. Bài viết gốc không công bố số liệu cụ thể, vì vậy các giá trị này chỉ được ghi nhận ở mức định tính.
+
+      ## Bài học cho chuỗi nhà hàng nhiều chi nhánh
+
+      Các doanh nghiệp [nhà hàng, khách sạn](/vi/nganh-nghe/nha-hang-khach-san) có thể tham khảo một số nguyên tắc chung:
+
+      1. **Thiết kế ca theo từng điểm bán**, không áp một khung ca chung cho mọi nhà hàng.
+      2. **Lên kế hoạch nhân sự cho mùa cao điểm** (lễ, tết, sự kiện) và có quy trình rõ cho nhân sự thời vụ.
+      3. **Kết hợp nhiều hình thức chấm công** phù hợp với từng địa điểm, để dữ liệu công đáng tin cậy.
+      4. **Tự động hóa phép năm và làm thêm giờ** để giảm đối soát thủ công cuối tháng.
+      5. **Nối dữ liệu công với bảng lương** để nhân viên và quản lý cùng nhìn một số liệu minh bạch.
+
+      Xem thêm: [tự động hóa tính lương từ chấm công đến phiếu lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Câu hỏi thường gặp
+
+      ### Sushi Tei gặp thách thức gì về chấm công?
+
+      Theo câu chuyện, đó là theo dõi thời gian làm việc ở nhiều chi nhánh, cùng biến động nhân sự theo mùa khiến việc quản lý ngày nghỉ, ca làm thêm và dữ liệu công phức tạp, dễ sai sót.
+
+      ### HrOnline hỗ trợ những hình thức chấm công nào?
+
+      Câu chuyện nêu camera, GPS và máy chấm công, với dữ liệu cập nhật theo thời gian thực.
+
+      ### Phân ca theo chi nhánh có lợi gì?
+
+      Nói chung, mỗi nhà hàng có lưu lượng khách và giờ cao điểm khác nhau; phân ca theo từng chi nhánh giúp bố trí đủ người đúng lúc mà không thừa nhân lực.
+
+      ### Câu chuyện có số liệu kết quả không?
+
+      Không. Kết quả chỉ được mô tả định tính.
+
+      ## Bước tiếp theo
+
+      Nếu chuỗi nhà hàng của bạn đang gặp bài toán chấm công nhiều chi nhánh, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi chi tiết.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/giai-phap-quan-ly-cham-cong-hieu-qua-cho-sushi-tei-voi-phan-mem-hronline); nội dung đã được biên tập lại.*
+  en:
+    slug: sushi-tei-attendance-management-hronline
+    title: "Sushi Tei and HrOnline: attendance and shift management for a restaurant chain"
+    subtitle: "Restaurant chain"
+    seoTitle: "Sushi Tei attendance management with HrOnline"
+    seoDescription: "How Sushi Tei, a Japanese restaurant brand with more than 80 restaurants in 9 countries, uses HrOnline for shifts, multi-method attendance and payroll."
+    summary: "Sushi Tei, a Japanese restaurant brand with more than 80 restaurants in 9 countries, faced seasonal staffing swings and multi-branch attendance. The story explains how HrOnline helps."
+    tags: "HrOnline, attendance, shift scheduling, restaurant chain, F&B, Sushi Tei"
+    figure:
+      type: steps
+      title: "Attendance to payroll flow at Sushi Tei with HrOnline"
+      alt: "Four-step diagram: branch shift planning, attendance by camera, GPS and time clocks, annual leave tracking, automatic payroll"
+      caption: "Flow summarized from the Sushi Tei customer story published on hronline.vn."
+      items:
+        - { title: "Branch shift planning", text: "Set up shifts that fit each restaurant's needs" }
+        - { title: "Multi-method check-in", text: "Camera, GPS and time clocks with real-time updates" }
+        - { title: "Automatic leave", text: "The system tracks employees' annual leave balances" }
+        - { title: "Automatic payroll", text: "Payroll for departments and branches from time data" }
+    body: |
+      Sushi Tei is a Japanese restaurant brand with more than 80 restaurants across 9 countries, as described in a customer story published on hronline.vn. The chain's growth brought HR challenges, especially around shift management, attendance and payroll. The story explains how HrOnline supports Sushi Tei in handling them.
+
+      This case study summarizes the story and adds general guidance for multi-branch restaurant chains.
+
+      ![Flow diagram of shift planning, multi-method attendance, annual leave and automatic payroll for Sushi Tei in HrOnline](/images/customers/sushi-tei-en.webp)
+
+      ## About Sushi Tei
+
+      The published story describes Sushi Tei as follows:
+
+      - a Japanese restaurant brand;
+      - more than 80 restaurants across 9 countries;
+      - a strong focus on service quality, from its sushi to its dining spaces.
+
+      In the competitive and fast-changing food and beverage market, maintaining staff quality is increasingly difficult. Frequent changes in headcount and the seasonal nature of the business create complex problems, from shift planning to attendance and payroll.
+
+      ## The challenge
+
+      The story highlights two groups of challenges:
+
+      - **Competition and branch expansion:** opening new branches means more employees and more complex management. Operations must be run consistently across branches while keeping service quality high. Attendance becomes harder when working time and presence must be tracked at many locations.
+      - **Seasonality and staffing swings:** the business must add staff for holidays, Tet and special events, then scale down in quieter periods to avoid waste. Tracking days off, overtime shifts and attendance data becomes more complex, putting pressure on the payroll team and creating room for mistakes.
+
+      The story stresses that effective attendance management is key to accurate and transparent payroll and HR management.
+
+      ## The HrOnline solution
+
+      The story describes the [HrOnline](/en/products/hronline) capabilities applied to Sushi Tei's needs:
+
+      | Need | HrOnline module |
+      |---|---|
+      | Different shifts across branches | Flexible shift management per branch |
+      | Tracking annual leave and days off | Automatic annual leave management |
+      | Attendance at many locations | Camera, GPS and time-clock attendance with real-time updates |
+      | Staff quality | Performance reviews and training |
+      | Payroll across departments and branches | Automatic payroll |
+
+      **Flexible shifts.** HrOnline lets the chain set up and assign shifts that fit each branch, so staff are deployed sensibly and service quality stays consistent.
+
+      **Professional attendance management.** The system manages annual leave balances automatically and combines several check-in methods: camera, GPS and time clocks. Data is recorded and updated in detail in real time, aiming to reduce errors and disputes around time and pay.
+
+      **Reviews and training.** Review and training features support improvements in staff quality.
+
+      **Automatic payroll.** Payroll for different departments and branches becomes simpler and more accurate when it draws directly on attendance data.
+
+      ## Reported value
+
+      The published story reports that HrOnline helps Sushi Tei track and consolidate attendance data more easily, saves time and effort in tracking annual leave, and supports transparency and fairness in pay and bonus policies, which in turn helps retain good staff. The original story gives no specific figures, so these benefits are reported qualitatively only.
+
+      ## Lessons for multi-branch restaurant chains
+
+      Businesses in [hospitality](/en/industries/hospitality) can consider a few general principles:
+
+      1. **Design shifts per outlet** rather than forcing one template on every restaurant.
+      2. **Plan staffing for peak seasons** (holidays, Tet, events) with a clear process for seasonal workers.
+      3. **Combine attendance methods** that suit each location so time data is reliable.
+      4. **Automate leave and overtime tracking** to cut manual month-end reconciliation.
+      5. **Connect attendance to payroll** so staff and managers see the same transparent numbers.
+
+      Further reading: [payroll automation from attendance to payslip](/en/insights/payroll-automation).
+
+      ## Frequently asked questions
+
+      ### What attendance challenges did Sushi Tei face?
+
+      The story names tracking working time across many branches, plus seasonal staffing swings that make days off, overtime and attendance data complex and error-prone.
+
+      ### Which attendance methods does HrOnline support?
+
+      The story mentions camera, GPS and time clocks, with data updated in real time.
+
+      ### Why plan shifts per branch?
+
+      In general, each restaurant has different traffic and peak hours; branch-level shift planning puts enough people in place at the right time without overstaffing.
+
+      ### Does the story include quantitative results?
+
+      No. The outcome is described qualitatively only.
+
+      ## Next steps
+
+      If your restaurant chain is struggling with multi-branch attendance, [request an HrOnline consultation](/en/consultation?product=hronline) to discuss the details.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/giai-phap-quan-ly-cham-cong-hieu-qua-cho-sushi-tei-voi-phan-mem-hronline) (in Vietnamese).*
+- type: project
+  key: customer-karaoke-pattaya
+  sort: 210
+  demo: false
+  icon: gauge
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/phan-mem-cham-cong-hronline-giai-phap-toi-uu-cho-cac-doanh-nghiep-nganh-dich-vu
+  cover: /images/customers/karaoke-pattaya.webp
+  coverIcon: Gauge
+  vi:
+    slug: karaoke-pattaya-phan-mem-cham-cong-hronline
+    title: "Karaoke Pattaya và HrOnline: chấm công, quản lý ca linh hoạt cho ngành giải trí"
+    subtitle: "Giải trí"
+    seoTitle: "Karaoke Pattaya dùng phần mềm chấm công HrOnline"
+    seoDescription: "Câu chuyện Karaoke Pattaya tại Hà Nội với bài toán nhân sự biến động, ca làm việc linh hoạt và chấm công chính xác, minh bạch cùng phần mềm HrOnline."
+    summary: "Karaoke Pattaya, thành lập năm 2019 tại Hà Nội, cần quản lý lịch làm việc biến động theo cao điểm và chấm công chính xác. Câu chuyện mô tả cách HrOnline hỗ trợ."
+    tags: "HrOnline, phần mềm chấm công, quản lý ca, giải trí, Karaoke Pattaya"
+    figure:
+      type: compare
+      title: "Karaoke Pattaya: chấm công thủ công và chấm công trên HrOnline"
+      alt: "So sánh hai cột: rủi ro của chấm công thủ công với lịch làm biến động và cách HrOnline quản lý ca, phép năm, dữ liệu công"
+      caption: "Nội dung so sánh được tóm lược từ câu chuyện khách hàng Karaoke Pattaya đăng trên hronline.vn."
+      left:
+        title: "Chấm công thủ công"
+        points:
+          - "Nhân sự biến động dịp cuối tuần, lễ"
+          - "Điều chỉnh lịch gấp, dễ sai sót"
+          - "Lệch giữa giờ làm thực tế và ghi nhận"
+          - "Dễ phát sinh tranh chấp về lương"
+      right:
+        title: "Chấm công trên HrOnline"
+        points:
+          - "Điều chỉnh lịch làm việc nhanh"
+          - "Thiết lập ca linh hoạt, đa dạng"
+          - "Tự động quản lý số phép năm"
+          - "Dữ liệu công cập nhật thời gian thực"
+    body: |
+      Karaoke Pattaya là địa điểm giải trí tại Hà Nội, thành lập từ năm 2019, theo câu chuyện khách hàng được đăng trên hronline.vn. Với lượng nhân viên biến động và ca làm việc linh hoạt, việc chấm công và tính lương trở nên phức tạp. Câu chuyện mô tả cách phần mềm chấm công HrOnline giúp doanh nghiệp quản lý lịch làm việc, ca và dữ liệu công chính xác, minh bạch hơn.
+
+      Bài viết tóm lược câu chuyện và bổ sung gợi ý chung cho doanh nghiệp dịch vụ, giải trí có lịch làm việc thay đổi theo giờ cao điểm.
+
+      ![Sơ đồ so sánh chấm công thủ công và chấm công trên HrOnline tại Karaoke Pattaya](/images/customers/karaoke-pattaya-vi.webp)
+
+      ## Về Karaoke Pattaya
+
+      Theo câu chuyện được chia sẻ:
+
+      - Karaoke Pattaya được thành lập từ năm 2019, tại Hà Nội;
+      - địa điểm có thiết kế sang trọng, phục vụ trải nghiệm âm nhạc, giải trí;
+      - đây cũng là nơi tổ chức các buổi tiệc, sự kiện và gặp gỡ bạn bè.
+
+      Như nhiều doanh nghiệp dịch vụ khác, Karaoke Pattaya gặp thách thức không nhỏ trong quản lý nhân sự và chấm công tính lương, do lượng nhân viên thay đổi và ca làm việc linh hoạt.
+
+      Trong ngành giải trí về đêm, giờ cao điểm thường rơi vào buổi tối, cuối tuần và ngày lễ. Nhu cầu nhân sự vì thế dao động mạnh theo ngày và theo giờ, khác hẳn mô hình văn phòng làm việc giờ hành chính. Đây là bối cảnh chung giúp lý giải các khó khăn dưới đây.
+
+      ## Thách thức chấm công tại Karaoke Pattaya
+
+      Câu chuyện khách hàng nêu ba vấn đề:
+
+      - **Biến động nhân sự:** lượng nhân viên thay đổi thường xuyên, nhất là vào dịp cao điểm như cuối tuần hoặc ngày lễ. Điều chỉnh lịch làm việc và chấm công cho nhiều nhân viên trong thời gian ngắn rất phức tạp và dễ sai sót.
+      - **Ca làm việc linh hoạt:** các ca làm việc khác nhau cần được thiết lập và theo dõi liên tục, kéo theo khối lượng điều chỉnh lớn.
+      - **Tính chính xác và minh bạch:** doanh nghiệp cần tính lương thưởng chính xác, minh bạch. Chấm công thủ công dễ dẫn đến sai sót và tranh chấp, đặc biệt khi có chênh lệch giữa thời gian làm việc thực tế và thời gian được ghi nhận.
+
+      ## Giải pháp chấm công HrOnline
+
+      Câu chuyện mô tả cách phân hệ chấm công, tính lương của [HrOnline](/vi/san-pham/hronline) đáp ứng các nhu cầu trên:
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Lịch làm việc thay đổi theo cao điểm | Quản lý và điều chỉnh lịch làm việc |
+      | Nhiều ca khác nhau | Thiết lập ca làm việc linh hoạt, đa dạng |
+      | Theo dõi phép | Tự động quản lý số phép năm |
+      | Sai lệch giờ công, tranh chấp | Dữ liệu chấm công tổng hợp, cập nhật theo thời gian thực |
+
+      **Quản lý lịch làm việc.** Phần mềm cho phép quản lý và điều chỉnh lịch làm việc cho nhân viên; khi lịch thay đổi, hệ thống cập nhật theo lịch mới nhanh chóng, giúp tránh trục trặc trong chấm công.
+
+      **Xử lý ca linh hoạt.** HrOnline cung cấp các tính năng quản lý ca đa dạng, từ thiết lập ca làm việc đến tự động quản lý số phép năm, giúp quản lý các ca khác nhau mà không mất nhiều thời gian.
+
+      **Chính xác và minh bạch.** Dữ liệu chấm công được ghi nhận, tổng hợp và cập nhật chi tiết theo thời gian thực, hướng tới tránh sai sót và tranh chấp liên quan đến lương và thời gian làm việc.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ, HrOnline giúp Karaoke Pattaya quản lý chấm công dễ dàng hơn, xử lý các ca làm việc khác nhau thuận tiện hơn và đảm bảo tính chính xác, minh bạch của dữ liệu công. Bài viết gốc không công bố số liệu cụ thể, vì vậy các giá trị trên chỉ được ghi nhận ở mức định tính.
+
+      Nói chung, khi dữ liệu công minh bạch, nhân viên có thể tự kiểm tra giờ làm của mình, còn bộ phận tính lương giảm được thời gian đối soát cuối kỳ.
+
+      ## Bài học cho doanh nghiệp giải trí và dịch vụ
+
+      Các doanh nghiệp trong [ngành nhà hàng, khách sạn và giải trí](/vi/nganh-nghe/nha-hang-khach-san) có thể tham khảo:
+
+      1. **Xác định khung giờ cao điểm** (tối, cuối tuần, ngày lễ) và xây dựng mẫu ca tương ứng.
+      2. **Thay chấm công thủ công bằng hệ thống** để giảm sai lệch giữa giờ làm thực tế và giờ ghi nhận.
+      3. **Cho phép điều chỉnh lịch nhanh** nhưng có ghi nhận lịch sử thay đổi để dễ đối chiếu.
+      4. **Tự động hóa phép năm** để quản lý và nhân viên cùng nắm số phép còn lại.
+      5. **Kết nối chấm công với tính lương** để giảm thao tác nhập liệu lại.
+
+      Xem thêm: [tự động hóa tính lương từ chấm công đến phiếu lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Câu hỏi thường gặp
+
+      ### Karaoke Pattaya gặp khó khăn gì trong chấm công?
+
+      Theo câu chuyện, đó là nhân sự biến động vào cao điểm, nhiều ca làm việc linh hoạt và rủi ro sai sót, tranh chấp khi chấm công thủ công.
+
+      ### HrOnline giúp quản lý ca như thế nào?
+
+      Câu chuyện nêu các tính năng thiết lập ca linh hoạt, điều chỉnh lịch làm việc nhanh và tự động quản lý số phép năm.
+
+      ### Vì sao chấm công thủ công dễ gây tranh chấp?
+
+      Nói chung, ghi nhận thủ công dễ sai lệch so với thời gian làm việc thực tế và khó đối chiếu lại, nên khi có thắc mắc về lương thường thiếu dữ liệu để giải thích.
+
+      ### Câu chuyện có số liệu kết quả không?
+
+      Không. Kết quả chỉ được mô tả định tính.
+
+      ## Bước tiếp theo
+
+      Doanh nghiệp dịch vụ của bạn có lịch làm việc thay đổi liên tục? Hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi chi tiết.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/phan-mem-cham-cong-hronline-giai-phap-toi-uu-cho-cac-doanh-nghiep-nganh-dich-vu); nội dung đã được biên tập lại.*
+  en:
+    slug: karaoke-pattaya-attendance-software-hronline
+    title: "Karaoke Pattaya and HrOnline: flexible shifts and attendance in entertainment"
+    subtitle: "Entertainment"
+    seoTitle: "Karaoke Pattaya attendance software with HrOnline"
+    seoDescription: "How Karaoke Pattaya in Hanoi handles fluctuating staffing, flexible shifts and accurate, transparent attendance with HrOnline attendance software."
+    summary: "Karaoke Pattaya, founded in 2019 in Hanoi, needed to manage schedules that swing with peak times and keep attendance accurate. The story describes how HrOnline helps."
+    tags: "HrOnline, attendance software, shift management, entertainment, Karaoke Pattaya"
+    figure:
+      type: compare
+      title: "Karaoke Pattaya: manual attendance vs attendance in HrOnline"
+      alt: "Two-column comparison: risks of manual attendance with shifting schedules and how HrOnline manages shifts, leave and time data"
+      caption: "Comparison summarized from the Karaoke Pattaya customer story published on hronline.vn."
+      left:
+        title: "Manual attendance"
+        points:
+          - "Staffing swings on weekends, holidays"
+          - "Rushed schedule changes, errors"
+          - "Gaps between actual and recorded time"
+          - "Higher risk of pay disputes"
+      right:
+        title: "Attendance in HrOnline"
+        points:
+          - "Fast schedule adjustments"
+          - "Flexible, varied shift setup"
+          - "Automatic annual leave tracking"
+          - "Time data updated in real time"
+    body: |
+      Karaoke Pattaya is an entertainment venue in Hanoi, founded in 2019, as described in a customer story published on hronline.vn. With fluctuating headcount and flexible shifts, attendance and payroll had become complex. The story explains how HrOnline attendance software helps the business manage schedules, shifts and time data more accurately and transparently.
+
+      This case study summarizes the story and adds general guidance for service and entertainment businesses whose schedules follow peak hours.
+
+      ![Comparison diagram of manual attendance and attendance in HrOnline at Karaoke Pattaya](/images/customers/karaoke-pattaya-en.webp)
+
+      ## About Karaoke Pattaya
+
+      The published story describes the venue as follows:
+
+      - founded in 2019, in Hanoi;
+      - an upscale design, offering music and entertainment experiences;
+      - a place for parties, events and get-togethers with friends.
+
+      Like many service businesses, Karaoke Pattaya faced real challenges in HR management, attendance and payroll, driven by a changing workforce and flexible shifts.
+
+      In nightlife and entertainment, peak hours usually fall in the evening, on weekends and on public holidays. Staffing needs therefore swing sharply by day and by hour, unlike an office with fixed working hours. That general context explains the difficulties below.
+
+      ## The challenge
+
+      The story names three issues:
+
+      - **Staffing fluctuations:** headcount changes frequently, especially at peak times such as weekends and holidays. Adjusting schedules and attendance for many employees at short notice is complex and error-prone.
+      - **Flexible shifts:** different shifts must be set up and tracked continuously, creating a heavy adjustment workload.
+      - **Accuracy and transparency:** pay and bonuses must be calculated accurately and transparently. Manual attendance easily leads to errors and disputes, particularly when actual working time differs from recorded time.
+
+      ## The HrOnline solution
+
+      The story describes how the attendance and payroll module of [HrOnline](/en/products/hronline) addresses these needs:
+
+      | Need | HrOnline module |
+      |---|---|
+      | Schedules that change with peak times | Work schedule management and adjustment |
+      | Many different shifts | Flexible, varied shift setup |
+      | Leave tracking | Automatic annual leave management |
+      | Time discrepancies and disputes | Consolidated attendance data updated in real time |
+
+      **Schedule management.** The software lets managers manage and adjust employee schedules; when a schedule changes, the system quickly follows the new plan, helping avoid attendance glitches.
+
+      **Flexible shifts.** HrOnline offers a range of shift features, from shift setup to automatic annual leave tracking, making it easier to run many different shifts without wasted time.
+
+      **Accuracy and transparency.** Attendance data is recorded, consolidated and updated in detail in real time, aiming to prevent errors and disputes over pay and working hours.
+
+      ## Reported value
+
+      The published story reports that HrOnline makes attendance management easier for Karaoke Pattaya, simplifies handling different shifts and keeps time data accurate and transparent. The original story gives no specific figures, so these benefits are reported qualitatively only.
+
+      In general, transparent time data lets employees check their own hours and reduces the time payroll teams spend on period-end reconciliation.
+
+      ## Lessons for entertainment and service businesses
+
+      Companies in [hospitality and entertainment](/en/industries/hospitality) can consider these general principles:
+
+      1. **Map peak windows** (evenings, weekends, holidays) and build matching shift templates.
+      2. **Replace manual attendance with a system** to close gaps between actual and recorded time.
+      3. **Allow quick schedule changes** while keeping a change history for easy reconciliation.
+      4. **Automate annual leave** so managers and staff see the same remaining balance.
+      5. **Connect attendance to payroll** to avoid re-entering data.
+
+      Further reading: [payroll automation from attendance to payslip](/en/insights/payroll-automation).
+
+      ## Frequently asked questions
+
+      ### What attendance challenges did Karaoke Pattaya face?
+
+      The story names staffing swings at peak times, many flexible shifts, and the risk of errors and disputes with manual attendance.
+
+      ### How does HrOnline help with shift management?
+
+      The story mentions flexible shift setup, fast schedule adjustments and automatic annual leave tracking.
+
+      ### Why does manual attendance lead to disputes?
+
+      In general, manual records drift from actual working time and are hard to verify, so there is little data to explain pay questions when they arise.
+
+      ### Does the story include quantitative results?
+
+      No. The outcome is described qualitatively only.
+
+      ## Next steps
+
+      Does your service business run on constantly changing schedules? [Request an HrOnline consultation](/en/consultation?product=hronline) to discuss the details.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/phan-mem-cham-cong-hronline-giai-phap-toi-uu-cho-cac-doanh-nghiep-nganh-dich-vu) (in Vietnamese).*

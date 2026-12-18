@@ -103,7 +103,8 @@ public class IntegrationTests(AppFactory app) : IClassFixture<AppFactory>
         Assert.Contains("https://test.xflow.local/vi", xml);
         Assert.Contains("https://test.xflow.local/en", xml);
         Assert.Contains("xhtml:link", xml);
-        Assert.DoesNotContain("/du-an/", xml);
+        Assert.DoesNotContain("/du-an/mau-du-an-erp-xay-dung", xml);   // demo sample project
+        Assert.Contains("/du-an/gas-south-trien-khai-phan-mem-quan-ly-nhan-su-hronline", xml);   // published customer story
     }
 
     [SqlFact]

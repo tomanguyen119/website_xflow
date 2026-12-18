@@ -1,0 +1,994 @@
+- type: project
+  key: customer-tenpao
+  sort: 211
+  demo: false
+  icon: wallet
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/tien-ich-va-hieu-qua-cua-phan-mem-tinh-luong-hronline-doi-voi-cac-doanh-nghiep-san-xuat
+  cover: /images/customers/tenpao.webp
+  coverIcon: Wallet
+  vi:
+    slug: tenpao-phan-mem-tinh-luong-hronline
+    title: "TenPao triển khai HrOnline: tự động hóa tính lương cho doanh nghiệp sản xuất nhiều bộ phận"
+    subtitle: "Sản xuất thiết bị nguồn điện"
+    seoTitle: "TenPao và phần mềm tính lương HrOnline"
+    seoDescription: "TenPao, tập đoàn sản xuất thiết bị nguồn điện thành lập năm 1979, dùng phần mềm tính lương HrOnline để quản lý lương, phụ cấp và hồ sơ nhân viên."
+    summary: "Với lực lượng lao động đông và nhiều bộ phận, TenPao chọn phần mềm tính lương HrOnline để tự động tính lương, quản lý chế độ phụ cấp và tập trung dữ liệu nhân viên."
+    tags: "phần mềm tính lương, HrOnline, doanh nghiệp sản xuất, quản lý phụ cấp, hồ sơ nhân viên"
+    figure:
+      type: layers
+      title: "Các phân hệ HrOnline trong bài toán tính lương của TenPao"
+      alt: "Sơ đồ ba lớp: hồ sơ nhân viên, chính sách lương và phụ cấp, tính lương tự động trong HrOnline tại TenPao"
+      caption: "Ba nhóm chức năng HrOnline được nêu trong câu chuyện của TenPao, từ dữ liệu nhân viên đến bảng lương."
+      items:
+        - { title: "Hồ sơ nhân viên", text: "Thông tin cá nhân, lịch sử lương và hồ sơ nhân sự lưu trữ tập trung" }
+        - { title: "Chính sách lương, phụ cấp", text: "Lương cơ bản, phụ cấp, thưởng, khen thưởng thiết lập theo quy định công ty" }
+        - { title: "Tính lương tự động", text: "Hệ thống tự tính lương cho số lượng lớn nhân viên ở nhiều bộ phận" }
+    body: |
+      TenPao là tập đoàn trong lĩnh vực cung cấp thiết bị nguồn điện, được thành lập năm 1979. Theo câu chuyện khách hàng đăng trên hronline.vn, khi lực lượng lao động ngày càng đông và trải rộng ở nhiều bộ phận, việc tính lương thủ công trở thành điểm nghẽn, và TenPao đã chọn [phần mềm tính lương HrOnline](/vi/san-pham/hronline) để tự động hóa quy trình này. Bài viết dưới đây tóm lược bối cảnh, thách thức và các phân hệ HrOnline được sử dụng, đồng thời rút ra một số gợi ý cho các doanh nghiệp [sản xuất](/vi/nganh-nghe/san-xuat) có bài toán tương tự.
+
+      ![Sơ đồ ba lớp hồ sơ nhân viên, chính sách lương và phụ cấp, tính lương tự động trong HrOnline tại TenPao](/images/customers/tenpao-vi.webp)
+
+      ## Về TenPao
+
+      Theo bài viết gốc, TenPao ra đời năm 1979 và có 45 năm kinh nghiệm trong ngành cung cấp nguồn điện. Trong quá trình phát triển, doanh nghiệp đã xây dựng quan hệ hợp tác ổn định, lâu dài với nhiều thương hiệu quốc tế. Các giải pháp năng lượng được thiết kế riêng cho từng khách hàng được bài viết mô tả là yếu tố giúp TenPao trở thành nhà cung cấp được lựa chọn và nâng cao năng lực cạnh tranh trên thị trường toàn cầu.
+
+      Đi cùng quy mô đó là một tổ chức có nhiều bộ phận với vai trò khác nhau, từ sản xuất, kỹ thuật đến marketing và kinh doanh. Đây chính là bối cảnh khiến công tác tiền lương trở nên phức tạp.
+
+      ## Thách thức trong quản lý và tính lương
+
+      Câu chuyện được chia sẻ nêu ba nhóm khó khăn chính mà TenPao gặp phải:
+
+      - **Phân bổ công việc và lương theo bộ phận:** mỗi bộ phận có yêu cầu công việc riêng. Việc xác định mức lương phù hợp phải cân nhắc vai trò, hiệu suất của nhân viên, đồng thời bảo đảm tính công bằng và minh bạch trong toàn tổ chức.
+      - **Quản lý nhiều chế độ lương và phụ cấp:** TenPao cần tính toán một loạt chế độ lương và khoản phụ cấp, đòi hỏi quy trình vừa linh hoạt vừa chính xác để phản ánh đúng đóng góp của từng người.
+      - **Xử lý dữ liệu lương lớn:** với hàng nghìn nhân viên, việc tính lương, phụ cấp và thưởng chính xác, kịp thời đòi hỏi quản lý dữ liệu chặt chẽ. Theo bài viết, phương pháp thủ công, bảng tính Excel hay các hệ thống quản lý dữ liệu truyền thống không còn đủ linh hoạt cho nhu cầu này và dễ phát sinh sai sót.
+
+      Đây là tình huống phổ biến ở các doanh nghiệp sản xuất: số lượng lao động lớn, cơ cấu lương nhiều thành phần và nhiều quy định nội bộ khiến mỗi kỳ lương trở thành một khối công việc đối chiếu khổng lồ nếu vẫn dựa vào bảng tính rời rạc.
+
+      ## Giải pháp HrOnline cho TenPao
+
+      Theo câu chuyện, TenPao sử dụng HrOnline với ba nhóm chức năng chính:
+
+      1. **Tính lương tự động:** hệ thống tự tính các loại lương và phụ cấp theo quy định của công ty, giúp xử lý dữ liệu lương của số lượng lớn nhân viên nhanh hơn và hạn chế nguy cơ sai sót.
+      2. **Quản lý các loại lương và phụ cấp:** TenPao có thể quản lý lương cơ bản, phụ cấp, thưởng, khen thưởng và các khoản khác, từ khâu thiết lập chính sách lương đến áp dụng cho từng nhân viên.
+      3. **Quản lý dữ liệu nhân viên:** thông tin cá nhân, lịch sử lương và hồ sơ nhân viên được lưu trữ, quản lý tập trung và an toàn.
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Lương khác nhau giữa các bộ phận | Chính sách lương thiết lập và áp dụng theo từng nhân viên |
+      | Nhiều chế độ phụ cấp, thưởng | Quản lý các loại lương, phụ cấp, thưởng |
+      | Dữ liệu lương của hàng nghìn người | Tính lương tự động theo quy định công ty |
+      | Hồ sơ, lịch sử lương phân tán | Quản lý dữ liệu và hồ sơ nhân viên |
+
+      Về nguyên lý chung, một phân hệ tính lương hiện đại cho phép doanh nghiệp khai báo công thức lương, các khoản phụ cấp và thưởng một lần, sau đó hệ thống áp dụng nhất quán cho mọi nhân viên trong mỗi kỳ. Bộ phận nhân sự chuyển từ việc nhập liệu, tính toán sang kiểm tra và phê duyệt.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ trên hronline.vn, việc tự động hóa tính lương giúp TenPao giảm thiểu nguy cơ sai sót và tăng tính chính xác trong quá trình trả lương, đồng thời bảo đảm tính minh bạch và công bằng khi áp dụng chính sách lương cho từng nhân viên. Bài viết cũng cho rằng việc quản lý tập trung dữ liệu nhân viên giúp tổ chức theo dõi thông tin tốt hơn, và xem việc áp dụng HrOnline là một bước đi chiến lược trong tối ưu hóa quy trình quản lý nhân sự của doanh nghiệp.
+
+      Bài viết gốc không công bố số liệu định lượng về thời gian hay chi phí tiết kiệm được, vì vậy chúng tôi chỉ ghi nhận các giá trị này ở mức mô tả như nguồn đã nêu.
+
+      ## Bài học cho doanh nghiệp sản xuất
+
+      Từ câu chuyện của TenPao, các doanh nghiệp sản xuất có nhiều bộ phận có thể tham khảo một số gợi ý sau khi chuẩn bị số hóa tiền lương:
+
+      - **Chuẩn hóa chính sách trước khi đưa lên hệ thống:** liệt kê đầy đủ các thành phần lương, phụ cấp, thưởng và điều kiện áp dụng cho từng nhóm vị trí.
+      - **Làm sạch dữ liệu hồ sơ nhân viên:** lịch sử lương, hợp đồng và thông tin cá nhân chính xác là nền tảng để tính lương tự động đúng.
+      - **Chạy song song ít nhất một kỳ lương:** so sánh kết quả hệ thống với cách tính cũ để phát hiện chênh lệch trước khi chuyển hẳn.
+      - **Phân quyền rõ ràng:** dữ liệu lương nhạy cảm nên chỉ được xem và chỉnh sửa bởi đúng người, đúng phạm vi.
+
+      Bạn có thể tìm hiểu thêm quy trình tổng quát trong bài viết [tự động hóa tính lương từ chấm công đến phiếu lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Câu hỏi thường gặp
+
+      ### TenPao dùng những chức năng nào của HrOnline?
+
+      Theo câu chuyện được chia sẻ, TenPao sử dụng tính lương tự động, quản lý các loại lương và phụ cấp, và quản lý dữ liệu hồ sơ nhân viên.
+
+      ### Vì sao bảng tính Excel không còn phù hợp với doanh nghiệp đông nhân sự?
+
+      Khi số lượng nhân viên và chế độ phụ cấp tăng, bảng tính rời rạc khó kiểm soát công thức, dễ sai sót khi nhập liệu và khó bảo đảm mọi người được áp dụng cùng một quy tắc.
+
+      ### Phần mềm tính lương có thay thế được bộ phận nhân sự không?
+
+      Không. Phần mềm tự động hóa phần tính toán lặp lại; bộ phận nhân sự vẫn chịu trách nhiệm xây dựng chính sách, kiểm tra kết quả và giải đáp thắc mắc của nhân viên.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn đang tính lương cho nhiều bộ phận với nhiều chế độ phụ cấp khác nhau, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi về cách cấu hình chính sách lương phù hợp với quy trình hiện tại.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/tien-ich-va-hieu-qua-cua-phan-mem-tinh-luong-hronline-doi-voi-cac-doanh-nghiep-san-xuat); nội dung đã được biên tập lại.*
+  en:
+    slug: tenpao-payroll-software-hronline
+    title: "TenPao and HrOnline: automating payroll for a multi-department manufacturer"
+    subtitle: "Power supply manufacturing"
+    seoTitle: "TenPao payroll automation with HrOnline"
+    seoDescription: "TenPao, a power supply manufacturer founded in 1979, uses HrOnline payroll software to manage salaries, allowances and employee records at scale."
+    summary: "With a large workforce spread across many departments, TenPao turned to HrOnline to automate payroll, manage salary policies and allowances, and centralize employee data."
+    tags: "payroll software, HrOnline, manufacturing, allowances, employee records"
+    figure:
+      type: layers
+      title: "HrOnline capabilities behind TenPao's payroll"
+      alt: "Three-layer diagram: employee records, salary policies and allowances, and automated payroll in HrOnline at TenPao"
+      caption: "The three HrOnline capability groups named in TenPao's story, from employee data to the payroll run."
+      items:
+        - { title: "Employee records", text: "Personal details, salary history and HR files stored in one place" }
+        - { title: "Pay policies & allowances", text: "Base pay, allowances, bonuses and awards set up per company rules" }
+        - { title: "Automated payroll", text: "Salaries calculated automatically for a large, multi-department workforce" }
+    body: |
+      TenPao is a power supply group founded in 1979. In the customer story published on hronline.vn, its large workforce and many departments made manual payroll increasingly difficult, so the company adopted [HrOnline payroll software](/en/products/hronline) to automate the process. This case study summarizes the context, the challenges and the HrOnline capabilities involved, and offers practical takeaways for other [manufacturing](/en/industries/manufacturing) companies facing the same problem.
+
+      ![Three-layer diagram of employee records, salary policies and allowances, and automated payroll in HrOnline at TenPao](/images/customers/tenpao-en.webp)
+
+      ## About TenPao
+
+      The original story says TenPao was established in 1979 and has 45 years of experience in the power supply industry. Over that time it has built stable, long-term partnerships with many international brands. Its tailored energy solutions are described as the reason it became a supplier of choice and strengthened its competitiveness in global markets.
+
+      That scale comes with an organization made up of many departments with very different roles, from production and engineering to marketing and sales. This is the backdrop for its payroll challenge.
+
+      ## The challenge
+
+      The story highlights three main difficulties:
+
+      - **Allocating work and pay by department:** each department has its own job requirements. Setting the right pay level means weighing role and performance while keeping the whole organization fair and transparent.
+      - **Managing many pay schemes and allowances:** TenPao has to calculate a wide range of pay schemes and allowances, which requires a process that is both flexible and accurate so that pay reflects each person's contribution.
+      - **Processing large volumes of payroll data:** with thousands of employees, calculating salaries, allowances and bonuses correctly and on time demands careful data management. The story notes that manual methods, Excel spreadsheets and traditional data systems were no longer flexible enough and were prone to errors.
+
+      This is a familiar picture in manufacturing. A large headcount, multi-component pay structures and many internal rules turn every pay period into a heavy reconciliation exercise when the work still lives in separate spreadsheets.
+
+      ## The HrOnline solution
+
+      As described in the story, TenPao uses HrOnline in three main ways:
+
+      1. **Automated payroll:** the system calculates the different types of pay and allowances in line with company rules, so payroll data for a large workforce is processed faster and with less risk of error.
+      2. **Pay and allowance management:** TenPao can manage base pay, allowances, bonuses, awards and other items, from defining pay policies to applying them to each employee.
+      3. **Employee data management:** personal information, salary history and employee records are stored and managed centrally and securely.
+
+      | Need | HrOnline module |
+      |---|---|
+      | Different pay across departments | Pay policies defined and applied per employee |
+      | Many allowance and bonus schemes | Pay, allowance and bonus management |
+      | Payroll data for thousands of people | Automated payroll based on company rules |
+      | Scattered records and salary history | Employee records and data management |
+
+      In general terms, a modern payroll module lets a company define pay formulas, allowances and bonuses once and then apply them consistently to every employee each period. The HR team shifts from data entry and calculation to review and approval.
+
+      ## Reported value
+
+      The story published on hronline.vn reports that automating payroll helped TenPao reduce the risk of errors and improve accuracy in paying employees, while keeping the application of pay policies transparent and fair. The story also notes that centralizing employee data makes information easier to track and organize, and describes the HrOnline rollout as a strategic step in streamlining HR processes.
+
+      The original story does not publish any measured figures for time or cost savings, so we report these benefits only as the source describes them.
+
+      ## Lessons for manufacturers
+
+      Manufacturers with many departments can take a few practical lessons from TenPao's experience when preparing to digitize payroll:
+
+      - **Standardize policies before configuring the system:** list every pay component, allowance, bonus and eligibility rule for each group of roles.
+      - **Clean up employee records:** accurate salary history, contracts and personal data are the foundation for correct automated payroll.
+      - **Run at least one parallel pay period:** compare system results with the old method to catch differences before switching over.
+      - **Set clear access rights:** sensitive pay data should only be visible to and editable by the right people.
+
+      For a broader walkthrough, see our guide to [payroll automation from time-keeping to payslips](/en/insights/payroll-automation).
+
+      ## Frequently asked questions
+
+      ### Which HrOnline capabilities does TenPao use?
+
+      The published story says TenPao uses automated payroll, pay and allowance management, and employee records management.
+
+      ### Why do spreadsheets stop working for large workforces?
+
+      As headcount and allowance schemes grow, separate spreadsheets make formulas hard to control, invite data-entry errors and make it difficult to ensure everyone is paid under the same rules.
+
+      ### Does payroll software replace the HR team?
+
+      No. It automates repetitive calculations; the HR team still owns pay policy, checks the results and answers employee questions.
+
+      ## Next steps
+
+      If your company runs payroll across many departments with many allowance schemes, [book an HrOnline consultation](/en/consultation?product=hronline) to discuss how pay policies can be configured around your current process.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/tien-ich-va-hieu-qua-cua-phan-mem-tinh-luong-hronline-doi-voi-cac-doanh-nghiep-san-xuat) (in Vietnamese).*
+- type: project
+  key: customer-anymind-group
+  sort: 212
+  demo: false
+  icon: target
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/quan-tri-muc-tieu-voi-hronline-chia-khoa-cho-su-thanh-cong-cua-cac-doanh-nghiep-cong-nghe
+  cover: /images/customers/anymind-group.webp
+  coverIcon: Target
+  vi:
+    slug: anymind-group-quan-tri-muc-tieu-hronline
+    title: "AnyMind Group triển khai HrOnline: quản trị mục tiêu và đánh giá hiệu suất minh bạch"
+    subtitle: "Công nghệ"
+    seoTitle: "AnyMind Group quản trị mục tiêu với HrOnline"
+    seoDescription: "AnyMind Group, doanh nghiệp công nghệ thành lập tại Singapore năm 2016, dùng HrOnline để quản trị mục tiêu, đánh giá hiệu suất và đào tạo nhân viên."
+    summary: "Để đo lường hiệu suất công bằng giữa nhiều bộ phận có mục tiêu riêng, AnyMind Group sử dụng HrOnline cho đánh giá hiệu suất, quản trị mục tiêu cá nhân và quản lý đào tạo."
+    tags: "quản trị mục tiêu, đánh giá hiệu suất, HrOnline, doanh nghiệp công nghệ, đào tạo nhân viên"
+    figure:
+      type: layers
+      title: "Ba lớp quản trị mục tiêu với HrOnline tại AnyMind Group"
+      alt: "Sơ đồ ba lớp: quản trị mục tiêu tổ chức và cá nhân, đánh giá hiệu suất theo tiêu chí, đào tạo và phát triển trong HrOnline"
+      caption: "Ba nhóm chức năng HrOnline được nêu trong câu chuyện của AnyMind Group, gắn mục tiêu với đánh giá và đào tạo."
+      items:
+        - { title: "Quản trị mục tiêu", text: "Thiết lập và theo dõi mục tiêu của tổ chức và của từng cá nhân" }
+        - { title: "Đánh giá hiệu suất", text: "Tiêu chí đánh giá rõ ràng, phù hợp với từng bộ phận và cá nhân" }
+        - { title: "Đào tạo và phát triển", text: "Xác định nhu cầu đào tạo và cung cấp chương trình phù hợp" }
+    body: |
+      AnyMind Group là doanh nghiệp công nghệ được thành lập tại Singapore năm 2016, với sứ mệnh thúc đẩy chuyển đổi số cho các doanh nghiệp. Theo câu chuyện khách hàng đăng trên hronline.vn, AnyMind Group gặp nhiều thách thức trong quản trị mục tiêu và đánh giá nhân viên, và đã sử dụng [HrOnline](/vi/san-pham/hronline) để kết nối việc đặt mục tiêu, đánh giá hiệu suất và đào tạo trên cùng một nền tảng. Bài viết tóm lược bối cảnh, các vấn đề được nêu và cách các phân hệ HrOnline được áp dụng, kèm gợi ý cho các doanh nghiệp [dịch vụ chuyên nghiệp và công nghệ](/vi/nganh-nghe/dich-vu-chuyen-nghiep).
+
+      ![Sơ đồ ba lớp quản trị mục tiêu, đánh giá hiệu suất và đào tạo trong HrOnline tại AnyMind Group](/images/customers/anymind-group-vi.webp)
+
+      ## Về AnyMind Group
+
+      Theo bài viết gốc, AnyMind Group được thành lập tại Singapore vào năm 2016 và từng bước khẳng định vị thế của mình. Doanh nghiệp sở hữu các nền tảng độc quyền về thương mại điện tử và tiếp thị trực tiếp đến người tiêu dùng (D2C), đồng hành cùng các đối tác trong việc phát triển kinh doanh.
+
+      Bài viết mô tả AnyMind Group là một tổ chức có quy mô lớn và hoạt động đa ngành, trong đó mỗi bộ phận có mục tiêu và chỉ tiêu riêng. Giống nhiều tổ chức công nghệ khác, điều này khiến việc quản trị mục tiêu của nhân viên trở thành một bài toán quản lý quan trọng.
+
+      ## Thách thức trong quản trị mục tiêu
+
+      Câu chuyện được chia sẻ nêu ba nhóm vấn đề:
+
+      - **Đo lường và đánh giá hiệu suất:** cần đánh giá hiệu suất làm việc của nhân viên một cách công bằng và chính xác khi mỗi bộ phận theo đuổi mục tiêu khác nhau. Doanh nghiệp cần một hệ thống đánh giá vừa linh hoạt vừa nhất quán.
+      - **Minh bạch và công bằng:** khi đánh giá dựa trên nhiều tiêu chí mà thiếu minh bạch, nhân viên dễ không hài lòng và mất lòng tin. AnyMind Group cần một quy trình đánh giá rõ ràng, cùng với việc hướng dẫn nhân viên về tiêu chuẩn và kỹ năng đạt mục tiêu.
+      - **Định hướng nhân viên và năng suất:** nhân viên cần được định hướng đúng và nhận đủ hỗ trợ để làm việc hiệu quả trong một môi trường tích cực. Bài viết cũng nhắc đến nhu cầu có chính sách và chương trình đào tạo về quản lý thời gian và nâng cao năng suất.
+
+      Với các doanh nghiệp công nghệ, vấn đề này thường rõ nét hơn: công việc mang tính dự án, đội ngũ thay đổi nhanh và kết quả không phải lúc nào cũng đo được bằng một chỉ số duy nhất, nên khung mục tiêu và tiêu chí đánh giá cần được thống nhất từ đầu.
+
+      ## Giải pháp HrOnline cho AnyMind Group
+
+      Theo câu chuyện, AnyMind Group sử dụng ba nhóm chức năng của HrOnline:
+
+      1. **Hệ thống đánh giá hiệu suất:** cho phép xây dựng tiêu chí đánh giá rõ ràng, phù hợp với từng bộ phận và từng cá nhân, giúp quá trình đánh giá minh bạch và công bằng hơn.
+      2. **Quản trị mục tiêu cá nhân:** công cụ thiết lập và theo dõi mục tiêu của tổ chức cũng như của từng nhân viên, giúp nhân viên chủ động và tập trung vào việc đạt mục tiêu.
+      3. **Đào tạo và phát triển:** công cụ quản lý đào tạo giúp xác định nhu cầu đào tạo của từng nhân viên và cung cấp chương trình phù hợp để phát triển kỹ năng cần thiết.
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Mỗi bộ phận có mục tiêu riêng | Quản trị mục tiêu tổ chức và cá nhân |
+      | Đánh giá thiếu nhất quán | Đánh giá hiệu suất theo tiêu chí từng bộ phận |
+      | Cần minh bạch để giữ lòng tin | Tiêu chí đánh giá rõ ràng, công khai |
+      | Nhân viên cần kỹ năng để đạt mục tiêu | Quản lý đào tạo và phát triển |
+
+      Về mặt phương pháp, điểm mạnh của việc đưa ba chức năng này lên cùng một hệ thống là tính liên kết: mục tiêu được đặt ra là cơ sở cho tiêu chí đánh giá, còn kết quả đánh giá chỉ ra khoảng trống kỹ năng để lên kế hoạch đào tạo.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ trên hronline.vn, hệ thống đánh giá hiệu suất giúp tăng tính minh bạch và công bằng trong quá trình đánh giá mục tiêu cá nhân, trong khi công cụ quản lý mục tiêu giúp tăng sự tự chủ và tập trung của nhân viên. Bài viết cũng cho rằng chức năng đào tạo hỗ trợ nhân viên phát triển kỹ năng để đạt mục tiêu và đóng góp giá trị cho tổ chức.
+
+      Bài viết gốc không đưa ra số liệu đo lường cụ thể, vì vậy các giá trị trên được ghi nhận đúng ở mức mô tả của nguồn.
+
+      ## Bài học cho doanh nghiệp công nghệ
+
+      Một số gợi ý chung cho các doanh nghiệp muốn xây dựng hệ thống quản trị mục tiêu trên phần mềm:
+
+      - **Thống nhất khung mục tiêu:** chọn một phương pháp (KPI, OKR hoặc kết hợp) và áp dụng nhất quán giữa các bộ phận.
+      - **Phân tầng mục tiêu:** mục tiêu cá nhân nên liên kết rõ với mục tiêu bộ phận và công ty để nhân viên thấy được đóng góp của mình.
+      - **Công khai tiêu chí trước kỳ đánh giá:** nhân viên cần biết mình được đánh giá theo tiêu chí nào ngay từ đầu kỳ.
+      - **Gắn đánh giá với đào tạo:** dùng kết quả đánh giá để xác định nhu cầu đào tạo thay vì tổ chức khóa học dàn trải.
+
+      Xem thêm hướng dẫn [xây dựng quy trình đánh giá hiệu suất định kỳ minh bạch](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat).
+
+      ## Câu hỏi thường gặp
+
+      ### AnyMind Group dùng HrOnline cho những việc gì?
+
+      Theo câu chuyện được chia sẻ, AnyMind Group dùng HrOnline để đánh giá hiệu suất, quản trị mục tiêu của tổ chức và cá nhân, và quản lý đào tạo, phát triển nhân viên.
+
+      ### Vì sao quản trị mục tiêu cần gắn với đánh giá hiệu suất?
+
+      Khi mục tiêu và tiêu chí đánh giá tách rời, nhân viên khó hiểu vì sao mình được đánh giá như vậy. Gắn hai phần này giúp kết quả đánh giá có cơ sở và dễ giải thích hơn.
+
+      ### Doanh nghiệp nên bắt đầu với KPI hay OKR?
+
+      Không có lựa chọn đúng cho mọi trường hợp. KPI phù hợp với công việc có chỉ số ổn định, OKR phù hợp với mục tiêu thay đổi nhanh; nhiều doanh nghiệp kết hợp cả hai.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn đang tìm cách kết nối mục tiêu, đánh giá và đào tạo trên một hệ thống, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để trao đổi về phân hệ KPI/OKR và đánh giá hiệu suất.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/quan-tri-muc-tieu-voi-hronline-chia-khoa-cho-su-thanh-cong-cua-cac-doanh-nghiep-cong-nghe); nội dung đã được biên tập lại.*
+  en:
+    slug: anymind-group-goal-management-hronline
+    title: "AnyMind Group and HrOnline: goal management and transparent performance reviews"
+    subtitle: "Technology"
+    seoTitle: "AnyMind Group goal management with HrOnline"
+    seoDescription: "AnyMind Group, a technology company founded in Singapore in 2016, uses HrOnline for goal management, performance reviews and employee training."
+    summary: "To measure performance fairly across departments with their own targets, AnyMind Group uses HrOnline for performance reviews, individual goal management and training management."
+    tags: "goal management, performance review, HrOnline, technology company, employee training"
+    figure:
+      type: layers
+      title: "Three layers of goal management with HrOnline at AnyMind Group"
+      alt: "Three-layer diagram: organizational and individual goals, criteria-based performance reviews, and training and development in HrOnline"
+      caption: "The three HrOnline capability groups named in AnyMind Group's story, linking goals to reviews and training."
+      items:
+        - { title: "Goal management", text: "Set and track goals for the organization and for each individual" }
+        - { title: "Performance reviews", text: "Clear review criteria tailored to each department and person" }
+        - { title: "Training & development", text: "Identify training needs and provide suitable programs" }
+    body: |
+      AnyMind Group is a technology company founded in Singapore in 2016 with a mission to drive digital transformation for businesses. In the customer story published on hronline.vn, AnyMind Group faced a series of challenges in managing employee goals and reviews, and used [HrOnline](/en/products/hronline) to bring goal setting, performance reviews and training together on one platform. This case study summarizes the context, the issues described and how HrOnline modules were applied, with takeaways for [professional services and technology companies](/en/industries/professional-services).
+
+      ![Three-layer diagram of goal management, performance reviews and training in HrOnline at AnyMind Group](/images/customers/anymind-group-en.webp)
+
+      ## About AnyMind Group
+
+      The original story says AnyMind Group was founded in Singapore in 2016 and has steadily established its position since. It runs proprietary platforms for e-commerce and direct-to-consumer (D2C) marketing and supports its partners in growing their businesses.
+
+      The story describes AnyMind Group as a large, multi-sector organization in which each department has its own goals and targets. As at many technology firms, this makes managing employee goals a significant management task.
+
+      ## The challenge
+
+      The story outlines three groups of issues:
+
+      - **Measuring and evaluating performance:** performance had to be assessed fairly and accurately while each department pursued different goals. The company needed a review system that was both flexible and consistent.
+      - **Transparency and fairness:** reviews based on many criteria without transparency can leave employees dissatisfied and erode trust. AnyMind Group needed a clear review process, along with guidance for employees on standards and goal-achievement skills.
+      - **Direction and productivity:** employees needed the right direction and support to work effectively in a positive environment. The story also mentions the need for policies and training on time management and productivity.
+
+      Technology companies often feel this more sharply: work is project-based, teams change quickly and results are not always captured by a single metric, so a shared goal framework and review criteria need to be agreed early.
+
+      ## The HrOnline solution
+
+      As described in the story, AnyMind Group uses three groups of HrOnline capabilities:
+
+      1. **Performance review system:** lets the company build clear review criteria suited to each department and individual, making reviews more transparent and fair.
+      2. **Individual goal management:** tools to set and track goals for the organization and for each employee, helping people stay focused and take ownership of their targets.
+      3. **Training and development:** training management tools help identify each employee's training needs and provide suitable programs to build the skills required.
+
+      | Need | HrOnline module |
+      |---|---|
+      | Each department has its own goals | Organizational and individual goal management |
+      | Inconsistent reviews | Performance reviews with criteria per department |
+      | Transparency to maintain trust | Clear, published review criteria |
+      | Skills needed to reach goals | Training and development management |
+
+      Methodologically, the benefit of running these three functions in one system is the link between them: goals become the basis for review criteria, and review results reveal skill gaps that feed the training plan.
+
+      ## Reported value
+
+      The story published on hronline.vn says the performance review system increases transparency and fairness in evaluating individual goals, while the goal management tools strengthen employees' ownership and focus. It also says the training function helps employees develop the skills they need to reach their goals and contribute to the organization.
+
+      The original story does not publish measured results, so these benefits are reported only as the source describes them.
+
+      ## Lessons for technology companies
+
+      Some general guidance for companies building goal management on software:
+
+      - **Agree on one goal framework:** choose KPIs, OKRs or a combination and apply it consistently across departments.
+      - **Cascade goals:** individual goals should link clearly to team and company goals so people can see their contribution.
+      - **Publish criteria before the review period:** employees should know how they will be assessed from the start.
+      - **Connect reviews to training:** use review results to target training rather than running generic courses.
+
+      See also our guide to [building a transparent periodic performance review process](/en/insights/performance-review-process).
+
+      ## Frequently asked questions
+
+      ### What does AnyMind Group use HrOnline for?
+
+      The published story names performance reviews, organizational and individual goal management, and training and development management.
+
+      ### Why should goal management be linked to performance reviews?
+
+      When goals and review criteria are separate, employees struggle to understand their ratings. Linking them gives reviews a clear basis and makes results easier to explain.
+
+      ### Should a company start with KPIs or OKRs?
+
+      There is no single right answer. KPIs suit work with stable metrics, OKRs suit fast-changing objectives, and many companies combine both.
+
+      ## Next steps
+
+      If you want to connect goals, reviews and training in one system, [book an HrOnline consultation](/en/consultation?product=hronline) to discuss the KPI/OKR and performance review modules.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/quan-tri-muc-tieu-voi-hronline-chia-khoa-cho-su-thanh-cong-cua-cac-doanh-nghiep-cong-nghe) (in Vietnamese).*
+- type: project
+  key: customer-vissan
+  sort: 213
+  demo: false
+  icon: user-plus
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/phan-mem-tuyen-dung-hronline-so-hoa-quy-trinh-tuyen-dung-cua-doanh-nghiep
+  cover: /images/customers/vissan.webp
+  coverIcon: UserPlus
+  vi:
+    slug: vissan-phan-mem-tuyen-dung-hronline
+    title: "Vissan triển khai HrOnline: số hóa quy trình tuyển dụng trong sản xuất thực phẩm"
+    subtitle: "Sản xuất thực phẩm"
+    seoTitle: "Vissan số hóa tuyển dụng với HrOnline"
+    seoDescription: "Vissan, doanh nghiệp sản xuất thực phẩm khép kín từ chăn nuôi đến kinh doanh, dùng phần mềm tuyển dụng HrOnline để quản lý toàn bộ quy trình tuyển dụng."
+    summary: "Với nhiều vị trí đa dạng từ lao động trực tiếp đến chuyên gia chất lượng, Vissan dùng HrOnline để quản lý tuyển dụng trên một hệ thống, tự động lập lịch phỏng vấn và thông báo kết quả."
+    tags: "phần mềm tuyển dụng, HrOnline, sản xuất thực phẩm, quản lý ứng viên, lịch phỏng vấn"
+    figure:
+      type: steps
+      title: "Quy trình tuyển dụng của Vissan trên HrOnline"
+      alt: "Sơ đồ bốn bước: tiếp nhận hồ sơ từ nhiều nguồn, quản lý tập trung, phỏng vấn với bộ câu hỏi và lịch tự động, thông báo kết quả"
+      caption: "Các bước tuyển dụng được số hóa theo câu chuyện của Vissan, quản lý trên cùng một hệ thống HrOnline."
+      items:
+        - { title: "Tiếp nhận hồ sơ", text: "Hồ sơ ứng viên từ nhiều nguồn được đưa về một hệ thống" }
+        - { title: "Tìm kiếm, sàng lọc", text: "Công cụ tìm kiếm và phân tích dữ liệu hỗ trợ chọn nguồn phù hợp" }
+        - { title: "Phỏng vấn", text: "Bộ câu hỏi phỏng vấn và lịch phỏng vấn được lập tự động" }
+        - { title: "Thông báo kết quả", text: "Kết quả ứng tuyển được gửi tự động đến ứng viên" }
+    body: |
+      Vissan là doanh nghiệp sản xuất thực phẩm tại Việt Nam, được biết đến với mô hình hoạt động khép kín từ chăn nuôi, giết mổ đến sản xuất và kinh doanh thực phẩm. Theo câu chuyện khách hàng đăng trên hronline.vn, số lượng nhân sự lớn và sự đa dạng của các vị trí công việc khiến công tác tuyển dụng gặp nhiều khó khăn, và Vissan đã dùng [phần mềm tuyển dụng HrOnline](/vi/san-pham/hronline) để số hóa quy trình này. Bài viết tóm lược bối cảnh, thách thức, các chức năng được sử dụng và gợi ý cho những doanh nghiệp [sản xuất](/vi/nganh-nghe/san-xuat) có nhu cầu tuyển dụng thường xuyên.
+
+      ![Sơ đồ bốn bước tuyển dụng của Vissan trên HrOnline từ tiếp nhận hồ sơ đến thông báo kết quả](/images/customers/vissan-vi.webp)
+
+      ## Về Vissan
+
+      Theo bài viết gốc, Vissan hoạt động trong lĩnh vực sản xuất thực phẩm với chuỗi giá trị khép kín: chăn nuôi, giết mổ, sản xuất và kinh doanh thực phẩm. Doanh nghiệp theo đuổi sứ mệnh cung cấp thực phẩm an toàn và chất lượng.
+
+      Mô hình khép kín đồng nghĩa với việc doanh nghiệp cần nhiều loại nhân sự khác nhau, từ lao động trực tiếp đến nhân viên quản lý và chuyên gia chất lượng. Đây là nền tảng của bài toán tuyển dụng mà câu chuyện đề cập.
+
+      ## Thách thức trong tuyển dụng
+
+      Câu chuyện được chia sẻ nêu ba thách thức chính:
+
+      - **Ngành nghề phức tạp, vị trí đa dạng:** mỗi khâu từ chăn nuôi đến sản xuất và kinh doanh có yêu cầu kỹ thuật khác nhau, khiến quy trình tuyển dụng trở nên phức tạp.
+      - **Quy mô nhân sự lớn:** việc tiếp nhận, đánh giá và xử lý hồ sơ ứng viên đồng thời từ nhiều nguồn đòi hỏi khả năng tổ chức và quản lý hiệu quả.
+      - **Chi phí và thời gian:** chi phí quảng cáo tuyển dụng, chi phí nhân lực tham gia tuyển dụng và thời gian lựa chọn ứng viên phù hợp tạo áp lực đáng kể cho doanh nghiệp.
+
+      Đây là thực tế chung của nhiều doanh nghiệp sản xuất thực phẩm: nhu cầu tuyển dụng diễn ra liên tục ở nhiều cấp độ, trong khi hồ sơ thường đến qua nhiều kênh và được lưu rải rác trong email, bảng tính hay giấy tờ. Khi đó, rất khó theo dõi một ứng viên đang ở bước nào hoặc tái sử dụng nguồn hồ sơ cũ.
+
+      ## Giải pháp HrOnline cho Vissan
+
+      Theo câu chuyện, Vissan sử dụng các chức năng tuyển dụng của HrOnline theo ba hướng:
+
+      1. **Số hóa quản lý tuyển dụng:** toàn bộ quy trình tuyển dụng được quản lý trên cùng một hệ thống, giúp đơn giản hóa quy trình, giảm rủi ro mất thông tin và quản lý hồ sơ ứng viên tốt hơn.
+      2. **Tự động hóa các bước tuyển dụng:** xây dựng bộ câu hỏi phỏng vấn, lập lịch phỏng vấn tự động và thông báo kết quả ứng tuyển, giảm bớt các công việc lặp lại.
+      3. **Hỗ trợ tìm kiếm ứng viên:** công cụ phân tích dữ liệu và tìm kiếm giúp xác định nguồn ứng viên phù hợp với yêu cầu công việc.
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Hồ sơ đến từ nhiều nguồn | Quản lý tuyển dụng tập trung trên một hệ thống |
+      | Nhiều vị trí, nhiều vòng phỏng vấn | Bộ câu hỏi và lịch phỏng vấn tự động |
+      | Thông báo cho số lượng lớn ứng viên | Thông báo kết quả ứng tuyển tự động |
+      | Khó xác định nguồn ứng viên phù hợp | Tìm kiếm và phân tích dữ liệu ứng viên |
+
+      Nhìn chung, một phân hệ tuyển dụng thường bao gồm yêu cầu tuyển dụng từ các bộ phận, kho hồ sơ ứng viên, quy trình phỏng vấn theo vòng và bước chuyển ứng viên trúng tuyển thành hồ sơ nhân viên. Khi các bước này nằm trên cùng một hệ thống, bộ phận nhân sự có thể theo dõi tiến độ của từng vị trí thay vì tổng hợp thủ công.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ trên hronline.vn, việc quản lý tuyển dụng trên HrOnline giúp Vissan đơn giản hóa quy trình và giảm thiểu rủi ro mất thông tin ứng viên. Bài viết cũng cho rằng tự động hóa các bước lặp lại giúp tăng năng suất làm việc, giảm thời gian và chi phí phát sinh, đồng thời hỗ trợ cải thiện chất lượng tuyển dụng.
+
+      Nguồn không công bố số liệu cụ thể về thời gian tuyển dụng hay chi phí, vì vậy các giá trị trên chỉ được ghi nhận ở mức mô tả như bài viết gốc.
+
+      ## Bài học cho doanh nghiệp sản xuất thực phẩm
+
+      Một số gợi ý chung khi số hóa tuyển dụng ở doanh nghiệp có nhiều loại vị trí:
+
+      - **Phân nhóm vị trí:** tách quy trình cho lao động trực tiếp và cho vị trí chuyên môn, quản lý, vì số vòng phỏng vấn và tiêu chí khác nhau.
+      - **Chuẩn hóa bộ câu hỏi phỏng vấn:** mỗi nhóm vị trí nên có bộ câu hỏi và thang đánh giá chung để so sánh ứng viên công bằng.
+      - **Gom mọi nguồn hồ sơ về một nơi:** tránh để hồ sơ nằm rải rác trong hộp thư cá nhân của người tuyển dụng.
+      - **Theo dõi hiệu quả từng kênh:** ghi nhận nguồn của từng ứng viên để biết kênh nào mang lại ứng viên phù hợp.
+
+      Tham khảo thêm bài viết [quản lý tuyển dụng trên phần mềm từ nhu cầu đến nhận việc](/vi/kien-thuc/phan-mem-quan-ly-tuyen-dung).
+
+      ## Câu hỏi thường gặp
+
+      ### Vissan dùng những chức năng tuyển dụng nào của HrOnline?
+
+      Theo câu chuyện được chia sẻ, Vissan dùng HrOnline để quản lý toàn bộ quy trình tuyển dụng trên một hệ thống, xây dựng bộ câu hỏi phỏng vấn, lập lịch phỏng vấn tự động, thông báo kết quả và tìm kiếm nguồn ứng viên.
+
+      ### Phần mềm tuyển dụng phù hợp với doanh nghiệp quy mô nào?
+
+      Phần mềm tuyển dụng hữu ích nhất khi doanh nghiệp tuyển thường xuyên, nhiều vị trí hoặc nhận hồ sơ từ nhiều kênh, như các doanh nghiệp sản xuất có lực lượng lao động lớn.
+
+      ### Tự động hóa có làm giảm vai trò của người phỏng vấn không?
+
+      Không. Tự động hóa xử lý các việc hành chính như lập lịch và gửi thông báo; quyết định chọn ứng viên vẫn thuộc về người phỏng vấn và quản lý trực tiếp.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn đang tuyển dụng cho nhiều loại vị trí và muốn quản lý ứng viên trên một hệ thống, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để tìm hiểu phân hệ tuyển dụng.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/phan-mem-tuyen-dung-hronline-so-hoa-quy-trinh-tuyen-dung-cua-doanh-nghiep); nội dung đã được biên tập lại.*
+  en:
+    slug: vissan-recruitment-software-hronline
+    title: "Vissan and HrOnline: digitizing recruitment in food manufacturing"
+    subtitle: "Food manufacturing"
+    seoTitle: "Vissan digitizes recruitment with HrOnline"
+    seoDescription: "Vissan, a food manufacturer running a closed chain from livestock farming to food sales, uses HrOnline recruitment software to manage its hiring process."
+    summary: "With roles ranging from direct labor to quality specialists, Vissan uses HrOnline to manage recruitment in one system, schedule interviews automatically and send application results."
+    tags: "recruitment software, HrOnline, food manufacturing, candidate management, interview scheduling"
+    figure:
+      type: steps
+      title: "Vissan's recruitment process on HrOnline"
+      alt: "Four-step diagram: collect applications from many sources, search and screen, interview with question sets and automatic scheduling, notify results"
+      caption: "The recruitment steps digitized in Vissan's story, all managed in a single HrOnline system."
+      items:
+        - { title: "Collect applications", text: "Candidate profiles from many sources brought into one system" }
+        - { title: "Search and screen", text: "Search and data analysis tools help find suitable candidate sources" }
+        - { title: "Interview", text: "Interview question sets and schedules created automatically" }
+        - { title: "Notify results", text: "Application results sent to candidates automatically" }
+    body: |
+      Vissan is a food manufacturer in Vietnam known for its closed operating model, covering livestock farming, slaughtering, food production and food sales. In the customer story published on hronline.vn, a large workforce and a wide variety of roles made recruitment difficult to manage, and Vissan used [HrOnline recruitment software](/en/products/hronline) to digitize the process. This case study summarizes the context, the challenges, the capabilities used and some takeaways for [manufacturing](/en/industries/manufacturing) companies that hire on a regular basis.
+
+      ![Four-step diagram of Vissan's recruitment process on HrOnline from collecting applications to notifying results](/images/customers/vissan-en.webp)
+
+      ## About Vissan
+
+      The original story describes Vissan as a food manufacturer with a closed value chain: livestock farming, slaughtering, production and food sales. The company's mission is to supply safe, quality food.
+
+      A closed model means the company needs many different kinds of people, from direct production workers to managers and quality specialists. That diversity is the starting point of the recruitment challenge described in the story.
+
+      ## The challenge
+
+      The story highlights three main challenges:
+
+      - **A complex industry with diverse roles:** each stage from farming to production and sales has different technical requirements, which makes recruitment complex.
+      - **A large workforce:** receiving, assessing and processing applications from many sources at the same time requires strong organization.
+      - **Cost and time:** job advertising, the cost of staff involved in hiring and the time spent selecting suitable candidates put real pressure on the business.
+
+      This is common in food manufacturing. Hiring happens continuously at several levels, while applications arrive through many channels and end up scattered across email, spreadsheets and paper. It then becomes hard to see where each candidate stands or to reuse earlier applicant pools.
+
+      ## The HrOnline solution
+
+      As described in the story, Vissan uses HrOnline's recruitment capabilities in three ways:
+
+      1. **Digitized recruitment management:** the entire hiring process is managed in one system, simplifying the workflow, reducing the risk of lost information and improving candidate record management.
+      2. **Automated recruitment steps:** building interview question sets, scheduling interviews automatically and notifying applicants of results, which cuts down repetitive work.
+      3. **Candidate search support:** data analysis and search tools help identify candidate sources that match job requirements.
+
+      | Need | HrOnline module |
+      |---|---|
+      | Applications from many sources | Centralized recruitment management in one system |
+      | Many roles and interview rounds | Interview question sets and automatic scheduling |
+      | Notifying large numbers of applicants | Automatic application result notifications |
+      | Finding the right candidate sources | Candidate search and data analysis |
+
+      In general, a recruitment module covers hiring requests from departments, a candidate database, interview rounds and the hand-off that turns a successful candidate into an employee record. With all of this in one system, HR can follow the progress of each vacancy instead of compiling updates by hand.
+
+      ## Reported value
+
+      The story published on hronline.vn says that managing recruitment in HrOnline helped Vissan simplify its process and reduce the risk of losing candidate information. It also says that automating repetitive steps improves productivity, reduces time and costs, and supports better hiring quality.
+
+      The source does not publish specific figures for time-to-hire or cost, so these benefits are reported only as the original story describes them.
+
+      ## Lessons for food manufacturers
+
+      Some general guidance for digitizing recruitment in a company with many types of roles:
+
+      - **Group your roles:** separate the process for direct labor from that for specialist and management roles, since interview rounds and criteria differ.
+      - **Standardize interview questions:** give each role group a shared question set and scoring scale so candidates are compared fairly.
+      - **Bring every source into one place:** avoid applications sitting in individual recruiters' inboxes.
+      - **Track each channel:** record where every candidate came from to learn which channels bring suitable applicants.
+
+      For more detail, see our guide to [managing recruitment in software from requisition to onboarding](/en/insights/recruitment-management-system).
+
+      ## Frequently asked questions
+
+      ### Which HrOnline recruitment features does Vissan use?
+
+      The published story says Vissan uses HrOnline to manage the whole recruitment process in one system, build interview question sets, schedule interviews automatically, notify results and search for candidate sources.
+
+      ### What kind of company benefits from recruitment software?
+
+      It is most useful when a company hires frequently, fills many types of roles or receives applications from many channels, as large manufacturers typically do.
+
+      ### Does automation reduce the role of interviewers?
+
+      No. Automation handles admin such as scheduling and notifications; hiring decisions remain with interviewers and line managers.
+
+      ## Next steps
+
+      If you recruit for many types of roles and want to manage candidates in one system, [book an HrOnline consultation](/en/consultation?product=hronline) to explore the recruitment module.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/phan-mem-tuyen-dung-hronline-so-hoa-quy-trinh-tuyen-dung-cua-doanh-nghiep) (in Vietnamese).*
+- type: project
+  key: customer-phin-deli
+  sort: 214
+  demo: false
+  icon: coins
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/hronline-phan-mem-tinh-luong-toi-uu-hoa-cho-doanh-nghiep-chuoi-coffee
+  cover: /images/customers/phin-deli.webp
+  coverIcon: Coins
+  vi:
+    slug: phin-deli-phan-mem-tinh-luong-hronline
+    title: "Phin Deli triển khai HrOnline: tự động tính lương cho chuỗi cà phê đang mở rộng"
+    subtitle: "Chuỗi cà phê"
+    seoTitle: "Phin Deli và phần mềm tính lương HrOnline"
+    seoDescription: "Chuỗi cà phê Phin Deli dùng phần mềm tính lương HrOnline để tính lương tự động từ dữ liệu công đã chốt, tùy chỉnh bảng lương và quản lý dữ liệu công lương."
+    summary: "Khi mạng lưới cửa hàng mở rộng nhanh, Phin Deli chọn HrOnline để tự động tính lương từ dữ liệu công, linh hoạt tùy chỉnh bảng lương và lưu trữ dữ liệu công lương an toàn trên nền tảng đám mây."
+    tags: "phần mềm tính lương, chuỗi cà phê, HrOnline, F&B, quản lý công lương"
+    figure:
+      type: steps
+      title: "Luồng công và lương của Phin Deli trên HrOnline"
+      alt: "Sơ đồ bốn bước: dữ liệu công từ các cửa hàng, chốt công, tính lương tự động theo bảng lương tùy chỉnh, lưu trữ dữ liệu trên đám mây"
+      caption: "Luồng xử lý công và lương được mô tả trong câu chuyện của Phin Deli, từ dữ liệu công đến bảng lương."
+      items:
+        - { title: "Dữ liệu công", text: "Thông tin công của nhân viên các cửa hàng được quản lý tập trung" }
+        - { title: "Chốt công", text: "Bảng công được chốt làm đầu vào cho kỳ lương" }
+        - { title: "Tính lương tự động", text: "Lương được tính tự động theo bảng lương đã tùy chỉnh" }
+        - { title: "Lưu trữ an toàn", text: "Dữ liệu công, lương lưu trên nền tảng đám mây có bảo mật" }
+    body: |
+      Phin Deli là thương hiệu cà phê theo đuổi sứ mệnh đưa hương vị cà phê phin truyền thống vào cuộc sống hiện đại. Theo câu chuyện khách hàng đăng trên hronline.vn, khi mạng lưới cửa hàng phát triển nhanh, việc quản lý nhân sự và tính lương ngày càng phức tạp, và Phin Deli đã sử dụng [phần mềm tính lương HrOnline](/vi/san-pham/hronline) để tự động hóa quy trình. Bài viết tóm lược bối cảnh, thách thức, các chức năng được sử dụng và gợi ý cho các chuỗi [nhà hàng, khách sạn và F&B](/vi/nganh-nghe/nha-hang-khach-san) khác.
+
+      ![Sơ đồ bốn bước luồng công và lương của Phin Deli trên HrOnline từ dữ liệu công đến lưu trữ an toàn](/images/customers/phin-deli-vi.webp)
+
+      ## Về Phin Deli
+
+      Theo bài viết gốc, Phin Deli là thương hiệu cà phê gắn với văn hóa cà phê Việt Nam, hướng tới việc đưa cà phê phin truyền thống đến gần hơn với nhịp sống hiện đại. Cửa hàng của Phin Deli được mô tả là điểm đến của giới trẻ và những người yêu cà phê, với không gian gần gũi với văn hóa cà phê Việt.
+
+      Cùng với sự phát triển nhanh và việc mở rộng mạng lưới cửa hàng, số lượng cửa hàng và nhân viên tăng lên, kéo theo yêu cầu cao hơn về độ chính xác và hiệu quả trong công tác tiền lương.
+
+      ## Thách thức trong quản lý nhân sự và tính lương
+
+      Câu chuyện được chia sẻ nêu ba nhóm vấn đề:
+
+      - **Quy trình quản lý phức tạp:** khi chuỗi cửa hàng lớn dần, các công đoạn tính lương, xử lý nghỉ phép và theo dõi nhân viên tiêu tốn nhiều thời gian và công sức của bộ phận nhân sự. Làm thủ công dễ dẫn đến sai sót thông tin, ảnh hưởng đến tính minh bạch và chính xác.
+      - **Chi phí nguồn lực:** doanh nghiệp phải bố trí đủ nhân lực cho nhân sự, hành chính và kế toán để xử lý công việc quản lý nhân sự và tính lương, tạo thêm áp lực tài chính.
+      - **Rủi ro của phương pháp thủ công:** tổ chức dữ liệu công và lương bằng tay không chỉ tốn thời gian mà còn có thể gây sai sót trong tính lương và rủi ro tuân thủ pháp luật.
+
+      Với các chuỗi F&B, bài toán này thường gặp: nhân viên làm theo ca, có thể luân chuyển giữa các cửa hàng và có nhiều mức lương khác nhau. Nếu mỗi cửa hàng gửi bảng công riêng, bộ phận nhân sự phải tổng hợp và đối chiếu thủ công trước mỗi kỳ lương.
+
+      ## Giải pháp HrOnline cho Phin Deli
+
+      Theo câu chuyện, Phin Deli sử dụng ba nhóm chức năng của HrOnline:
+
+      1. **Tính lương tự động:** hệ thống tính lương từ dữ liệu công đã chốt, giảm rủi ro sai sót từ tính toán thủ công và giảm tải cho bộ phận nhân sự, kế toán.
+      2. **Quản lý bảng lương linh hoạt:** Phin Deli có thể tạo và tùy chỉnh bảng lương, dễ dàng quản lý và điều chỉnh chế độ lương theo nhu cầu cụ thể của từng nhân viên.
+      3. **Quản lý dữ liệu công và lương:** thông tin công, lương của nhân viên được theo dõi tập trung, lưu trữ trên nền tảng đám mây với cơ chế bảo mật dữ liệu.
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Tính lương thủ công dễ sai | Tính lương tự động từ dữ liệu công đã chốt |
+      | Chế độ lương khác nhau giữa nhân viên | Bảng lương tùy chỉnh linh hoạt |
+      | Dữ liệu công, lương rải rác | Quản lý dữ liệu công và lương tập trung |
+      | Bảo vệ thông tin nhân viên | Lưu trữ trên đám mây có bảo mật |
+
+      Về nguyên tắc chung, điểm then chốt của tự động hóa tính lương là tách bạch hai bước: chốt công rồi mới tính lương. Khi bảng công đã được xác nhận, công thức lương được áp dụng thống nhất, giúp kết quả dễ kiểm tra và giải thích với nhân viên.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ trên hronline.vn, HrOnline giúp Phin Deli giảm thời gian, công sức và rủi ro sai sót trong quản lý tiền lương, đồng thời tăng tính minh bạch và công bằng khi trả lương. Bài viết cũng nhấn mạnh việc bảo vệ thông tin nhân viên nhờ lưu trữ trên đám mây có bảo mật.
+
+      Bài viết gốc không công bố số liệu định lượng, vì vậy các giá trị trên được ghi nhận đúng như mô tả của nguồn.
+
+      ## Bài học cho chuỗi cà phê và F&B
+
+      Một số gợi ý chung cho chuỗi cà phê đang mở rộng khi số hóa công và lương:
+
+      - **Thống nhất cách ghi nhận công giữa các cửa hàng:** cùng một quy tắc ca, giờ vào ra và cách xử lý đi muộn, về sớm.
+      - **Quy định rõ lịch chốt công:** xác định ai xác nhận bảng công của từng cửa hàng và hạn chót trước kỳ lương.
+      - **Chuẩn hóa mẫu bảng lương:** dùng một số mẫu bảng lương chung cho các nhóm vị trí như pha chế, phục vụ, quản lý cửa hàng.
+      - **Cho nhân viên tự xem phiếu lương:** giảm thắc mắc và tăng tính minh bạch.
+
+      Xem thêm bài viết [tự động hóa tính lương từ chấm công đến phiếu lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Câu hỏi thường gặp
+
+      ### Phin Deli dùng HrOnline cho những việc gì?
+
+      Theo câu chuyện được chia sẻ, Phin Deli dùng HrOnline để tính lương tự động từ dữ liệu công đã chốt, tạo và tùy chỉnh bảng lương, và quản lý dữ liệu công, lương của nhân viên.
+
+      ### Vì sao chuỗi cà phê nên chốt công trước khi tính lương?
+
+      Chốt công giúp cố định dữ liệu đầu vào. Khi bảng công đã được xác nhận, mọi điều chỉnh sau đó đều có dấu vết và kết quả lương dễ đối chiếu.
+
+      ### Lưu trữ dữ liệu lương trên đám mây có an toàn không?
+
+      Mức độ an toàn phụ thuộc vào cơ chế bảo mật và phân quyền của hệ thống. Doanh nghiệp nên giới hạn quyền xem dữ liệu lương cho đúng người cần thiết.
+
+      ## Bước tiếp theo
+
+      Nếu chuỗi cửa hàng của bạn đang mở rộng và việc tính lương ngày càng tốn công, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để trao đổi về quy trình chấm công và tính lương.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/hronline-phan-mem-tinh-luong-toi-uu-hoa-cho-doanh-nghiep-chuoi-coffee); nội dung đã được biên tập lại.*
+  en:
+    slug: phin-deli-payroll-software-hronline
+    title: "Phin Deli and HrOnline: automated payroll for a growing coffee chain"
+    subtitle: "Coffee chain"
+    seoTitle: "Phin Deli payroll automation with HrOnline"
+    seoDescription: "Coffee chain Phin Deli uses HrOnline payroll software to calculate pay from finalized timesheets, customize payroll tables and manage attendance and pay data."
+    summary: "As its store network grew quickly, Phin Deli chose HrOnline to calculate pay automatically from timesheet data, customize payroll tables and store attendance and pay data securely in the cloud."
+    tags: "payroll software, coffee chain, HrOnline, food and beverage, attendance and payroll"
+    figure:
+      type: steps
+      title: "Phin Deli's attendance-to-payroll flow on HrOnline"
+      alt: "Four-step diagram: store attendance data, timesheet finalization, automated payroll using custom pay tables, secure cloud storage"
+      caption: "The attendance and payroll flow described in Phin Deli's story, from timesheet data to the payroll table."
+      items:
+        - { title: "Attendance data", text: "Attendance data for staff across stores managed in one place" }
+        - { title: "Finalize timesheets", text: "Timesheets are locked as the input for the pay period" }
+        - { title: "Automated payroll", text: "Pay calculated automatically using customized payroll tables" }
+        - { title: "Secure storage", text: "Attendance and pay data stored in the cloud with data security" }
+    body: |
+      Phin Deli is a coffee brand on a mission to bring the taste of traditional Vietnamese phin-filter coffee into modern life. In the customer story published on hronline.vn, rapid growth of its store network made HR management and payroll increasingly complex, and Phin Deli adopted [HrOnline payroll software](/en/products/hronline) to automate the process. This case study summarizes the context, the challenges, the capabilities used and some takeaways for other [hospitality and food and beverage](/en/industries/hospitality) chains.
+
+      ![Four-step diagram of Phin Deli's attendance-to-payroll flow on HrOnline from attendance data to secure storage](/images/customers/phin-deli-en.webp)
+
+      ## About Phin Deli
+
+      The original story presents Phin Deli as a coffee brand rooted in Vietnamese coffee culture, aiming to bring traditional phin coffee closer to modern lifestyles. Its stores are described as a favorite destination for young people and coffee lovers, with spaces that feel close to Vietnamese coffee culture.
+
+      As the company grew and expanded its store network, the number of stores and employees increased, raising the bar for accuracy and efficiency in payroll.
+
+      ## The challenge
+
+      The story outlines three groups of issues:
+
+      - **Complex management processes:** as the chain grew, payroll, leave processing and employee tracking consumed a great deal of the HR team's time and effort. Doing this manually invited information errors that undermined transparency and accuracy.
+      - **Resource costs:** the company had to staff HR, administration and accounting sufficiently to handle HR and payroll work, adding financial pressure.
+      - **Risks of manual methods:** organizing attendance and pay data by hand not only wastes time but can lead to payroll errors and legal compliance risks.
+
+      This is a familiar problem for food and beverage chains. Staff work in shifts, may move between stores and are paid at different rates. If every store sends its own timesheet, HR must compile and reconcile everything by hand before each pay run.
+
+      ## The HrOnline solution
+
+      As described in the story, Phin Deli uses three groups of HrOnline capabilities:
+
+      1. **Automated payroll:** the system calculates pay from finalized timesheet data, reducing the risk of manual calculation errors and lightening the load on HR and accounting.
+      2. **Flexible payroll tables:** Phin Deli can create and customize payroll tables, making it easy to manage and adjust pay schemes to each employee's specific situation.
+      3. **Attendance and pay data management:** employee attendance and pay information is tracked centrally and stored on a cloud platform with data security.
+
+      | Need | HrOnline module |
+      |---|---|
+      | Error-prone manual payroll | Automated payroll from finalized timesheets |
+      | Different pay schemes per employee | Flexible, customizable payroll tables |
+      | Scattered attendance and pay data | Centralized attendance and pay data |
+      | Protecting employee information | Secure cloud storage |
+
+      As a general principle, the key to payroll automation is separating two steps: finalize attendance first, then calculate pay. Once timesheets are confirmed, pay formulas are applied consistently, which makes results easy to check and explain to employees.
+
+      ## Reported value
+
+      The story published on hronline.vn says HrOnline helped Phin Deli reduce the time, effort and risk of errors involved in payroll management, while making pay more transparent and fair. It also highlights the protection of employee information through secure cloud storage.
+
+      The original story does not publish measured figures, so these benefits are reported only as the source describes them.
+
+      ## Lessons for coffee and food and beverage chains
+
+      Some general guidance for growing coffee chains digitizing attendance and payroll:
+
+      - **Standardize how attendance is recorded across stores:** the same shift rules, clock-in and clock-out times and treatment of late arrivals.
+      - **Set a clear timesheet cut-off:** define who confirms each store's timesheet and the deadline before payroll.
+      - **Standardize payroll templates:** use a small set of templates for role groups such as baristas, servers and store managers.
+      - **Let staff view their own payslips:** this reduces questions and improves transparency.
+
+      For more detail, see our guide to [payroll automation from time-keeping to payslips](/en/insights/payroll-automation).
+
+      ## Frequently asked questions
+
+      ### What does Phin Deli use HrOnline for?
+
+      The published story says Phin Deli uses HrOnline to calculate pay automatically from finalized timesheets, create and customize payroll tables, and manage employee attendance and pay data.
+
+      ### Why should a coffee chain finalize timesheets before running payroll?
+
+      Finalizing timesheets locks the input data. Once confirmed, any later change leaves a trail and pay results are easier to reconcile.
+
+      ### Is it safe to store payroll data in the cloud?
+
+      Safety depends on the system's security and access controls. Companies should restrict access to pay data to the people who genuinely need it.
+
+      ## Next steps
+
+      If your store network is growing and payroll is taking more and more effort, [book an HrOnline consultation](/en/consultation?product=hronline) to discuss attendance and payroll workflows.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/hronline-phan-mem-tinh-luong-toi-uu-hoa-cho-doanh-nghiep-chuoi-coffee) (in Vietnamese).*
+- type: project
+  key: customer-gemini-coffee
+  sort: 215
+  demo: false
+  icon: store
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-25"
+  source: https://hronline.vn/quan-ly-nhan-su-cua-nha-sang-lap-gemini-coffee
+  cover: /images/customers/gemini-coffee.webp
+  coverIcon: Store
+  vi:
+    slug: gemini-coffee-quan-ly-nhan-su-hronline
+    title: "Gemini Coffee và HrOnline: quản lý nhân sự cho chuỗi cà phê hơn 400 người tại Hà Nội"
+    subtitle: "Chuỗi cà phê"
+    seoTitle: "Gemini Coffee quản lý nhân sự với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 của nhà sáng lập Gemini Coffee: từ quán đầu tiên đến chuỗi 12 cửa hàng tại Hà Nội và cách HrOnline hỗ trợ quản lý hơn 400 nhân sự."
+    summary: "Theo câu chuyện chia sẻ năm 2020, nhà sáng lập Gemini Coffee dùng HrOnline để đồng bộ dữ liệu nhân sự, phân ca, chấm công qua GPS và tính lương cho chuỗi hơn 400 người tại Hà Nội."
+    tags: "chuỗi cà phê, quản lý nhân sự F&B, HrOnline, chấm công GPS, phân ca"
+    figure:
+      type: compare
+      title: "Gemini Coffee: bài toán nhân sự và cách quản lý với HrOnline"
+      alt: "Sơ đồ so sánh hai cột: thách thức nhân sự khi chuỗi Gemini Coffee mở rộng và các chức năng HrOnline được dùng để quản lý"
+      caption: "Tóm tắt theo câu chuyện được chia sẻ năm 2020 của nhà sáng lập Gemini Coffee."
+      left:
+        title: "Khi chuỗi bắt đầu mở rộng"
+        points:
+          - "Nhân sự tăng từ 10 lên 20–30 người cùng lúc"
+          - "Chất lượng dịch vụ thiếu đồng đều"
+          - "Nhân sự F&B trẻ, thay đổi liên tục"
+      right:
+        title: "Quản lý với HrOnline"
+        points:
+          - "Dữ liệu nhân sự đồng bộ trên một hệ thống"
+          - "Quản lý giờ làm và phân ca chi tiết"
+          - "Chấm công qua định vị GPS"
+          - "Tổng hợp công và tính lương"
+    body: |
+      Gemini Coffee là chuỗi cà phê quen thuộc tại Hà Nội, gắn với các thức uống truyền thống như trà, cà phê và tiêu chí Xanh và Sạch. Theo câu chuyện được chia sẻ năm 2020 trên hronline.vn, chuỗi khi đó đã có 12 cửa hàng tại các khu văn phòng ở Hà Nội và hơn 400 nhân sự. Nhà sáng lập Vũ Việt Anh cho biết [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) đã giúp anh đồng bộ dữ liệu nhân sự, phân ca, chấm công và tính lương. Bài viết tóm lược hành trình của Gemini Coffee và rút ra gợi ý cho các chuỗi [nhà hàng, khách sạn và F&B](/vi/nganh-nghe/nha-hang-khach-san).
+
+      ![Sơ đồ so sánh thách thức nhân sự khi Gemini Coffee mở rộng và các chức năng HrOnline được dùng để quản lý](/images/customers/gemini-coffee-vi.webp)
+
+      ## Về Gemini Coffee
+
+      Theo câu chuyện năm 2020, anh Vũ Việt Anh là nhà sáng lập kiêm CEO của Gemini Coffee. Anh kể rằng gia đình anh vốn có truyền thống kinh doanh giải khát ở quê, nhưng việc kinh doanh bài bản chỉ bắt đầu từ năm 2007, khi anh lên Hà Nội học đại học được một năm. Khi đó, quán hoạt động theo mô hình hộ gia đình: mẹ anh lo sổ sách, thu chi, người thân phụ giúp việc vặt.
+
+      Năm 2008, anh quyết định tự mở quán tại một mặt tiền trên phố Nguyễn Thị Định, cửa hàng về sau trở thành nền móng của chuỗi Gemini Coffee. Bài viết nêu triết lý giúp chuỗi tồn tại là luôn thích nghi, chuẩn bị kỹ lưỡng, chậm mà chắc.
+
+      Đồ uống tại Gemini tập trung vào các dòng truyền thống như cà phê, trà, với mức giá khoảng 20–50 nghìn đồng, cao hơn cà phê cóc nhưng không đắt như các thương hiệu lớn. Phong cách quán được điều chỉnh theo hướng dân dã, gần với cà phê vỉa hè, phục vụ đối tượng khách bình dân, quen thuộc.
+
+      ## Thách thức trên hành trình phát triển
+
+      Câu chuyện chia sẻ năm 2020 ghi lại hai giai đoạn khó khăn:
+
+      - **Bài học thị trường:** anh kể rằng năm 2013, khi đồ uống đá xay lên ngôi, anh chạy theo xu hướng này. Do khách quanh quán chủ yếu là dân văn phòng chuộng cà phê, Gemini Coffee không có khách trong 2 tháng đầu dù ở vị trí đẹp trên phố Nguyễn Thị Định, và mất thêm 4 tháng để kinh doanh ổn định.
+      - **Bài toán nhân sự khi mở rộng:** nhờ chú trọng chuẩn bị tài chính, Gemini Coffee mở thêm 2 cửa hàng, nâng tổng số lên 3. Khi chuỗi lớn dần, anh phải chuyển từ quản lý 10 nhân viên sang 20–30 nhân sự cùng lúc. Chất lượng dịch vụ ngày càng thiếu đồng đều trong khi số nhân viên mới tăng lên.
+
+      Anh cũng chia sẻ rằng trong ngành F&B, nhân sự thay đổi liên tục và ngày càng trẻ. Người làm thuê tại quán cà phê thường không xem đây là công việc gắn bó lâu dài, khiến cơ cấu nhân sự luôn ở trạng thái thiếu ổn định.
+
+      Đây là thách thức chung của hầu hết các chuỗi cà phê: nhiều ca làm việc, nhiều điểm bán, tỷ lệ nghỉ việc cao và nhu cầu đào tạo người mới liên tục khiến việc kiểm soát bằng sổ sách hay bảng tính nhanh chóng quá tải.
+
+      ## Giải pháp HrOnline tại Gemini Coffee
+
+      Theo lời kể của anh Vũ Việt Anh trong câu chuyện năm 2020, HrOnline được dùng để:
+
+      | Bài toán | Chức năng HrOnline |
+      |---|---|
+      | Thông tin nhân sự rải rác giữa các cửa hàng | Đồng bộ dữ liệu nhân sự trên một hệ thống |
+      | Nhiều ca, giờ làm khác nhau | Quản lý chi tiết giờ làm và phân ca |
+      | Nhiều điểm bán cần kiểm soát chấm công | Kiểm soát chấm công qua định vị GPS |
+      | Tính lương cho hơn 400 người | Tổng hợp công và tính lương |
+
+      Anh cho rằng nhân sự và chất lượng dịch vụ mới là chìa khóa giúp chuỗi kinh doanh hiệu quả. Theo anh, điều quan trọng là tạo ra một hệ thống kiểm soát được, đặt KPI giúp nhân viên làm việc hiệu quả và xây dựng môi trường khuyến khích họ làm việc.
+
+      Về nguyên lý chung, chấm công qua định vị GPS trên điện thoại cho phép xác nhận nhân viên có mặt đúng điểm bán khi bắt đầu ca, phù hợp với mô hình chuỗi có nhiều cửa hàng nhỏ, nơi việc lắp máy chấm công ở từng điểm không phải lúc nào cũng thuận tiện.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ năm 2020, anh Vũ Việt Anh cho biết HrOnline giúp anh dễ dàng quản lý thông tin nhân sự của toàn chuỗi và hỗ trợ tính lương chính xác. Anh cũng cho rằng việc quản lý đồng bộ này đã góp phần giúp Gemini Coffee ngày càng ổn định và phát triển hơn.
+
+      Câu chuyện không công bố số liệu đo lường cụ thể về hiệu quả, và phản ánh tình hình của doanh nghiệp tại thời điểm năm 2020.
+
+      ## Bài học cho chuỗi cà phê và F&B
+
+      Từ những chia sẻ của nhà sáng lập Gemini Coffee, cùng kinh nghiệm chung của ngành, có thể rút ra một số gợi ý:
+
+      - **Nghiên cứu khách hàng trước khi chạy theo xu hướng:** anh cho rằng đồ uống dễ bị sao chép, nên khác biệt không chỉ đến từ thực đơn.
+      - **Chuẩn bị tài chính kỹ lưỡng:** theo anh, chỉ mở điểm bán mới khi các cửa hàng hiện tại đã ổn định và có lãi.
+      - **Chuẩn hóa vận hành trước khi nhân rộng:** quy trình ca, chấm công và tiêu chuẩn phục vụ nên thống nhất từ cửa hàng thứ hai, thứ ba.
+      - **Số hóa dữ liệu nhân sự sớm:** khi nhân viên thay đổi liên tục, hồ sơ và lịch sử làm việc tập trung giúp tuyển và đào tạo người mới nhanh hơn.
+
+      Tham khảo thêm [lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su).
+
+      ## Câu hỏi thường gặp
+
+      ### Gemini Coffee dùng HrOnline cho những việc gì?
+
+      Theo câu chuyện chia sẻ năm 2020, Gemini Coffee dùng HrOnline để đồng bộ dữ liệu nhân sự, quản lý giờ làm và phân ca, chấm công qua định vị GPS, tổng hợp công và tính lương.
+
+      ### Chấm công GPS có phù hợp với chuỗi cà phê không?
+
+      Thường là có, nhất là khi chuỗi có nhiều điểm bán nhỏ. Nhân viên chấm công bằng điện thoại tại cửa hàng, hệ thống ghi nhận vị trí để đối chiếu với điểm làm việc.
+
+      ### Chuỗi F&B nên số hóa nhân sự từ khi nào?
+
+      Nên bắt đầu khi chuỗi chuẩn bị mở thêm điểm bán, trước khi số lượng nhân viên và ca làm việc vượt khả năng kiểm soát bằng bảng tính.
+
+      ## Bước tiếp theo
+
+      Nếu chuỗi cà phê hoặc nhà hàng của bạn đang mở rộng và cần quản lý ca, chấm công và tính lương tập trung, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/quan-ly-nhan-su-cua-nha-sang-lap-gemini-coffee); nội dung đã được biên tập lại.*
+  en:
+    slug: gemini-coffee-hr-management-hronline
+    title: "Gemini Coffee and HrOnline: HR management for a 400-plus person coffee chain in Hanoi"
+    subtitle: "Coffee chain"
+    seoTitle: "Gemini Coffee HR management with HrOnline"
+    seoDescription: "A 2020 story from the founder of Gemini Coffee: from a first shop to 12 stores in Hanoi, and how HrOnline helped him manage more than 400 staff."
+    summary: "In a story shared in 2020, the founder of Gemini Coffee described using HrOnline to sync HR data, plan shifts, track GPS attendance and run payroll for a chain of more than 400 people in Hanoi."
+    tags: "coffee chain, food and beverage HR, HrOnline, GPS attendance, shift scheduling"
+    figure:
+      type: compare
+      title: "Gemini Coffee: the HR challenge and how HrOnline was used"
+      alt: "Two-column comparison diagram: HR challenges as the Gemini Coffee chain grew, and the HrOnline functions used to manage them"
+      caption: "Summary based on the story shared by Gemini Coffee's founder in 2020."
+      left:
+        title: "As the chain began to grow"
+        points:
+          - "Staff grew from 10 to 20-30 people at once"
+          - "Service quality became uneven"
+          - "Young food and beverage staff, high turnover"
+      right:
+        title: "Managing with HrOnline"
+        points:
+          - "HR data synced in one system"
+          - "Detailed working hours and shift planning"
+          - "Attendance checked via GPS location"
+          - "Timesheet consolidation and payroll"
+    body: |
+      Gemini Coffee is a well-known coffee chain in Hanoi, associated with traditional drinks such as tea and coffee and with its green and clean ethos. In a story shared in 2020 on hronline.vn, the chain had 12 stores across Hanoi's office districts and more than 400 staff. Founder Vu Viet Anh said [HrOnline HR management software](/en/products/hronline) helped him sync HR data, plan shifts, track attendance and run payroll. This case study summarizes Gemini Coffee's journey and draws lessons for [hospitality and food and beverage](/en/industries/hospitality) chains.
+
+      ![Comparison diagram of Gemini Coffee's HR challenges as it grew and the HrOnline functions used to manage them](/images/customers/gemini-coffee-en.webp)
+
+      ## About Gemini Coffee
+
+      In the 2020 story, Vu Viet Anh is introduced as the founder and CEO of Gemini Coffee. He explained that his family had a tradition of running a drinks business back in their home town, but that a more structured business only began in 2007, a year after he moved to Hanoi for university. At that time the shop was run as a family business: his mother kept the books and handled cash, while relatives helped with errands.
+
+      In 2008 he decided to strike out on his own, opening a shop on a street-front site on Nguyen Thi Dinh Street, which later became the foundation of the Gemini Coffee chain. The story says the philosophy that kept the chain going was to keep adapting and prepare carefully, growing slowly but surely.
+
+      Drinks at Gemini focus on traditional lines such as coffee and tea, priced at around 20,000 to 50,000 VND: more than a street-corner stall, but less than the big brands. The shop style was adjusted toward a relaxed, sidewalk-cafe feel aimed at everyday customers.
+
+      ## The challenge
+
+      The 2020 story describes two difficult phases:
+
+      - **A market lesson:** he recalled that in 2013, when blended iced drinks were in fashion, he followed the trend. Because the customers around the shop were mostly office workers who preferred coffee, Gemini Coffee had no customers in its first 2 months despite a prime location on Nguyen Thi Dinh Street, and it took another 4 months for the business to stabilize.
+      - **People challenges during expansion:** with a focus on careful financial preparation, Gemini Coffee opened 2 more stores, bringing the total to 3. As the chain grew, he went from managing 10 employees to 20-30 staff at once. Service quality became increasingly uneven while the number of new hires kept rising.
+
+      He also explained that in food and beverage, staff change constantly and are getting younger. People working in coffee shops rarely see it as a long-term job, which leaves staffing in a permanently unsettled state.
+
+      This is a challenge shared by most coffee chains: many shifts, many outlets, high turnover and constant onboarding quickly overwhelm paper records and spreadsheets.
+
+      ## The HrOnline solution
+
+      As Vu Viet Anh described it in the 2020 story, HrOnline was used for:
+
+      | Need | HrOnline function |
+      |---|---|
+      | HR information scattered across stores | HR data synced in one system |
+      | Many shifts and working patterns | Detailed working hours and shift planning |
+      | Attendance control across many outlets | Attendance checked via GPS location |
+      | Payroll for more than 400 people | Timesheet consolidation and payroll |
+
+      He said that people and service quality are the real keys to an effective chain. In his view, what matters is building a system you can control, setting KPIs that help staff work effectively and creating an environment that motivates them.
+
+      In general, GPS-based mobile attendance lets a business confirm that staff are at the right outlet when a shift starts. This suits chains with many small stores, where installing a time clock at every location is not always practical.
+
+      ## Reported value
+
+      In the story shared in 2020, Vu Viet Anh said HrOnline made it easy for him to manage HR information across the chain and supported accurate payroll. He also credited this synchronized management with helping Gemini Coffee become more stable and continue to grow.
+
+      The story does not publish measured results, and it reflects the company's situation in 2020.
+
+      ## Lessons for coffee and food and beverage chains
+
+      Drawing on the founder's account and general industry experience, a few takeaways stand out:
+
+      - **Research customers before chasing trends:** he noted that drinks are easy to copy, so differentiation cannot rely on the menu alone.
+      - **Prepare finances carefully:** in his view, new outlets should open only once existing stores are stable and profitable.
+      - **Standardize operations before scaling:** shift rules, attendance and service standards should be unified by the second or third store.
+      - **Digitize HR data early:** with constant turnover, central records and work histories make hiring and training new staff faster.
+
+      See also our [HR digitalization roadmap for multi-branch businesses](/en/insights/hr-digitalization-roadmap).
+
+      ## Frequently asked questions
+
+      ### What did Gemini Coffee use HrOnline for?
+
+      In the story shared in 2020, Gemini Coffee used HrOnline to sync HR data, manage working hours and shifts, check attendance via GPS, consolidate timesheets and run payroll.
+
+      ### Is GPS attendance a good fit for coffee chains?
+
+      Usually, especially for chains with many small outlets. Staff clock in on their phones at the store and the system records the location to match it with their workplace.
+
+      ### When should a food and beverage chain digitize HR?
+
+      Ideally when it is preparing to open more outlets, before the number of staff and shifts outgrows what spreadsheets can control.
+
+      ## Next steps
+
+      If your coffee or restaurant chain is growing and needs centralized shift, attendance and payroll management, [book an HrOnline consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/quan-ly-nhan-su-cua-nha-sang-lap-gemini-coffee) (in Vietnamese).*

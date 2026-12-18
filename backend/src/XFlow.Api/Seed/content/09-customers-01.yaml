@@ -1,0 +1,1020 @@
+- type: project
+  key: customer-gas-south
+  sort: 201
+  demo: false
+  icon: users
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-24"
+  source: https://hronline.vn/softone-hop-tac-cung-gas-south-trien-khai-giai-phap-hronline
+  cover: /images/customers/gas-south.webp
+  coverIcon: Users
+  vi:
+    slug: gas-south-trien-khai-phan-mem-quan-ly-nhan-su-hronline
+    title: "Gas South triển khai HrOnline: số hóa quản lý nhân sự cho hơn 1.200 nhân viên"
+    subtitle: "Năng lượng (LPG, CNG/LNG)"
+    seoTitle: "Gas South triển khai phần mềm quản lý nhân sự HrOnline"
+    seoDescription: "Gas South khởi động dự án HrOnline ngày 01/10/2024 để tự động hóa lương, thưởng, hợp đồng, bảo hiểm và đánh giá cho hơn 1.200 cán bộ nhân viên."
+    summary: "Công ty CP Kinh doanh Khí miền Nam (Gas South) khởi động dự án phần mềm quản lý nhân sự HrOnline nhằm tự động hóa quy trình cho hơn 1.200 cán bộ nhân viên từ Cà Mau đến Nghệ An."
+    tags: "HrOnline, quản lý nhân sự, chuyển đổi số, năng lượng, Gas South"
+    figure:
+      type: steps
+      title: "Hành trình đến dự án HrOnline của Gas South"
+      alt: "Sơ đồ bốn bước của Gas South: xác định bài toán nhân sự, nghiên cứu giải pháp, chọn đối tác cho dự án DX07 và khởi động dự án ngày 01/10/2024"
+      caption: "Các mốc được mô tả trong câu chuyện gốc về dự án phần mềm quản lý nhân sự DX07 của Gas South."
+      items:
+        - { title: "Xác định bài toán", text: "Lương, thưởng, hợp đồng, bảo hiểm, đánh giá cần được tự động hóa" }
+        - { title: "Nghiên cứu giải pháp", text: "Hơn 2 năm tìm hiểu, đánh giá các giải pháp phù hợp" }
+        - { title: "Chọn đối tác DX07", text: "Ban Chuyển đổi số lựa chọn đơn vị triển khai HrOnline" }
+        - { title: "Khởi động dự án", text: "Lễ khởi động ngày 01/10/2024, giới thiệu lộ trình triển khai" }
+    body: |
+      Ngày 01/10/2024, Công ty CP Kinh doanh Khí miền Nam (Gas South) chính thức khởi động dự án triển khai **phần mềm quản lý nhân sự HrOnline**. Theo câu chuyện được chia sẻ trên hronline.vn năm 2025, đây là một bước trong hành trình chuyển đổi số của Gas South, với mục tiêu tối ưu hóa các quy trình quản lý nhân sự và nâng cao hiệu quả vận hành.
+
+      Bài viết dưới đây tóm lược bối cảnh của Gas South, bài toán nhân sự mà doanh nghiệp nêu ra, phạm vi giải pháp HrOnline được mô tả trong dự án, đồng thời rút ra một số gợi ý chung cho các doanh nghiệp năng lượng và sản xuất có đội ngũ làm việc phân tán ở nhiều tỉnh thành.
+
+      ![Sơ đồ bốn bước dẫn đến dự án HrOnline của Gas South: xác định bài toán, nghiên cứu giải pháp, chọn đối tác DX07 và khởi động dự án](/images/customers/gas-south-vi.webp)
+
+      ## Về Gas South
+
+      Theo bài viết gốc, Gas South có những đặc điểm chính sau:
+
+      - **Tên doanh nghiệp:** Công ty CP Kinh doanh Khí miền Nam (Gas South).
+      - **Lĩnh vực hoạt động:** kinh doanh LPG, CNG/LNG và sản xuất vỏ chai LPG.
+      - **Quy mô:** hơn 1.200 cán bộ nhân viên.
+      - **Địa bàn:** nhiều địa bàn trải dài từ Cà Mau đến Nghệ An.
+
+      Với các doanh nghiệp năng lượng, mô hình hoạt động thường bao gồm cả khối văn phòng, khối kinh doanh, kho trạm và nhà máy. Mỗi nhóm có cách bố trí công việc, chế độ phụ cấp và yêu cầu an toàn riêng, vì vậy dữ liệu nhân sự dễ bị phân tán nếu mỗi đơn vị tự quản lý bằng bảng tính.
+
+      ## Thách thức quản lý nhân sự tại Gas South
+
+      Bài viết gốc mô tả Gas South đang đối mặt với một thách thức lớn trong quản lý nhân sự, xuất phát từ quy mô đội ngũ và phạm vi địa bàn rộng. Các quy trình được nêu cần tự động hóa gồm:
+
+      - Quản lý lương và thưởng.
+      - Quản lý hợp đồng lao động.
+      - Quản lý bảo hiểm.
+      - Đánh giá hiệu suất.
+
+      Mục tiêu được nêu là giảm tải khối lượng công việc cho bộ phận nhân sự, đồng thời đảm bảo tính chính xác và minh bạch trong các quy trình này.
+
+      Nhìn chung, khi lực lượng lao động trải trên nhiều tỉnh thành, việc tổng hợp công, tính lương và theo dõi hợp đồng thủ công thường đòi hỏi nhiều vòng đối chiếu giữa các đơn vị. Đây là lý do nhiều doanh nghiệp đa địa bàn ưu tiên chuẩn hóa dữ liệu nhân sự trên một hệ thống chung.
+
+      ## Hành trình lựa chọn giải pháp
+
+      Theo câu chuyện được chia sẻ, Ban Chuyển đổi số của Gas South đã dành hơn 2 năm nghiên cứu, tìm kiếm giải pháp phù hợp trước khi lựa chọn đơn vị triển khai dự án *Phần mềm quản lý nhân sự* (mã dự án DX07). Mục tiêu của dự án là tự động hóa quy trình và tối ưu hóa công tác quản lý nhân sự.
+
+      Tại lễ khởi động, đại diện đơn vị triển khai đã giới thiệu tổng quan lộ trình triển khai và các lợi ích mà Gas South kỳ vọng nhận được khi sử dụng HrOnline, kèm cam kết hỗ trợ doanh nghiệp trong từng giai đoạn của dự án.
+
+      ## Giải pháp HrOnline cho Gas South
+
+      Theo bài viết gốc, phạm vi giải pháp [HrOnline](/vi/san-pham/hronline) dành cho Gas South là một hệ thống quản lý nhân sự tích hợp, bao gồm hồ sơ nhân sự, tính lương, thưởng, bảo hiểm, thuế TNCN, chấm công, nghỉ phép, đánh giá KPI và tuyển dụng. Hệ thống được mô tả là có thiết kế linh hoạt để giảm công việc thủ công, đồng thời chú trọng bảo mật thông tin cá nhân và tuân thủ các quy định về quyền riêng tư.
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Dữ liệu nhân sự của nhiều địa bàn | Hồ sơ nhân sự |
+      | Lương, thưởng | Tính lương, thưởng |
+      | Bảo hiểm và thuế | Bảo hiểm xã hội, thuế TNCN |
+      | Thời gian làm việc | Chấm công, nghỉ phép |
+      | Đánh giá hiệu suất | Đánh giá KPI |
+      | Bổ sung nhân sự | Tuyển dụng |
+      | Ra quyết định | Báo cáo tự động |
+
+      ## Giá trị kỳ vọng được ghi nhận
+
+      Bài viết gốc được đăng ở giai đoạn khởi động dự án, vì vậy nội dung chủ yếu nêu các giá trị mà Gas South kỳ vọng. Theo câu chuyện được chia sẻ, việc ứng dụng HrOnline trong quản lý nhân sự hướng tới:
+
+      - Tiết kiệm thời gian và nguồn lực cho công tác nhân sự.
+      - Cải thiện độ chính xác khi xử lý các quy trình nhân sự.
+      - Quản lý thông tin đồng bộ, dễ truy cập.
+      - Có báo cáo tự động, hỗ trợ ra quyết định nhanh chóng hơn.
+
+      Bài viết không công bố số liệu kết quả cụ thể sau triển khai, nên các điểm trên nên được hiểu là mục tiêu của dự án tại thời điểm khởi động.
+
+      ## Bài học cho doanh nghiệp năng lượng và sản xuất
+
+      Từ câu chuyện của Gas South, có thể rút ra một số gợi ý chung cho các doanh nghiệp có quy mô tương tự:
+
+      - **Dành thời gian cho giai đoạn khảo sát nhu cầu.** Việc làm rõ quy trình nào cần tự động hóa trước giúp so sánh giải pháp trên cùng một tiêu chí.
+      - **Giao dự án cho một đầu mối rõ ràng.** Một ban chuyển đổi số hoặc nhóm dự án liên phòng ban giúp cân bằng yêu cầu của nhân sự, tài chính và vận hành.
+      - **Chuẩn hóa dữ liệu trước khi chuyển đổi.** Hồ sơ, hợp đồng và cơ cấu tổ chức thống nhất giúp các phân hệ lương, bảo hiểm và báo cáo vận hành trơn tru hơn.
+      - **Đặt bảo mật dữ liệu cá nhân lên hàng đầu.** Phân quyền theo vai trò và địa bàn là yêu cầu cơ bản với hệ thống nhân sự nhiều đơn vị.
+      - **Triển khai theo lộ trình.** Chia dự án thành các giai đoạn giúp người dùng ở từng địa bàn làm quen dần với hệ thống mới.
+
+      Bạn có thể tham khảo thêm [lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su) và các giải pháp cho [ngành sản xuất](/vi/nganh-nghe/san-xuat).
+
+      ## Câu hỏi thường gặp
+
+      ### Gas South khởi động dự án HrOnline khi nào?
+
+      Theo bài viết gốc, dự án được khởi động ngày 01/10/2024, sau hơn 2 năm Gas South nghiên cứu và tìm kiếm giải pháp phù hợp.
+
+      ### Phạm vi giải pháp HrOnline cho Gas South gồm những gì?
+
+      Bài viết nêu các nội dung: hồ sơ nhân sự, tính lương, thưởng, bảo hiểm, thuế TNCN, chấm công, nghỉ phép, đánh giá KPI, tuyển dụng và báo cáo tự động.
+
+      ### Doanh nghiệp có nhân sự ở nhiều tỉnh thành nên bắt đầu từ đâu?
+
+      Thông thường, nên bắt đầu từ hồ sơ nhân sự và cơ cấu tổ chức thống nhất, sau đó đến chấm công và tính lương, rồi mở rộng sang đánh giá, tuyển dụng và đào tạo.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn đang tìm cách tự động hóa lương, bảo hiểm, hợp đồng và đánh giá cho đội ngũ phân tán ở nhiều nơi, hãy tìm hiểu [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) hoặc [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline) để được trao đổi về bài toán cụ thể.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/softone-hop-tac-cung-gas-south-trien-khai-giai-phap-hronline); nội dung đã được biên tập lại.*
+  en:
+    slug: gas-south-hr-management-software-hronline
+    title: "Gas South rolls out HrOnline to digitize HR for more than 1,200 employees"
+    subtitle: "Energy (LPG, CNG/LNG)"
+    seoTitle: "Gas South HR management software rollout with HrOnline"
+    seoDescription: "Gas South kicked off its HrOnline project on 1 October 2024 to automate payroll, bonuses, contracts, insurance and reviews for 1,200+ employees."
+    summary: "Southern Gas Trading JSC (Gas South) launched an HrOnline HR management project to automate HR processes for more than 1,200 employees working from Ca Mau to Nghe An."
+    tags: "HrOnline, HR management, digital transformation, energy, Gas South"
+    figure:
+      type: steps
+      title: "Gas South's path to the HrOnline project"
+      alt: "Four-step diagram for Gas South: define the HR problem, research solutions, choose a partner for project DX07 and kick off the project on 1 October 2024"
+      caption: "Milestones described in the original story about Gas South's HR management software project, DX07."
+      items:
+        - { title: "Define the problem", text: "Payroll, bonuses, contracts, insurance and reviews needed automation" }
+        - { title: "Research solutions", text: "More than two years spent looking for a suitable solution" }
+        - { title: "Choose a DX07 partner", text: "The Digital Transformation Board selected an HrOnline implementer" }
+        - { title: "Kick off the project", text: "Kickoff on 1 October 2024 with an overview of the rollout roadmap" }
+    body: |
+      On 1 October 2024, Southern Gas Trading JSC (Gas South) officially kicked off a project to implement the **HrOnline HR management software**. In the story published on hronline.vn in 2025, the project is described as a step in Gas South's digital transformation, aimed at streamlining HR processes and improving operational efficiency.
+
+      This case study summarizes who Gas South is, the HR problem the company set out to solve, the scope of the HrOnline solution described for the project, and some general takeaways for energy and manufacturing companies with a workforce spread across many provinces.
+
+      ![Four-step diagram of Gas South's path to HrOnline: define the problem, research solutions, choose a DX07 partner and kick off the project](/images/customers/gas-south-en.webp)
+
+      ## About Gas South
+
+      The original story describes Gas South as follows:
+
+      - **Company:** Southern Gas Trading JSC (Gas South).
+      - **Business lines:** LPG trading, CNG/LNG, and LPG cylinder manufacturing.
+      - **Workforce:** more than 1,200 employees.
+      - **Footprint:** many locations stretching from Ca Mau to Nghe An.
+
+      Energy distributors typically combine office staff, sales teams, depots and production sites. Each group tends to have its own work patterns, allowances and safety requirements, so HR data easily ends up fragmented when every unit manages its own spreadsheets.
+
+      ## The challenge
+
+      The story says Gas South faced a significant HR management challenge, driven by the size of its workforce and its wide geographic footprint. The processes that needed automating were:
+
+      - Payroll and bonuses.
+      - Employment contracts.
+      - Insurance.
+      - Performance reviews.
+
+      The stated goals were to reduce the workload on the HR team and to ensure accuracy and transparency across these processes.
+
+      In general, when employees are spread across many provinces, collecting attendance, running payroll and tracking contracts by hand requires repeated reconciliation between units. That is why multi-site companies often prioritize standardizing HR data on a single shared system.
+
+      ## Choosing a solution
+
+      The published story notes that Gas South's Digital Transformation Board spent more than two years researching and looking for a suitable solution before selecting an implementation partner for its *HR Management Software* project (project code DX07). The aim was to automate processes and improve HR management.
+
+      At the kickoff ceremony, representatives of the implementation team presented an overview of the rollout roadmap and the benefits Gas South expected from HrOnline, and committed to supporting the company through each phase of the project.
+
+      ## The HrOnline solution
+
+      As described in the original story, the [HrOnline](/en/products/hronline) scope for Gas South is an integrated HR system covering employee records, payroll, bonuses, insurance, personal income tax, attendance, leave, KPI reviews and recruitment. The system is described as flexible enough to minimize manual work, with attention to protecting personal data and complying with privacy rules.
+
+      | Need | HrOnline module |
+      |---|---|
+      | HR data across many locations | Employee records |
+      | Payroll and bonuses | Payroll and bonuses |
+      | Insurance and tax | Social insurance, personal income tax |
+      | Working time | Attendance and leave |
+      | Performance | KPI reviews |
+      | Hiring | Recruitment |
+      | Decision-making | Automated reports |
+
+      ## Reported value
+
+      The original article was published at the kickoff stage, so it mainly sets out the value Gas South expected. The story says that using HrOnline for HR management is meant to:
+
+      - Save time and resources in HR work.
+      - Improve accuracy when processing HR tasks.
+      - Keep information synchronized and easy to access.
+      - Provide automated reports that support faster decisions.
+
+      The article does not publish any measured post-rollout results, so these points should be read as project goals at the time of the kickoff.
+
+      ## Lessons for energy and manufacturing companies
+
+      Some general takeaways for companies of a similar size:
+
+      - **Invest time in requirements discovery.** Being clear about which processes to automate first lets you compare solutions on the same criteria.
+      - **Give the project a clear owner.** A digital transformation board or cross-functional team helps balance the needs of HR, finance and operations.
+      - **Clean up data before migrating.** Consistent records, contracts and org structures make payroll, insurance and reporting modules run more smoothly.
+      - **Treat personal data protection as a baseline.** Role- and location-based permissions are essential in a multi-unit HR system.
+      - **Roll out in phases.** Staging the project helps users in each location adapt gradually.
+
+      For more, see our guide on [an HR digitalization roadmap for multi-branch companies](/en/insights/hr-digitalization-roadmap) and our solutions for [manufacturing](/en/industries/manufacturing).
+
+      ## Frequently asked questions
+
+      ### When did Gas South kick off its HrOnline project?
+
+      The original story says the project kicked off on 1 October 2024, after more than two years of research into suitable solutions.
+
+      ### What does the HrOnline scope for Gas South cover?
+
+      The story lists employee records, payroll, bonuses, insurance, personal income tax, attendance, leave, KPI reviews, recruitment and automated reports.
+
+      ### Where should a company with staff in many provinces start?
+
+      Typically with consistent employee records and org structure, then attendance and payroll, before extending to performance reviews, recruitment and training.
+
+      ## Next steps
+
+      If your company needs to automate payroll, insurance, contracts and reviews for a dispersed workforce, explore the [HrOnline HR management software](/en/products/hronline) or [request a consultation](/en/consultation?product=hronline) to discuss your situation.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/softone-hop-tac-cung-gas-south-trien-khai-giai-phap-hronline) (in Vietnamese).*
+
+- type: project
+  key: customer-vt-healthcare
+  sort: 202
+  demo: false
+  icon: shield-check
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/softone-va-vt-healthcare-buoc-tien-moi-trong-so-hoa-quan-ly-nhan-su-nganh-y-te
+  cover: /images/customers/vt-healthcare.webp
+  coverIcon: ShieldCheck
+  vi:
+    slug: vt-healthcare-so-hoa-quan-ly-nhan-su-hronline
+    title: "VT Healthcare số hóa quản lý nhân sự với HrOnline: từ C&B đến đào tạo"
+    subtitle: "Phân phối thiết bị y tế"
+    seoTitle: "VT Healthcare số hóa quản lý nhân sự với HrOnline"
+    seoDescription: "VT Healthcare, nhà phân phối thiết bị y tế với 4 văn phòng, ứng dụng HrOnline cho C&B, tuyển dụng, đánh giá hiệu suất và quản lý đào tạo."
+    summary: "VT Healthcare, doanh nghiệp phân phối thiết bị và vật tư y tế với hơn 25 năm kinh nghiệm và 4 văn phòng, ứng dụng HrOnline để số hóa C&B, tuyển dụng, đánh giá và đào tạo."
+    tags: "HrOnline, quản lý nhân sự, ngành y tế, C&B, tuyển dụng, đào tạo"
+    figure:
+      type: layers
+      title: "Các phân hệ HrOnline trong câu chuyện VT Healthcare"
+      alt: "Sơ đồ bốn lớp phân hệ HrOnline cho VT Healthcare: C&B, tuyển dụng, đánh giá hiệu suất và quản lý đào tạo"
+      caption: "Bốn nhóm tính năng HrOnline được mô tả trong câu chuyện của VT Healthcare, tương ứng với bốn vấn đề doanh nghiệp nêu ra."
+      items:
+        - { title: "C&B", text: "Tự động hóa lương, bảo hiểm và phúc lợi" }
+        - { title: "Tuyển dụng", text: "Đăng tin, thu thập hồ sơ, phỏng vấn và chọn ứng viên" }
+        - { title: "Đánh giá hiệu suất", text: "Theo dõi và phát triển năng lực nhân viên" }
+        - { title: "Quản lý đào tạo", text: "Lập kế hoạch và theo dõi phát triển chuyên môn" }
+    body: |
+      VT Healthcare là doanh nghiệp phân phối thiết bị và vật tư y tế tại Việt Nam với hơn 25 năm kinh nghiệm. Theo câu chuyện được chia sẻ trên hronline.vn, VT Healthcare lựa chọn **phần mềm quản lý nhân sự HrOnline** để số hóa các nghiệp vụ chế độ đãi ngộ (C&B), tuyển dụng, đánh giá hiệu suất và đào tạo cho đội ngũ làm việc tại 4 văn phòng trên cả nước.
+
+      Bài viết dưới đây tóm lược hồ sơ doanh nghiệp, các vấn đề nhân sự được nêu trong câu chuyện gốc, cách các phân hệ HrOnline tương ứng với từng vấn đề, cùng một số gợi ý chung cho các doanh nghiệp phân phối trong ngành y tế.
+
+      ![Sơ đồ bốn lớp phân hệ HrOnline cho VT Healthcare gồm C&B, tuyển dụng, đánh giá hiệu suất và quản lý đào tạo](/images/customers/vt-healthcare-vi.webp)
+
+      ## Về VT Healthcare
+
+      Theo bài viết gốc, VT Healthcare có những đặc điểm sau:
+
+      - Hơn 25 năm kinh nghiệm trong lĩnh vực phân phối thiết bị và vật tư y tế tại Việt Nam.
+      - Là đối tác phân phối của các hãng thiết bị y tế quốc tế.
+      - Hệ thống phân phối và kho bãi đạt chuẩn ISO9001 và GSP.
+      - 4 văn phòng tại TP. Hồ Chí Minh, Hà Nội, Đà Nẵng và Cần Thơ, phục vụ các bệnh viện trên cả nước.
+
+      Sứ mệnh được nêu của doanh nghiệp là nâng cao chất lượng chăm sóc y tế thông qua các tiêu chuẩn phân phối, góp phần vào sự phát triển ngành y tế Việt Nam. Để tiếp tục phát triển, VT Healthcare cần một giải pháp quản lý nhân sự hiện đại, giúp tối ưu hóa quy trình vận hành và đảm bảo sự minh bạch trong hệ thống nhân sự.
+
+      ## Thách thức nhân sự trong phân phối thiết bị y tế
+
+      Câu chuyện gốc nêu bốn vấn đề chính:
+
+      1. **Tính chính xác và minh bạch trong C&B.** Với số lượng nhân viên lớn và yêu cầu đặc thù của ngành y tế, việc quản lý bảng lương, phúc lợi và bảo hiểm cần sự chính xác cao.
+      2. **Tuyển dụng đội ngũ chuyên môn cao.** Ngành y tế đòi hỏi sự kỹ lưỡng khi tuyển người có năng lực, đồng thời phải đảm bảo tiến độ để không làm gián đoạn hoạt động kinh doanh.
+      3. **Đánh giá và đào tạo nhân viên.** Doanh nghiệp cần hệ thống theo dõi, đánh giá hiệu suất rõ ràng, kết hợp kế hoạch đào tạo để đảm bảo sự đồng nhất về tiêu chuẩn chuyên môn.
+      4. **Tối ưu hóa quy trình nhân sự.** Nhân sự phân bổ tại 4 văn phòng đặt ra yêu cầu số hóa để giảm tải công việc hành chính và cải thiện hiệu quả vận hành.
+
+      Đây là những vấn đề khá phổ biến với doanh nghiệp phân phối thiết bị y tế: đội ngũ kinh doanh, kỹ thuật và kho vận cần kiến thức sản phẩm chuyên sâu, trong khi dữ liệu nhân sự lại nằm rải rác ở nhiều văn phòng.
+
+      ## Giải pháp HrOnline cho VT Healthcare
+
+      Theo bài viết gốc, [HrOnline](/vi/san-pham/hronline) được ứng dụng với bốn nhóm tính năng tương ứng với bốn vấn đề trên:
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Lương, bảo hiểm, phúc lợi cần chính xác | C&B: tự động hóa lương, bảo hiểm và phúc lợi |
+      | Tuyển nhân sự chuyên môn kịp tiến độ | Tuyển dụng: đăng tin, thu thập hồ sơ, phỏng vấn, chọn ứng viên |
+      | Đánh giá hiệu suất rõ ràng | Đánh giá hiệu suất: theo dõi và phát triển năng lực |
+      | Đồng nhất tiêu chuẩn chuyên môn | Quản lý đào tạo: lập kế hoạch, theo dõi quá trình học |
+
+      Ở phần C&B, bài viết mô tả HrOnline tự động hóa quy trình quản lý lương, bảo hiểm và phúc lợi nhằm giảm sai sót thủ công. Ở phần tuyển dụng, phần mềm hỗ trợ từ khâu đăng tin, thu thập hồ sơ đến phỏng vấn và chọn ứng viên. Công cụ đánh giá hiệu suất hỗ trợ theo dõi năng lực nhân viên, còn tính năng quản lý đào tạo giúp lập kế hoạch và theo dõi quá trình phát triển chuyên môn.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ, giải pháp HrOnline giúp VT Healthcare tối ưu hóa quy trình và nâng cao chất lượng đội ngũ, đáp ứng tiêu chuẩn cao của ngành y tế. Bài viết đánh giá đây là một bước tiến trong việc số hóa quản lý nhân sự ngành y tế.
+
+      Câu chuyện gốc không công bố số liệu định lượng về kết quả. Khi tự đánh giá một dự án tương tự, doanh nghiệp có thể theo dõi các chỉ số nội bộ như thời gian chốt lương, số lần điều chỉnh bảng lương hoặc thời gian tuyển cho các vị trí chuyên môn.
+
+      ## Bài học cho doanh nghiệp ngành y tế
+
+      - **Bắt đầu từ C&B.** Lương, bảo hiểm và phúc lợi chính xác là nền tảng tạo niềm tin của nhân viên với hệ thống mới.
+      - **Chuẩn hóa tiêu chí tuyển dụng theo vị trí.** Với vị trí đòi hỏi chuyên môn, bộ tiêu chí và vòng phỏng vấn rõ ràng giúp vừa kỹ lưỡng vừa kịp tiến độ.
+      - **Gắn đánh giá với đào tạo.** Kết quả đánh giá hiệu suất nên là đầu vào trực tiếp cho kế hoạch đào tạo.
+      - **Thống nhất quy trình giữa các văn phòng.** Một bộ quy trình chung giúp dữ liệu so sánh được và giảm việc hành chính lặp lại.
+
+      Tham khảo thêm [quy trình đánh giá hiệu suất định kỳ minh bạch](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat) và giải pháp cho [ngành y tế](/vi/nganh-nghe/y-te).
+
+      ## Câu hỏi thường gặp
+
+      ### VT Healthcare hoạt động trong lĩnh vực nào?
+
+      Theo bài viết gốc, VT Healthcare phân phối thiết bị và vật tư y tế tại Việt Nam, với 4 văn phòng tại TP. Hồ Chí Minh, Hà Nội, Đà Nẵng và Cần Thơ.
+
+      ### VT Healthcare sử dụng những phân hệ HrOnline nào?
+
+      Câu chuyện mô tả bốn nhóm tính năng: C&B, tuyển dụng, đánh giá hiệu suất và quản lý đào tạo.
+
+      ### C&B là gì?
+
+      C&B (Compensation and Benefits) là nhóm nghiệp vụ về chế độ đãi ngộ, gồm lương, thưởng, phụ cấp, bảo hiểm và phúc lợi cho người lao động.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn cần số hóa C&B, tuyển dụng và đào tạo cho đội ngũ ở nhiều văn phòng, hãy tìm hiểu [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) hoặc [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/softone-va-vt-healthcare-buoc-tien-moi-trong-so-hoa-quan-ly-nhan-su-nganh-y-te); nội dung đã được biên tập lại.*
+  en:
+    slug: vt-healthcare-hr-digitalization-hronline
+    title: "VT Healthcare digitizes HR with HrOnline: from C&B to training"
+    subtitle: "Medical equipment distribution"
+    seoTitle: "VT Healthcare HR digitalization with HrOnline"
+    seoDescription: "VT Healthcare, a medical equipment distributor with four offices, uses HrOnline for C&B, recruitment, performance reviews and training management."
+    summary: "VT Healthcare, a medical equipment and supplies distributor with over 25 years of experience and four offices, applied HrOnline to C&B, recruitment, reviews and training."
+    tags: "HrOnline, HR management, healthcare, C&B, recruitment, training"
+    figure:
+      type: layers
+      title: "HrOnline modules in the VT Healthcare story"
+      alt: "Layered diagram of HrOnline modules for VT Healthcare: C&B, recruitment, performance reviews and training management"
+      caption: "The four HrOnline feature groups described in VT Healthcare's story, each matching one of the problems the company raised."
+      items:
+        - { title: "C&B", text: "Automated payroll, insurance and benefits" }
+        - { title: "Recruitment", text: "Job posts, CV collection, interviews and selection" }
+        - { title: "Performance reviews", text: "Track and develop employee capabilities" }
+        - { title: "Training management", text: "Plan and track professional development" }
+    body: |
+      VT Healthcare is a distributor of medical equipment and supplies in Vietnam with more than 25 years of experience. In the story published on hronline.vn, VT Healthcare turned to the **HrOnline HR management software** to digitize compensation and benefits (C&B), recruitment, performance reviews and training for staff across four offices nationwide.
+
+      This case study summarizes the company profile, the HR problems described in the original story, how HrOnline modules map to each of them, and some general takeaways for distributors in the healthcare sector.
+
+      ![Layered diagram of HrOnline modules for VT Healthcare: C&B, recruitment, performance reviews and training management](/images/customers/vt-healthcare-en.webp)
+
+      ## About VT Healthcare
+
+      The original story describes VT Healthcare as follows:
+
+      - More than 25 years of experience distributing medical equipment and supplies in Vietnam.
+      - A distribution partner for international medical device manufacturers.
+      - A distribution and warehousing system certified to ISO9001 and GSP.
+      - Four offices in Ho Chi Minh City, Hanoi, Da Nang and Can Tho, serving hospitals across the country.
+
+      The company's stated mission is to improve the quality of healthcare through its distribution standards and to contribute to the development of Vietnam's healthcare sector. To keep growing, VT Healthcare needed a modern HR management solution that would streamline operations and ensure transparency in its HR system.
+
+      ## The challenge
+
+      The original story lists four main problems:
+
+      1. **Accurate, transparent C&B.** With a large workforce and the specific requirements of healthcare, payroll, benefits and insurance had to be handled with a high level of accuracy.
+      2. **Hiring highly skilled staff.** Healthcare requires careful hiring of capable people, while keeping pace so business operations are not disrupted.
+      3. **Reviews and training.** The company needed clear performance tracking combined with training plans to keep professional standards consistent.
+      4. **Streamlined HR processes.** Staff spread across four offices made it necessary to digitize HR to cut administrative work and improve efficiency.
+
+      These problems are common among medical equipment distributors: sales, technical and logistics teams need deep product knowledge, while HR data sits in several offices.
+
+      ## The HrOnline solution
+
+      As described in the original story, [HrOnline](/en/products/hronline) was applied through four feature groups that match the four problems:
+
+      | Need | HrOnline module |
+      |---|---|
+      | Accurate payroll, insurance, benefits | C&B: automated payroll, insurance and benefits |
+      | Skilled hires on schedule | Recruitment: job posts, CVs, interviews, selection |
+      | Clear performance tracking | Performance reviews: track and develop capabilities |
+      | Consistent professional standards | Training management: plans and progress tracking |
+
+      For C&B, the story says HrOnline automates payroll, insurance and benefits to reduce manual errors. For recruitment, it supports the process from job posting and CV collection to interviews and candidate selection. Performance review tools help track employee capabilities, while training management helps plan and follow professional development.
+
+      ## Reported value
+
+      The published story states that HrOnline helped VT Healthcare streamline its processes and raise the quality of its team in line with the high standards of the healthcare sector, and presents the collaboration as a step forward in digitizing HR in healthcare.
+
+      The original story does not publish quantitative results. When evaluating a similar project, a company can track its own internal indicators, such as payroll closing time, the number of payroll corrections or time-to-hire for specialist roles.
+
+      ## Lessons for healthcare companies
+
+      - **Start with C&B.** Accurate payroll, insurance and benefits are what build employee trust in a new system.
+      - **Standardize hiring criteria by role.** For specialist positions, clear criteria and interview rounds help keep hiring both careful and timely.
+      - **Link reviews to training.** Performance review results should feed directly into training plans.
+      - **Align processes across offices.** A shared set of processes makes data comparable and reduces duplicate admin work.
+
+      See also our guide to [a transparent periodic performance review process](/en/insights/performance-review-process) and our solutions for [healthcare](/en/industries/healthcare).
+
+      ## Frequently asked questions
+
+      ### What does VT Healthcare do?
+
+      The original story describes VT Healthcare as a distributor of medical equipment and supplies in Vietnam, with offices in Ho Chi Minh City, Hanoi, Da Nang and Can Tho.
+
+      ### Which HrOnline modules does the story mention?
+
+      Four feature groups: C&B, recruitment, performance reviews and training management.
+
+      ### What is C&B?
+
+      C&B (compensation and benefits) covers salaries, bonuses, allowances, insurance and other employee benefits.
+
+      ## Next steps
+
+      If your company needs to digitize C&B, recruitment and training for teams across several offices, explore the [HrOnline HR management software](/en/products/hronline) or [request a consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/softone-va-vt-healthcare-buoc-tien-moi-trong-so-hoa-quan-ly-nhan-su-nganh-y-te) (in Vietnamese).*
+
+- type: project
+  key: customer-white-palace
+  sort: 203
+  demo: false
+  icon: award
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/hronline-giai-phap-quan-ly-dao-tao-hieu-qua-cho-white-palace
+  cover: /images/customers/white-palace.webp
+  coverIcon: Award
+  vi:
+    slug: white-palace-quan-ly-dao-tao-hronline
+    title: "White Palace và HrOnline: quản lý đào tạo cho đội ngũ hội nghị, sự kiện"
+    subtitle: "Hội nghị và sự kiện"
+    seoTitle: "White Palace quản lý đào tạo nhân viên với HrOnline"
+    seoDescription: "Câu chuyện White Palace, đơn vị tổ chức hội nghị và sự kiện từ 2007, với HrOnline: khóa học theo từng dịch vụ, E-learning đa thiết bị và kiểm tra trực tuyến."
+    summary: "White Palace, đơn vị tổ chức hội nghị, sự kiện và yến tiệc từ năm 2007, cần một hệ thống quản lý đào tạo linh hoạt. Câu chuyện mô tả cách HrOnline hỗ trợ khóa học, E-learning và đánh giá."
+    tags: "HrOnline, quản lý đào tạo, E-learning, hội nghị sự kiện, White Palace"
+    figure:
+      type: layers
+      title: "Quản lý đào tạo với HrOnline trong câu chuyện White Palace"
+      alt: "Sơ đồ bốn lớp quản lý đào tạo HrOnline cho White Palace: khóa học theo dịch vụ, E-learning đa thiết bị, kiểm tra trực tuyến và báo cáo"
+      caption: "Các nhóm tính năng đào tạo được mô tả trong câu chuyện của White Palace."
+      items:
+        - { title: "Khóa học theo dịch vụ", text: "Chương trình riêng cho sự kiện, yến tiệc, giao tiếp khách hàng" }
+        - { title: "E-learning đa thiết bị", text: "Học trên laptop, máy tính bảng và điện thoại" }
+        - { title: "Kiểm tra trực tuyến", text: "Bài kiểm tra, đánh giá sau mỗi khóa học" }
+        - { title: "Báo cáo đào tạo", text: "Nhận biết điểm mạnh và điểm cần cải thiện" }
+    body: |
+      White Palace là thương hiệu trong lĩnh vực tổ chức hội nghị và sự kiện tại Việt Nam, gắn bó với ngành dịch vụ từ năm 2007. Câu chuyện được chia sẻ trên hronline.vn mô tả bài toán **quản lý đào tạo nhân viên** của White Palace và cách các tính năng đào tạo của **HrOnline** được đề xuất để giải quyết bài toán này, từ xây dựng khóa học theo từng loại hình dịch vụ đến E-learning và kiểm tra trực tuyến.
+
+      Bài viết dưới đây tóm lược bối cảnh, các thách thức đào tạo được nêu trong câu chuyện gốc, giải pháp tương ứng và một số gợi ý chung cho doanh nghiệp hội nghị, sự kiện và nhà hàng khách sạn.
+
+      ![Sơ đồ bốn lớp quản lý đào tạo HrOnline cho White Palace: khóa học theo dịch vụ, E-learning đa thiết bị, kiểm tra trực tuyến và báo cáo](/images/customers/white-palace-vi.webp)
+
+      ## Về White Palace
+
+      Theo bài viết gốc, White Palace hoạt động trong lĩnh vực tổ chức hội nghị và sự kiện từ năm 2007. Bên cạnh các sự kiện kinh tế quy mô lớn, White Palace còn tổ chức tiệc và các sự kiện văn hóa, giải trí. Sứ mệnh được nêu là mang lại trải nghiệm không gian và dịch vụ chất lượng cho khách hàng.
+
+      Bài viết cũng nhấn mạnh rằng, với quy mô và mô hình hoạt động đặc thù, việc duy trì và nâng cao chất lượng đội ngũ đòi hỏi một hệ thống quản lý đào tạo hiệu quả. Đây là lĩnh vực White Palace đang tìm kiếm giải pháp để cải thiện.
+
+      ## Thách thức trong đào tạo nhân viên
+
+      Câu chuyện gốc nêu ba nhóm thách thức:
+
+      - **Đa dạng loại hình dịch vụ.** Ngoài hội nghị và sự kiện, White Palace còn cung cấp yến tiệc và sự kiện văn hóa giải trí. Nhân viên cần được trau dồi nhiều kỹ năng, từ quản lý sự kiện đến giao tiếp và tương tác với khách hàng, trong khi mỗi loại hình có chuẩn mực chất lượng và phong cách riêng.
+      - **Tính thời vụ và biến động.** Nhu cầu khách hàng và xu hướng thay đổi liên tục; mỗi mùa, mỗi sự kiện cần một màu sắc mới, đòi hỏi nhân viên nhanh nhẹn, linh hoạt và đào tạo phải đáp ứng nhanh.
+      - **Công nghệ phát triển nhanh.** Từ hệ thống âm thanh, ánh sáng đến ứng dụng di động, công nghệ được dùng ngày càng nhiều trong sự kiện, nên White Palace cần các chương trình đào tạo về công nghệ và ứng dụng trong ngành.
+
+      Nhìn chung, doanh nghiệp sự kiện thường có lịch làm việc dồn theo mùa cưới, mùa hội nghị cuối năm, nên khó tổ chức các lớp học tập trung dài ngày. Đây là lý do học trực tuyến và nội dung ngắn theo vai trò thường phù hợp với ngành này.
+
+      ## Giải pháp quản lý đào tạo HrOnline
+
+      Theo bài viết gốc, [HrOnline](/vi/san-pham/hronline) được giới thiệu là nền tảng quản lý đào tạo cho các vấn đề trên, với ba nhóm tính năng chính:
+
+      | Bài toán | Tính năng HrOnline |
+      |---|---|
+      | Nhiều loại hình dịch vụ, nhiều kỹ năng | Xây dựng và quản lý khóa đào tạo riêng cho từng loại hình dịch vụ |
+      | Lịch làm việc biến động, cần học linh hoạt | E-learning trên laptop, máy tính bảng, điện thoại |
+      | Đo hiệu quả đào tạo | Bài kiểm tra, đánh giá trực tuyến và báo cáo chi tiết |
+
+      **Quản lý đào tạo và đa dạng hóa nội dung.** Bài viết mô tả HrOnline cho phép xây dựng các khóa đào tạo chuyên biệt cho từng loại hình dịch vụ, từ quản lý sự kiện đến kỹ năng giao tiếp và tương tác khách hàng, với nội dung có thể thiết kế linh hoạt.
+
+      **E-learning trên nhiều thiết bị.** Nhân viên có thể học trên laptop, máy tính bảng hoặc điện thoại, giúp chủ động học mọi lúc, mọi nơi.
+
+      **Theo dõi và đánh giá hiệu quả đào tạo.** Hệ thống bài kiểm tra trực tuyến và báo cáo chi tiết giúp quản lý nhận biết điểm mạnh và điểm cần cải thiện, từ đó điều chỉnh chương trình.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ, việc áp dụng quản lý đào tạo HrOnline giúp White Palace giải quyết các thách thức đào tạo đã nêu và mở ra hướng đi mới trong việc phát triển, duy trì chất lượng đội ngũ nhân sự. Bài viết không công bố số liệu cụ thể như số khóa học hay số nhân viên tham gia.
+
+      ## Bài học cho doanh nghiệp hội nghị, sự kiện
+
+      - **Xây dựng lộ trình đào tạo theo vai trò.** Nhân viên phục vụ tiệc, điều phối sự kiện và kỹ thuật âm thanh, ánh sáng cần nội dung khác nhau.
+      - **Ưu tiên nội dung ngắn, học trên điện thoại.** Phù hợp với lịch làm việc theo ca và theo mùa.
+      - **Kiểm tra sau đào tạo.** Bài kiểm tra ngắn giúp đo mức độ tiếp thu và phát hiện nội dung cần bổ sung.
+      - **Cập nhật nội dung theo mùa.** Trước mỗi mùa cao điểm, rà soát lại kịch bản dịch vụ và quy trình mới.
+      - **Kết nối đào tạo với hồ sơ nhân sự.** Lịch sử đào tạo nên được lưu cùng hồ sơ để phục vụ phân công và đánh giá.
+
+      Tham khảo thêm [onboarding nhân viên mới trên nền tảng số](/vi/kien-thuc/onboarding-nhan-vien-moi) và giải pháp cho [ngành nhà hàng, khách sạn](/vi/nganh-nghe/nha-hang-khach-san).
+
+      ## Câu hỏi thường gặp
+
+      ### White Palace hoạt động trong lĩnh vực nào?
+
+      Theo bài viết gốc, White Palace tổ chức hội nghị, sự kiện, yến tiệc và các sự kiện văn hóa giải trí, gắn bó với ngành dịch vụ từ năm 2007.
+
+      ### HrOnline hỗ trợ đào tạo nhân viên như thế nào?
+
+      Câu chuyện mô tả ba nhóm tính năng: khóa đào tạo theo từng loại hình dịch vụ, E-learning trên nhiều thiết bị, và bài kiểm tra, báo cáo đánh giá hiệu quả đào tạo.
+
+      ### Vì sao E-learning phù hợp với ngành sự kiện?
+
+      Lịch làm việc ngành sự kiện thường biến động theo mùa và theo ca, nên học trực tuyến trên điện thoại giúp nhân viên chủ động thời gian mà không cần lớp tập trung.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn cần một hệ thống quản lý đào tạo linh hoạt cho đội ngũ dịch vụ, hãy tìm hiểu [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) hoặc [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/hronline-giai-phap-quan-ly-dao-tao-hieu-qua-cho-white-palace); nội dung đã được biên tập lại.*
+  en:
+    slug: white-palace-training-management-hronline
+    title: "White Palace and HrOnline: training management for an events team"
+    subtitle: "Conventions and events"
+    seoTitle: "White Palace employee training management with HrOnline"
+    seoDescription: "How HrOnline supports training at White Palace, a conventions and events venue operating since 2007: service-specific courses, e-learning and online tests."
+    summary: "White Palace, which has hosted conferences, events and banquets since 2007, needed flexible training management. The story describes how HrOnline supports courses, e-learning and assessments."
+    tags: "HrOnline, training management, e-learning, events, White Palace"
+    figure:
+      type: layers
+      title: "Training management with HrOnline in the White Palace story"
+      alt: "Layered diagram of HrOnline training management for White Palace: service-specific courses, multi-device e-learning, online tests and reports"
+      caption: "The training feature groups described in the White Palace story."
+      items:
+        - { title: "Service-specific courses", text: "Separate programs for events, banquets and customer interaction" }
+        - { title: "Multi-device e-learning", text: "Learning on laptops, tablets and smartphones" }
+        - { title: "Online tests", text: "Quizzes and assessments after each course" }
+        - { title: "Training reports", text: "Spot strengths and areas to improve" }
+    body: |
+      White Palace is a conventions and events brand in Vietnam that has been in the service industry since 2007. The story published on hronline.vn describes White Palace's **employee training management** challenge and how **HrOnline** training features are positioned to address it, from service-specific courses to e-learning and online assessments.
+
+      This case study summarizes the background, the training challenges described in the original story, the matching solution and some general takeaways for conference, event and hospitality businesses.
+
+      ![Layered diagram of HrOnline training management for White Palace: service-specific courses, multi-device e-learning, online tests and reports](/images/customers/white-palace-en.webp)
+
+      ## About White Palace
+
+      The original story says White Palace has organized conferences and events since 2007. Besides large-scale business events, it hosts banquets and cultural and entertainment events. Its stated mission is to offer customers quality venues and service.
+
+      The story also notes that, given its scale and particular business model, maintaining and improving the quality of its team requires an effective training management system, an area where White Palace was looking for a better solution.
+
+      ## The challenge
+
+      The original story lists three groups of challenges:
+
+      - **Many types of service.** Beyond conferences and events, White Palace offers banquets and cultural entertainment events. Staff need a wide range of skills, from event management to communication and customer interaction, and each service type has its own quality standards and style.
+      - **Seasonality and change.** Customer demand and trends shift constantly; every season and every event needs a fresh touch, so staff must be quick and adaptable and training has to respond fast.
+      - **Fast-moving technology.** From sound and lighting systems to mobile apps, technology is increasingly part of events, so White Palace needs training programs on industry technology and applications.
+
+      More generally, event businesses tend to have peak seasons, such as wedding season or year-end conferences, which makes long classroom sessions hard to schedule. That is why online learning and short role-based content often suit the industry.
+
+      ## The HrOnline solution
+
+      As described in the original story, [HrOnline](/en/products/hronline) is presented as a training management platform for these challenges, with three main feature groups:
+
+      | Need | HrOnline feature |
+      |---|---|
+      | Many services, many skills | Build and manage courses for each service type |
+      | Shifting schedules, flexible learning | E-learning on laptops, tablets and smartphones |
+      | Measuring training effectiveness | Online tests, assessments and detailed reports |
+
+      **Comprehensive training management.** The story says HrOnline lets the company build specialized courses for each type of service, from event management to communication and customer interaction, with content designed flexibly.
+
+      **Multi-device e-learning.** Staff can learn on laptops, tablets or smartphones, so they can study anytime and anywhere.
+
+      **Tracking training effectiveness.** Online tests and detailed reports help managers see strengths and areas for improvement, and adjust programs accordingly.
+
+      ## Reported value
+
+      The published story states that applying HrOnline training management helps White Palace address the training challenges above and opens a new path for developing and maintaining the quality of its workforce. It does not publish specific figures such as the number of courses or participants.
+
+      ## Lessons for event and hospitality businesses
+
+      - **Build role-based learning paths.** Banquet servers, event coordinators and sound and lighting technicians need different content.
+      - **Favor short, mobile-friendly content.** It fits shift-based and seasonal schedules.
+      - **Test after training.** Short quizzes show what was learned and where content needs work.
+      - **Refresh content each season.** Review service scripts and new procedures before every peak period.
+      - **Link training to employee records.** Training history should sit alongside each profile to inform scheduling and reviews.
+
+      See also our guide to [digital employee onboarding](/en/insights/digital-employee-onboarding) and our solutions for [hospitality](/en/industries/hospitality).
+
+      ## Frequently asked questions
+
+      ### What does White Palace do?
+
+      The original story describes White Palace as an organizer of conferences, events, banquets and cultural entertainment events, in the service industry since 2007.
+
+      ### How does HrOnline support employee training?
+
+      The story describes three feature groups: courses for each service type, multi-device e-learning, and online tests with reports on training effectiveness.
+
+      ### Why does e-learning suit the events industry?
+
+      Event schedules shift with seasons and shifts, so mobile learning lets staff study on their own time without classroom sessions.
+
+      ## Next steps
+
+      If your company needs flexible training management for a service team, explore the [HrOnline HR management software](/en/products/hronline) or [request a consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/hronline-giai-phap-quan-ly-dao-tao-hieu-qua-cho-white-palace) (in Vietnamese).*
+
+- type: project
+  key: customer-jumbo-seafood
+  sort: 204
+  demo: false
+  icon: calendar-check
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/toi-uu-hoa-quan-ly-cham-cong-tinh-luong-tai-jumbo-seafood-viet-nam-voi-hronline
+  cover: /images/customers/jumbo-seafood.webp
+  coverIcon: CalendarCheck
+  vi:
+    slug: jumbo-seafood-cham-cong-tinh-luong-hronline
+    title: "Jumbo Seafood Việt Nam và HrOnline: quản lý ca, chấm công và tính lương"
+    subtitle: "Nhà hàng"
+    seoTitle: "Jumbo Seafood: chấm công tính lương với HrOnline"
+    seoDescription: "Jumbo Seafood Việt Nam, thương hiệu nhà hàng hải sản từ Singapore, và bài toán quản lý ca, tính lương, đánh giá nhân viên với phần mềm HrOnline."
+    summary: "Jumbo Seafood Việt Nam, thương hiệu nhà hàng hải sản đến từ Singapore, cần quản lý ca linh hoạt và tính lương chính xác. Câu chuyện mô tả cách HrOnline hỗ trợ các nghiệp vụ này."
+    tags: "HrOnline, chấm công, tính lương, quản lý ca, nhà hàng, F&B"
+    figure:
+      type: steps
+      title: "Từ ca làm việc đến bảng lương tại Jumbo Seafood"
+      alt: "Sơ đồ bốn bước HrOnline cho Jumbo Seafood: thiết lập ca, xoay và đổi ca, tính lương theo quy tắc cấu hình và báo cáo tổng hợp"
+      caption: "Luồng nghiệp vụ được mô tả trong câu chuyện của Jumbo Seafood Việt Nam, từ quản lý ca đến tính lương và báo cáo."
+      items:
+        - { title: "Thiết lập ca", text: "Thiết lập ca theo nhu cầu thực tế của nhà hàng" }
+        - { title: "Xoay và đổi ca", text: "Điều chỉnh ca theo nhân sự sẵn có và tình hình kinh doanh" }
+        - { title: "Tính lương tự động", text: "Lương cơ bản, thưởng, phụ cấp, khấu trừ theo quy tắc cấu hình" }
+        - { title: "Báo cáo tổng hợp", text: "Tổng hợp dữ liệu từ đơn từ để theo dõi, đánh giá" }
+    body: |
+      Jumbo Seafood Việt Nam là thương hiệu nhà hàng hải sản độc quyền đến từ Singapore, nổi tiếng với các món Cua Sốt Ớt và Cua Sốt Tiêu Đen. Câu chuyện được chia sẻ trên hronline.vn mô tả bài toán **quản lý ca, chấm công và tính lương** của nhà hàng và cách **phần mềm HrOnline** hỗ trợ quản lý ca linh hoạt, tính lương tự động và đánh giá nhân viên.
+
+      Bài viết dưới đây tóm lược bối cảnh của Jumbo Seafood Việt Nam, các vấn đề nhân sự được nêu trong câu chuyện gốc, giải pháp tương ứng và một số gợi ý chung cho doanh nghiệp F&B.
+
+      ![Sơ đồ bốn bước HrOnline cho Jumbo Seafood: thiết lập ca, xoay và đổi ca, tính lương tự động và báo cáo tổng hợp](/images/customers/jumbo-seafood-vi.webp)
+
+      ## Về Jumbo Seafood Việt Nam
+
+      Theo bài viết gốc:
+
+      - Jumbo Seafood Việt Nam là thương hiệu độc quyền đến từ Singapore, mang ẩm thực của đảo quốc Sư tử đến Việt Nam.
+      - Nhà hàng được biết đến với các món hải sản, đặc biệt là Cua Sốt Ớt và Cua Sốt Tiêu Đen.
+      - Thực đơn kết hợp công thức của thương hiệu với nguyên liệu địa phương.
+
+      Bài viết cũng cho biết, trong bối cảnh ngành F&B cạnh tranh, nhà hàng đối mặt với nhiều thách thức khi mở rộng chi nhánh và quản lý nhân sự, trong đó quản lý ca làm việc và chấm công tính lương là bài toán khó.
+
+      ## Thách thức nhân sự tại nhà hàng
+
+      Câu chuyện gốc nêu ba vấn đề:
+
+      - **Quản lý ca làm việc linh hoạt.** Quy mô nhà hàng lớn, lịch làm việc thay đổi liên tục. Lượng khách không đều khiến lịch làm việc của nhân viên phải điều chỉnh theo từng khoảng thời gian.
+      - **Tính lương chính xác.** Số lượng nhân viên và lịch làm việc thay đổi thường xuyên làm việc tính lương phức tạp hơn. Lương cơ bản, thưởng, phụ cấp và các khoản khấu trừ cần được tính chính xác để đảm bảo công bằng, minh bạch.
+      - **Quản lý nhân viên hiệu quả.** Số lượng nhân viên lớn và tính thời vụ cao khiến việc theo dõi, đánh giá hiệu suất cũng như đào tạo kỹ năng gặp khó khăn.
+
+      Đây là những vấn đề quen thuộc trong ngành nhà hàng: nhân sự gồm cả toàn thời gian và bán thời gian, ca gãy, ca tăng cường cuối tuần và ngày lễ, nên dữ liệu công rất dễ sai lệch nếu tổng hợp bằng tay.
+
+      ## Giải pháp HrOnline cho Jumbo Seafood
+
+      Theo bài viết gốc, [HrOnline](/vi/san-pham/hronline) hỗ trợ ba nhóm nghiệp vụ:
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Lịch làm việc thay đổi liên tục | Quản lý ca: thiết lập, xoay ca, đổi ca |
+      | Lương nhiều thành phần | Tính lương theo quy tắc cấu hình sẵn |
+      | Theo dõi hiệu suất, đào tạo | Đánh giá hiệu suất, đào tạo |
+      | Tổng hợp dữ liệu quản lý | Báo cáo tổng hợp từ đơn từ |
+
+      **Linh hoạt hóa quản lý ca làm việc.** Quản lý có thể thiết lập và điều chỉnh ca theo nhu cầu thực tế của nhà hàng. Bài viết mô tả tính năng xoay ca và thay đổi ca dựa trên số lượng nhân viên sẵn có và tình hình kinh doanh.
+
+      **Tính lương tự động.** Hệ thống tính lương cơ bản, thưởng, phụ cấp và các khoản khấu trừ theo quy tắc được cấu hình trước. Bài viết nêu điều này giúp tiết kiệm thời gian và giảm sai sót khi tính toán.
+
+      **Quản lý nhân viên.** HrOnline cung cấp tính năng đánh giá hiệu suất, đào tạo và phát triển nhân viên; dữ liệu từ các đơn từ được tự động tổng hợp vào báo cáo để quản lý theo dõi.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ, với các tính năng trên, Jumbo Seafood Việt Nam có thể giải quyết các vấn đề liên quan đến chấm công, tính lương, đồng thời tối ưu hóa quy trình quản lý nhân sự và nâng cao hiệu quả hoạt động. Bài viết không công bố số liệu định lượng về kết quả.
+
+      ## Bài học cho doanh nghiệp nhà hàng
+
+      - **Chuẩn hóa danh mục ca trước khi đưa lên hệ thống.** Ca sáng, ca tối, ca gãy, ca tăng cường cần được định nghĩa rõ giờ và hệ số.
+      - **Cấu hình quy tắc lương một lần, dùng nhiều kỳ.** Khi thưởng, phụ cấp và khấu trừ có công thức rõ ràng, việc chốt lương ít phụ thuộc vào thao tác thủ công.
+      - **Số hóa đơn từ.** Đơn xin nghỉ, đổi ca, tăng ca được duyệt trên hệ thống sẽ tự động phản ánh vào bảng công.
+      - **Đánh giá gắn với ca thực tế.** Dữ liệu ca và hiệu suất giúp phân công nhân viên phù hợp vào giờ cao điểm.
+
+      Tham khảo thêm [tự động hóa tính lương: từ chấm công đến phiếu lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong) và giải pháp cho [ngành nhà hàng, khách sạn](/vi/nganh-nghe/nha-hang-khach-san).
+
+      ## Câu hỏi thường gặp
+
+      ### Jumbo Seafood Việt Nam gặp những vấn đề nhân sự nào?
+
+      Theo bài viết gốc, ba vấn đề chính là quản lý ca làm việc linh hoạt, tính lương chính xác và quản lý, đánh giá, đào tạo nhân viên hiệu quả.
+
+      ### HrOnline tính lương cho nhà hàng như thế nào?
+
+      Hệ thống tính lương cơ bản, thưởng, phụ cấp và khấu trừ theo quy tắc được cấu hình trước, dựa trên dữ liệu ca và chấm công.
+
+      ### Xoay ca tự động phù hợp với nhà hàng nào?
+
+      Thường phù hợp với nhà hàng có lượng khách biến động theo giờ, theo ngày và nhiều nhân viên làm theo ca.
+
+      ## Bước tiếp theo
+
+      Nếu nhà hàng của bạn đang cần quản lý ca và tính lương chính xác hơn, hãy tìm hiểu [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) hoặc [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/toi-uu-hoa-quan-ly-cham-cong-tinh-luong-tai-jumbo-seafood-viet-nam-voi-hronline); nội dung đã được biên tập lại.*
+  en:
+    slug: jumbo-seafood-attendance-payroll-hronline
+    title: "Jumbo Seafood Vietnam and HrOnline: shifts, attendance and payroll"
+    subtitle: "Restaurants"
+    seoTitle: "Jumbo Seafood attendance and payroll with HrOnline"
+    seoDescription: "Jumbo Seafood Vietnam, a seafood restaurant brand from Singapore, and its shift, payroll and staff management needs addressed with HrOnline software."
+    summary: "Jumbo Seafood Vietnam, a seafood restaurant brand from Singapore, needed flexible shift management and accurate payroll. The story describes how HrOnline supports both."
+    tags: "HrOnline, attendance, payroll, shift management, restaurants, F&B"
+    figure:
+      type: steps
+      title: "From shifts to payroll at Jumbo Seafood"
+      alt: "Four-step HrOnline diagram for Jumbo Seafood: set up shifts, rotate and swap shifts, rule-based payroll and summary reports"
+      caption: "The workflow described in the Jumbo Seafood Vietnam story, from shift management to payroll and reporting."
+      items:
+        - { title: "Set up shifts", text: "Define shifts based on the restaurant's real needs" }
+        - { title: "Rotate and swap", text: "Adjust shifts to available staff and business conditions" }
+        - { title: "Automated payroll", text: "Base pay, bonuses, allowances, deductions by configured rules" }
+        - { title: "Summary reports", text: "Data from employee requests rolled up for tracking" }
+    body: |
+      Jumbo Seafood Vietnam is an exclusive seafood restaurant brand from Singapore, known for its chili crab and black pepper crab. The story published on hronline.vn describes the restaurant's **shift, attendance and payroll** challenges and how **HrOnline software** supports flexible shift management, automated payroll and staff reviews.
+
+      This case study summarizes the background, the HR problems described in the original story, the matching solution and some general takeaways for food and beverage businesses.
+
+      ![Four-step HrOnline diagram for Jumbo Seafood: set up shifts, rotate and swap shifts, automated payroll and summary reports](/images/customers/jumbo-seafood-en.webp)
+
+      ## About Jumbo Seafood Vietnam
+
+      The original story says:
+
+      - Jumbo Seafood Vietnam is an exclusive brand from Singapore that brings Singaporean cuisine to Vietnam.
+      - The restaurant is known for its seafood, especially chili crab and black pepper crab.
+      - Its menu combines the brand's recipes with local ingredients.
+
+      The story adds that, in a competitive F&B market, the restaurant faced challenges in expanding branches and managing staff, with shift management, attendance and payroll being particularly difficult.
+
+      ## The challenge
+
+      The original story lists three problems:
+
+      - **Flexible shift management.** A large restaurant with constantly changing schedules. Uneven customer traffic means staff schedules have to be adjusted from one period to the next.
+      - **Accurate payroll.** Frequent changes in headcount and schedules make payroll more complex. Base pay, bonuses, allowances and deductions must be calculated accurately to stay fair and transparent.
+      - **Effective staff management.** A large, highly seasonal workforce makes it hard to track performance and to train and develop skills.
+
+      These problems are familiar in restaurants: teams mix full-time and part-time staff, split shifts and extra weekend or holiday shifts, so attendance data easily goes wrong when compiled by hand.
+
+      ## The HrOnline solution
+
+      As described in the original story, [HrOnline](/en/products/hronline) supports three areas:
+
+      | Need | HrOnline module |
+      |---|---|
+      | Constantly changing schedules | Shift management: setup, rotation, swaps |
+      | Multi-component pay | Payroll based on pre-configured rules |
+      | Performance and training | Performance reviews and training |
+      | Management data | Summary reports built from employee requests |
+
+      **Flexible shift management.** Managers can set up and adjust shifts based on the restaurant's real needs. The story describes shift rotation and shift changes based on available staff and current business conditions.
+
+      **Automated payroll.** The system calculates base pay, bonuses, allowances and deductions using pre-configured rules. The story says this saves time and reduces calculation errors.
+
+      **Staff management.** HrOnline provides performance reviews and employee training and development; data from employee requests is automatically compiled into summary reports for managers.
+
+      ## Reported value
+
+      The published story states that, with these features, Jumbo Seafood Vietnam can resolve its attendance and payroll issues while streamlining HR management and improving business performance. It does not publish quantitative results.
+
+      ## Lessons for restaurant businesses
+
+      - **Standardize your shift catalog first.** Morning, evening, split and extra shifts need clearly defined hours and pay rates.
+      - **Configure pay rules once, reuse every period.** When bonuses, allowances and deductions follow clear formulas, payroll depends less on manual work.
+      - **Digitize employee requests.** Leave, shift swap and overtime requests approved in the system flow straight into timesheets.
+      - **Tie reviews to actual shifts.** Shift and performance data help put the right people on peak hours.
+
+      See also our guide to [payroll automation from attendance to payslips](/en/insights/payroll-automation) and our solutions for [hospitality](/en/industries/hospitality).
+
+      ## Frequently asked questions
+
+      ### What HR problems did Jumbo Seafood Vietnam face?
+
+      The original story names three: flexible shift management, accurate payroll, and effective staff management, reviews and training.
+
+      ### How does HrOnline handle payroll for a restaurant?
+
+      It calculates base pay, bonuses, allowances and deductions with pre-configured rules, using shift and attendance data.
+
+      ### Which restaurants benefit from automatic shift rotation?
+
+      Typically those with traffic that varies by hour and day and many staff working in shifts.
+
+      ## Next steps
+
+      If your restaurant needs better shift management and more accurate payroll, explore the [HrOnline HR management software](/en/products/hronline) or [request a consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/toi-uu-hoa-quan-ly-cham-cong-tinh-luong-tai-jumbo-seafood-viet-nam-voi-hronline) (in Vietnamese).*
+
+- type: project
+  key: customer-lucky-zone
+  sort: 205
+  demo: false
+  icon: user-plus
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2025-03-08"
+  source: https://hronline.vn/tang-cuong-hieu-qua-tuyen-dung-voi-phan-mem-tuyen-dung-hronline-tai-lucky-zone
+  cover: /images/customers/lucky-zone.webp
+  coverIcon: UserPlus
+  vi:
+    slug: lucky-zone-phan-mem-tuyen-dung-hronline
+    title: "Lucky Zone và phần mềm tuyển dụng HrOnline: số hóa quy trình tuyển dụng"
+    subtitle: "Giải trí"
+    seoTitle: "Lucky Zone số hóa tuyển dụng với phần mềm HrOnline"
+    seoDescription: "Lucky Zone, thương hiệu giải trí khởi đầu từ một hộp đêm tại Sài Gòn, và bài toán biến động nhân sự, quá tải tuyển dụng với phần mềm tuyển dụng HrOnline."
+    summary: "Lucky Zone, thương hiệu giải trí khởi đầu từ một hộp đêm tại Sài Gòn, đối mặt với biến động nhân sự và quy trình tuyển dụng thủ công. Câu chuyện mô tả cách HrOnline hỗ trợ tuyển dụng."
+    tags: "HrOnline, phần mềm tuyển dụng, biến động nhân sự, giải trí, Lucky Zone"
+    figure:
+      type: steps
+      title: "Quy trình tuyển dụng trên HrOnline tại Lucky Zone"
+      alt: "Sơ đồ năm bước tuyển dụng HrOnline cho Lucky Zone: đăng tin, sàng lọc hồ sơ, phỏng vấn, thông báo kết quả, hồ sơ và đào tạo"
+      caption: "Các bước tuyển dụng và giữ chân nhân sự được mô tả trong câu chuyện của Lucky Zone."
+      items:
+        - { title: "Đăng tin tuyển dụng", text: "Đăng tin trên nhiều nền tảng từ một hệ thống" }
+        - { title: "Sàng lọc hồ sơ", text: "Sàng lọc hồ sơ ứng viên tự động" }
+        - { title: "Phỏng vấn", text: "Tổ chức và theo dõi lịch phỏng vấn" }
+        - { title: "Thông báo kết quả", text: "Gửi kết quả cho ứng viên, theo dõi từng bước" }
+        - { title: "Hồ sơ và đào tạo", text: "Lưu quá trình công tác, xây dựng chương trình đào tạo" }
+    body: |
+      Lucky Zone là thương hiệu giải trí được thành lập từ những năm 2000, khởi điểm là một hộp đêm tại Sài Gòn và sau đó tiếp tục mở rộng. Câu chuyện được chia sẻ trên hronline.vn mô tả bài toán **quản lý tuyển dụng** của Lucky Zone trong bối cảnh biến động nhân sự cao, và cách **phần mềm tuyển dụng HrOnline** hỗ trợ tự động hóa quy trình, từ đăng tin đến thông báo kết quả.
+
+      Bài viết dưới đây tóm lược bối cảnh, các thách thức được nêu trong câu chuyện gốc, giải pháp tương ứng và một số gợi ý chung cho doanh nghiệp giải trí, dịch vụ có nhu cầu tuyển dụng thường xuyên.
+
+      ![Sơ đồ năm bước tuyển dụng HrOnline cho Lucky Zone: đăng tin, sàng lọc hồ sơ, phỏng vấn, thông báo kết quả, hồ sơ và đào tạo](/images/customers/lucky-zone-vi.webp)
+
+      ## Về Lucky Zone
+
+      Theo bài viết gốc, Lucky Zone được thành lập từ những năm 2000, khởi điểm là một hộp đêm tại Sài Gòn và không ngừng mở rộng. Lucky Zone định vị là nơi kết hợp âm nhạc, ẩm thực và không gian giải trí. Để duy trì chất lượng dịch vụ và đáp ứng nhu cầu ngày càng tăng của khách hàng, doanh nghiệp đối mặt với nhiều thách thức, đặc biệt trong quản lý tuyển dụng nhân sự.
+
+      ## Thách thức tuyển dụng tại Lucky Zone
+
+      Câu chuyện gốc nêu ba thách thức:
+
+      - **Biến động nhân sự cao.** Ngành giải trí như beer club và karaoke thường có mức biến động nhân sự rất cao, và Lucky Zone cũng vậy. Sự thay đổi liên tục của nhân viên phục vụ, bartender và kỹ thuật viên âm thanh khiến việc duy trì đội ngũ ổn định trở nên khó khăn, gây gián đoạn dịch vụ và ảnh hưởng đến trải nghiệm khách hàng.
+      - **Quá tải trong quy trình tuyển dụng.** Quy trình thủ công gặp khó khăn khi xử lý khối lượng lớn hồ sơ, từ đăng tin, sàng lọc đến tổ chức phỏng vấn. Điều này tiêu tốn thời gian của bộ phận nhân sự và có thể dẫn đến bỏ sót ứng viên tiềm năng.
+      - **Khó đánh giá và chọn lọc ứng viên.** Tìm người phù hợp với văn hóa và yêu cầu công việc đòi hỏi công cụ hỗ trợ và quy trình chuyên nghiệp, điều khó đạt được với phương pháp thủ công.
+
+      Nhìn chung, doanh nghiệp giải trí hoạt động về đêm thường tuyển nhiều vị trí phục vụ, kỹ thuật theo ca, nên số lượng hồ sơ lớn và nhu cầu thay thế nhân sự diễn ra quanh năm.
+
+      ## Giải pháp tuyển dụng HrOnline
+
+      Theo bài viết gốc, [HrOnline](/vi/san-pham/hronline) hỗ trợ Lucky Zone ở ba mặt:
+
+      | Bài toán | Phân hệ HrOnline |
+      |---|---|
+      | Biến động nhân sự | Hồ sơ nhân viên, lịch sử công tác, chương trình đào tạo |
+      | Khối lượng hồ sơ lớn | Đăng tin đa nền tảng, sàng lọc hồ sơ tự động |
+      | Phỏng vấn, chọn lọc ứng viên | Tổ chức phỏng vấn, thông báo kết quả trên một hệ thống |
+      | Chi phí, giấy tờ | Giảm giấy tờ, báo cáo hiệu quả tuyển dụng |
+
+      **Hỗ trợ giữ chân nhân sự.** Bài viết mô tả HrOnline quản lý chi tiết hồ sơ nhân viên, theo dõi quá trình làm việc và lịch sử công tác, đồng thời hỗ trợ xây dựng chương trình đào tạo, phát triển nhằm nâng cao kỹ năng và tăng sự gắn kết.
+
+      **Tự động hóa quy trình tuyển dụng.** Từ đăng tin trên nhiều nền tảng, sàng lọc hồ sơ tự động đến tổ chức phỏng vấn và thông báo kết quả, mọi bước được quản lý và theo dõi trên một hệ thống duy nhất.
+
+      **Tối ưu thời gian và chi phí.** Phần mềm giúp giảm công việc giấy tờ và cung cấp báo cáo chi tiết về hiệu quả tuyển dụng, để bộ phận nhân sự tập trung vào việc khác.
+
+      ## Giá trị ghi nhận
+
+      Theo câu chuyện được chia sẻ, phần mềm tuyển dụng HrOnline giúp Lucky Zone tiết kiệm thời gian, chi phí và cải thiện trải nghiệm của nhân viên lẫn khách hàng, đồng thời hỗ trợ duy trì và phát triển đội ngũ. Bài viết không công bố số liệu như thời gian tuyển dụng hay mức độ biến động nhân sự trước và sau.
+
+      ## Bài học cho doanh nghiệp giải trí và dịch vụ
+
+      - **Xây dựng nguồn ứng viên thường trực.** Với vị trí tuyển quanh năm, lưu trữ hồ sơ ứng viên cũ giúp rút ngắn thời gian khi cần thay thế.
+      - **Chuẩn hóa tiêu chí sàng lọc.** Tiêu chí rõ ràng cho từng vị trí như phục vụ, bartender, kỹ thuật âm thanh giúp đánh giá nhất quán hơn.
+      - **Đo lường nguồn tuyển.** Báo cáo theo kênh đăng tin cho biết kênh nào mang lại ứng viên phù hợp.
+      - **Kết nối tuyển dụng với onboarding và đào tạo.** Nhân viên mới được hướng dẫn bài bản thường gắn bó hơn.
+
+      Tham khảo thêm [quản lý tuyển dụng trên phần mềm](/vi/kien-thuc/phan-mem-quan-ly-tuyen-dung) và giải pháp cho [ngành nhà hàng, khách sạn](/vi/nganh-nghe/nha-hang-khach-san).
+
+      ## Câu hỏi thường gặp
+
+      ### Lucky Zone gặp những khó khăn tuyển dụng nào?
+
+      Theo bài viết gốc, đó là biến động nhân sự cao, quy trình tuyển dụng thủ công quá tải và khó đánh giá, chọn lọc ứng viên phù hợp.
+
+      ### Phần mềm tuyển dụng HrOnline hỗ trợ những bước nào?
+
+      Câu chuyện mô tả các bước đăng tin trên nhiều nền tảng, sàng lọc hồ sơ, tổ chức phỏng vấn và thông báo kết quả, kèm báo cáo hiệu quả tuyển dụng.
+
+      ### Làm sao giảm biến động nhân sự trong ngành giải trí?
+
+      Ngoài tuyển đúng người, doanh nghiệp nên chú trọng onboarding, đào tạo kỹ năng và theo dõi quá trình làm việc để có biện pháp giữ chân kịp thời.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn cần tuyển dụng thường xuyên và muốn giảm tải cho bộ phận nhân sự, hãy tìm hiểu [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) hoặc [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/tang-cuong-hieu-qua-tuyen-dung-voi-phan-mem-tuyen-dung-hronline-tai-lucky-zone); nội dung đã được biên tập lại.*
+  en:
+    slug: lucky-zone-recruitment-software-hronline
+    title: "Lucky Zone and HrOnline recruitment software: digitizing hiring"
+    subtitle: "Entertainment"
+    seoTitle: "Lucky Zone digitizes hiring with HrOnline recruitment"
+    seoDescription: "Lucky Zone, an entertainment brand that began as a Saigon nightclub, faced high staff turnover and recruitment overload. How HrOnline recruitment helps."
+    summary: "Lucky Zone, an entertainment brand that started as a nightclub in Saigon, faced high turnover and a manual hiring process. The story describes how HrOnline supports recruitment."
+    tags: "HrOnline, recruitment software, staff turnover, entertainment, Lucky Zone"
+    figure:
+      type: steps
+      title: "The HrOnline recruitment flow at Lucky Zone"
+      alt: "Five-step HrOnline recruitment diagram for Lucky Zone: job posting, CV screening, interviews, result notification, records and training"
+      caption: "Hiring and retention steps described in the Lucky Zone story."
+      items:
+        - { title: "Post jobs", text: "Publish openings on multiple platforms from one system" }
+        - { title: "Screen CVs", text: "Automatic screening of applications" }
+        - { title: "Interview", text: "Organize and track interviews" }
+        - { title: "Notify candidates", text: "Send results and track every step" }
+        - { title: "Records and training", text: "Keep work history and build training programs" }
+    body: |
+      Lucky Zone is an entertainment brand founded in the 2000s, starting as a nightclub in Saigon and expanding from there. The story published on hronline.vn describes Lucky Zone's **recruitment management** challenge amid high staff turnover, and how **HrOnline recruitment software** helps automate the process from job posting to result notification.
+
+      This case study summarizes the background, the challenges described in the original story, the matching solution and some general takeaways for entertainment and service businesses that hire continuously.
+
+      ![Five-step HrOnline recruitment diagram for Lucky Zone: job posting, CV screening, interviews, result notification, records and training](/images/customers/lucky-zone-en.webp)
+
+      ## About Lucky Zone
+
+      The original story says Lucky Zone was founded in the 2000s as a nightclub in Saigon and has kept expanding. It positions itself as a place that combines music, food and entertainment spaces. To maintain service quality and meet growing customer demand, the company faced several challenges, especially in managing recruitment.
+
+      ## The challenge
+
+      The original story lists three challenges:
+
+      - **High staff turnover.** Entertainment venues such as beer clubs and karaoke typically see very high turnover, and Lucky Zone was no exception. Constant changes among servers, bartenders and sound technicians made it hard to keep a stable team, disrupting service and affecting the customer experience.
+      - **Recruitment overload.** The manual process struggled with large volumes of applications, from posting jobs and screening CVs to organizing interviews. This consumed HR time and risked missing promising candidates.
+      - **Hard-to-assess candidates.** Finding people who fit the company culture and job requirements calls for supporting tools and a professional process, which is difficult with manual methods.
+
+      More generally, nightlife and entertainment businesses hire many shift-based service and technical roles, so application volumes are high and replacement hiring happens all year round.
+
+      ## The HrOnline solution
+
+      As described in the original story, [HrOnline](/en/products/hronline) supports Lucky Zone in three ways:
+
+      | Need | HrOnline module |
+      |---|---|
+      | Staff turnover | Employee records, work history, training programs |
+      | High application volume | Multi-platform job posting, automatic CV screening |
+      | Interviews and selection | Interviews and result notification in one system |
+      | Cost and paperwork | Less paperwork, recruitment reports |
+
+      **Supporting retention.** The story says HrOnline keeps detailed employee records, tracks each person's work and history, and supports training and development programs that build skills and engagement.
+
+      **Automating recruitment.** From posting on multiple platforms and automatic screening to organizing interviews and notifying candidates, every step is managed and tracked in a single system.
+
+      **Saving time and cost.** The software reduces paperwork and provides detailed reports on recruitment effectiveness, freeing HR to focus on other work.
+
+      ## Reported value
+
+      The published story states that HrOnline recruitment software helps Lucky Zone save time and cost, improve the experience of both employees and customers, and maintain and develop its team. It does not publish figures such as time-to-hire or turnover before and after.
+
+      ## Lessons for entertainment and service businesses
+
+      - **Keep a standing talent pool.** For roles you hire year-round, retaining past applicants shortens replacement time.
+      - **Standardize screening criteria.** Clear criteria per role, such as server, bartender or sound technician, make assessments more consistent.
+      - **Measure your sourcing channels.** Reports by job board show which channels bring suitable candidates.
+      - **Link hiring to onboarding and training.** New hires who are onboarded properly tend to stay longer.
+
+      See also our guide to [managing recruitment in software](/en/insights/recruitment-management-system) and our solutions for [hospitality](/en/industries/hospitality).
+
+      ## Frequently asked questions
+
+      ### What recruitment problems did Lucky Zone face?
+
+      The original story names high staff turnover, an overloaded manual hiring process, and difficulty assessing and selecting suitable candidates.
+
+      ### Which steps does HrOnline recruitment software cover?
+
+      The story describes multi-platform job posting, CV screening, interviews and result notification, plus recruitment reports.
+
+      ### How can entertainment businesses reduce turnover?
+
+      Beyond hiring the right people, focus on onboarding, skills training and tracking each employee's progress so retention issues are spotted early.
+
+      ## Next steps
+
+      If your business hires continuously and wants to take load off HR, explore the [HrOnline HR management software](/en/products/hronline) or [request a consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/tang-cuong-hieu-qua-tuyen-dung-voi-phan-mem-tuyen-dung-hronline-tai-lucky-zone) (in Vietnamese).*

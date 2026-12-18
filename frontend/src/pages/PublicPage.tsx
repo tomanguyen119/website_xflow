@@ -233,12 +233,25 @@ function ProjectLayout({ page }: { page: ResolvedPage }) {
       {it.sections.length > 0 && it.sections[0].type === 'hero' ? null : (
         <header className="bg-surface">
           <Container className="py-12 md:py-16">
+            {it.subtitle && <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-cobalt">{it.subtitle}</p>}
             <h1 className="max-w-3xl font-display text-3xl font-bold leading-tight text-ink md:text-5xl">{it.title}</h1>
             {it.summary && <p className="mt-4 max-w-2xl text-lg text-ink-muted">{it.summary}</p>}
           </Container>
         </header>
       )}
       <Sections sections={it.sections} />
+      {it.coverImage && (
+        <Container className="pt-10">
+          <img
+            src={it.coverImage}
+            alt={it.title}
+            width={1200}
+            height={630}
+            {...({ fetchpriority: 'high' } as object)}
+            className="mx-auto aspect-[1200/630] w-full max-w-4xl rounded-2xl object-cover shadow-card"
+          />
+        </Container>
+      )}
       {it.body && (
         <Container className="py-12">
           <div className="prose-xf mx-auto max-w-3xl" dangerouslySetInnerHTML={{ __html: html }} />

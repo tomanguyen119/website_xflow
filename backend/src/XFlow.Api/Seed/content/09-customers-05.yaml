@@ -1,0 +1,835 @@
+- type: project
+  key: customer-minh-khang
+  sort: 221
+  demo: false
+  icon: shield-check
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-26"
+  source: https://hronline.vn/noi-chat-luong-tao-nen-thuong-hieu
+  cover: /images/customers/minh-khang.webp
+  coverIcon: ShieldCheck
+  vi:
+    slug: y-te-minh-khang-quan-ly-nhan-su-hronline
+    title: "Thiết bị Y tế Minh Khang ứng dụng HrOnline trong quản lý nhân sự chi nhánh"
+    subtitle: "Y tế"
+    seoTitle: "Minh Khang ứng dụng HrOnline quản lý nhân sự y tế"
+    seoDescription: "Câu chuyện năm 2020 về Thiết bị Y tế Minh Khang, đơn vị cung cấp thiết bị y tế toàn quốc, ứng dụng HrOnline để quản lý nhân sự tại chi nhánh, cửa hàng."
+    summary: "Theo câu chuyện chia sẻ năm 2020, Thiết bị Y tế Minh Khang dùng phần mềm HrOnline hỗ trợ quản lý nhân sự tại các chi nhánh, cửa hàng để đội ngũ tập trung chăm sóc khách hàng."
+    tags: "HrOnline, quản lý nhân sự, thiết bị y tế, quản lý chi nhánh, chuyển đổi số"
+    figure:
+      type: steps
+      title: "Minh Khang: từ danh mục thiết bị y tế đến quản lý nhân sự số"
+      alt: "Sơ đồ bốn bước: danh mục thiết bị y tế đa dạng, hệ thống chi nhánh và cửa hàng, quản lý nhân sự trên HrOnline, tập trung chăm sóc khách hàng"
+      caption: "Các ý chính trong câu chuyện được chia sẻ năm 2020 về Thiết bị Y tế Minh Khang và phần mềm HrOnline."
+      items:
+        - { title: "Danh mục thiết bị đa dạng", text: "Thiết bị phòng mổ, xét nghiệm, sản khoa, nha khoa, nội thất bệnh viện" }
+        - { title: "Chi nhánh, cửa hàng", text: "Nhân sự làm việc tại nhiều điểm, phục vụ khách hàng trên toàn quốc" }
+        - { title: "Quản lý trên HrOnline", text: "Quản lý nhân sự chi nhánh và theo dõi công việc nhân viên trên phần mềm" }
+        - { title: "Chăm sóc khách hàng", text: "Đội ngũ tập trung hỗ trợ và chăm sóc khách hàng tận tâm" }
+    body: |
+      Thiết bị Y tế Minh Khang là doanh nghiệp cung cấp thiết bị y tế cho bệnh viện, trung tâm y tế, phòng khám và các cơ sở y tế trên phạm vi toàn quốc. Theo câu chuyện được chia sẻ năm 2020, ban lãnh đạo Minh Khang cho biết công ty có được đội ngũ nhân sự vững mạnh, được đào tạo bài bản về kỹ năng, một phần nhờ sự hỗ trợ của phần mềm quản lý nhân sự HrOnline trong việc quản lý nhân viên tại các chi nhánh, cửa hàng.
+
+      Bài viết này tóm lược câu chuyện đó, đồng thời bổ sung một số góc nhìn chung về quản lý nhân sự cho doanh nghiệp phân phối thiết bị y tế có nhiều điểm bán.
+
+      ![Sơ đồ bốn bước về câu chuyện Thiết bị Y tế Minh Khang: danh mục thiết bị, chi nhánh cửa hàng, quản lý nhân sự trên HrOnline, chăm sóc khách hàng](/images/customers/minh-khang-vi.webp)
+
+      ## Về Thiết bị Y tế Minh Khang
+
+      Câu chuyện mô tả Minh Khang là đơn vị xây dựng hệ thống cung ứng dịch vụ với phương châm đặt uy tín và chất lượng sản phẩm lên hàng đầu, hướng tới việc mang đến cho khách hàng sản phẩm chính hãng với mức giá hợp lý. Doanh nghiệp hoạt động trong một thị trường có nhiều cửa hàng bán lẻ, công ty và nhà phân phối cùng cung cấp thiết bị y tế.
+
+      Danh mục sản phẩm được nêu trong câu chuyện khá rộng, gồm:
+
+      - Thiết bị phòng mổ: đèn mổ, bàn mổ, dao mổ điện, bồn rửa tay phẫu thuật.
+      - Thiết bị phòng xét nghiệm: máy huyết học, sinh hóa, nước tiểu, miễn dịch.
+      - Thiết bị sản khoa: máy soi cổ tử cung, bàn khám sản.
+      - Thiết bị thăm dò chức năng: điện tim, monitor.
+      - Thiết bị nha khoa: ghế răng, máy X-quang răng.
+      - Nội thất bệnh viện: giường bệnh nhân, tủ đầu giường, xe đẩy.
+      - Hóa chất, vật tư tiêu hao; thiết bị nội soi tiêu hóa, tai mũi họng.
+      - Thiết bị y tế gia đình như nhiệt kế, máy đo huyết áp, khẩu trang y tế, dụng cụ vệ sinh y tế.
+
+      Với danh mục trải từ thiết bị chuyên sâu cho bệnh viện đến sản phẩm dùng tại gia đình, đội ngũ nhân viên của một doanh nghiệp như vậy thường cần cả kiến thức sản phẩm lẫn kỹ năng tư vấn, chăm sóc khách hàng.
+
+      ## Thách thức quản lý nhân sự trong phân phối thiết bị y tế
+
+      Trong câu chuyện, giám đốc Minh Khang nhận định nhiều doanh nghiệp cùng ngành phải chật vật với các đầu việc vận hành, trong đó có:
+
+      - Quản lý nhân sự tại các chi nhánh, cửa hàng.
+      - Kiểm tra, giám sát việc làm việc của nhân viên.
+      - Xử lý thông tin hợp đồng và đơn từ của khách hàng.
+
+      Đây là những khó khăn phổ biến khi doanh nghiệp có nhiều điểm làm việc: dữ liệu nhân sự nằm rải rác, quản lý khó nắm được tình hình từng nơi, giấy tờ xử lý thủ công dễ chậm trễ. Với ngành y tế, nơi khách hàng là bệnh viện và cơ sở khám chữa bệnh, sự ổn định của đội ngũ tư vấn và hỗ trợ kỹ thuật càng quan trọng.
+
+      ## Giải pháp HrOnline tại Minh Khang
+
+      Theo chia sẻ của giám đốc công ty trong câu chuyện, các đầu việc nêu trên đã có [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) hỗ trợ, nên công việc chính của đội ngũ chỉ còn là hỗ trợ và chăm sóc khách hàng tận tâm dựa trên phần mềm. Câu chuyện không liệt kê chi tiết từng phân hệ được triển khai. Bảng dưới đây đối chiếu nhu cầu được nêu với các phân hệ HrOnline thường đáp ứng nhu cầu đó (mô tả chung, không phải cấu hình cụ thể của Minh Khang):
+
+      | Nhu cầu được nêu trong câu chuyện | Phân hệ HrOnline liên quan (mô tả chung) |
+      |---|---|
+      | Quản lý nhân sự tại chi nhánh, cửa hàng | Hồ sơ nhân viên, sơ đồ tổ chức theo chi nhánh |
+      | Kiểm tra, giám sát nhân viên làm việc | Chấm công (máy chấm công, di động/GPS), ca làm việc |
+      | Xử lý thông tin hợp đồng, đơn từ của khách hàng | Quy trình duyệt trực tuyến và lưu trữ hồ sơ tập trung (phạm vi cần xác định khi triển khai) |
+      | Đội ngũ được đào tạo bài bản | Quản lý đào tạo: khóa học, kế hoạch, hồ sơ đào tạo |
+
+      ## Giá trị ghi nhận
+
+      Câu chuyện năm 2020 ghi nhận ở mức định tính: ban lãnh đạo Minh Khang coi việc có HrOnline hỗ trợ là một yếu tố giúp công ty phục vụ khách hàng chuyên nghiệp, tận tâm, và giúp đội ngũ không phải bận tâm với các đầu việc quản lý nhân sự tại chi nhánh. Câu chuyện không công bố số liệu cụ thể về thời gian hay chi phí, vì vậy bài viết này cũng không đưa ra con số nào.
+
+      Nhìn chung, khi các tác vụ nhân sự lặp lại được đưa lên một hệ thống, quản lý có thêm thời gian cho công việc chuyên môn và khách hàng; đây là lợi ích mà nhiều doanh nghiệp phân phối kỳ vọng khi số hóa quản trị nhân sự.
+
+      ## Bài học cho doanh nghiệp phân phối thiết bị y tế
+
+      Một số gợi ý chung cho doanh nghiệp có mô hình tương tự:
+
+      - Chuẩn hóa hồ sơ nhân viên và sơ đồ tổ chức theo từng chi nhánh trước khi mở rộng thêm điểm bán.
+      - Gắn kế hoạch đào tạo kiến thức sản phẩm với hồ sơ từng nhân viên, đặc biệt khi danh mục thiết bị thay đổi thường xuyên.
+      - Đưa đơn từ (nghỉ phép, đề xuất) lên quy trình duyệt trực tuyến để quản lý ở xa vẫn xử lý kịp thời.
+      - Tham khảo [lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su) để xác định thứ tự triển khai phù hợp.
+
+      Bạn có thể xem thêm các giải pháp cho [doanh nghiệp ngành y tế](/vi/nganh-nghe/y-te).
+
+      ## Câu hỏi thường gặp
+
+      ### Minh Khang hoạt động trong lĩnh vực nào?
+
+      Theo câu chuyện được chia sẻ, Minh Khang cung cấp thiết bị y tế cho bệnh viện, trung tâm y tế, phòng khám và cơ sở y tế trên toàn quốc, cùng các thiết bị y tế gia đình.
+
+      ### HrOnline hỗ trợ Minh Khang ở những việc gì?
+
+      Câu chuyện cho biết phần mềm hỗ trợ quản lý nhân sự tại chi nhánh, cửa hàng, giám sát công việc của nhân viên và xử lý thông tin hợp đồng, đơn từ của khách hàng, để đội ngũ tập trung chăm sóc khách hàng.
+
+      ### Doanh nghiệp nhỏ có cần phần mềm quản lý nhân sự không?
+
+      Khi doanh nghiệp bắt đầu có nhiều điểm làm việc, việc quản lý bằng bảng tính và giấy tờ thường khó theo kịp. Một hệ thống tập trung giúp thông tin nhân sự nhất quán ngay từ sớm.
+
+      ## Bước tiếp theo
+
+      Nếu doanh nghiệp của bạn đang quản lý đội ngũ tại nhiều chi nhánh, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để được trao đổi về nhu cầu cụ thể.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/noi-chat-luong-tao-nen-thuong-hieu); nội dung đã được biên tập lại.*
+  en:
+    slug: minh-khang-medical-hr-management-hronline
+    title: "Minh Khang Medical Equipment uses HrOnline to manage branch staff"
+    subtitle: "Healthcare"
+    seoTitle: "Minh Khang Medical: branch HR management with HrOnline"
+    seoDescription: "A 2020 story about Minh Khang Medical Equipment, a nationwide medical equipment supplier that used HrOnline to manage staff across its branches and stores."
+    summary: "In a story shared in 2020, Minh Khang Medical Equipment described how HrOnline supported staff management across its branches and stores so the team could focus on customers."
+    tags: "HrOnline, HR management, medical equipment, branch management, digital transformation"
+    figure:
+      type: steps
+      title: "Minh Khang: from medical equipment to digital HR management"
+      alt: "Four-step diagram: broad medical equipment range, branches and stores, staff management in HrOnline, focus on customer care"
+      caption: "Key points of the story shared in 2020 about Minh Khang Medical Equipment and HrOnline."
+      items:
+        - { title: "Broad product range", text: "Operating room, lab, obstetric, dental equipment and hospital furniture" }
+        - { title: "Branches and stores", text: "Staff working across several locations, serving customers nationwide" }
+        - { title: "Managed in HrOnline", text: "Branch staff management and day-to-day supervision handled in the software" }
+        - { title: "Customer care", text: "The team focuses on supporting and caring for customers" }
+    body: |
+      Minh Khang Medical Equipment supplies medical equipment to hospitals, medical centers, clinics and other healthcare facilities across Vietnam. In a story shared in 2020, the company's director explained that its well-trained team was supported by the HrOnline HR management software, which helped with managing employees across its branches and stores.
+
+      This article summarizes that story and adds general guidance for medical equipment distributors that run several points of sale.
+
+      ![Four-step diagram of the Minh Khang story: product range, branches and stores, staff management in HrOnline, customer care](/images/customers/minh-khang-en.webp)
+
+      ## About Minh Khang Medical Equipment
+
+      The story describes Minh Khang as a business built around reputation and product quality, aiming to offer genuine products at reasonable prices. It operates in a competitive market where many retailers, companies and distributors also sell medical equipment.
+
+      The product range listed in the story is broad:
+
+      - Operating room equipment: surgical lights, operating tables, electrosurgical units, surgical scrub sinks.
+      - Laboratory equipment: hematology, biochemistry, urine and immunology analyzers.
+      - Obstetric equipment: colposcopes and examination tables.
+      - Functional diagnostics: ECG machines and patient monitors.
+      - Dental equipment: dental chairs and dental X-ray units.
+      - Hospital furniture: patient beds, bedside cabinets and trolleys.
+      - Chemicals and consumables, plus digestive and ENT endoscopy equipment.
+      - Home medical devices such as thermometers, blood pressure monitors, medical masks and hygiene supplies.
+
+      A range that spans specialist hospital equipment and household products usually requires staff who combine product knowledge with consultative customer service.
+
+      ## The challenge
+
+      In the story, Minh Khang's director noted that many businesses in the same industry struggle with operational work such as:
+
+      - Managing staff at branches and stores.
+      - Checking on and supervising how employees work.
+      - Handling customers' contract information and requests.
+
+      These are common issues for any business with several workplaces: employee data ends up scattered, managers find it hard to see what is happening at each site, and manual paperwork slows decisions. In healthcare supply, where customers are hospitals and clinics, a stable advisory and technical support team matters even more.
+
+      ## The HrOnline solution
+
+      The director said in the story that this work was supported by [the HrOnline HR software](/en/products/hronline), leaving the team free to concentrate on supporting and caring for customers. The story does not list the individual modules that were rolled out. The table below maps the needs it mentions to the HrOnline modules that typically address them (a general description, not Minh Khang's specific setup):
+
+      | Need mentioned in the story | Related HrOnline module (general) |
+      |---|---|
+      | Managing branch and store staff | Employee records, org chart by branch |
+      | Supervising day-to-day work | Attendance (devices, mobile/GPS), shifts |
+      | Customers' contract information and requests | Online approval workflows and central document records (scope to be defined during rollout) |
+      | A well-trained team | Training: courses, plans, training records |
+
+      ## Reported value
+
+      The 2020 story reports the benefit qualitatively: Minh Khang's leadership saw HrOnline's support as one of the factors that let the company serve customers professionally and attentively, without the team being tied up by branch HR administration. The story gives no figures on time or cost savings, so none are given here.
+
+      In general, moving repetitive HR tasks into one system frees managers to spend more time on their core work and on customers, which is the main reason many distributors digitize HR.
+
+      ## Lessons for medical equipment distributors
+
+      Some general suggestions for companies with a similar model:
+
+      - Standardize employee records and the org chart per branch before opening new locations.
+      - Link product training plans to each employee's record, especially when the equipment range changes often.
+      - Move leave requests and approvals online so remote managers can respond quickly.
+      - See the [HR digitalization roadmap for multi-branch businesses](/en/insights/hr-digitalization-roadmap) to plan the rollout order.
+
+      More solutions for the [healthcare industry](/en/industries/healthcare) are available on our site.
+
+      ## Frequently asked questions
+
+      ### What does Minh Khang do?
+
+      The story describes Minh Khang as a supplier of medical equipment to hospitals, medical centers, clinics and healthcare facilities nationwide, as well as home medical devices.
+
+      ### What did HrOnline help Minh Khang with?
+
+      The story says the software supported managing staff at branches and stores, supervising employees' work and handling customers' contract information and requests, so the team could focus on customers.
+
+      ### Does a small business need HR software?
+
+      Once a business operates from several locations, spreadsheets and paper usually stop keeping up. A central system keeps employee information consistent from an early stage.
+
+      ## Next steps
+
+      If your company manages teams across several branches, [book an HrOnline consultation](/en/consultation?product=hronline) to discuss your needs.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/noi-chat-luong-tao-nen-thuong-hieu) (in Vietnamese).*
+
+- type: project
+  key: customer-an-binh-security
+  sort: 222
+  demo: false
+  icon: lock
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-08-26"
+  source: https://hronline.vn/noi-khoi-nguon-cua-dich-vu-bao-ve-an-binh
+  cover: /images/customers/an-binh-security.webp
+  coverIcon: Lock
+  vi:
+    slug: bao-ve-an-binh-quan-ly-nhan-su-hronline
+    title: "Bảo vệ An Bình triển khai HrOnline: chấm công, tính lương cho hơn 1.000 nhân viên"
+    subtitle: "Dịch vụ bảo vệ"
+    seoTitle: "Bảo vệ An Bình quản lý hơn 1.000 nhân viên với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 về Công ty Cổ phần Dịch vụ Bảo vệ An Bình: từ khởi nghiệp, đào tạo bài bản đến quản lý nhân sự, chấm công, tính lương trên HrOnline."
+    summary: "Theo câu chuyện chia sẻ năm 2020, khi quy mô vượt 1.000 nhân viên, Bảo vệ An Bình tìm đến HrOnline để đồng bộ quản lý nhân sự, chấm công và tính lương trên toàn hệ thống."
+    tags: "HrOnline, dịch vụ bảo vệ, chấm công, tính lương, quản lý nhân sự phân tán"
+    figure:
+      type: compare
+      title: "Bảo vệ An Bình: trước và sau khi dùng HrOnline"
+      alt: "So sánh hai cột: khó khăn khi quy mô vượt 1.000 nhân viên và những thay đổi được mô tả sau khi dùng HrOnline tại Bảo vệ An Bình"
+      caption: "Nội dung tóm lược từ câu chuyện được chia sẻ năm 2020; không có số liệu định lượng."
+      left:
+        title: "Khi quy mô tăng nhanh"
+        points:
+          - "Hơn 1.000 nhân viên tại nhiều mục tiêu"
+          - "Áp lực quản lý và giám sát nhân sự"
+          - "Chấm công, tính lương nặng nề với kế toán"
+      right:
+        title: "Sau khi dùng HrOnline"
+        points:
+          - "Quản lý nhân sự đồng bộ toàn hệ thống"
+          - "Dễ nắm nhân viên đang làm gì, ở đâu"
+          - "Tài liệu dùng chung dễ truy cập"
+          - "Chấm công, tính lương nhẹ nhàng hơn"
+    body: |
+      Công ty Cổ phần Dịch vụ Bảo vệ An Bình là doanh nghiệp cung cấp nhân viên bảo vệ cho các tòa nhà, chung cư và doanh nghiệp. Theo câu chuyện được chia sẻ năm 2020, khi số lượng nhân sự vượt hơn 1.000 người, công ty gặp nhiều áp lực trong quản lý nhân sự, chấm công và tính lương, và đã tìm đến phần mềm quản lý nhân sự HrOnline để giải quyết.
+
+      Câu chuyện cũng kể lại hành trình khởi nghiệp của nữ giám đốc công ty và cách An Bình xây dựng đội ngũ, những chi tiết giúp hiểu vì sao bài toán nhân sự lại quan trọng đến vậy với doanh nghiệp dịch vụ bảo vệ.
+
+      ![Sơ đồ so sánh khó khăn khi An Bình vượt 1.000 nhân viên và những thay đổi được mô tả sau khi dùng HrOnline](/images/customers/an-binh-security-vi.webp)
+
+      ## Về Dịch vụ Bảo vệ An Bình
+
+      Theo câu chuyện, giám đốc An Bình thành lập công ty sau khi nhận thấy nhiều nhân viên bảo vệ làm công ăn lương bên ngoài thị trường thiếu quyền lợi về bảo hiểm, trợ cấp, phải trực đêm, tăng ca liên tục nhưng thu nhập thấp. Mục tiêu của bà là mang lại quyền lợi tốt hơn cho người lao động trong nghề. Bà dùng toàn bộ vốn tự có và vay thêm gia đình để gây dựng công ty.
+
+      Ban đầu, bà muốn mời những bảo vệ đang làm việc ngoài thị trường về công ty, nhưng họ không tin vào lời đề nghị. Vì vậy, An Bình chuyển sang tuyển nhân sự mới hoàn toàn và áp dụng quy trình đào tạo bài bản. Câu chuyện mô tả:
+
+      - Nhân viên được đào tạo trước khi phân công về vị trí làm việc, có thuê võ sư dạy võ thuật cơ bản và kỹ năng tự vệ miễn phí.
+      - Giáo trình đào tạo do cơ quan công an cung cấp và trực tiếp giảng dạy.
+      - Nội dung từ cơ bản đến nâng cao: lý luận nghiệp vụ, hiểu biết pháp luật, kỹ năng ứng xử, cấp cứu và y tế cứu hộ, thực hành phòng cháy chữa cháy, sử dụng công cụ hỗ trợ, rèn luyện kỹ thuật.
+      - Công ty tổ chức sát hạch hằng quý để kiểm tra năng lực chuyên môn.
+
+      Phương châm phát triển của An Bình hướng tới sự an toàn và bình yên của khách hàng. Câu chuyện cũng nhấn mạnh hai giá trị của giám đốc: coi trọng nhân viên như đồng nghiệp, thường xuyên trao đổi và thăm hỏi họ; và tôn trọng khách hàng. Các cam kết dịch vụ được nêu gồm lắng nghe ý kiến khách hàng và thường xuyên rà soát năng lực quản lý, chính sách chất lượng.
+
+      ## Thách thức khi quy mô nhân sự tăng nhanh
+
+      Câu chuyện cho biết thời gian đầu, khách hàng đôi khi phải chờ nhân sự; khi việc tuyển dụng và đào tạo diễn ra liên tục, tình trạng này không còn. Công ty ký được nhiều hợp đồng hơn và số nhân viên tăng theo. Từ đó xuất hiện thách thức mới:
+
+      - Với hơn 1.000 nhân viên, việc quản lý và giám sát không còn đơn giản như khi quy mô nhỏ.
+      - Khó khăn tập trung ở quản lý nhân sự, chấm công và tính lương.
+      - Chấm công, tính lương trở thành gánh nặng lớn với bộ phận kế toán.
+
+      Đặc thù ngành bảo vệ khiến bài toán này phổ biến: nhân viên làm việc phân tán tại nhiều mục tiêu, theo ca ngày, ca đêm và tăng ca, nên dữ liệu công rất dễ sai lệch nếu tổng hợp thủ công.
+
+      ## Giải pháp HrOnline tại An Bình
+
+      Theo câu chuyện, giám đốc An Bình chủ động tìm giải pháp phần mềm và lựa chọn [HrOnline](/vi/san-pham/hronline). Những thay đổi được mô tả:
+
+      | Bài toán | Cách HrOnline được sử dụng (theo câu chuyện) |
+      |---|---|
+      | Nhân sự phân tán, khó giám sát | Quản lý nhân sự đồng bộ trên toàn hệ thống, dễ kiểm soát nhân viên đang làm gì, ở đâu |
+      | Thông tin nội bộ rời rạc | Tài liệu và thông tin doanh nghiệp đặt trong mục tài liệu dùng chung để nhân viên truy cập, chia sẻ |
+      | Chấm công, tính lương nặng nề | Chấm công và tính lương thực hiện trên phần mềm, không còn là nỗi ám ảnh với kế toán |
+
+      Về mặt chung, các phân hệ thường gắn với nhu cầu này là chấm công (máy chấm công, di động/GPS, quản lý ca), bảng lương với công thức và phụ cấp, cùng bảo hiểm xã hội và thuế thu nhập cá nhân.
+
+      ## Giá trị ghi nhận
+
+      Câu chuyện năm 2020 cho biết nhờ ứng dụng phần mềm, công tác nhân sự tại An Bình ổn định hơn, và các tính năng của HrOnline giúp công ty bắt kịp xu thế chuyển đổi số. Đây là nhận định định tính trong câu chuyện; không có số liệu cụ thể về thời gian hay chi phí tiết kiệm được.
+
+      ## Bài học cho doanh nghiệp dịch vụ bảo vệ
+
+      - Chuẩn hóa ca trực (ca ngày, ca đêm, tăng ca) và quy tắc tính công trước khi đưa lên phần mềm.
+      - Gắn nhân viên với mục tiêu bảo vệ cụ thể để quản lý có thể theo dõi theo địa điểm.
+      - Lưu kết quả đào tạo và sát hạch định kỳ vào hồ sơ nhân viên.
+      - Tự động hóa khâu từ chấm công đến phiếu lương; xem thêm [tự động hóa tính lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      Xem thêm các giải pháp cho [doanh nghiệp dịch vụ chuyên nghiệp](/vi/nganh-nghe/dich-vu-chuyen-nghiep).
+
+      ## Câu hỏi thường gặp
+
+      ### Bảo vệ An Bình có quy mô nhân sự bao nhiêu?
+
+      Câu chuyện chia sẻ năm 2020 cho biết công ty có hơn 1.000 nhân viên vào thời điểm đó.
+
+      ### An Bình dùng HrOnline cho những việc gì?
+
+      Theo câu chuyện, công ty dùng HrOnline để quản lý nhân sự đồng bộ trên toàn hệ thống, chia sẻ tài liệu dùng chung, chấm công và tính lương.
+
+      ### Vì sao chấm công khó với doanh nghiệp bảo vệ?
+
+      Nhân viên làm việc tại nhiều địa điểm, theo nhiều loại ca và thường có tăng ca, nên tổng hợp công thủ công dễ sai và tốn thời gian.
+
+      ## Bước tiếp theo
+
+      Doanh nghiệp có đội ngũ làm việc phân tán có thể [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để trao đổi về chấm công và tính lương.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/noi-khoi-nguon-cua-dich-vu-bao-ve-an-binh); nội dung đã được biên tập lại.*
+  en:
+    slug: an-binh-security-hr-management-hronline
+    title: "An Binh Security uses HrOnline for attendance and payroll of 1,000+ staff"
+    subtitle: "Security services"
+    seoTitle: "An Binh Security: managing 1,000+ guards with HrOnline"
+    seoDescription: "A 2020 story about An Binh Security Services JSC: from its founding and structured guard training to HR, attendance and payroll management in HrOnline."
+    summary: "In a story shared in 2020, An Binh Security turned to HrOnline once it passed 1,000 employees, to unify HR management, attendance and payroll across the company."
+    tags: "HrOnline, security services, attendance, payroll, distributed workforce"
+    figure:
+      type: compare
+      title: "An Binh Security: before and after HrOnline"
+      alt: "Two-column comparison: challenges once An Binh passed 1,000 employees and the changes described after adopting HrOnline"
+      caption: "Summarized from the story shared in 2020; no quantitative figures were reported."
+      left:
+        title: "As headcount grew"
+        points:
+          - "More than 1,000 employees at many sites"
+          - "Pressure on managing and supervising staff"
+          - "Attendance and payroll burdened accounting"
+      right:
+        title: "With HrOnline"
+        points:
+          - "HR managed consistently across the company"
+          - "Easy to see who is working where"
+          - "Shared documents easy to access"
+          - "Attendance and payroll much less of a burden"
+    body: |
+      An Binh Security Services JSC provides security guards for office buildings, apartment complexes and businesses. In a story shared in 2020, once its workforce grew beyond 1,000 people, the company faced growing pressure in HR management, attendance tracking and payroll, and turned to the HrOnline HR management software.
+
+      The story also recounts how the company's director founded the business and built its team, which helps explain why HR matters so much in the security services industry.
+
+      ![Comparison diagram of An Binh's challenges after passing 1,000 employees and the changes described after adopting HrOnline](/images/customers/an-binh-security-en.webp)
+
+      ## About An Binh Security
+
+      The story says the director founded An Binh after seeing that many security guards on the open market lacked insurance and allowances, worked night shifts and constant overtime, and earned little. Her goal was to give guards better benefits. She put in all her own capital and borrowed from her family to start the company.
+
+      At first she tried to bring experienced guards over from other employers, but they did not believe the offer. An Binh therefore recruited entirely new staff and introduced structured training. The story describes:
+
+      - Training before guards are assigned to a site, including basic martial arts and self-defense taught free of charge by a hired instructor.
+      - A curriculum provided and taught directly by the police.
+      - Content from basic to advanced: security procedures, legal knowledge, conduct, first aid and rescue, fire prevention drills, use of support equipment and technique practice.
+      - Quarterly assessments to check professional competence.
+
+      The company's guiding principle centers on the safety and peace of mind of its clients. The story highlights two values held by the director: treating employees as colleagues, talking with them and checking in on them regularly, and respecting customers. Its service commitments include listening to client feedback and regularly reviewing management capability and quality policy.
+
+      ## The challenge
+
+      The story notes that early on, clients sometimes had to wait for staff; as recruitment and training ran continuously, that stopped. The company won more contracts and headcount grew, which created a new set of problems:
+
+      - With more than 1,000 employees, management and supervision were no longer as simple as when the company was small.
+      - The difficulties centered on HR management, attendance and payroll.
+      - Attendance and payroll had become a heavy burden for the accounting team.
+
+      This is typical of security services: guards work at many client sites, on day, night and overtime shifts, so attendance data is easy to get wrong when compiled by hand.
+
+      ## The HrOnline solution
+
+      The director looked for a software solution and chose [HrOnline](/en/products/hronline). The story describes these changes:
+
+      | Need | How HrOnline was used (as described in the story) |
+      |---|---|
+      | Dispersed, hard-to-supervise staff | HR managed consistently across the whole company, making it easy to see who is doing what and where |
+      | Scattered internal information | Company documents kept in a shared documents area that employees can open and share |
+      | Heavy attendance and payroll work | Attendance and payroll handled in the software, no longer a headache for accounting |
+
+      In general, the modules usually involved here are attendance (time-keeping devices, mobile/GPS, shift management), payroll with formulas and allowances, and social insurance and personal income tax.
+
+      ## Reported value
+
+      The 2020 story says that with the software in place, HR work at An Binh became more stable, and that HrOnline's features helped the company keep pace with digital transformation. This is a qualitative account; the story reports no specific time or cost savings.
+
+      ## Lessons for security service companies
+
+      - Standardize shift types (day, night, overtime) and attendance rules before moving them into software.
+      - Link each guard to a specific client site so managers can follow staffing by location.
+      - Record training and periodic assessment results in each employee's file.
+      - Automate the path from time-keeping to payslip; see [payroll automation](/en/insights/payroll-automation).
+
+      Explore more solutions for [professional services](/en/industries/professional-services).
+
+      ## Frequently asked questions
+
+      ### How large was An Binh's workforce?
+
+      The story shared in 2020 says the company had more than 1,000 employees at that time.
+
+      ### What did An Binh use HrOnline for?
+
+      As described in the story, the company used HrOnline to manage HR consistently across the business, share common documents, and handle attendance and payroll.
+
+      ### Why is attendance hard for security companies?
+
+      Guards work at many locations, on different shift types and often with overtime, so compiling attendance by hand is slow and error-prone.
+
+      ## Next steps
+
+      If your business runs a distributed workforce, [book an HrOnline consultation](/en/consultation?product=hronline) to discuss attendance and payroll.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/noi-khoi-nguon-cua-dich-vu-bao-ve-an-binh) (in Vietnamese).*
+
+- type: project
+  key: customer-retail-chain
+  sort: 223
+  demo: false
+  icon: store
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-05-19"
+  source: https://hronline.vn/cau-chuyen-quan-li-nhan-su-tai-chuoi-cua-hang-ban-le-cua-anh-ban-than-admin
+  cover: /images/customers/retail-chain.webp
+  coverIcon: Store
+  vi:
+    slug: chuoi-ban-le-quan-ly-nhan-su-hronline
+    title: "Chuỗi bán lẻ 5 cửa hàng tại TP.HCM quản lý nhân sự với HrOnline"
+    subtitle: "Bán lẻ"
+    seoTitle: "Quản lý nhân sự chuỗi bán lẻ 5 cửa hàng với HrOnline"
+    seoDescription: "Câu chuyện năm 2020 về một chuỗi bán lẻ có 5 cửa hàng tại TP.HCM gặp khó khi quản lý từ xa và dùng HrOnline để kiểm soát chấm công, phân ca, nghỉ phép."
+    summary: "Theo câu chuyện chia sẻ năm 2020, một chuỗi bán lẻ 5 cửa hàng tại TP.HCM gặp nhiều vấn đề khi mở rộng và đã dùng HrOnline để kiểm soát chấm công, phân ca, nghỉ phép."
+    tags: "HrOnline, chuỗi bán lẻ, quản lý cửa hàng, chấm công, phân ca"
+    figure:
+      type: compare
+      title: "Chuỗi bán lẻ 5 cửa hàng: trước và sau khi dùng HrOnline"
+      alt: "So sánh hai cột: các vấn đề phát hiện tại chuỗi bán lẻ khi mở rộng lên 5 cửa hàng và những thay đổi được mô tả sau khi dùng HrOnline"
+      caption: "Tóm lược từ câu chuyện ẩn danh được chia sẻ năm 2020; không nêu tên doanh nghiệp."
+      left:
+        title: "Khi mở rộng lên 5 cửa hàng"
+        points:
+          - "Chủ cửa hàng ít có mặt tại từng điểm"
+          - "Giờ công ghi nhận lệch so với thực tế"
+          - "Nghỉ phép, nghỉ không phép khó kiểm soát"
+          - "Tiền nộp ca và đơn hàng thiếu chính xác"
+      right:
+        title: "Sau khi dùng HrOnline"
+        points:
+          - "Nhân viên đi làm đúng giờ hơn"
+          - "Phân ca, hợp đồng thuận lợi hơn"
+          - "Hóa đơn, sổ sách gọn gàng hơn"
+          - "Giảm chi phí nhân sự không đáng có"
+    body: |
+      Câu chuyện này kể về một chuỗi bán lẻ có 5 cửa hàng tại TP.HCM, do một người bạn của quản trị viên blog HrOnline điều hành. Theo câu chuyện được chia sẻ năm 2020, khi chuỗi mở rộng từ một, hai cửa hàng lên năm cửa hàng, chủ doanh nghiệp không còn theo sát được từng điểm bán, phát sinh nhiều vấn đề về nhân sự và chi phí, và đã chuyển sang dùng phần mềm quản lý nhân sự HrOnline. Tên doanh nghiệp không được công bố.
+
+      ![Sơ đồ so sánh các vấn đề của chuỗi bán lẻ 5 cửa hàng trước và những thay đổi được mô tả sau khi dùng HrOnline](/images/customers/retail-chain-vi.webp)
+
+      ## Về chuỗi bán lẻ
+
+      Theo câu chuyện, khi chỉ có một, hai cửa hàng, việc quản lý khá nhẹ nhàng: doanh thu tăng đều, nhân viên gắn bó, và vợ của chủ doanh nghiệp trực tiếp quản lý nhân viên tại cửa hàng. Sau khi mở thêm ba chi nhánh, nâng tổng số lên năm cửa hàng tại TP.HCM, chủ doanh nghiệp phải thuê thêm quản lý từ bên ngoài, và việc đi lại kiểm tra giữa các cửa hàng không còn diễn ra thường xuyên.
+
+      Đây là bước chuyển mà nhiều chuỗi bán lẻ gặp phải: mô hình quản lý dựa vào sự có mặt của chủ cửa hàng hoạt động tốt ở quy mô nhỏ, nhưng khó duy trì khi số điểm bán tăng lên.
+
+      ## Thách thức khi quản lý chuỗi cửa hàng từ xa
+
+      Nghi ngờ có vấn đề trong vận hành, chủ doanh nghiệp đã lắp camera quan sát để theo dõi. Câu chuyện cho biết ba trong năm cửa hàng có vấn đề, cụ thể:
+
+      - Nhân viên làm việc thiếu chuyên nghiệp.
+      - Chi phí vật liệu vượt mức cho phép.
+      - Số giờ công ghi nhận tăng, trong khi thời gian nhân viên thực tế có mặt lại giảm.
+      - Công tác vệ sinh cửa hàng bị cắt giảm mà chủ không hề biết.
+      - Số tiền nộp khi giao ca, xoay ca không chính xác.
+      - Đơn hàng giữ chỗ và đơn hàng online không được cập nhật chi tiết.
+      - Chấm công, nghỉ có phép và không phép chưa được kiểm soát chặt chẽ.
+
+      Theo câu chuyện, những vấn đề này ảnh hưởng đến quỹ lương của cửa hàng và tài chính chung của doanh nghiệp.
+
+      ## Giải pháp HrOnline cho chuỗi bán lẻ
+
+      Chủ doanh nghiệp quyết định tìm một giải pháp phần mềm. Quản trị viên blog, người quen của anh, đã tư vấn và hỗ trợ cài đặt, thiết lập [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) cho chuỗi cửa hàng. Bảng dưới đây đối chiếu các vấn đề trong câu chuyện với những phân hệ liên quan:
+
+      | Vấn đề được nêu | Phân hệ HrOnline liên quan |
+      |---|---|
+      | Giờ công ghi nhận lệch so với thực tế | Chấm công (máy chấm công, di động/GPS) |
+      | Giao ca, xoay ca thiếu kiểm soát | Quản lý ca làm việc |
+      | Nghỉ có phép, không phép chưa chặt chẽ | Quản lý nghỉ phép, duyệt đơn trực tuyến |
+      | Ảnh hưởng quỹ lương | Tính lương theo dữ liệu công thực tế |
+      | Hợp đồng nhân viên | Hồ sơ nhân viên và hợp đồng |
+
+      Các vấn đề như chi phí vật liệu, tiền nộp ca hay đơn hàng online nằm ngoài phạm vi thuần nhân sự; ở góc độ chung, doanh nghiệp thường kết hợp quy trình bán hàng với dữ liệu nhân sự để xác định trách nhiệm theo ca.
+
+      ## Giá trị ghi nhận
+
+      Câu chuyện chia sẻ năm 2020 mô tả những thay đổi sau khi dùng HrOnline:
+
+      - Nhân viên đi làm đúng giờ hơn, việc chấm công rõ ràng hơn.
+      - Hóa đơn, sổ sách, phân ca và quản lý hợp đồng thuận lợi hơn.
+      - Doanh nghiệp tiết kiệm được chi phí chi trả cho nhân sự ngay từ tháng đầu và cắt giảm được những khoản chi không đáng có.
+
+      Sau ba tháng thử nghiệm, chủ doanh nghiệp cho biết không còn quá lo về quản lý nhân sự. Câu chuyện cũng kể rằng sau đó chuỗi đã mở thêm ba chi nhánh ở các tỉnh, và anh dự định giới thiệu phần mềm cho các cửa hàng, doanh nghiệp vừa và nhỏ khác.
+
+      ## Bài học cho chuỗi bán lẻ
+
+      - Chuẩn hóa quy trình chấm công, giao ca trước khi mở thêm cửa hàng, thay vì chờ phát sinh vấn đề mới xử lý.
+      - Dùng dữ liệu chấm công làm nguồn duy nhất để tính lương, tránh giờ công khai báo tay.
+      - Đưa đơn nghỉ phép lên quy trình duyệt trực tuyến để quản lý từ xa vẫn nắm được.
+      - Lập kế hoạch số hóa theo từng giai đoạn; tham khảo [lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su).
+
+      Xem thêm giải pháp cho [ngành bán lẻ và phân phối](/vi/nganh-nghe/ban-le-phan-phoi).
+
+      ## Câu hỏi thường gặp
+
+      ### Vì sao câu chuyện này không nêu tên doanh nghiệp?
+
+      Bài viết gốc kể về chuỗi cửa hàng của một người bạn của quản trị viên blog và không công bố tên doanh nghiệp, vì vậy chúng tôi giữ nguyên tính ẩn danh.
+
+      ### Chuỗi bán lẻ gặp vấn đề gì khi mở rộng?
+
+      Theo câu chuyện, chủ doanh nghiệp ít có mặt tại các cửa hàng hơn, dẫn tới giờ công lệch thực tế, nghỉ phép khó kiểm soát, tiền nộp ca và đơn hàng thiếu chính xác.
+
+      ### HrOnline phù hợp với chuỗi cửa hàng nhỏ không?
+
+      Phần mềm quản lý nhân sự có thể triển khai từ quy mô vài cửa hàng; điểm quan trọng là chuẩn hóa ca làm việc và quy tắc chấm công ngay từ đầu.
+
+      ## Bước tiếp theo
+
+      Nếu chuỗi cửa hàng của bạn đang mở rộng, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) để trao đổi về chấm công, phân ca và tính lương.
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/cau-chuyen-quan-li-nhan-su-tai-chuoi-cua-hang-ban-le-cua-anh-ban-than-admin); nội dung đã được biên tập lại.*
+  en:
+    slug: retail-chain-hr-management-hronline
+    title: "How a five-store retail chain in Ho Chi Minh City manages staff with HrOnline"
+    subtitle: "Retail"
+    seoTitle: "Retail chain HR management with HrOnline: 5 stores"
+    seoDescription: "A 2020 story about a five-store retail chain in Ho Chi Minh City that struggled to manage stores remotely and used HrOnline for attendance, shifts and leave."
+    summary: "In a story shared in 2020, a five-store retail chain in Ho Chi Minh City ran into staffing problems as it grew and used HrOnline to control attendance, shifts and leave."
+    tags: "HrOnline, retail chain, store management, attendance, shift scheduling"
+    figure:
+      type: compare
+      title: "Five-store retail chain: before and after HrOnline"
+      alt: "Two-column comparison: problems found at a retail chain after growing to five stores and the changes described after adopting HrOnline"
+      caption: "Summarized from an anonymous story shared in 2020; the business is not named."
+      left:
+        title: "After growing to five stores"
+        points:
+          - "Owner rarely present at each store"
+          - "Recorded hours above actual attendance"
+          - "Paid and unpaid leave poorly controlled"
+          - "Shift cash and orders not accurate"
+      right:
+        title: "With HrOnline"
+        points:
+          - "Staff more punctual"
+          - "Shift scheduling and contracts easier"
+          - "Invoices and records better organized"
+          - "Unnecessary staff costs cut"
+    body: |
+      This is the story of a five-store retail chain in Ho Chi Minh City, run by a friend of the HrOnline blog administrator. In a story shared in 2020, the chain grew from one or two stores to five, the owner could no longer keep a close eye on each location, staffing and cost problems appeared, and the business moved to the HrOnline HR management software. The company's name was not published.
+
+      ![Comparison diagram of the five-store retail chain's problems before and the changes described after adopting HrOnline](/images/customers/retail-chain-en.webp)
+
+      ## About the retail chain
+
+      The story says that with one or two stores, management was easy: revenue kept growing, staff were loyal, and the owner's wife managed employees at the store herself. After opening three more branches, bringing the total to five stores across Ho Chi Minh City, the owner had to hire managers from outside, and visits between stores became less frequent.
+
+      Many retail chains go through this transition. A model that relies on the owner being on site works well at a small scale but is hard to sustain as the number of stores grows.
+
+      ## The challenge
+
+      Suspecting problems, the owner installed security cameras to observe operations. The story says three of the five stores had issues:
+
+      - Staff working unprofessionally.
+      - Spending on materials above the permitted level.
+      - Recorded working hours going up while the time staff were actually present went down.
+      - Store cleaning being cut back without the owner knowing.
+      - Inaccurate cash handed over at shift changes.
+      - Reservation and online orders not being updated in detail.
+      - Attendance and paid or unpaid leave not tightly controlled.
+
+      The story says these issues affected the stores' payroll budget and the business's overall finances.
+
+      ## The HrOnline solution
+
+      The owner decided to look for a software solution. The blog administrator, who knew him, advised him and helped install and configure [the HrOnline HR software](/en/products/hronline) for the chain. The table maps the problems in the story to the relevant modules:
+
+      | Problem mentioned | Related HrOnline module |
+      |---|---|
+      | Recorded hours not matching reality | Attendance (time-keeping devices, mobile/GPS) |
+      | Poorly controlled shift handovers | Shift management |
+      | Loose control of paid and unpaid leave | Leave management with online approvals |
+      | Impact on the payroll budget | Payroll based on actual attendance data |
+      | Employee contracts | Employee records and contracts |
+
+      Issues such as material spending, shift cash or online orders fall outside pure HR; in general, retailers combine sales procedures with HR data to assign responsibility by shift.
+
+      ## Reported value
+
+      The story shared in 2020 describes these changes after adopting HrOnline:
+
+      - Staff became more punctual and attendance clearer.
+      - Invoices, records, shift scheduling and contract management became easier.
+      - The business saved on staff payments from the first month and cut unnecessary costs.
+
+      After a three-month trial, the owner said HR management was no longer a major worry. The story adds that the chain later opened three more branches in other provinces, and that the owner planned to recommend the software to other small and medium-sized shops and businesses.
+
+      ## Lessons for retail chains
+
+      - Standardize attendance and shift handover procedures before opening new stores, rather than fixing problems after they appear.
+      - Use attendance data as the single source for payroll instead of manually reported hours.
+      - Move leave requests to online approvals so remote managers stay informed.
+      - Plan digitalization in stages; see the [HR digitalization roadmap for multi-branch businesses](/en/insights/hr-digitalization-roadmap).
+
+      Explore more solutions for [retail and distribution](/en/industries/retail-distribution).
+
+      ## Frequently asked questions
+
+      ### Why is the business not named?
+
+      The original article tells the story of a chain owned by a friend of the blog administrator and does not publish the company's name, so we keep it anonymous.
+
+      ### What went wrong as the chain grew?
+
+      The story says the owner was at the stores less often, which led to recorded hours not matching reality, poorly controlled leave, and inaccurate shift cash and orders.
+
+      ### Is HrOnline suitable for a small chain?
+
+      HR software can be rolled out with just a few stores; the key is to standardize shifts and attendance rules from the start.
+
+      ## Next steps
+
+      If your store chain is expanding, [book an HrOnline consultation](/en/consultation?product=hronline) to discuss attendance, shifts and payroll.
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/cau-chuyen-quan-li-nhan-su-tai-chuoi-cua-hang-ban-le-cua-anh-ban-than-admin) (in Vietnamese).*
+
+- type: project
+  key: customer-hanoi-car-supermarket
+  sort: 224
+  demo: false
+  icon: truck
+  visual: hr
+  related: hronline
+  theme: hrm
+  date: "2020-05-21"
+  source: https://hronline.vn/cau-chuyen-quan-li-nhan-su-thanh-cong-tu-giam-doc-kinh-doanh-sieu-thi-o-to-ha-noi
+  cover: /images/customers/hanoi-car-supermarket.webp
+  coverIcon: Truck
+  vi:
+    slug: sieu-thi-o-to-ha-noi-quan-ly-nhan-su-hronline
+    title: "Siêu Thị Ôtô Hà Nội quản lý nhân sự trên điện thoại với HrOnline"
+    subtitle: "Kinh doanh ô tô"
+    seoTitle: "Siêu Thị Ôtô Hà Nội quản lý nhân sự với HrOnline"
+    seoDescription: "Câu chuyện năm 2020: sau 3 tháng dùng thử, giám đốc kinh doanh Siêu Thị Ôtô Hà Nội chia sẻ về việc quản lý nhân sự trên điện thoại với HrOnline."
+    summary: "Theo câu chuyện chia sẻ năm 2020, sau 3 tháng dùng thử, giám đốc kinh doanh Siêu Thị Ôtô Hà Nội cho biết việc chấm công, giao việc, hồ sơ, lương đều làm được trên điện thoại với HrOnline."
+    tags: "HrOnline, kinh doanh ô tô, quản lý nhân sự di động, chấm công, giao việc"
+    figure:
+      type: layers
+      title: "Các tác vụ nhân sự trên điện thoại tại Siêu Thị Ôtô Hà Nội"
+      alt: "Sơ đồ năm lớp tác vụ được nêu trong câu chuyện: chấm công, quản lý nhân viên, giao việc và deadline, hồ sơ thủ tục, bảo hiểm lương và đào tạo"
+      caption: "Các tác vụ được giám đốc kinh doanh nêu trong câu chuyện chia sẻ năm 2020, thực hiện trực tuyến trên smartphone."
+      items:
+        - { title: "Chấm công", text: "Theo dõi công của nhân viên trực tuyến" }
+        - { title: "Quản lý nhân viên", text: "Thông tin nhân sự tập trung trên phần mềm" }
+        - { title: "Giao việc, deadline", text: "Giao và phân việc, theo dõi thời hạn" }
+        - { title: "Hồ sơ, thủ tục", text: "Quản lý giấy tờ, hồ sơ và thủ tục nhân sự" }
+        - { title: "Bảo hiểm, lương, đào tạo", text: "Bảo hiểm, lương bổng và đào tạo trên cùng hệ thống" }
+    body: |
+      Siêu Thị Ôtô Hà Nội là doanh nghiệp kinh doanh ô tô tại Hà Nội. Theo câu chuyện được chia sẻ năm 2020, sau ba tháng dùng thử và trải nghiệm phần mềm quản lý nhân sự HrOnline, giám đốc kinh doanh của công ty đã gửi phản hồi tích cực, cho biết anh rất hài lòng và cảm thấy công tác quản lý nhân sự nhẹ nhàng hơn nhiều.
+
+      Câu chuyện gốc khá ngắn. Bài viết này tóm lược những gì được chia sẻ và bổ sung một số góc nhìn chung, được ghi rõ là hướng dẫn chung, cho doanh nghiệp kinh doanh ô tô muốn quản lý nhân sự trên thiết bị di động.
+
+      ![Sơ đồ năm lớp tác vụ nhân sự trên điện thoại tại Siêu Thị Ôtô Hà Nội: chấm công, quản lý nhân viên, giao việc, hồ sơ, bảo hiểm lương và đào tạo](/images/customers/hanoi-car-supermarket-vi.webp)
+
+      ## Về Siêu Thị Ôtô Hà Nội
+
+      Câu chuyện giới thiệu Siêu Thị Ôtô Hà Nội là khách hàng quen thuộc của HrOnline, và người chia sẻ là giám đốc kinh doanh của công ty. Ngoài thông tin này, câu chuyện không mô tả thêm về quy mô hay mạng lưới của doanh nghiệp.
+
+      ## Thách thức
+
+      Câu chuyện không liệt kê chi tiết các khó khăn trước khi dùng phần mềm. Tuy nhiên, giám đốc kinh doanh cho biết điều anh đánh giá cao là có thể quản lý nhiều đầu việc nhân sự ở một nơi, điều cho thấy nhu cầu theo dõi đội ngũ một cách thuận tiện.
+
+      Ở góc độ chung, doanh nghiệp kinh doanh ô tô thường có đội ngũ bán hàng hay di chuyển để gặp khách, chạy thử xe hoặc làm việc ngoài showroom. Khi đó, quản lý thường gặp các khó khăn như:
+
+      - Khó nắm được lịch làm việc và tiến độ công việc của từng nhân viên.
+      - Giấy tờ, hồ sơ nhân sự phân tán, xử lý chậm.
+      - Phải có mặt tại văn phòng mới duyệt hoặc tra cứu được thông tin.
+
+      ## Giải pháp HrOnline
+
+      Theo câu chuyện, điều giám đốc kinh doanh thích nhất ở [phần mềm quản lý nhân sự HrOnline](/vi/san-pham/hronline) là các thao tác đều thực hiện trực tuyến trên smartphone, giúp anh quản lý dễ dàng và hiệu quả. Các tác vụ được nêu gồm:
+
+      | Tác vụ được nêu trong câu chuyện | Phân hệ HrOnline liên quan |
+      |---|---|
+      | Chấm công | Chấm công (di động/GPS, ca làm việc) |
+      | Quản lý nhân viên, hồ sơ, giấy tờ, thủ tục | Hồ sơ nhân viên, cổng tự phục vụ |
+      | Giao việc, phân việc, deadline | Quản lý mục tiêu, công việc và đánh giá hiệu suất |
+      | Bảo hiểm, lương bổng | Bảng lương, bảo hiểm xã hội và thuế TNCN |
+      | Đào tạo | Quản lý đào tạo |
+
+      Câu chuyện cũng cho biết đại diện HrOnline đã tư vấn, hỗ trợ lắp đặt và vận hành phần mềm tại công ty.
+
+      ## Giá trị ghi nhận
+
+      Phản hồi trong câu chuyện mang tính định tính: giám đốc kinh doanh cho biết anh thảnh thơi hơn rất nhiều trong công tác quản lý nhân sự và đã giới thiệu HrOnline tới một số bạn bè, đối tác. Theo anh, giải pháp có thể giúp các công ty đó tiết kiệm chi phí nhân sự và các chi phí liên quan. Câu chuyện không công bố số liệu cụ thể.
+
+      ## Bài học cho doanh nghiệp kinh doanh ô tô
+
+      Một số gợi ý chung:
+
+      - Ưu tiên các tác vụ mà quản lý cần xử lý khi không ở văn phòng, như duyệt đơn và theo dõi chấm công, khi chọn phần mềm.
+      - Tận dụng giai đoạn dùng thử để kiểm tra phần mềm trên đúng thiết bị đội ngũ đang dùng.
+      - Chuẩn hóa hồ sơ nhân viên trước khi đưa dữ liệu lên hệ thống.
+
+      Xem thêm giải pháp cho [ngành bán lẻ và phân phối](/vi/nganh-nghe/ban-le-phan-phoi).
+
+      ## Câu hỏi thường gặp
+
+      ### Siêu Thị Ôtô Hà Nội dùng thử HrOnline bao lâu?
+
+      Theo câu chuyện chia sẻ năm 2020, giám đốc kinh doanh đưa ra phản hồi sau ba tháng dùng thử.
+
+      ### Có thể quản lý nhân sự trên điện thoại không?
+
+      Có. Câu chuyện cho biết các thao tác như chấm công, giao việc, hồ sơ, lương và đào tạo đều được thực hiện trên smartphone.
+
+      ### Nên bắt đầu từ phân hệ nào?
+
+      Nhìn chung, nhiều doanh nghiệp bắt đầu với hồ sơ nhân viên và chấm công, sau đó mở rộng sang tính lương và đánh giá hiệu suất.
+
+      ## Bước tiếp theo
+
+      Để tìm hiểu cách quản lý nhân sự trên thiết bị di động, hãy [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline).
+
+      *Nguồn: bài viết gốc được đăng trên [hronline.vn](https://hronline.vn/cau-chuyen-quan-li-nhan-su-thanh-cong-tu-giam-doc-kinh-doanh-sieu-thi-o-to-ha-noi); nội dung đã được biên tập lại.*
+  en:
+    slug: hanoi-car-supermarket-hr-management-hronline
+    title: "Hanoi Car Supermarket manages HR from smartphones with HrOnline"
+    subtitle: "Automotive retail"
+    seoTitle: "Hanoi Car Supermarket: mobile HR management with HrOnline"
+    seoDescription: "A 2020 story: after a three-month trial, the sales director of Hanoi Car Supermarket shared his experience of managing HR on a smartphone with HrOnline."
+    summary: "In a story shared in 2020, the sales director of Hanoi Car Supermarket said that after a three-month trial, attendance, task assignment, records and payroll could all be handled on a phone with HrOnline."
+    tags: "HrOnline, automotive retail, mobile HR, attendance, task management"
+    figure:
+      type: layers
+      title: "HR tasks handled by smartphone at Hanoi Car Supermarket"
+      alt: "Five-layer diagram of tasks named in the story: attendance, staff management, tasks and deadlines, records, insurance, pay and training"
+      caption: "Tasks the sales director mentioned in the story shared in 2020, all handled online from a smartphone."
+      items:
+        - { title: "Attendance", text: "Employee attendance tracked online" }
+        - { title: "Staff management", text: "Employee information kept in one system" }
+        - { title: "Tasks and deadlines", text: "Assigning work and following deadlines" }
+        - { title: "Records and procedures", text: "Documents, files and HR procedures" }
+        - { title: "Insurance, pay, training", text: "Insurance, salaries and training in the same system" }
+    body: |
+      Hanoi Car Supermarket (Sieu Thi O To Ha Noi) is a car dealership business in Hanoi. In a story shared in 2020, after a three-month trial of the HrOnline HR management software, the company's sales director sent positive feedback, saying he liked the software very much and found HR management far less demanding.
+
+      The original story is short. This article summarizes what was shared and adds some clearly general guidance for automotive retailers that want to manage HR from mobile devices.
+
+      ![Five-layer diagram of HR tasks handled by smartphone at Hanoi Car Supermarket: attendance, staff, tasks, records, insurance, pay and training](/images/customers/hanoi-car-supermarket-en.webp)
+
+      ## About Hanoi Car Supermarket
+
+      The story introduces Hanoi Car Supermarket as a long-standing HrOnline customer, with the company's sales director sharing the feedback. It gives no further detail about the size or network of the business.
+
+      ## The challenge
+
+      The story does not list specific problems from before the rollout. However, the sales director said what he valued most was being able to handle many HR tasks in one place, which points to a need to follow the team conveniently.
+
+      In general, car dealerships often have sales staff who move around to meet customers, run test drives or work outside the showroom. Managers in this situation commonly struggle to:
+
+      - Keep track of each employee's schedule and work progress.
+      - Handle scattered HR paperwork without delays.
+      - Approve requests or look up information without being at the office.
+
+      ## The HrOnline solution
+
+      The story says the feature the sales director liked most in [the HrOnline HR software](/en/products/hronline) was that everything could be done online from a smartphone, making management easy and effective. The tasks mentioned were:
+
+      | Task mentioned in the story | Related HrOnline module |
+      |---|---|
+      | Attendance | Attendance (mobile/GPS, shifts) |
+      | Staff, records, documents and procedures | Employee records, employee self-service |
+      | Assigning work and deadlines | Goals, task tracking and performance reviews |
+      | Insurance and pay | Payroll, social insurance and personal income tax |
+      | Training | Training management |
+
+      The story also notes that HrOnline representatives advised the company and helped install and run the software.
+
+      ## Reported value
+
+      The feedback is qualitative: the sales director said he felt much more at ease with HR management and had recommended HrOnline to several friends and partners. In his view, the solution could help those companies save on staff and related costs. The story reports no specific figures.
+
+      ## Lessons for automotive retailers
+
+      Some general suggestions:
+
+      - When choosing software, prioritize tasks managers need to handle away from the office, such as approvals and attendance checks.
+      - Use the trial period to test the software on the devices your team actually uses.
+      - Clean up employee records before loading data into the system.
+      - Agree on clear rules for mobile attendance, for example which locations count as valid check-in points for staff who work outside the showroom.
+      - Give employees self-service access so they can check their own attendance, leave and payslips, which reduces routine questions to HR.
+
+      Mobile access works best when the underlying processes are already defined: who approves which request, how shifts are recorded and how tasks are followed up. Settling these rules first makes the software easier to adopt for both managers and staff.
+
+      Explore more solutions for [retail and distribution](/en/industries/retail-distribution).
+
+      ## Frequently asked questions
+
+      ### How long did Hanoi Car Supermarket trial HrOnline?
+
+      The story shared in 2020 says the sales director gave his feedback after a three-month trial.
+
+      ### Can HR be managed from a smartphone?
+
+      Yes. The story says tasks such as attendance, task assignment, records, pay and training were all handled on a smartphone.
+
+      ### Which module should a business start with?
+
+      In general, many businesses start with employee records and attendance, then expand to payroll and performance reviews.
+
+      ## Next steps
+
+      To learn how to manage HR from mobile devices, [book an HrOnline consultation](/en/consultation?product=hronline).
+
+      *Source: adapted from the customer story published on [hronline.vn](https://hronline.vn/cau-chuyen-quan-li-nhan-su-thanh-cong-tu-giam-doc-kinh-doanh-sieu-thi-o-to-ha-noi) (in Vietnamese).*

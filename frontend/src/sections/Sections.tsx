@@ -612,7 +612,11 @@ export function PostCard({ c }: { c: Card }) {
             <Icon name={c.icon ?? 'sparkles'} className="h-12 w-12 text-cyan-300/80" />
           </div>
         )}
-        {c.category && <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-semibold text-cobalt-600 backdrop-blur">{c.category.name}</span>}
+        {(c.category?.name ?? (c.type === 'project' ? c.subtitle : undefined)) && (
+          <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-semibold text-cobalt-600 backdrop-blur">
+            {c.category?.name ?? c.subtitle}
+          </span>
+        )}
       </div>
       <div className="flex flex-1 flex-col p-5">
         {c.publishedAt && (
