@@ -2,19 +2,25 @@
 import yaml, json
 
 BEN_VI = [
- "Mức lương thỏa thuận theo năng lực và kinh nghiệm, xem xét điều chỉnh định kỳ.",
- "Thưởng theo hiệu quả công việc và kết quả kinh doanh của công ty.",
- "Đóng BHXH, BHYT, BHTN và nghỉ phép năm theo quy định của Luật Lao động.",
- "Làm việc trực tiếp trên các sản phẩm đang vận hành tại doanh nghiệp: HrOnline, ConBase, LandBase, CrmLogistics.",
- "Được đào tạo về sản phẩm, nghiệp vụ quản trị doanh nghiệp và ứng dụng AI; có lộ trình phát triển theo năng lực.",
+ "Xét tăng lương 1 lần/năm theo kết quả đánh giá năng lực.",
+ "Lương tháng 13 và thưởng theo hiệu quả công việc, kết quả kinh doanh của công ty.",
+ "Đóng BHXH, BHYT, BHTN đầy đủ theo Luật Lao động; 12 ngày phép năm.",
+ "Bảo hiểm sức khỏe và khám sức khỏe định kỳ hằng năm.",
+ "Được cấp laptop và thiết bị làm việc.",
+ "Hỗ trợ chi phí đào tạo, thi chứng chỉ chuyên môn liên quan đến công việc.",
+ "Du lịch, team building hằng năm và các hoạt động gắn kết nội bộ.",
+ "Làm việc trực tiếp trên các sản phẩm đang vận hành tại doanh nghiệp: HrOnline, ConBase, LandBase, CrmLogistics; có lộ trình phát triển theo năng lực.",
  "Môi trường văn minh, cởi mở, đồng nghiệp sẵn sàng chia sẻ.",
 ]
 BEN_EN = [
- "Negotiable salary based on capability and experience, reviewed periodically.",
- "Bonuses based on individual performance and company results.",
- "Social, health and unemployment insurance and annual leave in line with Vietnamese labour law.",
- "Hands-on work with products running in real businesses: HrOnline, ConBase, LandBase and CrmLogistics.",
- "Training on our products, enterprise management processes and applied AI, with a growth path based on capability.",
+ "Annual salary review based on performance.",
+ "13th-month salary and bonuses based on individual performance and company results.",
+ "Full social, health and unemployment insurance under Vietnamese labour law; 12 days of annual leave.",
+ "Health insurance and an annual health check-up.",
+ "Laptop and work equipment provided.",
+ "Support for training and professional certification costs related to the role.",
+ "Annual company trip, team building and internal activities.",
+ "Hands-on work with products running in real businesses (HrOnline, ConBase, LandBase, CrmLogistics) and a growth path based on capability.",
  "A respectful, open workplace with colleagues who share knowledge.",
 ]
 APPLY_VI = "Gửi hồ sơ bằng form **Ứng tuyển** ở cuối trang: điền thông tin, ghi rõ vị trí và đính kèm CV (PDF, DOC hoặc DOCX). Bộ phận tuyển dụng sẽ xem xét và liên hệ khi hồ sơ phù hợp."
@@ -25,7 +31,7 @@ def job(key, icon, vi, en): J.append((key, icon, vi, en))
 
 job('job-backend-dotnet', 'server',
  dict(slug='lap-trinh-vien-backend-net', title='Lập trình viên Backend .NET (Senior)', dept='Kỹ thuật phần mềm',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 3 năm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 3 năm, SALVI',
   summary='Thiết kế và phát triển API, nghiệp vụ và cơ sở dữ liệu cho các nền tảng quản trị doanh nghiệp của xFlow AI trên ASP.NET Core và SQL Server.',
   desc=['Phân tích yêu cầu cùng BA, thiết kế và phát triển các module nghiệp vụ (nhân sự, tiền lương, dự án, bán hàng, kho…) trên ASP.NET Core.',
    'Thiết kế cơ sở dữ liệu SQL Server, viết truy vấn, stored procedure và tối ưu hiệu năng cho dữ liệu lớn.',
@@ -43,7 +49,7 @@ job('job-backend-dotnet', 'server',
    'Có kinh nghiệm với Dapper, Entity Framework, Docker, Redis hoặc message queue.',
    'Từng tích hợp API của mô hình AI/LLM vào ứng dụng.']),
  dict(slug='senior-net-backend-developer', title='Senior .NET Backend Developer', dept='Software Engineering',
-  tags='Full-time, Ho Chi Minh City, 3+ years of experience, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 3+ years of experience, SALEN',
   summary='Design and build APIs, business logic and databases for xFlow AI enterprise management platforms on ASP.NET Core and SQL Server.',
   desc=['Analyse requirements with business analysts and build business modules (HR, payroll, projects, sales, inventory…) on ASP.NET Core.',
    'Design SQL Server databases, write queries and stored procedures, and tune performance for large data sets.',
@@ -63,7 +69,7 @@ job('job-backend-dotnet', 'server',
 
 job('job-frontend-react', 'code-2',
  dict(slug='lap-trinh-vien-frontend-react', title='Lập trình viên Frontend (ReactJS/TypeScript)', dept='Kỹ thuật phần mềm',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, SALVI',
   summary='Xây dựng giao diện web cho các phần mềm quản trị doanh nghiệp: bảng biểu nghiệp vụ, dashboard, biểu mẫu phức tạp – nhanh, rõ ràng và dễ dùng.',
   desc=['Phát triển giao diện web bằng ReactJS, TypeScript và Tailwind CSS theo thiết kế UI/UX.',
    'Xây dựng màn hình nghiệp vụ phức tạp: bảng dữ liệu lớn, biểu mẫu nhiều bước, phân quyền theo vai trò, dashboard báo cáo.',
@@ -79,7 +85,7 @@ job('job-frontend-react', 'code-2',
    'Có kinh nghiệm với Vite, Vitest, Playwright hoặc biểu đồ (Recharts, ECharts…).',
    'Có cảm nhận tốt về UI/UX.']),
  dict(slug='frontend-developer-react', title='Frontend Developer (ReactJS/TypeScript)', dept='Software Engineering',
-  tags='Full-time, Ho Chi Minh City, 2+ years of experience, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 2+ years of experience, SALEN',
   summary='Build web interfaces for enterprise management software: business tables, dashboards and complex forms that are fast, clear and easy to use.',
   desc=['Build web interfaces with ReactJS, TypeScript and Tailwind CSS from UI/UX designs.',
    'Develop complex business screens: large data tables, multi-step forms, role-based views and reporting dashboards.',
@@ -97,7 +103,7 @@ job('job-frontend-react', 'code-2',
 
 job('job-mobile', 'smartphone',
  dict(slug='lap-trinh-vien-mobile-flutter', title='Lập trình viên Mobile (Flutter)', dept='Kỹ thuật phần mềm',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, SALVI',
   summary='Phát triển ứng dụng di động cho người lao động và quản lý: chấm công GPS, đơn từ, phê duyệt, phiếu lương và thông báo.',
   desc=['Phát triển và bảo trì ứng dụng di động Android/iOS bằng Flutter.',
    'Xây dựng các tính năng: chấm công theo vị trí GPS, gửi và phê duyệt đề xuất, xem bảng công, phiếu lương, thông báo.',
@@ -113,7 +119,7 @@ job('job-mobile', 'smartphone',
    'Đã làm ứng dụng chấm công, HRM hoặc ứng dụng doanh nghiệp.',
    'Có kinh nghiệm với React Native.']),
  dict(slug='mobile-developer-flutter', title='Mobile Developer (Flutter)', dept='Software Engineering',
-  tags='Full-time, Ho Chi Minh City, 2+ years of experience, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 2+ years of experience, SALEN',
   summary='Build mobile apps for employees and managers: GPS attendance, requests, approvals, payslips and notifications.',
   desc=['Develop and maintain Android and iOS apps with Flutter.',
    'Build features such as GPS-based attendance, requests and approvals, timesheets, payslips and notifications.',
@@ -131,7 +137,7 @@ job('job-mobile', 'smartphone',
 
 job('job-ai-engineer', 'brain-circuit',
  dict(slug='ky-su-ai-llm', title='Kỹ sư AI (LLM, RAG, AI Agent)', dept='AI & Dữ liệu',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, SALVI',
   summary='Đưa AI vào quy trình nghiệp vụ của doanh nghiệp: trợ lý AI nhân sự, truy xuất tri thức nội bộ, đọc chứng từ và tự động hóa bằng AI Agent.',
   desc=['Nghiên cứu và xây dựng các tính năng AI trên nền tảng của xFlow AI: trợ lý AI HR, hỏi đáp chính sách, tóm tắt và phân tích dữ liệu.',
    'Thiết kế hệ thống truy xuất tri thức (RAG): xử lý tài liệu, embedding, vector database và đánh giá chất lượng câu trả lời.',
@@ -147,7 +153,7 @@ job('job-ai-engineer', 'brain-circuit',
    'Có kinh nghiệm với LangChain, LlamaIndex, OCR hoặc fine-tuning mô hình.',
    'Có kinh nghiệm với C#/.NET hoặc SQL Server.']),
  dict(slug='ai-engineer-llm', title='AI Engineer (LLM, RAG, AI Agents)', dept='AI & Data',
-  tags='Full-time, Ho Chi Minh City, 2+ years of experience, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 2+ years of experience, SALEN',
   summary='Bring AI into business workflows: HR AI assistants, internal knowledge retrieval, document recognition and AI-agent automation.',
   desc=['Research and build AI features on the xFlow AI platforms: HR AI assistant, policy Q&A, summarisation and data analysis.',
    'Design retrieval-augmented generation (RAG): document processing, embeddings, vector databases and answer quality evaluation.',
@@ -165,7 +171,7 @@ job('job-ai-engineer', 'brain-circuit',
 
 job('job-qa', 'check-circle',
  dict(slug='ky-su-kiem-thu-qa-qc', title='Kỹ sư kiểm thử phần mềm (QA/QC)', dept='Kỹ thuật phần mềm',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 1 năm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 1 năm, SALVI',
   summary='Bảo đảm chất lượng cho các phần mềm quản trị doanh nghiệp – nơi một lỗi tính lương hay phân quyền có thể ảnh hưởng hàng nghìn người dùng.',
   desc=['Phân tích yêu cầu, viết test plan, test case cho các module nghiệp vụ.',
    'Thực hiện kiểm thử chức năng, hồi quy, tích hợp và kiểm thử API.',
@@ -181,7 +187,7 @@ job('job-qa', 'check-circle',
    'Hiểu nghiệp vụ nhân sự – tiền lương, kế toán hoặc ERP.',
    'Có chứng chỉ ISTQB.']),
  dict(slug='qa-qc-engineer', title='Software QA/QC Engineer', dept='Software Engineering',
-  tags='Full-time, Ho Chi Minh City, 1+ year of experience, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 1+ year of experience, SALEN',
   summary='Ensure the quality of enterprise management software, where a single payroll or permission bug can affect thousands of users.',
   desc=['Analyse requirements and write test plans and test cases for business modules.',
    'Run functional, regression, integration and API testing.',
@@ -199,7 +205,7 @@ job('job-qa', 'check-circle',
 
 job('job-ba', 'clipboard-list',
  dict(slug='chuyen-vien-phan-tich-nghiep-vu-ba', title='Chuyên viên phân tích nghiệp vụ (Business Analyst – ERP)', dept='Sản phẩm & Nghiệp vụ',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, SALVI',
   summary='Cầu nối giữa doanh nghiệp và đội kỹ thuật: khảo sát quy trình, phân tích yêu cầu và thiết kế giải pháp cho các dự án ERP và phần mềm theo yêu cầu.',
   desc=['Khảo sát hiện trạng, quy trình và dữ liệu của khách hàng; xác định vấn đề và mục tiêu.',
    'Phân tích, viết tài liệu yêu cầu (BRD/SRS), user story, quy trình nghiệp vụ (BPMN) và wireframe.',
@@ -215,7 +221,7 @@ job('job-ba', 'clipboard-list',
    'Có kinh nghiệm triển khai ERP tại doanh nghiệp xây dựng hoặc bất động sản.',
    'Có chứng chỉ BA (ECBA, CCBA) hoặc kiến thức quản lý dự án.']),
  dict(slug='business-analyst-erp', title='Business Analyst (ERP)', dept='Product & Business Analysis',
-  tags='Full-time, Ho Chi Minh City, 2+ years of experience, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 2+ years of experience, SALEN',
   summary='The bridge between businesses and engineers: study processes, analyse requirements and design solutions for ERP and custom software projects.',
   desc=['Study customers’ current processes and data; identify problems and goals.',
    'Write requirement documents (BRD/SRS), user stories, business process models (BPMN) and wireframes.',
@@ -233,7 +239,7 @@ job('job-ba', 'clipboard-list',
 
 job('job-erp-consultant', 'building-2',
  dict(slug='chuyen-vien-tu-van-trien-khai-erp', title='Chuyên viên tư vấn triển khai ERP (Xây dựng – Bất động sản)', dept='Tư vấn & Triển khai',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, Có đi công tác, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 2 năm, Có đi công tác, SALVI',
   summary='Triển khai ConBase và LandBase cho doanh nghiệp xây dựng, bất động sản: từ khảo sát, cấu hình hệ thống, chuyển đổi dữ liệu đến đào tạo và vận hành.',
   desc=['Khảo sát quy trình dự toán, thi công, vật tư, hợp đồng, bán hàng – giỏ hàng – booking tại doanh nghiệp khách hàng.',
    'Lập kế hoạch triển khai, cấu hình hệ thống theo quy trình của khách hàng.',
@@ -248,7 +254,7 @@ job('job-erp-consultant', 'building-2',
   plus=['Đã triển khai phần mềm quản lý dự án, ERP xây dựng hoặc CRM bất động sản.',
    'Sử dụng tốt Excel; biết SQL là lợi thế.']),
  dict(slug='erp-implementation-consultant', title='ERP Implementation Consultant (Construction & Real Estate)', dept='Consulting & Implementation',
-  tags='Full-time, Ho Chi Minh City, 2+ years of experience, Business travel, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 2+ years of experience, Business travel, SALEN',
   summary='Implement ConBase and LandBase for construction and real estate companies, from discovery and configuration to data migration, training and go-live.',
   desc=['Study estimating, site execution, materials, contracts, sales inventory and booking processes at customer companies.',
    'Plan implementations and configure the system around each customer’s processes.',
@@ -265,7 +271,7 @@ job('job-erp-consultant', 'building-2',
 
 job('job-hronline-consultant', 'users',
  dict(slug='chuyen-vien-trien-khai-phan-mem-nhan-su-hronline', title='Chuyên viên triển khai phần mềm nhân sự HrOnline', dept='Tư vấn & Triển khai',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 1 năm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 1 năm, SALVI',
   summary='Đồng hành cùng khách hàng đưa HrOnline vào vận hành: cấu hình chấm công, ca làm việc, công thức lương, bảo hiểm – thuế và đào tạo người dùng.',
   desc=['Khảo sát quy trình nhân sự – chấm công – tiền lương của khách hàng.',
    'Cấu hình HrOnline: cơ cấu tổ chức, ca làm việc, quy định chấm công, công thức lương, phụ cấp, bảo hiểm và thuế TNCN.',
@@ -280,7 +286,7 @@ job('job-hronline-consultant', 'users',
   plus=['Đã triển khai hoặc sử dụng phần mềm HRM, chấm công, tính lương.',
    'Có kinh nghiệm đào tạo người dùng.']),
  dict(slug='hronline-hr-software-implementation-specialist', title='HrOnline HR Software Implementation Specialist', dept='Consulting & Implementation',
-  tags='Full-time, Ho Chi Minh City, 1+ year of experience, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, 1+ year of experience, SALEN',
   summary='Help customers put HrOnline to work: configure attendance, shifts, payroll formulas, insurance and tax, and train users.',
   desc=['Study customers’ HR, attendance and payroll processes.',
    'Configure HrOnline: organisation structure, shifts, attendance rules, payroll formulas, allowances, insurance and personal income tax.',
@@ -297,7 +303,7 @@ job('job-hronline-consultant', 'users',
 
 job('job-sales', 'handshake',
  dict(slug='chuyen-vien-kinh-doanh-giai-phap-phan-mem', title='Chuyên viên kinh doanh giải pháp phần mềm doanh nghiệp (B2B)', dept='Kinh doanh',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 1 năm, Lương cứng và hoa hồng',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Kinh nghiệm từ 1 năm, SALVI',
   summary='Tư vấn cho doanh nghiệp các giải pháp HrOnline, ConBase, LandBase, CrmLogistics, ERP và AI Automation phù hợp với bài toán vận hành của họ.',
   desc=['Tìm kiếm và phát triển khách hàng doanh nghiệp từ nhiều nguồn: website, hội thảo, giới thiệu, chủ động tiếp cận.',
    'Tìm hiểu nhu cầu, tư vấn giải pháp và phối hợp với đội tư vấn tổ chức demo theo quy trình thực tế của khách hàng.',
@@ -312,7 +318,7 @@ job('job-sales', 'handshake',
   plus=['Đã bán phần mềm ERP, HRM, CRM hoặc SaaS.',
    'Có mạng lưới khách hàng doanh nghiệp.']),
  dict(slug='b2b-enterprise-software-sales-executive', title='B2B Enterprise Software Sales Executive', dept='Sales',
-  tags='Full-time, Ho Chi Minh City, 1+ year of experience, Base salary plus commission',
+  tags='Full-time, Ho Chi Minh City, 1+ year of experience, SALEN',
   summary='Advise organizations on HrOnline, ConBase, LandBase, CrmLogistics, ERP and AI automation solutions that fit their operational challenges.',
   desc=['Find and develop business customers from many channels: website, events, referrals and outbound outreach.',
    'Understand needs, advise on solutions and work with consultants to run demos based on the customer’s real processes.',
@@ -329,7 +335,7 @@ job('job-sales', 'handshake',
 
 job('job-customer-success', 'life-buoy',
  dict(slug='chuyen-vien-cham-soc-va-ho-tro-khach-hang', title='Chuyên viên chăm sóc và hỗ trợ khách hàng (Customer Success)', dept='Chăm sóc khách hàng',
-  tags='Toàn thời gian, TP. Hồ Chí Minh, Không yêu cầu kinh nghiệm, Lương thỏa thuận',
+  tags='Toàn thời gian, TP. Hồ Chí Minh, Không yêu cầu kinh nghiệm, SALVI',
   summary='Giúp khách hàng sử dụng hiệu quả HrOnline và các nền tảng của xFlow AI sau triển khai: giải đáp, hướng dẫn và theo dõi mức độ sử dụng.',
   desc=['Tiếp nhận và giải đáp yêu cầu của khách hàng qua điện thoại, email, Zalo và hệ thống hỗ trợ.',
    'Hướng dẫn người dùng thao tác trên phần mềm web và ứng dụng di động.',
@@ -343,7 +349,7 @@ job('job-customer-success', 'life-buoy',
   plus=['Có kinh nghiệm hỗ trợ khách hàng cho sản phẩm phần mềm.',
    'Hiểu nghiệp vụ nhân sự – chấm công – tiền lương.']),
  dict(slug='customer-success-support-specialist', title='Customer Success and Support Specialist', dept='Customer Success',
-  tags='Full-time, Ho Chi Minh City, No experience required, Negotiable salary',
+  tags='Full-time, Ho Chi Minh City, No experience required, SALEN',
   summary='Help customers get the most out of HrOnline and other xFlow AI platforms after go-live: answer questions, guide users and track adoption.',
   desc=['Receive and answer customer requests by phone, email, Zalo and the support system.',
    'Guide users through the web software and the mobile app.',
@@ -358,14 +364,40 @@ job('job-customer-success', 'life-buoy',
    'Understanding of HR, attendance and payroll processes.']))
 
 assert len(J) == 10
+
+# Monthly gross salary ranges (million VND), set from Ho Chi Minh City market levels for each role and experience level.
+SALARY = {'job-backend-dotnet': (30, 45), 'job-frontend-react': (20, 32), 'job-mobile': (20, 32), 'job-ai-engineer': (30, 50), 'job-qa': (12, 20), 'job-ba': (20, 30), 'job-erp-consultant': (18, 28), 'job-hronline-consultant': (12, 18), 'job-sales': (10, 15), 'job-customer-success': (9, 13)}
+def salary_tag(key, lang):
+    lo, hi = SALARY[key]
+    if key == 'job-sales':
+        return f'Lương cứng {lo}–{hi} triệu + hoa hồng' if lang == 'vi' else f'Base VND {lo}–{hi} million + commission'
+    return f'Lương {lo}–{hi} triệu (gross)' if lang == 'vi' else f'VND {lo}–{hi} million gross'
+
+def benefits(key, lang):
+    lo, hi = SALARY[key]
+    vi = lang == 'vi'
+    if key == 'job-sales':
+        pay = (f'Lương cứng {lo}–{hi} triệu đồng/tháng (gross) cộng hoa hồng theo doanh số, không giới hạn thu nhập.' if vi
+               else f'Base salary of VND {lo}–{hi} million per month (gross) plus uncapped sales commission.')
+    else:
+        pay = (f'Mức lương {lo}–{hi} triệu đồng/tháng (gross), thỏa thuận theo năng lực và kinh nghiệm.' if vi
+               else f'Salary of VND {lo}–{hi} million per month (gross), based on capability and experience.')
+    out = [pay] + (BEN_VI if vi else BEN_EN)
+    if key == 'job-erp-consultant':
+        out.insert(3, 'Phụ cấp công tác phí theo chính sách công ty.' if vi else 'Travel allowance under company policy.')
+    return out
+
+WORK_VI = ['Địa điểm: TP. Hồ Chí Minh.', 'Thời gian: Thứ Hai – Thứ Sáu, 8:30 – 17:30 (nghỉ trưa 1 tiếng).', 'Thử việc 2 tháng, hưởng 100% lương.']
+WORK_EN = ['Location: Ho Chi Minh City.', 'Hours: Monday to Friday, 8:30 am – 5:30 pm (1-hour lunch break).', '2-month probation at 100% salary.']
 H = dict(vi=('Mô tả công việc','Yêu cầu','Ưu tiên','Quyền lợi','Cách ứng tuyển'),
          en=('What you will do','What we are looking for','Nice to have','What we offer','How to apply'))
-def body(lang, d):
+def body(lang, d, key):
     h = H[lang]
     intro = d['summary']
     parts = [f'## {h[0]}'] + [f'- {x}' for x in d['desc']] + ['', f'## {h[1]}'] + [f'- {x}' for x in d['req']]
     parts += ['', f'## {h[2]}'] + [f'- {x}' for x in d['plus']]
-    parts += ['', f'## {h[3]}'] + [f'- {x}' for x in (BEN_VI if lang == 'vi' else BEN_EN)]
+    parts += ['', f'## {h[3]}'] + [f'- {x}' for x in benefits(key, lang)]
+    parts += ['', '## Thời gian và địa điểm làm việc' if lang == 'vi' else '## Working hours and location'] + [f'- {x}' for x in (WORK_VI if lang == 'vi' else WORK_EN)]
     parts += ['', f'## {h[4]}', APPLY_VI if lang == 'vi' else APPLY_EN]
     return '\n'.join(parts) + '\n'
 
@@ -374,8 +406,8 @@ for i, (key, icon, vi, en) in enumerate(J, 1):
     it = {'type': 'job', 'key': key, 'sort': i, 'icon': icon, 'date': '2026-12-18'}
     for lang, d in (('vi', vi), ('en', en)):
         seo = f"Tuyển dụng {d['title']} tại xFlow AI" if lang == 'vi' else f"{d['title']} – Careers at xFlow AI"
-        it[lang] = {'slug': d['slug'], 'title': d['title'], 'subtitle': d['dept'], 'summary': d['summary'], 'tags': d['tags'],
-                    'seoTitle': seo, 'body': body(lang, d), 'sections': []}
+        it[lang] = {'slug': d['slug'], 'title': d['title'], 'subtitle': d['dept'], 'summary': d['summary'], 'tags': d['tags'].replace('SALVI' if lang == 'vi' else 'SALEN', salary_tag(key, lang)),
+                    'seoTitle': seo, 'body': body(lang, d, key), 'sections': []}
     items.append(it)
 
 class D(yaml.SafeDumper): pass

@@ -39,7 +39,7 @@ Các việc này không thể tự làm thay vì cần dữ liệu thật:
 3. (Tuỳ chọn) Cấu hình webhook CRM.
 4. Đổi mật khẩu admin khởi tạo và tạo tài khoản cho từng nhân sự.
 5. Xác nhận các khách hàng có logo trên website đồng ý cho sử dụng logo. Sau khi nhập thông tin liên hệ, chạy lại `npm run company-profile` và `npm run product-videos`.
-6. Rà soát 10 tin tuyển dụng (quyền lợi, địa điểm, mức lương, kinh nghiệm) cho đúng chính sách thực tế; chuyển về Nháp các vị trí chưa tuyển.
+6. 10 tin tuyển dụng dùng mức lương và quyền lợi theo mặt bằng thị trường (theo yêu cầu của chủ doanh nghiệp); điều chỉnh nếu chính sách nội bộ khác, chuyển về Nháp các vị trí đã tuyển đủ.
 7. Rà soát và chỉnh nội dung seed (sản phẩm, giải pháp, ngành, bài viết) cho đúng thực tế. Thêm case study thật khi có sự đồng ý của khách hàng.
 8. Gửi sitemap lên Google Search Console. Đặt lịch sao lưu theo `docs/SECURITY.md`.
 

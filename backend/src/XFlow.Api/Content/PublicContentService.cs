@@ -308,6 +308,19 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
             ["hiringOrganization"] = new Dictionary<string, string> { ["@type"] = "Organization", ["name"] = siteName, ["sameAs"] = baseUrl, ["logo"] = baseUrl + "/brand/xflow-ai-logo.png" },
         };
         if (!string.IsNullOrWhiteSpace(row.Subtitle)) job["occupationalCategory"] = row.Subtitle;
+        // Salary range tag such as "Lương 20–32 triệu (gross)" / "VND 20–32 million gross" (million VND per month).
+        var salary = tags.Select(t => System.Text.RegularExpressions.Regex.Match(t, @"(\d+)\s*[–-]\s*(\d+)\s*(triệu|million)", System.Text.RegularExpressions.RegexOptions.IgnoreCase))
+            .FirstOrDefault(m => m.Success);
+        if (salary is not null)
+            job["baseSalary"] = new Dictionary<string, object>
+            {
+                ["@type"] = "MonetaryAmount", ["currency"] = "VND",
+                ["value"] = new Dictionary<string, object>
+                {
+                    ["@type"] = "QuantitativeValue", ["unitText"] = "MONTH",
+                    ["minValue"] = long.Parse(salary.Groups[1].Value) * 1_000_000, ["maxValue"] = long.Parse(salary.Groups[2].Value) * 1_000_000,
+                },
+            };
         if (Has("Hồ Chí Minh", "Ho Chi Minh"))
             job["jobLocation"] = new Dictionary<string, object>
             {

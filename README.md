@@ -176,7 +176,7 @@ Sau khi nhập hotline, email, website và địa chỉ trong **Admin → Cấu 
 
 ## 8. Vị trí tuyển dụng
 
-10 vị trí (VI/EN) được seed từ `backend/src/XFlow.Api/Seed/content/10-jobs.yaml`, sinh bằng `python3 backend/tools/jobs/generate_jobs.py`. Sau khi seed, quản lý vị trí trong **Admin → Tuyển dụng** (xem `docs/CMS-GUIDE.md`). Mức lương để "thỏa thuận" và địa điểm là TP. Hồ Chí Minh; chủ doanh nghiệp cần rà soát quyền lợi, địa điểm và mức lương cho đúng chính sách thực tế.
+10 vị trí (VI/EN) được seed từ `backend/src/XFlow.Api/Seed/content/10-jobs.yaml`, sinh bằng `python3 backend/tools/jobs/generate_jobs.py`. Sau khi seed, quản lý vị trí trong **Admin → Tuyển dụng** (xem `docs/CMS-GUIDE.md`). Mức lương (gross/tháng), quyền lợi, giờ làm và thời gian thử việc được đặt theo mặt bằng thị trường TP. Hồ Chí Minh; chỉnh trong `generate_jobs.py` (bảng `SALARY`, `BEN_VI`/`BEN_EN`, `WORK_VI`/`WORK_EN`) hoặc trực tiếp trong CMS. Khoảng lương trong thẻ thông tin được khai báo `baseSalary` trong JobPosting.
 
 ## 9. Tài liệu khác
 

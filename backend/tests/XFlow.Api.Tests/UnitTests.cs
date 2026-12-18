@@ -160,6 +160,11 @@ public class JobPostingTests
         Assert.Equal("2026-12-18", j["datePosted"]);
         Assert.Equal("FULL_TIME", j["employmentType"]);
         Assert.NotNull(j["jobLocation"]);
+        Assert.False(j.ContainsKey("baseSalary"));
+        var paid = PublicContentService.JobPosting(Row("Full-time, VND 20–32 million gross"), "xFlow AI", "https://x/a", "https://x");
+        var value = (Dictionary<string, object>)((Dictionary<string, object>)paid["baseSalary"]!)["value"];
+        Assert.Equal(20_000_000L, value["minValue"]);
+        Assert.Equal(32_000_000L, value["maxValue"]);
         var html = (string)j["description"]!;
         Assert.Contains("<h2>What you will do</h2><ul><li>Build <strong>RAG</strong></li><li>Ship agents</li></ul>", html);
         Assert.Contains("&lt;b&gt;into&lt;/b&gt;", html); // source markup is encoded, never passed through
