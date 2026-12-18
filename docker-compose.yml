@@ -1,0 +1,56 @@
+# Production-like stack: SQL Server + xFlow app. Put nginx (deploy/nginx/xflow.conf) or another TLS proxy in front.
+#   cp .env.example .env   # fill in secrets
+#   docker compose up -d --build
+# Local email testing: docker compose --profile dev up -d   (Mailpit UI on http://localhost:8025, set SMTP_HOST=mailpit SMTP_PORT=1025 SMTP_SECURITY=None)
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    restart: unless-stopped
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?set MSSQL_SA_PASSWORD in .env}
+      MSSQL_PID: Express
+    volumes:
+      - sqldata:/var/opt/mssql
+      - ./backups:/var/opt/mssql/backup
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P \"$$MSSQL_SA_PASSWORD\" -Q 'SELECT 1' || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  app:
+    build: .
+    image: xflow-website:latest
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ConnectionStrings__Default: "Server=db,1433;Database=XFlowWebsite;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;Encrypt=True"
+      Site__BaseUrl: ${SITE_BASE_URL:?set SITE_BASE_URL}
+      Site__AllowIndexing: ${SITE_ALLOW_INDEXING:-true}
+      Admin__Email: ${ADMIN_EMAIL:-}
+      Admin__Password: ${ADMIN_PASSWORD:-}
+      Smtp__Host: ${SMTP_HOST:-}
+      Smtp__Port: ${SMTP_PORT:-587}
+      Smtp__User: ${SMTP_USER:-}
+      Smtp__Password: ${SMTP_PASSWORD:-}
+      Smtp__Security: ${SMTP_SECURITY:-StartTls}
+      Smtp__FromEmail: ${SMTP_FROM_EMAIL:-no-reply@xflow.ai}
+      Smtp__FromName: ${SMTP_FROM_NAME:-xFlow AI}
+    volumes:
+      - appdata:/data
+    ports:
+      - "127.0.0.1:${APP_PORT:-8080}:8080"
+
+  mailpit:
+    image: axllent/mailpit:latest
+    profiles: ["dev"]
+    ports:
+      - "127.0.0.1:8025:8025"
+
+volumes:
+  sqldata:
+  appdata:

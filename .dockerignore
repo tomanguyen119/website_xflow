@@ -1,0 +1,10 @@
+**/bin
+**/obj
+**/node_modules
+**/App_Data
+backend/src/XFlow.Api/wwwroot
+frontend/dist
+frontend/test-results
+.git
+.env
+.env.*

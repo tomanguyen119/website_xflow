@@ -1,0 +1,122 @@
+# xFlow AI: website doanh nghiệp và CMS
+
+Website B2B song ngữ (VI/EN) cho **xFlow AI – ENTERPRISE AI PLATFORM**. Hệ thống gồm:
+
+- website public, server-side SEO;
+- quản lý lead (khách hàng tiềm năng);
+- CMS quản trị nội dung có phân quyền.
+
+| Thành phần | Công nghệ |
+|---|---|
+| Frontend | React 18, TypeScript, Vite 5, Tailwind CSS 3, React Router 6, TanStack Query 5 |
+| Backend | ASP.NET Core 8 (Minimal API), Dapper, MailKit, SkiaSharp (chuyển ảnh sang WebP) |
+| Cơ sở dữ liệu | SQL Server 2019/2022 (Express trở lên) |
+| Triển khai | Docker + Nginx, hoặc IIS (Windows Server) |
+| Kiểm thử | xUnit (unit + integration), Vitest, Playwright (E2E, crawl toàn site) |
+
+```
+backend/
+  src/XFlow.Api/            API + SSR head + phục vụ SPA (wwwroot)
+    Data/Migrations/*.sql   migration SQL (nhúng vào assembly, tự chạy khi khởi động)
+    Seed/                   nội dung khởi tạo VI/EN (YAML), menu, danh mục, cấu hình rỗng
+  tests/XFlow.Api.Tests/    xUnit
+frontend/
+  src/                      site public (pages, sections, forms) + admin CMS (src/admin)
+  e2e/                      Playwright
+deploy/                     nginx, IIS
+docs/                       triển khai, bảo mật & sao lưu, nghiệm thu
+```
+
+## 1. Chạy môi trường phát triển
+
+Yêu cầu:
+- .NET 8 SDK;
+- Node.js 20 hoặc 22;
+- Docker (dùng để chạy SQL Server và Mailpit).
+
+```bash
+# SQL Server + Mailpit (hộp thư test, UI tại http://localhost:8025)
+docker run -d --name xflow-sql -e ACCEPT_EULA=Y -e MSSQL_SA_PASSWORD='Dev_Passw0rd!2026' -p 1433:1433 mcr.microsoft.com/mssql/server:2022-latest
+docker run -d --name mailpit -p 1025:1025 -p 8025:8025 axllent/mailpit
+
+# Frontend: build vào backend/src/XFlow.Api/wwwroot
+cd frontend && npm ci && npm run build && cd ..
+
+# API: tự migrate và seed, chạy tại http://localhost:5080
+cd backend/src/XFlow.Api
+ASPNETCORE_ENVIRONMENT=Development dotnet run --urls http://localhost:5080
+```
+
+- Website: http://localhost:5080/vi (tiếng Việt) và http://localhost:5080/en (tiếng Anh).
+- Admin: http://localhost:5080/admin. Tài khoản dev nằm trong `appsettings.Development.json`, chỉ dùng trên máy local.
+- Phát triển giao diện với hot reload: chạy thêm `cd frontend && npm run dev` (cổng 5173, proxy `/api` sang 5080).
+
+## 2. Cấu hình
+
+Cấu hình đọc theo thứ tự: `appsettings.json` → `appsettings.{Environment}.json` → biến môi trường → user-secrets (khi Development).
+
+Với biến môi trường, dùng `__` thay cho `:`. Ví dụ: `ConnectionStrings__Default`.
+
+| Khóa | Ý nghĩa |
+|---|---|
+| `ConnectionStrings:Default` | Chuỗi kết nối SQL Server. **Bắt buộc.** |
+| `Site:BaseUrl` | URL chính thức, dùng cho canonical, hreflang, sitemap và OG (ví dụ `https://xflow.ai`). |
+| `Site:AllowIndexing` | `false` cho staging: robots chặn toàn bộ và trang trả về `noindex`. |
+| `Admin:Email`, `Admin:Password` | Tài khoản Super Admin đầu tiên. Chỉ tạo khi bảng Users còn trống. |
+| `Smtp:*` | `Host`, `Port`, `User`, `Password`, `Security` (`StartTls`, `SslOnConnect` hoặc `None`), `FromEmail`, `FromName`. |
+| `Storage:MediaRoot` / `PrivateRoot` / `KeysRoot` | Thư mục ảnh public, file đính kèm lead (không public) và khóa Data Protection. |
+| `RateLimits:*` | `FormsPerMinute` (mặc định 5), `LoginPer5Minutes` (10), `ApiPerMinute` (600). |
+| `Database:AutoMigrate`, `Database:Seed` | Mặc định `true`. Seed chỉ thêm dữ liệu còn thiếu, không ghi đè nội dung đã sửa trong CMS. |
+| `Security:ContentSecurityPolicy` | Ghi đè CSP mặc định (khi cần). |
+
+**Thông tin công ty không nằm trong code.** Các thông tin sau được nhập trong **Admin → Cấu hình website**:
+- email, hotline, Zalo, địa chỉ, mã số thuế, mạng xã hội, bản đồ;
+- email nhận lead, webhook CRM.
+
+Trường nào để trống thì website không hiển thị trường đó. Seed để trống toàn bộ để tránh dữ liệu giả.
+
+Secrets (mật khẩu DB, SMTP, admin) **không** commit vào Git. Tùy môi trường, đặt chúng qua:
+- file `.env` cho docker compose;
+- biến môi trường của App Pool trên IIS;
+- `dotnet user-secrets` khi phát triển.
+
+## 3. Triển khai
+
+Xem chi tiết trong [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). Tóm tắt:
+
+```bash
+cp .env.example .env    # điền mật khẩu, SMTP, domain
+docker compose up -d --build
+# Đặt Nginx phía trước: deploy/nginx/xflow.conf (TLS, gzip, giới hạn upload 40MB)
+```
+
+Với IIS, xem mục IIS trong `docs/DEPLOYMENT.md` và file mẫu `deploy/iis/web.config`.
+
+## 4. Kiểm thử
+
+```bash
+# Backend: unit + integration. Integration tự tạo rồi xóa một DB tạm.
+XFLOW_TEST_SQL='Server=localhost,1433;User Id=sa;Password=...;TrustServerCertificate=True' dotnet test backend
+
+# Frontend: kiểu, lint, unit
+cd frontend && npm run typecheck && npm run lint && npm test
+
+# E2E: cần API đang chạy, mặc định ở http://localhost:5080
+cd frontend && npm run e2e
+```
+
+Đổi URL đích bằng `E2E_BASE_URL`. Nếu Chromium không nằm ở vị trí mặc định của Playwright, đặt `PW_CHROMIUM_PATH`.
+
+Bộ E2E kiểm tra:
+- crawl mọi URL trong sitemap và mọi link nội bộ: không có link chết, mỗi trang có đúng 1 thẻ h1, có SEO/hreflang, trang EN không chứa tiếng Việt, không có lỗi console;
+- form lead (validate, file đính kèm, chặn file giả mạo);
+- luồng Draft → Preview → Publish → Delete;
+- RBAC, CSRF, xử lý lead, upload ảnh sang WebP;
+- hiển thị trên mobile.
+
+## 5. Tài liệu khác
+
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): Docker, Nginx, IIS, cập nhật phiên bản.
+- [docs/SECURITY.md](docs/SECURITY.md): các biện pháp bảo mật, sao lưu và khôi phục.
+- [docs/CMS-GUIDE.md](docs/CMS-GUIDE.md): hướng dẫn sử dụng CMS và phân quyền.
+- [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md): checklist nghiệm thu và cách kiểm chứng.

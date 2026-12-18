@@ -119,6 +119,15 @@ if (config.GetValue("Database:AutoMigrate", true))
 }
 
 app.UseForwardedHeaders();
+if (!config.GetValue("Site:AllowIndexing", true))
+{
+    // Staging / development: keep every response out of search engines.
+    app.Use((ctx, next) =>
+    {
+        ctx.Response.Headers["X-Robots-Tag"] = "noindex, nofollow";
+        return next(ctx);
+    });
+}
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler();

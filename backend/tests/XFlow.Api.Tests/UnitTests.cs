@@ -1,0 +1,157 @@
+using System.Text.RegularExpressions;
+using Microsoft.AspNetCore.Http;
+using XFlow.Api.Auth;
+using XFlow.Api.Content;
+using XFlow.Api.Endpoints;
+using XFlow.Api.Infrastructure;
+using XFlow.Api.Leads;
+using XFlow.Api.Seed;
+
+namespace XFlow.Api.Tests;
+
+public class RoutesTests
+{
+    [Theory]
+    [InlineData("vi", "product", "hronline", null, "/vi/san-pham/hronline")]
+    [InlineData("en", "product", "hronline", null, "/en/products/hronline")]
+    [InlineData("vi", "post", "abc", "news", "/vi/tin-tuc/abc")]
+    [InlineData("en", "post", "abc", "knowledge", "/en/insights/abc")]
+    [InlineData("vi", "page", "", null, "/vi")]
+    [InlineData("en", "page", "about", null, "/en/about")]
+    public void Build_creates_language_specific_urls(string lang, string type, string slug, string? kind, string expected) =>
+        Assert.Equal(expected, Routes.Build(lang, type, slug, kind));
+
+    [Fact]
+    public void TypeForPrefix_roundtrips() =>
+        Assert.Equal(("post", "news"), Routes.TypeForPrefix("en", "news"));
+
+    [Theory]
+    [InlineData("phan-mem-erp", true)]
+    [InlineData("Phan-Mem", false)]
+    [InlineData("a--b", false)]
+    [InlineData("../etc", false)]
+    [InlineData("<script>", false)]
+    public void Slugs_are_strict(string slug, bool ok) => Assert.Equal(ok, Routes.IsValidSlug(slug));
+}
+
+public class SecurityTests
+{
+    [Theory]
+    [InlineData("short1A", "password_too_short")]
+    [InlineData("alllowercase123", "password_too_weak")]
+    [InlineData("Strong@Pass123", null)]
+    public void Password_policy(string pw, string? expected) => Assert.Equal(expected, PasswordPolicy.Validate(pw));
+
+    [Theory]
+    [InlineData("javascript:alert(1)", null)]
+    [InlineData("//evil.example", null)]
+    [InlineData("data:text/html,x", null)]
+    [InlineData("/vi/lien-he", "/vi/lien-he")]
+    [InlineData("https://zalo.me/1", "https://zalo.me/1")]
+    [InlineData("tel:0900000000", "tel:0900000000")]
+    public void SafeLink_blocks_script_urls(string input, string? expected) => Assert.Equal(expected, ContentAdminEndpoints.SafeLink(input));
+
+    [Fact]
+    public void File_signatures_must_match_extension()
+    {
+        Assert.True(FileValidation.SignatureMatches(".pdf", "%PDF-1.7"u8));
+        Assert.False(FileValidation.SignatureMatches(".pdf", "MZ\x90\0"u8));
+        Assert.True(FileValidation.SignatureMatches(".png", new byte[] { 0x89, 0x50, 0x4E, 0x47, 0x0D }));
+        Assert.False(FileValidation.SignatureMatches(".exe", "MZ"u8));
+        Assert.False(FileValidation.SignatureMatches(".txt", new byte[] { 0x41, 0x00 }));
+    }
+
+    [Fact]
+    public void SafeFileName_strips_paths() =>
+        Assert.Equal("passwd", FileValidation.SafeFileName("../../etc/passwd"));
+}
+
+public class LeadValidationTests
+{
+    private static LeadInput Valid() => new()
+    {
+        Type = "consultation", FullName = "Nguyen Van A", Email = "a@example.com", Phone = "0901234567",
+        Company = "Company", Consent = true, Lang = "vi",
+    };
+
+    [Fact]
+    public void Valid_lead_has_no_errors() => Assert.Empty(LeadService.Validate(Valid(), []));
+
+    [Fact]
+    public void Missing_fields_and_consent_are_rejected()
+    {
+        var e = LeadService.Validate(new LeadInput { Type = "consultation" }, []);
+        Assert.Equal("required", e["fullName"]);
+        Assert.Equal("required", e["email"]);
+        Assert.Equal("required", e["phone"]);
+        Assert.Equal("required", e["consent"]);
+    }
+
+    [Fact]
+    public void Invalid_email_phone_and_enum_values_are_rejected()
+    {
+        var i = Valid();
+        i.Email = "not-an-email"; i.Phone = "abc"; i.ProductKey = "x'; DROP TABLE Leads;--";
+        var e = LeadService.Validate(i, []);
+        Assert.Equal("email", e["email"]);
+        Assert.Equal("phone", e["phone"]);
+        Assert.Equal("invalid", e["productKey"]);
+    }
+
+    [Fact]
+    public void Custom_software_requires_scope()
+    {
+        var i = Valid(); i.Type = "custom_software";
+        var e = LeadService.Validate(i, []);
+        Assert.Contains("jobTitle", e.Keys);
+        Assert.Contains("systemTypes", e.Keys);
+        Assert.Equal("min20", e["message"]);
+    }
+
+    [Fact]
+    public void Disallowed_attachment_types_are_rejected()
+    {
+        var file = new FormFile(new MemoryStream([1, 2, 3]), 0, 3, "attachments", "setup.exe");
+        Assert.Equal("file_type", LeadService.Validate(Valid(), [file])["attachments"]);
+    }
+}
+
+public class SeedContentTests
+{
+    private static readonly Regex Vietnamese = new("[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]", RegexOptions.IgnoreCase);
+    private static readonly List<SeedItem> Items = Seeder.LoadContent();
+
+    [Fact]
+    public void Seed_content_loads_and_slugs_are_valid_and_unique()
+    {
+        Assert.NotEmpty(Items);
+        foreach (var lang in new[] { "vi", "en" })
+        {
+            var urls = Items.Select(i => (i, t: lang == "vi" ? i.Vi : i.En)).Where(x => x.t is not null)
+                .Select(x => Routes.Build(lang, x.i.Type, x.t!.Slug, x.i.PostKind)).ToList();
+            Assert.Equal(urls.Count, urls.Distinct().Count());
+        }
+        Assert.All(Items.SelectMany(i => new[] { i.Vi, i.En }).Where(t => t is not null && t.Slug != ""), t => Assert.True(Routes.IsValidSlug(t!.Slug), t!.Slug));
+    }
+
+    [Fact]
+    public void Section_types_are_known() =>
+        Assert.All(Items.SelectMany(i => new[] { i.Vi, i.En }).Where(t => t?.Sections is not null).SelectMany(t => t!.Sections!),
+            s => Assert.Contains(s.Type, Section.Types));
+
+    [Fact]
+    public void English_content_contains_no_vietnamese_text()
+    {
+        foreach (var i in Items.Where(i => i.En is not null))
+        {
+            var json = System.Text.Json.JsonSerializer.Serialize(i.En, Json.Options);
+            // Personal names are allowed per the brief.
+            json = json.Replace("Nguyễn Thành Danh", "");
+            Assert.False(Vietnamese.IsMatch(json), $"Vietnamese text in EN seed item {i.Key ?? i.En!.Slug}: {Vietnamese.Match(json).Value}");
+        }
+    }
+
+    [Fact]
+    public void Demo_projects_are_flagged() =>
+        Assert.All(Items.Where(i => i.Type == "project"), p => Assert.True(p.Demo, $"Project {p.Key} must be flagged demo"));
+}
