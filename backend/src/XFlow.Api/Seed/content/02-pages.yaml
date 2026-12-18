@@ -808,8 +808,8 @@
         title: "Cùng xFlow AI xây dựng phần mềm quản trị cho doanh nghiệp Việt"
         subtitle: "Chúng tôi tìm kiếm những người yêu thích giải quyết bài toán vận hành thực tế bằng công nghệ – từ kỹ sư phần mềm, chuyên viên nghiệp vụ đến chuyên viên triển khai và kinh doanh giải pháp."
         buttons:
-          - { label: "Gửi hồ sơ ứng tuyển", link: "#ung-tuyen", style: primary }
-          - { label: "Về xFlow AI", link: "/vi/gioi-thieu", style: secondary }
+          - { label: "Xem vị trí đang tuyển", link: "#vi-tri", style: primary }
+          - { label: "Gửi hồ sơ ứng tuyển", link: "#ung-tuyen", style: secondary }
       - type: split
         eyebrow: "MÔI TRƯỜNG LÀM VIỆC"
         title: "Làm việc trên những sản phẩm đang vận hành thật"
@@ -828,10 +828,15 @@
           - { icon: wallet, title: "Đãi ngộ tương xứng", description: "Thu nhập và chế độ phúc lợi theo năng lực, đóng góp và quy định của pháp luật lao động." }
           - { icon: trending-up, title: "Lộ trình phát triển rõ ràng", description: "Được kèm cặp, đào tạo về sản phẩm và nghiệp vụ, có cơ hội đảm nhận vai trò lớn hơn theo năng lực." }
           - { icon: sparkles, title: "Đổi mới cùng AI", description: "Tham gia đưa AI, tự động hóa và dữ liệu vào các sản phẩm quản trị doanh nghiệp." }
+      - type: job-list
+        anchor: vi-tri
+        eyebrow: "VỊ TRÍ ĐANG TUYỂN"
+        title: "Cơ hội nghề nghiệp tại xFlow AI"
+        subtitle: "Chọn vị trí để xem mô tả công việc chi tiết và ứng tuyển trực tuyến."
       - type: features
         eyebrow: "LĨNH VỰC CHUYÊN MÔN"
         title: "Những lĩnh vực chúng tôi quan tâm"
-        subtitle: "Vị trí tuyển dụng cụ thể sẽ được cập nhật trên trang này. Bạn vẫn có thể gửi hồ sơ để xFlow AI liên hệ khi có vị trí phù hợp."
+        subtitle: "Chưa thấy vị trí phù hợp? Bạn vẫn có thể gửi hồ sơ để xFlow AI liên hệ khi có cơ hội phù hợp."
         variant: compact
         items:
           - { icon: code-2, title: "Kỹ thuật phần mềm", description: "Phát triển web, ứng dụng di động, API và cơ sở dữ liệu cho hệ thống quản trị." }
@@ -841,7 +846,7 @@
       - type: form
         formType: career
         anchor: ung-tuyen
-        title: "Gửi hồ sơ ứng tuyển"
+        title: "Gửi hồ sơ ứng tuyển chung"
         subtitle: "Các trường có dấu * là bắt buộc. Hồ sơ của bạn chỉ được dùng cho mục đích tuyển dụng."
         items:
           - { title: "Gửi hồ sơ", description: "Điền thông tin, vị trí quan tâm và đính kèm CV (PDF, DOC, DOCX)." }
@@ -860,8 +865,8 @@
         title: "Build management software for Vietnamese businesses with xFlow AI"
         subtitle: "We are looking for people who enjoy solving real operational problems with technology – software engineers, business analysts, implementation specialists and solution sales."
         buttons:
-          - { label: "Send your application", link: "#apply", style: primary }
-          - { label: "About xFlow AI", link: "/en/about", style: secondary }
+          - { label: "See open roles", link: "#openings", style: primary }
+          - { label: "Send your application", link: "#apply", style: secondary }
       - type: split
         eyebrow: "WORKING HERE"
         title: "Work on products that run in real businesses"
@@ -880,10 +885,15 @@
           - { icon: wallet, title: "Fair rewards", description: "Pay and benefits based on capability, contribution and labour regulations." }
           - { icon: trending-up, title: "A clear growth path", description: "Mentoring and training on products and business domains, with room to take on bigger roles." }
           - { icon: sparkles, title: "Innovating with AI", description: "Help bring AI, automation and data into enterprise management products." }
+      - type: job-list
+        anchor: openings
+        eyebrow: "OPEN ROLES"
+        title: "Career opportunities at xFlow AI"
+        subtitle: "Choose a role to see the full job description and apply online."
       - type: features
         eyebrow: "AREAS OF EXPERTISE"
         title: "Areas we are interested in"
-        subtitle: "Specific openings will be posted on this page. You can still send your application and xFlow AI will contact you when a suitable role opens."
+        subtitle: "Don't see the right role? You can still send your application and xFlow AI will contact you when a suitable opportunity opens."
         variant: compact
         items:
           - { icon: code-2, title: "Software engineering", description: "Web, mobile, API and database development for management systems." }
@@ -893,7 +903,7 @@
       - type: form
         formType: career
         anchor: apply
-        title: "Send your application"
+        title: "Send a general application"
         subtitle: "Fields marked with * are required. Your information is used for recruitment purposes only."
         items:
           - { title: "Apply", description: "Fill in your details and the role you are interested in, and attach your CV (PDF, DOC, DOCX)." }

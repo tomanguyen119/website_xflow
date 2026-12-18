@@ -174,7 +174,11 @@ npm run company-profile             # sinh lại hồ sơ năng lực VI + EN (A
 
 Sau khi nhập hotline, email, website và địa chỉ trong **Admin → Cấu hình website**, hãy chạy lại hai lệnh trên để PDF và video có thông tin liên hệ, rồi build và triển khai lại.
 
-## 8. Tài liệu khác
+## 8. Vị trí tuyển dụng
+
+10 vị trí (VI/EN) được seed từ `backend/src/XFlow.Api/Seed/content/10-jobs.yaml`, sinh bằng `python3 backend/tools/jobs/generate_jobs.py`. Sau khi seed, quản lý vị trí trong **Admin → Tuyển dụng** (xem `docs/CMS-GUIDE.md`). Mức lương để "thỏa thuận" và địa điểm là TP. Hồ Chí Minh; chủ doanh nghiệp cần rà soát quyền lợi, địa điểm và mức lương cho đúng chính sách thực tế.
+
+## 9. Tài liệu khác
 
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): Docker, Nginx, IIS, cập nhật phiên bản.
 - [docs/SECURITY.md](docs/SECURITY.md): các biện pháp bảo mật, sao lưu và khôi phục.

@@ -45,7 +45,7 @@ function Field({ id, label, required, error, children, className, hint }: { id: 
   )
 }
 
-export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
+export function LeadForm({ formType = 'consultation', position }: { formType?: string; position?: string }) {
   const { lang, t } = useSite()
   const navigate = useNavigate()
   const [params] = useSearchParams()
@@ -241,7 +241,7 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
           <input id="lf-fullName" name="fullName" autoComplete="name" maxLength={200} className={inputCls} {...aria('fullName')} />
         </Field>
         <Field id="lf-jobTitle" label={isCareer ? t('form.position') : t('form.jobTitle')} required={isCustom || isCareer} error={errText('jobTitle')}>
-          <input id="lf-jobTitle" name="jobTitle" autoComplete={isCareer ? 'off' : 'organization-title'} maxLength={200} className={inputCls} {...aria('jobTitle')} />
+          <input id="lf-jobTitle" name="jobTitle" defaultValue={isCareer ? position : undefined} autoComplete={isCareer ? 'off' : 'organization-title'} maxLength={200} className={inputCls} {...aria('jobTitle')} />
         </Field>
         {!isCareer && (
           <Field id="lf-company" label={t('form.company')} required={companyRequired} error={errText('company')}>

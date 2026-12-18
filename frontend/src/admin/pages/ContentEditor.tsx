@@ -268,13 +268,22 @@ export default function ContentEditor() {
                     <Field label={L('Tóm tắt (hiển thị ở thẻ và mô tả)', 'Summary (cards & descriptions)')} className="sm:col-span-2">
                       <Textarea rows={3} value={tr.summary ?? ''} onChange={(e) => setT('summary', e.target.value)} />
                     </Field>
-                    <Field label={def.type === 'product' ? L('Danh sách tính năng (phân tách bằng dấu phẩy)', 'Feature list (comma separated)') : L('Thẻ (phân tách bằng dấu phẩy)', 'Tags (comma separated)')} className="sm:col-span-2">
+                    <Field
+                      label={
+                        def.type === 'product'
+                          ? L('Danh sách tính năng (phân tách bằng dấu phẩy)', 'Feature list (comma separated)')
+                          : def.type === 'job'
+                            ? L('Thông tin vị trí: hình thức, địa điểm, kinh nghiệm, mức lương… (phân tách bằng dấu phẩy)', 'Job facts: type, location, experience, salary… (comma separated)')
+                            : L('Thẻ (phân tách bằng dấu phẩy)', 'Tags (comma separated)')
+                      }
+                      className="sm:col-span-2"
+                    >
                       <Input value={tr.tags ?? ''} onChange={(e) => setT('tags', e.target.value)} />
                     </Field>
                   </div>
                 </Panel>
-                {(def.type === 'post' || def.type === 'project') && (
-                  <Panel title={L('Bài viết (Markdown)', 'Article (Markdown)')}>
+                {(def.type === 'post' || def.type === 'project' || def.type === 'job') && (
+                  <Panel title={def.type === 'job' ? L('Mô tả công việc – JD (Markdown)', 'Job description (Markdown)') : L('Bài viết (Markdown)', 'Article (Markdown)')}>
                     <Textarea rows={20} className="font-mono text-xs leading-relaxed" value={tr.body ?? ''} onChange={(e) => setT('body', e.target.value)} />
                     <p className="mt-2 text-xs text-ink-faint">{L('Hỗ trợ ## tiêu đề, **đậm**, danh sách, liên kết, bảng. HTML nguy hiểm sẽ bị loại bỏ.', 'Supports ## headings, **bold**, lists, links, tables. Unsafe HTML is stripped.')}</p>
                   </Panel>

@@ -11,7 +11,8 @@ public static class ContentTypes
     public const string Industry = "industry";
     public const string Project = "project";
     public const string Post = "post";
-    public static readonly string[] All = [Page, Product, Solution, Industry, Project, Post];
+    public const string Job = "job";
+    public static readonly string[] All = [Page, Product, Solution, Industry, Project, Post, Job];
     public static bool IsValid(string? t) => t is not null && All.Contains(t);
 }
 
@@ -155,7 +156,7 @@ public sealed record Section
     [
         "hero", "features", "checklist", "steps", "groups", "split", "richtext", "cta", "faq",
         "statement", "form", "product-grid", "industry-grid", "solution-grid", "post-list", "project-grid", "showcase", "contact-info",
-        "stats", "logos", "testimonials", "video"
+        "stats", "logos", "testimonials", "video", "job-list"
     ];
 }
 

@@ -64,6 +64,7 @@ export const CONTENT_KINDS: Record<string, { type: string; postKind?: string; vi
   solution: { type: 'solution', vi: 'Giải pháp', en: 'Solutions' },
   industry: { type: 'industry', vi: 'Ngành nghề', en: 'Industries' },
   project: { type: 'project', vi: 'Dự án', en: 'Projects' },
+  job: { type: 'job', vi: 'Vị trí tuyển dụng', en: 'Job openings' },
   knowledge: { type: 'post', postKind: 'knowledge', vi: 'Bài viết kiến thức', en: 'Insights' },
   news: { type: 'post', postKind: 'news', vi: 'Tin tức', en: 'News' },
 }

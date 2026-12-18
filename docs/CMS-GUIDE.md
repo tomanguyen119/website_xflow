@@ -39,7 +39,14 @@ Các khối dùng để tăng độ tin cậy:
 - **Video**: nhập đường dẫn file video (`/videos/...mp4`) và ảnh poster.
 - Khối **Chia đôi (split)** có thêm trường Ảnh: khi có ảnh, ảnh thay cho hình minh họa (dùng cho ảnh CEO, ảnh đội ngũ).
 
-Trang **Tuyển dụng** (`/vi/tuyen-dung`, `/en/careers`) dùng khối Form loại **Ứng tuyển (kèm CV)**: bắt buộc vị trí ứng tuyển và tệp CV (PDF/DOC/DOCX). Hồ sơ vào mục **Lead** với loại *Ứng tuyển*, CV tải về được từ trang chi tiết lead. Khi có vị trí tuyển dụng cụ thể, thêm khối mô tả vị trí vào trang này.
+Trang **Tuyển dụng** (`/vi/tuyen-dung`, `/en/careers`) dùng khối Form loại **Ứng tuyển (kèm CV)**: bắt buộc vị trí ứng tuyển và tệp CV (PDF/DOC/DOCX). Hồ sơ vào mục **Lead** với loại *Ứng tuyển*, CV tải về được từ trang chi tiết lead.
+
+Vị trí tuyển dụng (**Admin → Tuyển dụng**):
+- Mỗi vị trí có trang riêng `/vi/tuyen-dung/{slug}` và `/en/careers/{slug}`, có form ứng tuyển điền sẵn tên vị trí, và được khai báo dữ liệu có cấu trúc JobPosting (Google Jobs) cùng sitemap.
+- **Phụ đề** = bộ phận; **Tóm tắt** = mô tả ngắn trên thẻ; **Thông tin vị trí** (phân tách bằng dấu phẩy) = hình thức, địa điểm, kinh nghiệm, mức lương… Nếu có "Thực tập/Intern" hoặc "Bán thời gian/Part-time", loại hình trong JobPosting được đặt tương ứng; nếu có "Hồ Chí Minh" thì khai báo địa điểm TP.HCM.
+- **Mô tả công việc (Markdown)**: dùng các tiêu đề `##` (Mô tả công việc, Yêu cầu, Ưu tiên, Quyền lợi, Cách ứng tuyển).
+- Khi tuyển xong, chuyển vị trí về **Bản nháp** để gỡ khỏi website. Ngày đăng là ngày xuất bản; JobPosting có hạn 90 ngày, nên đăng lại (cập nhật ngày xuất bản) nếu vẫn tuyển.
+- Khối **Danh sách vị trí tuyển dụng (job-list)** hiển thị tất cả vị trí đang xuất bản.
 
 Dự án:
 - Đánh dấu **Demo** cho dự án minh họa. Dự án demo chỉ xem được qua **Xem trước** trong CMS. Website công khai và sitemap không hiển thị dự án demo.

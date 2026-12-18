@@ -2,7 +2,7 @@ import { createContext, lazy, Suspense, useContext, useEffect, useState, type Fo
 import { NavLink, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import {
-  LayoutDashboard, FileText, Package, Layers, Factory, FolderKanban, BookOpen, Newspaper, Tags, Image, Menu as MenuIcon,
+  LayoutDashboard, FileText, Package, Layers, Factory, FolderKanban, Briefcase, BookOpen, Newspaper, Tags, Image, Menu as MenuIcon,
   Inbox, ClipboardList, CalendarCheck, Users, ShieldCheck, Search, Languages, Settings, History, LogOut, ExternalLink, KeyRound, X,
 } from 'lucide-react'
 import { api, ApiError, resetCsrf } from '../lib/api'
@@ -151,6 +151,7 @@ const NAV: NavDef[] = [
   { to: '/admin/content/solution', icon: Layers, vi: 'Giải pháp', en: 'Solutions', perm: 'content.view', group: 'content' },
   { to: '/admin/content/industry', icon: Factory, vi: 'Ngành nghề', en: 'Industries', perm: 'content.view', group: 'content' },
   { to: '/admin/content/project', icon: FolderKanban, vi: 'Dự án', en: 'Projects', perm: 'content.view', group: 'content' },
+  { to: '/admin/content/job', icon: Briefcase, vi: 'Tuyển dụng', en: 'Job openings', perm: 'content.view', group: 'content' },
   { to: '/admin/content/knowledge', icon: BookOpen, vi: 'Bài viết kiến thức', en: 'Insights', perm: 'content.view', group: 'content' },
   { to: '/admin/content/news', icon: Newspaper, vi: 'Tin tức', en: 'News', perm: 'content.view', group: 'content' },
   { to: '/admin/categories', icon: Tags, vi: 'Danh mục & Tác giả', en: 'Categories & Authors', perm: 'content.view', group: 'content' },

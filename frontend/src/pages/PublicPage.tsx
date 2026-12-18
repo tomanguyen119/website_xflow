@@ -1,7 +1,7 @@
 import { useEffect, useMemo } from 'react'
 import { useLocation, useParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
-import { Calendar, Clock, Eye, AlertTriangle } from 'lucide-react'
+import { Calendar, Clock, Eye, AlertTriangle, ArrowLeft, Send, CheckCircle2 } from 'lucide-react'
 import { api, ApiError } from '../lib/api'
 import { useSite } from '../lib/site'
 import { useAlternates } from '../lib/alternates'
@@ -10,7 +10,8 @@ import { takeInitialPage } from '../lib/initialData'
 import { renderMarkdown } from '../lib/markdown'
 import { formatDate } from '../lib/utils'
 import type { Card, ResolvedPage } from '../lib/types'
-import { Sections, PageProvider, PostCard } from '../sections/Sections'
+import { Sections, PageProvider, PostCard, JobCard } from '../sections/Sections'
+import { LeadForm } from '../forms/LeadForm'
 import { Breadcrumbs } from '../components/Breadcrumbs'
 import { Container, SectionHeading, Spinner, Eyebrow, ButtonLink } from '../components/ui'
 import { Icon } from '../components/Icon'
@@ -89,6 +90,8 @@ function PageView({ page, preview }: { page: ResolvedPage; preview?: boolean }) 
         <PostLayout page={page} />
       ) : page.item.type === 'project' ? (
         <ProjectLayout page={page} />
+      ) : page.item.type === 'job' ? (
+        <JobLayout page={page} />
       ) : (
         <>
           <Sections sections={main} />
@@ -258,6 +261,87 @@ function ProjectLayout({ page }: { page: ResolvedPage }) {
         </Container>
       )}
       <RelatedProducts related={page.related} />
+    </>
+  )
+}
+
+/** A job opening: facts come from tags, the job description from the Markdown body. */
+function JobLayout({ page }: { page: ResolvedPage }) {
+  const { t, lang } = useSite()
+  const it = page.item
+  const html = useMemo(() => renderMarkdown(it.body), [it.body])
+  const anchor = lang === 'vi' ? 'ung-tuyen' : 'apply'
+  const listUrl = lang === 'vi' ? '/vi/tuyen-dung' : '/en/careers'
+  return (
+    <>
+      <header className="relative overflow-hidden bg-navy text-white">
+        <div className="pointer-events-none absolute inset-0 bg-hero-dark" aria-hidden="true" />
+        <Container className="relative py-14 md:py-20">
+          {it.subtitle && <Eyebrow onDark>{it.subtitle}</Eyebrow>}
+          <h1 className="max-w-3xl font-display text-3xl font-bold leading-tight md:text-5xl md:leading-[1.1]">{it.title}</h1>
+          {it.summary && <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/80">{it.summary}</p>}
+          {it.tags.length > 0 && (
+            <ul className="mt-6 flex flex-wrap gap-2">
+              {it.tags.map((tag) => (
+                <li key={tag} className="rounded-full bg-white/10 px-3 py-1.5 text-sm text-white ring-1 ring-white/20">
+                  {tag}
+                </li>
+              ))}
+            </ul>
+          )}
+          <div className="mt-8 flex flex-wrap gap-3">
+            <ButtonLink href={`#${anchor}`} style="primary">
+              <Send className="h-4 w-4" aria-hidden="true" /> {t('jobs.applyNow')}
+            </ButtonLink>
+            <ButtonLink href={listUrl} style="secondary" onDark>
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" /> {t('jobs.all')}
+            </ButtonLink>
+          </div>
+        </Container>
+      </header>
+      <Container className="grid gap-10 py-12 md:py-16 lg:grid-cols-[1fr_320px]">
+        <div className="prose-xf min-w-0" dangerouslySetInnerHTML={{ __html: html }} />
+        <aside className="lg:sticky lg:top-24 lg:self-start">
+          <div className="rounded-2xl bg-surface p-6 ring-1 ring-line">
+            <p className="font-display font-bold text-ink">{t('jobs.facts')}</p>
+            <ul className="mt-4 space-y-2.5 text-sm text-ink-soft">
+              {it.subtitle && (
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cobalt-500" aria-hidden="true" /> {it.subtitle}
+                </li>
+              )}
+              {it.tags.map((tag) => (
+                <li key={tag} className="flex items-start gap-2">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-cobalt-500" aria-hidden="true" /> {tag}
+                </li>
+              ))}
+            </ul>
+            <ButtonLink href={`#${anchor}`} style="primary" className="mt-6 w-full justify-center">
+              {t('jobs.applyNow')}
+            </ButtonLink>
+          </div>
+        </aside>
+      </Container>
+      <section id={anchor} className="scroll-mt-24 bg-surface py-16 md:py-20">
+        <Container className="max-w-3xl">
+          <SectionHeading title={`${t('jobs.applyFor')} ${it.title}`} subtitle={t('jobs.applyHint')} className="!mb-8" />
+          <div className="rounded-3xl bg-white p-6 shadow-lift ring-1 ring-line sm:p-8">
+            <LeadForm key={`${lang}-${it.id}`} formType="career" position={it.title} />
+          </div>
+        </Container>
+      </section>
+      {page.related.length > 0 && (
+        <section className="py-16 md:py-20">
+          <Container>
+            <SectionHeading title={t('jobs.other')} className="!mb-8" />
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {page.related.map((c) => (
+                <JobCard key={c.id} c={c} />
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
     </>
   )
 }

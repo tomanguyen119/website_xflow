@@ -15,6 +15,8 @@ public static class Routes
         [(ContentTypes.Industry, Langs.En)] = "industries",
         [(ContentTypes.Project, Langs.Vi)] = "du-an",
         [(ContentTypes.Project, Langs.En)] = "projects",
+        [(ContentTypes.Job, Langs.Vi)] = "tuyen-dung",
+        [(ContentTypes.Job, Langs.En)] = "careers",
         [("post:knowledge", Langs.Vi)] = "kien-thuc",
         [("post:knowledge", Langs.En)] = "insights",
         [("post:news", Langs.Vi)] = "tin-tuc",

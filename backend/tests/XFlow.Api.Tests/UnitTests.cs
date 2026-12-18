@@ -19,6 +19,8 @@ public class RoutesTests
     [InlineData("en", "post", "abc", "knowledge", "/en/insights/abc")]
     [InlineData("vi", "page", "", null, "/vi")]
     [InlineData("en", "page", "about", null, "/en/about")]
+    [InlineData("vi", "job", "ky-su-ai-llm", null, "/vi/tuyen-dung/ky-su-ai-llm")]
+    [InlineData("en", "job", "ai-engineer-llm", null, "/en/careers/ai-engineer-llm")]
     public void Build_creates_language_specific_urls(string lang, string type, string slug, string? kind, string expected) =>
         Assert.Equal(expected, Routes.Build(lang, type, slug, kind));
 
@@ -140,10 +142,56 @@ public class LeadValidationTests
     }
 }
 
+public class JobPostingTests
+{
+    private static ContentRow Row(string tags) => new()
+    {
+        Id = 1, Type = ContentTypes.Job, Lang = "en", Slug = "ai-engineer-llm", Title = "AI Engineer", Subtitle = "AI & Data",
+        Summary = "Bring AI <b>into</b> workflows.", Body = "## What you will do\n- Build **RAG**\n- Ship agents\n\nApply below.", Tags = tags,
+        PublishedAt = new DateTime(2026, 12, 18), UpdatedAt = new DateTime(2026, 12, 18),
+    };
+
+    [Fact]
+    public void JobPosting_has_required_google_fields_and_safe_html()
+    {
+        var j = PublicContentService.JobPosting(Row("Full-time, Ho Chi Minh City, 2+ years of experience"), "xFlow AI", "https://x/en/careers/ai-engineer-llm", "https://x");
+        Assert.Equal("JobPosting", j["@type"]);
+        Assert.Equal("AI Engineer", j["title"]);
+        Assert.Equal("2026-12-18", j["datePosted"]);
+        Assert.Equal("FULL_TIME", j["employmentType"]);
+        Assert.NotNull(j["jobLocation"]);
+        var html = (string)j["description"]!;
+        Assert.Contains("<h2>What you will do</h2><ul><li>Build <strong>RAG</strong></li><li>Ship agents</li></ul>", html);
+        Assert.Contains("&lt;b&gt;into&lt;/b&gt;", html); // source markup is encoded, never passed through
+    }
+
+    [Fact]
+    public void JobPosting_detects_internships_and_skips_unknown_location()
+    {
+        var j = PublicContentService.JobPosting(Row("Internship, Remote"), "xFlow AI", "https://x/a", "https://x");
+        Assert.Equal("INTERN", j["employmentType"]);
+        Assert.False(j.ContainsKey("jobLocation"));
+    }
+}
+
 public class SeedContentTests
 {
     private static readonly Regex Vietnamese = new("[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]", RegexOptions.IgnoreCase);
     private static readonly List<SeedItem> Items = Seeder.LoadContent();
+
+    [Fact]
+    public void Ten_job_openings_are_seeded_with_job_descriptions()
+    {
+        var jobs = Items.Where(i => i.Type == ContentTypes.Job).ToList();
+        Assert.Equal(10, jobs.Count);
+        Assert.All(jobs, j =>
+        {
+            Assert.Contains("## ", j.Vi!.Body);
+            Assert.Contains("## ", j.En!.Body);
+            Assert.False(string.IsNullOrWhiteSpace(j.Vi.Tags));
+            Assert.DoesNotMatch(Vietnamese, j.En.Title + j.En.Summary + j.En.Body + j.En.Tags + j.En.Subtitle);
+        });
+    }
 
     [Fact]
     public void Seed_content_loads_and_slugs_are_valid_and_unique()

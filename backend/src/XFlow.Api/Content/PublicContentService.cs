@@ -147,7 +147,7 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
         Routes.Build(r.Lang, r.Type, r.Slug, r.PostKind), r.PublishAt ?? r.PublishedAt,
         cats?.FirstOrDefault(c => c.Id == r.CategoryId), SplitTags(r.Tags));
 
-    private static List<string> SplitTags(string? tags) =>
+    public static List<string> SplitTags(string? tags) =>
         string.IsNullOrWhiteSpace(tags) ? [] : tags.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).ToList();
 
     public async Task<ContentDto> ToDtoAsync(ContentRow r)
@@ -216,6 +216,10 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
                 related = (await repo.GetVisibleByKeysAsync(lang, ContentTypes.Product, (row.RelatedKeys ?? "").Split(',')))
                     .Select(p => ToCard(p)).ToList();
                 break;
+            case ContentTypes.Job:
+                related = (await repo.ListVisibleAsync(lang, ContentTypes.Job, limit: 50))
+                    .Where(j => j.Id != row.Id).Take(3).Select(j => ToCard(j)).ToList();
+                break;
             case ContentTypes.Product:
                 related = (await repo.ListVisibleAsync(lang, ContentTypes.Industry, limit: 50))
                     .Where(i => (i.RelatedKeys ?? "").Split(',', StringSplitOptions.TrimEntries).Contains(row.Key))
@@ -239,6 +243,11 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
                 var items = await repo.ListVisibleAsync(lang, ContentTypes.Post, kind, catId, pageSize, (page - 1) * pageSize);
                 var total = paged ? await repo.CountVisibleAsync(lang, ContentTypes.Post, kind, catId) : items.Count;
                 collections[$"posts:{kind}"] = new PagedList(items.Select(i => ToCard(i, cats)).ToList(), total, page, pageSize);
+            }
+            else if (s.Type == "job-list")
+            {
+                var items = await repo.ListVisibleAsync(lang, ContentTypes.Job, limit: 50);
+                collections["jobs"] = new PagedList(items.Select(i => ToCard(i)).ToList(), items.Count, 1, 50);
             }
             else if (s.Type == "project-grid")
             {
@@ -274,6 +283,38 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
         if (index is not null) list.Add(new BreadcrumbDto(index.Title, $"/{lang}/{prefix}"));
         list.Add(new BreadcrumbDto(row.Title, url));
         return list;
+    }
+
+    /// <summary>
+    /// schema.org JobPosting for Google Jobs. Tags carry the job facts shown on the page
+    /// (employment type, city, experience…); the body (Markdown) is the full job description.
+    /// </summary>
+    public static Dictionary<string, object?> JobPosting(ContentRow row, string siteName, string canonical, string baseUrl)
+    {
+        var tags = SplitTags(row.Tags);
+        bool Has(params string[] words) => tags.Any(t => words.Any(w => t.Contains(w, StringComparison.OrdinalIgnoreCase)));
+        var employment = Has("thực tập", "intern") ? "INTERN" : Has("bán thời gian", "part-time") ? "PART_TIME" : "FULL_TIME";
+        var posted = row.PublishAt ?? row.PublishedAt ?? row.UpdatedAt;
+        var job = new Dictionary<string, object?>
+        {
+            ["@context"] = "https://schema.org", ["@type"] = "JobPosting",
+            ["title"] = row.Title,
+            ["description"] = SimpleMarkdown.ToHtml($"{row.Summary}\n\n{row.Body}"),
+            ["datePosted"] = posted.ToString("yyyy-MM-dd"),
+            ["validThrough"] = posted.AddDays(90).ToString("yyyy-MM-dd'T'23:59:59"),
+            ["employmentType"] = employment,
+            ["directApply"] = true,
+            ["url"] = canonical,
+            ["hiringOrganization"] = new Dictionary<string, string> { ["@type"] = "Organization", ["name"] = siteName, ["sameAs"] = baseUrl, ["logo"] = baseUrl + "/brand/xflow-ai-logo.png" },
+        };
+        if (!string.IsNullOrWhiteSpace(row.Subtitle)) job["occupationalCategory"] = row.Subtitle;
+        if (Has("Hồ Chí Minh", "Ho Chi Minh"))
+            job["jobLocation"] = new Dictionary<string, object>
+            {
+                ["@type"] = "Place",
+                ["address"] = new Dictionary<string, string> { ["@type"] = "PostalAddress", ["addressLocality"] = "Ho Chi Minh City", ["addressRegion"] = "Ho Chi Minh", ["addressCountry"] = "VN" },
+            };
+        return job;
     }
 
     private async Task<SeoDto> BuildSeoAsync(ContentRow row, ContentDto dto, string url, List<BreadcrumbDto> crumbs)
@@ -322,6 +363,8 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
                 ["author"] = dto.Author is null ? new Dictionary<string, string> { ["@type"] = "Organization", ["name"] = siteName } : new Dictionary<string, string> { ["@type"] = "Person", ["name"] = dto.Author.Name },
                 ["publisher"] = new Dictionary<string, object> { ["@type"] = "Organization", ["name"] = siteName, ["logo"] = new Dictionary<string, string> { ["@type"] = "ImageObject", ["url"] = BaseUrl + "/brand/xflow-ai-logo.png" } },
             });
+        if (row.Type == ContentTypes.Job)
+            jsonLd.Add(JobPosting(row, siteName, canonical, BaseUrl));
         if (row.Type == ContentTypes.Product)
             jsonLd.Add(new Dictionary<string, object>
             {

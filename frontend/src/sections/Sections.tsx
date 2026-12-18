@@ -767,6 +767,62 @@ function ProjectGrid({ s, tone }: SP) {
   )
 }
 
+/* ------------------------------ JOB LIST ------------------------------ */
+export function JobCard({ c }: { c: Card }) {
+  const { t } = useSite()
+  return (
+    <Link
+      to={c.url}
+      className="group flex h-full flex-col rounded-2xl bg-white p-6 shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift"
+    >
+      <div className="flex items-start gap-4">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-gradient text-white">
+          <Icon name={c.icon ?? 'briefcase'} className="h-5 w-5" />
+        </span>
+        <div className="min-w-0">
+          {c.subtitle && <p className="text-xs font-semibold uppercase tracking-wider text-cobalt-500">{c.subtitle}</p>}
+          <h3 className="mt-1 font-display text-lg font-bold leading-snug text-ink group-hover:text-cobalt">{c.title}</h3>
+        </div>
+      </div>
+      {c.summary && <p className="mt-4 line-clamp-3 flex-1 text-sm leading-relaxed text-ink-muted">{c.summary}</p>}
+      {c.tags.length > 0 && (
+        <ul className="mt-4 flex flex-wrap gap-1.5">
+          {c.tags.slice(0, 4).map((tag) => (
+            <li key={tag} className="rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink-soft ring-1 ring-line">
+              {tag}
+            </li>
+          ))}
+        </ul>
+      )}
+      <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt group-hover:text-cyan-700">
+        {t('jobs.view')}
+        <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden="true" />
+      </span>
+    </Link>
+  )
+}
+
+function JobList({ s, tone }: SP) {
+  const page = usePage()
+  const { t } = useSite()
+  const items = page?.collections['jobs']?.items ?? []
+  return (
+    <Shell s={s} tone={tone}>
+      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
+      {items.length ? (
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {items.map((c) => (
+            <JobCard key={c.id} c={c} />
+          ))}
+        </div>
+      ) : (
+        <p className="rounded-2xl border border-dashed border-cobalt-200 bg-white p-10 text-center text-ink-muted">{t('jobs.none')}</p>
+      )}
+      <Buttons buttons={s.buttons} className="mt-10 justify-center" />
+    </Shell>
+  )
+}
+
 /* ------------------------------ SHOWCASE ------------------------------ */
 function Showcase({ s, tone }: SP) {
   return (
@@ -953,6 +1009,7 @@ const renderers: Record<string, (p: SP) => JSX.Element | null> = {
   'solution-grid': SolutionGrid,
   'post-list': PostList,
   'project-grid': ProjectGrid,
+  'job-list': JobList,
   showcase: Showcase,
   'contact-info': ContactInfo,
   stats: Stats,

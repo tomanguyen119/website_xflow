@@ -23,6 +23,7 @@ export const SECTION_TYPES: Record<string, { vi: string; en: string; variants?: 
   'solution-grid': { vi: 'Lưới giải pháp', en: 'Solution grid' },
   'post-list': { vi: 'Danh sách bài viết', en: 'Post list', variants: ['', 'paged'], buttons: true },
   'project-grid': { vi: 'Lưới dự án', en: 'Project grid' },
+  'job-list': { vi: 'Danh sách vị trí tuyển dụng', en: 'Job openings list', buttons: true },
   showcase: { vi: 'Trình diễn giao diện minh họa', en: 'Illustration showcase', visual: true },
   'contact-info': { vi: 'Thông tin liên hệ (từ cấu hình)', en: 'Contact info (from settings)' },
   stats: { vi: 'Con số nổi bật', en: 'Key figures', items: true },
