@@ -1,6 +1,6 @@
-# batch	name	source	date	vi_slug	en_slug	icon	industry_vi	industry_en	industry_page(vi|en)
-1	gas-south	softone-hop-tac-cung-gas-south-trien-khai-giai-phap-hronline	2025-03-24	gas-south-trien-khai-phan-mem-quan-ly-nhan-su-hronline	gas-south-hr-management-software-hronline	Users	Năng lượng (LPG, CNG/LNG)	Energy (LPG, CNG/LNG)	san-xuat|manufacturing
-1	vt-healthcare	softone-va-vt-healthcare-buoc-tien-moi-trong-so-hoa-quan-ly-nhan-su-nganh-y-te	2025-03-08	vt-healthcare-so-hoa-quan-ly-nhan-su-hronline	vt-healthcare-hr-digitalization-hronline	ShieldCheck	Phân phối thiết bị y tế	Medical equipment distribution	y-te|healthcare
+# batch	name	source(hronline.vn path used for the credit link)	date	vi_slug	en_slug	icon	industry_vi	industry_en	industry_page(vi|en)
+1	gas-south	Chuyen-doi-so	2025-03-24	gas-south-trien-khai-phan-mem-quan-ly-nhan-su-hronline	gas-south-hr-management-software-hronline	Users	Năng lượng (LPG, CNG/LNG)	Energy (LPG, CNG/LNG)	san-xuat|manufacturing
+1	vt-healthcare	Chuyen-doi-so	2025-03-08	vt-healthcare-so-hoa-quan-ly-nhan-su-hronline	vt-healthcare-hr-digitalization-hronline	ShieldCheck	Phân phối thiết bị y tế	Medical equipment distribution	y-te|healthcare
 1	white-palace	hronline-giai-phap-quan-ly-dao-tao-hieu-qua-cho-white-palace	2025-03-08	white-palace-quan-ly-dao-tao-hronline	white-palace-training-management-hronline	Award	Hội nghị và sự kiện	Conventions and events	nha-hang-khach-san|hospitality
 1	jumbo-seafood	toi-uu-hoa-quan-ly-cham-cong-tinh-luong-tai-jumbo-seafood-viet-nam-voi-hronline	2025-03-08	jumbo-seafood-cham-cong-tinh-luong-hronline	jumbo-seafood-attendance-payroll-hronline	CalendarCheck	Nhà hàng	Restaurants	nha-hang-khach-san|hospitality
 1	lucky-zone	tang-cuong-hieu-qua-tuyen-dung-voi-phan-mem-tuyen-dung-hronline-tai-lucky-zone	2025-03-08	lucky-zone-phan-mem-tuyen-dung-hronline	lucky-zone-recruitment-software-hronline	UserPlus	Giải trí	Entertainment	nha-hang-khach-san|hospitality

@@ -14,9 +14,9 @@ Source text: `<scratchpad>/hronline/txt/<source>.md` (TITLE, DATE, `##` headings
 2. You MAY add general explanatory context that is not a factual claim about the client: why the challenge is common
    in that industry, how such a process typically works, what an HrOnline module does (see product list below),
    lessons/checklists for readers. Phrase it as general guidance, not as something the client did.
-3. Do not repeat marketing claims about HrOnline/SoftOne from the source (e.g. "hơn 2000 doanh nghiệp", "+5.000 khách hàng",
-   "hàng đầu", "tốt nhất"). Do not name SoftOne: HrOnline is an xFlow AI product, so where the source names
-   SoftOne as the provider or implementation partner, write xFlow AI instead. Each intro also states
+3. Do not repeat marketing claims about HrOnline from the source (e.g. "hơn 2000 doanh nghiệp", "+5.000 khách hàng",
+   "hàng đầu", "tốt nhất"). HrOnline is an xFlow AI product: wherever the source names another company as the
+   provider or implementation partner, write xFlow AI instead and never name that company. Each intro also states
    "HrOnline là giải pháp quản trị nhân sự của xFlow AI." / "HrOnline is xFlow AI's HR management solution." Do not claim the client still uses HrOnline today; for 2020 stories
    say "theo câu chuyện được chia sẻ năm 2020…" / "in a story shared in 2020…".
 4. Client superlatives ("hàng đầu", "top") about the client: soften to neutral wording ("một doanh nghiệp trong lĩnh vực…")

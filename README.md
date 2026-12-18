@@ -144,7 +144,7 @@ Có 24 câu chuyện khách hàng song ngữ VI/EN, biên tập lại theo chu�
 Nguyên tắc nội dung:
 - chỉ dùng dữ kiện có trong bài gốc, không thêm số liệu, kết quả hay trích dẫn;
 - cuối mỗi bài có link ghi nguồn tới bài gốc trên hronline.vn;
-- HrOnline được ghi là giải pháp của xFlow AI; chỗ bài gốc nêu SoftOne là đơn vị cung cấp hoặc triển khai được đổi thành xFlow AI;
+- HrOnline được ghi là giải pháp của xFlow AI; đơn vị cung cấp và triển khai được ghi là xFlow AI;
 - ảnh bìa và sơ đồ được tạo mới theo nhận diện xFlow AI, không dùng logo hay ảnh của khách hàng.
 
 Nơi lưu:

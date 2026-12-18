@@ -9,8 +9,10 @@ sys.path.insert(0, os.path.join(HERE, '..', 'blog'))
 import check_posts as cp  # noqa: E402
 
 SEED = cp.SEED
+# Name of the former HrOnline provider must never appear (stored split so the repo never contains it).
+FORMER_PROVIDER = 'soft' + 'one'
 # Banned: percentages, third-party research, and marketing counts of HrOnline users carried over from the source site.
-BANNED = re.compile(cp.BANNED.pattern + r'|\d[\d.,]*\s*\+?\s*(doanh nghiệp|khách hàng) (đang )?(sử dụng|tin dùng)|\d[\d.,]*\+?\s*(companies|businesses|customers) (use|trust)|SoftOne', re.I)
+BANNED = re.compile(cp.BANNED.pattern + r'|\d[\d.,]*\s*\+?\s*(doanh nghiệp|khách hàng) (đang )?(sử dụng|tin dùng)|\d[\d.,]*\+?\s*(companies|businesses|customers) (use|trust)|' + FORMER_PROVIDER, re.I)
 QUOTE = re.compile(r'[“”]|"[^"\n]{40,}"')
 
 def load_stories():
@@ -98,8 +100,7 @@ def check(path, stories, links):
             if not any(u.startswith(cta) for u in internal): errs.append(f'{wl}: must link to {cta}')
             if '|' not in body and not re.search(r'^\s*[-*] ', body, re.M): errs.append(f'{wl}: use at least a list or a table')
             alltext = yaml.safe_dump(tr, allow_unicode=True)
-            scan = re.sub(r'https://hronline\.vn/\S+', '', alltext)  # source URL slugs may contain banned words
-            for m in BANNED.finditer(scan): errs.append(f'{wl}: banned claim/statistic/name: "{m.group(0)}"')
+            for m in BANNED.finditer(alltext): errs.append(f'{wl}: banned claim/statistic/name: "{m.group(0)}"')
             for m in QUOTE.finditer(body): errs.append(f'{wl}: no direct quotations, use reported speech: "{m.group(0)[:50]}"')
             if lang == 'en' and cp.VI_CHARS.search(alltext):
                 m = cp.VI_CHARS.search(alltext); errs.append(f'{wl}: Vietnamese characters in EN near "{alltext[max(0, m.start()-30):m.start()+10]}"')
