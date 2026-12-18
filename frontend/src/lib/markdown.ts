@@ -11,6 +11,10 @@ DOMPurify.addHook('afterSanitizeAttributes', (node) => {
       node.setAttribute('rel', 'noopener noreferrer')
     }
   }
+  if (node.tagName === 'IMG') {
+    node.setAttribute('loading', 'lazy')
+    node.setAttribute('decoding', 'async')
+  }
 })
 
 /** Render CMS markdown to sanitized HTML (XSS-safe). */

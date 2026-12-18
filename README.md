@@ -114,7 +114,30 @@ Bộ E2E kiểm tra:
 - RBAC, CSRF, xử lý lead, upload ảnh sang WebP;
 - hiển thị trên mobile.
 
-## 5. Tài liệu khác
+## 5. Bài viết kiến thức (blog)
+
+Có 56 bài song ngữ VI/EN. Trong đó có 50 bài chuẩn SEO, mỗi bài gồm:
+- seoTitle, meta description;
+- cấu trúc H2/H3, bảng, FAQ (sinh structured data FAQPage);
+- link nội bộ;
+- ảnh bìa và sơ đồ minh họa riêng cho từng ngôn ngữ.
+
+Nơi lưu:
+- nội dung: `backend/src/XFlow.Api/Seed/content/08-blog-*.yaml`;
+- ảnh WebP: `frontend/public/images/blog/`.
+
+Bài được nạp vào SQL khi API khởi động. Bảng `SeedHistory` ghi lại các mục đã nạp, nên:
+- bài mới được thêm vào database đang chạy;
+- bài đã chỉnh sửa hoặc xóa trong CMS không bị ghi đè.
+
+```bash
+python3 backend/tools/blog/check_posts.py   # kiểm tra SEO, link nội bộ, ảnh, không có số liệu tự tạo, EN không lẫn tiếng Việt
+cd frontend && npm run blog-images           # sinh lại ảnh bìa và sơ đồ từ trường figure trong YAML
+```
+
+Quy tắc viết bài nằm trong `backend/tools/blog/WRITING_BRIEF.md`.
+
+## 6. Tài liệu khác
 
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): Docker, Nginx, IIS, cập nhật phiên bản.
 - [docs/SECURITY.md](docs/SECURITY.md): các biện pháp bảo mật, sao lưu và khôi phục.

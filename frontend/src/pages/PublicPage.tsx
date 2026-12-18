@@ -179,7 +179,7 @@ function PostLayout({ page }: { page: ResolvedPage }) {
         </header>
         {it.coverImage && (
           <Container className="-mb-4 pt-10">
-            <img src={it.coverImage} alt="" className="mx-auto aspect-[16/8] w-full max-w-4xl rounded-3xl object-cover shadow-lift" />
+            <img src={it.coverImage} alt={it.title} width={1200} height={630} {...({ fetchpriority: 'high' } as object)} className="mx-auto aspect-[1200/630] w-full max-w-4xl rounded-3xl object-cover shadow-lift" />
           </Container>
         )}
         <Container className="py-12 md:py-16">

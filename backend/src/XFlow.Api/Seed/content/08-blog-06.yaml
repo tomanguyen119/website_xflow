@@ -1,0 +1,1306 @@
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-inventory-management
+  category: real-estate-technology
+  date: "2026-09-10"
+  sort: 125
+  cover: /images/blog/real-estate-inventory-management.webp
+  coverIcon: Boxes
+  vi:
+    slug: quan-ly-gio-hang-bat-dong-san
+    title: "Quản lý giỏ hàng bất động sản: trạng thái căn, giữ chỗ và phân bổ minh bạch"
+    seoTitle: "Quản lý giỏ hàng bất động sản: trạng thái và giữ chỗ"
+    seoDescription: "Hướng dẫn quản lý giỏ hàng bất động sản: chuẩn hóa trạng thái căn, quy tắc giữ chỗ, phân bổ cho đại lý và kiểm soát trùng bán theo thời gian thực."
+    summary: "Giỏ hàng là tài sản quý nhất của một dự án. Bài viết đưa ra vòng đời trạng thái căn, quy tắc giữ chỗ, cách phân bổ cho sàn và các lỗi thường gặp khi quản lý bằng bảng tính."
+    tags: "Bất động sản, Giỏ hàng, Giữ chỗ, Phân bổ đại lý, LandBase"
+    figure:
+      type: steps
+      title: "Vòng đời trạng thái một căn trong giỏ hàng bất động sản"
+      alt: "Sơ đồ các bước quản lý giỏ hàng bất động sản: chưa mở bán, mở bán, giữ chỗ, đặt cọc, ký hợp đồng và bàn giao"
+      caption: "Mỗi lần chuyển trạng thái cần có điều kiện, người thực hiện và thời hạn rõ ràng để tránh trùng bán."
+      items:
+        - { title: "Chưa mở bán", text: "Căn đã có trong danh mục nhưng chủ đầu tư chưa công bố bán" }
+        - { title: "Mở bán", text: "Căn được công bố, gắn bảng giá và phân bổ cho kênh bán" }
+        - { title: "Giữ chỗ", text: "Căn bị khóa tạm thời cho một khách trong thời hạn xác định" }
+        - { title: "Đặt cọc", text: "Khách nộp tiền cọc, căn chuyển sang trạng thái đã có chủ" }
+        - { title: "Ký hợp đồng", text: "Hợp đồng mua bán được ký, sinh lịch thanh toán tự động" }
+        - { title: "Bàn giao", text: "Căn hoàn tất nghĩa vụ và được chuyển sang vận hành" }
+    body: |
+      Quản lý giỏ hàng bất động sản là công việc tưởng đơn giản nhưng lại quyết định trực tiếp đến doanh thu, uy tín và trải nghiệm khách hàng của một dự án. Chỉ cần một căn hộ được hai sàn cùng chốt cho hai khách, chủ đầu tư sẽ phải xử lý khiếu nại, đền bù hoặc mất khách. Với dự án có hàng trăm đến hàng nghìn sản phẩm, được bán đồng thời qua phòng kinh doanh nội bộ và nhiều đại lý, giỏ hàng phải được quản lý như một hệ thống giao dịch theo thời gian thực chứ không thể chỉ là một file bảng tính chia sẻ.
+
+      Bài viết này trình bày cách chuẩn hóa trạng thái căn, thiết kế quy tắc giữ chỗ, phân bổ giỏ hàng cho kênh phân phối và những chỉ số ban điều hành nên theo dõi mỗi ngày.
+
+      ![Sơ đồ các bước quản lý giỏ hàng bất động sản: chưa mở bán, mở bán, giữ chỗ, đặt cọc, ký hợp đồng và bàn giao](/images/blog/real-estate-inventory-management-vi.webp)
+
+      ## Giỏ hàng bất động sản là gì và vì sao khó quản lý?
+
+      Giỏ hàng là danh sách toàn bộ sản phẩm của dự án (căn hộ, nhà phố, biệt thự, shophouse, lô đất) kèm theo thông tin định danh, diện tích, hướng, tầng, giá niêm yết và trạng thái bán hàng. Điểm khó nằm ở chỗ giỏ hàng luôn thay đổi: giá điều chỉnh theo đợt, căn được rút về hoặc bổ sung, khách giữ chỗ rồi hủy, đại lý được phân bổ thêm hoặc bị thu hồi quỹ căn.
+
+      Những vấn đề thường gặp khi giỏ hàng nằm trên bảng tính hoặc nhóm chat:
+
+      - Trùng bán: hai nhân viên cùng báo khách một căn vì thông tin chưa được cập nhật kịp.
+      - Giữ chỗ "treo": căn bị khóa nhiều ngày mà không có tiền cọc, làm mất cơ hội bán cho khách khác.
+      - Nhiều phiên bản giá: đại lý dùng bảng giá cũ, dẫn đến tranh chấp khi lên hợp đồng.
+      - Không truy vết được: không biết ai đã đổi trạng thái căn, lúc nào và vì lý do gì.
+      - Báo cáo chậm: ban lãnh đạo chỉ thấy tỷ lệ hấp thụ của ngày hôm trước, không thấy tình hình đang diễn ra.
+
+      ## Chuẩn hóa trạng thái căn: nền móng của giỏ hàng
+
+      Bước đầu tiên là thống nhất một bộ trạng thái duy nhất cho toàn dự án và mọi kênh bán. Mỗi trạng thái phải có định nghĩa rõ, điều kiện để vào và ra, cùng người có quyền chuyển trạng thái.
+
+      | Trạng thái | Ý nghĩa | Ai được chuyển | Điều kiện ra khỏi trạng thái |
+      |---|---|---|---|
+      | Chưa mở bán | Căn chưa công bố cho thị trường | Ban kinh doanh chủ đầu tư | Có quyết định mở bán và bảng giá |
+      | Mở bán | Căn sẵn sàng để chào khách | Hệ thống theo đợt mở bán | Có yêu cầu giữ chỗ hợp lệ |
+      | Giữ chỗ | Căn bị khóa tạm cho một khách | Nhân viên kinh doanh, đại lý được phân bổ | Nộp cọc hoặc hết hạn giữ chỗ |
+      | Đặt cọc | Khách đã nộp tiền cọc | Kế toán xác nhận tiền về | Ký hợp đồng hoặc hủy cọc theo chính sách |
+      | Đã ký hợp đồng | Giao dịch chính thức | Bộ phận hợp đồng | Thanh lý hoặc chuyển nhượng |
+      | Khóa nội bộ | Căn giữ lại vì lý do chiến lược | Ban điều hành | Có quyết định mở khóa |
+
+      Nguyên tắc quan trọng: trạng thái chỉ được chuyển theo luồng đã định nghĩa. Một căn đang "Giữ chỗ" không thể nhảy thẳng về "Mở bán" nếu không có thao tác hủy được ghi nhận kèm lý do. Lịch sử chuyển trạng thái phải được lưu đầy đủ để phục vụ đối soát khi có tranh chấp.
+
+      ## Thiết kế quy tắc giữ chỗ hợp lý
+
+      Giữ chỗ là thời điểm dễ phát sinh xung đột nhất. Một quy tắc tốt cần trả lời được các câu hỏi sau:
+
+      1. **Thời hạn giữ chỗ là bao lâu?** Thời hạn quá ngắn khiến khách không kịp chuẩn bị tài chính, quá dài thì giỏ hàng bị "đóng băng". Có thể đặt thời hạn khác nhau cho từng giai đoạn bán hàng.
+      2. **Mỗi nhân viên hoặc đại lý được giữ tối đa bao nhiêu căn cùng lúc?** Giới hạn này ngăn tình trạng một sàn "ôm" căn đẹp để đàm phán.
+      3. **Có yêu cầu tiền giữ chỗ hay không?** Nếu có, hệ thống cần ghi nhận và đối soát khoản tiền này với kế toán.
+      4. **Hàng chờ xử lý thế nào?** Khi căn đang được giữ, khách thứ hai có thể đăng ký hàng chờ; nếu giữ chỗ hết hạn, căn tự động chuyển cho người kế tiếp thay vì trả về tự do.
+      5. **Hết hạn thì ai được thông báo?** Hệ thống nên nhắc trước khi hết hạn và tự động giải phóng căn khi quá hạn.
+
+      Điểm mấu chốt là các quy tắc này phải được thực thi bởi hệ thống, không phụ thuộc vào việc một người điều phối nhớ để mở khóa thủ công.
+
+      ## Phân bổ giỏ hàng cho sàn và đại lý
+
+      Với dự án bán qua nhiều kênh, chủ đầu tư thường chọn một trong ba mô hình phân bổ:
+
+      - **Giỏ hàng chung:** mọi kênh nhìn thấy toàn bộ căn đang mở bán, ai giữ chỗ trước được trước. Phù hợp khi muốn tốc độ, nhưng dễ cạnh tranh gay gắt giữa các sàn.
+      - **Giỏ hàng riêng theo đại lý:** mỗi đại lý được giao một quỹ căn cố định trong một khoảng thời gian. Dễ kiểm soát trách nhiệm, nhưng có thể làm căn bị "chết" ở đại lý bán chậm.
+      - **Mô hình lai:** mỗi đại lý có quỹ căn riêng trong thời gian đầu, sau đó căn chưa bán được thu hồi về giỏ chung.
+
+      Dù chọn mô hình nào, hệ thống cần hỗ trợ thu hồi và tái phân bổ nhanh, ghi lại lịch sử phân bổ và hiển thị cho mỗi đại lý đúng phần giỏ hàng họ được phép thấy. Việc quản lý mạng lưới phân phối chi tiết hơn được phân tích trong bài [quản lý sàn và đại lý phân phối bất động sản](/vi/kien-thuc/quan-ly-san-dai-ly-phan-phoi).
+
+      ## Gắn giỏ hàng với bảng giá và chính sách bán hàng
+
+      Mỗi căn trong giỏ hàng cần được liên kết với bảng giá hiện hành và các chính sách áp dụng: chiết khấu thanh toán nhanh, ưu đãi theo đợt, hỗ trợ lãi suất hoặc quà tặng. Khi nhân viên tạo phiếu tính giá cho khách, hệ thống tự lấy giá và chính sách hợp lệ tại thời điểm đó thay vì để nhân viên tự tra bảng.
+
+      Khi bảng giá thay đổi, các căn đang giữ chỗ hoặc đặt cọc cần được xử lý theo quy tắc rõ ràng: giữ giá cũ đến hết thời hạn hay áp giá mới. Chủ đề này được trình bày kỹ trong bài [quản lý chính sách bán hàng và chiết khấu dự án](/vi/kien-thuc/quan-ly-chinh-sach-ban-hang-bat-dong-san).
+
+      ## Chỉ số giỏ hàng ban điều hành nên theo dõi
+
+      Một bảng điều khiển giỏ hàng tốt giúp lãnh đạo ra quyết định điều chỉnh giá hoặc chính sách kịp thời. Các chỉ số nên có:
+
+      | Chỉ số | Câu hỏi được trả lời |
+      |---|---|
+      | Số căn theo trạng thái | Giỏ hàng còn bao nhiêu căn có thể bán ngay? |
+      | Tốc độ hấp thụ theo tuần | Dự án đang bán nhanh hay chậm so với kế hoạch? |
+      | Tỷ lệ giữ chỗ chuyển thành cọc | Khách giữ chỗ có thực sự mua hay chỉ "xí chỗ"? |
+      | Căn tồn theo loại, tầng, hướng | Sản phẩm nào cần điều chỉnh giá hoặc chính sách? |
+      | Hiệu quả theo đại lý | Kênh nào đang chuyển đổi tốt quỹ căn được giao? |
+
+      Lưu ý rằng các con số này chỉ đáng tin khi trạng thái căn được cập nhật ngay tại thời điểm giao dịch, không phải nhập lại vào cuối ngày.
+
+      ## Những sai lầm phổ biến khi số hóa giỏ hàng
+
+      - **Số hóa nguyên trạng file Excel:** đưa bảng tính lên hệ thống nhưng không định nghĩa luồng trạng thái thì vẫn trùng bán như cũ.
+      - **Phân quyền quá rộng:** cho phép nhiều người sửa trạng thái thủ công mà không cần lý do.
+      - **Tách rời giỏ hàng và kế toán:** trạng thái "Đặt cọc" được bật khi tiền chưa thực sự về tài khoản.
+      - **Bỏ qua trải nghiệm đại lý:** nếu đại lý không có ứng dụng tra cứu nhanh, họ sẽ quay lại hỏi qua điện thoại và dữ liệu lại phân mảnh.
+      - **Không lưu lịch sử:** khi xảy ra tranh chấp, không có bằng chứng ai giữ chỗ trước.
+
+      Một nền tảng chuyên ngành như [LandBase](/vi/san-pham/landbase) được thiết kế để kết nối giỏ hàng, giữ chỗ, đặt cọc, hợp đồng, thanh toán và hoa hồng trên cùng một luồng dữ liệu, giúp các bộ phận làm việc trên một nguồn sự thật duy nhất. Bạn có thể tham khảo thêm các bài toán đặc thù của ngành tại trang [giải pháp cho ngành bất động sản](/vi/nganh-nghe/bat-dong-san).
+
+      ## Câu hỏi thường gặp
+
+      ### Dự án nhỏ có cần phần mềm quản lý giỏ hàng không?
+
+      Nếu dự án chỉ có vài chục căn và bán qua một đội nội bộ, bảng tính có kiểm soát chặt vẫn có thể dùng được. Khi bắt đầu bán qua nhiều đại lý hoặc nhiều dự án cùng lúc, rủi ro trùng bán tăng nhanh và một hệ thống thời gian thực trở nên cần thiết.
+
+      ### Thời hạn giữ chỗ nên đặt bao lâu?
+
+      Không có con số chuẩn. Doanh nghiệp nên dựa vào hành vi khách hàng của chính dự án, phân khúc sản phẩm và giai đoạn bán hàng, sau đó điều chỉnh dựa trên tỷ lệ giữ chỗ chuyển thành cọc.
+
+      ### Làm sao để đại lý tuân thủ quy tắc giữ chỗ?
+
+      Hãy để hệ thống thực thi quy tắc: tự động giải phóng căn khi hết hạn, giới hạn số căn giữ đồng thời và công khai lịch sử thao tác. Khi quy tắc được áp dụng nhất quán cho mọi kênh, đại lý cũng dễ chấp nhận hơn.
+
+      ### Giỏ hàng có cần kết nối với kế toán không?
+
+      Có. Trạng thái đặt cọc và ký hợp đồng chỉ nên được xác nhận khi kế toán ghi nhận tiền về, để tránh tình trạng căn bị khóa trong khi giao dịch chưa thực sự diễn ra.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc liệt kê toàn bộ trạng thái căn đang dùng trong thực tế, người được phép thay đổi từng trạng thái và các tình huống tranh chấp từng xảy ra. Danh sách này là đầu vào tốt để thiết kế quy trình giỏ hàng trên hệ thống. Nếu cần trao đổi cụ thể với đội ngũ xFlow AI, bạn có thể [đăng ký tư vấn giải pháp LandBase](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-inventory-management
+    title: "Real estate inventory management: unit status, reservations and fair allocation"
+    seoTitle: "Real estate inventory management: status and holds"
+    seoDescription: "A practical guide to real estate inventory management: standard unit statuses, reservation rules, agency allocation and real-time control of double selling."
+    summary: "Unit inventory is a project's most valuable asset. This guide covers the unit status lifecycle, reservation rules, agency allocation models and the mistakes of spreadsheet-based tracking."
+    tags: "Real estate, Inventory, Reservations, Agency allocation, LandBase"
+    figure:
+      type: steps
+      title: "The status lifecycle of a unit in real estate inventory"
+      alt: "Diagram of real estate inventory management steps: not released, on sale, reserved, deposit paid, contract signed and handed over"
+      caption: "Every status change needs clear conditions, an owner and a deadline to prevent the same unit being sold twice."
+      items:
+        - { title: "Not released", text: "The unit exists in the catalog but has not been launched for sale" }
+        - { title: "On sale", text: "The unit is launched, priced and allocated to sales channels" }
+        - { title: "Reserved", text: "The unit is temporarily held for one buyer for a fixed period" }
+        - { title: "Deposit paid", text: "The buyer pays a deposit and the unit is effectively taken" }
+        - { title: "Contract signed", text: "The sale contract is signed and a payment schedule is created" }
+        - { title: "Handed over", text: "Obligations are complete and the unit moves into operations" }
+    body: |
+      Real estate inventory management sounds simple, yet it directly shapes a project's revenue, reputation and buyer experience. If two agencies close the same apartment with two different buyers, the developer faces complaints, compensation or a lost customer. For projects with hundreds or thousands of units sold at the same time by an in-house team and several agencies, inventory must be managed as a real-time transaction system, not as a shared spreadsheet.
+
+      This guide explains how to standardize unit statuses, design reservation rules, allocate inventory across channels and choose the metrics leadership should watch every day.
+
+      ![Diagram of real estate inventory management steps: not released, on sale, reserved, deposit paid, contract signed and handed over](/images/blog/real-estate-inventory-management-en.webp)
+
+      ## What is unit inventory and why is it hard to manage?
+
+      Inventory is the full list of a project's products (apartments, townhouses, villas, shophouses or land plots) with their identifiers, area, orientation, floor, list price and sales status. The difficulty is that it never stands still: prices change by phase, units are withdrawn or added, buyers reserve and cancel, and agencies receive or lose allocations.
+
+      Typical problems when inventory lives in spreadsheets or chat groups:
+
+      - Double selling, because two salespeople quote the same unit before the sheet is updated.
+      - Zombie reservations that lock a unit for days without a deposit.
+      - Several price versions in circulation, leading to disputes at contract stage.
+      - No audit trail of who changed a status, when and why.
+      - Slow reporting, so leadership only sees yesterday's absorption.
+
+      ## Standardize unit statuses first
+
+      Agree on a single set of statuses for the whole project and every channel. Each status needs a definition, entry and exit conditions, and a clear owner.
+
+      | Status | Meaning | Who can change it | Exit condition |
+      |---|---|---|---|
+      | Not released | Not yet launched to the market | Developer sales management | Launch decision and price list |
+      | On sale | Available to offer to buyers | System, by launch phase | Valid reservation request |
+      | Reserved | Temporarily held for one buyer | Allocated salesperson or agency | Deposit paid or hold expires |
+      | Deposit paid | Buyer has paid the deposit | Finance confirms receipt | Contract signed or cancelled per policy |
+      | Contract signed | Formal transaction | Contracts team | Termination or transfer |
+      | Internal hold | Kept back for strategic reasons | Executive team | Release decision |
+
+      Statuses should only move along defined paths. A reserved unit cannot jump back to "on sale" without a recorded cancellation and reason, and the full history must be kept for dispute resolution.
+
+      ## Design sensible reservation rules
+
+      Reservations are where most conflicts start. A good rule set answers these questions:
+
+      1. **How long does a hold last?** Too short and buyers cannot arrange finance; too long and inventory freezes. Many developers use shorter holds on launch day and longer ones in slower phases.
+      2. **How many units can one salesperson or agency hold at once?** A cap stops an agency from sitting on the best units.
+      3. **Is a reservation fee required?** If so, it must be recorded and reconciled with finance.
+      4. **How does the waiting list work?** A second buyer can queue for a held unit and receive it automatically when the hold expires.
+      5. **Who is notified at expiry?** The system should remind before expiry and release the unit automatically afterwards.
+
+      The key is that the system enforces these rules, rather than relying on a coordinator to remember to unlock units manually.
+
+      ## Allocate inventory to agencies
+
+      When selling through several channels, developers typically choose one of three models:
+
+      - **Shared pool:** every channel sees all available units and the first valid hold wins. Fast, but competition between agencies can become intense.
+      - **Dedicated allocation:** each agency receives a fixed set of units for a period. Accountability is clear, but units can stall with a slow agency.
+      - **Hybrid:** agencies start with dedicated allocations, and unsold units return to the shared pool after a set time.
+
+      Whichever model you use, the system must support quick recall and reallocation, keep allocation history and show each agency only the units it is allowed to see. For more on running channels, see [managing real estate agencies and distribution networks](/en/insights/real-estate-agency-network-management).
+
+      ## Link inventory to price lists and sales policies
+
+      Each unit should be linked to the current price list and applicable policies: early payment discounts, phase promotions, interest support or gifts. When a salesperson prepares a quote, the system pulls the valid price and policy at that moment. When prices change, reserved and deposited units need a clear rule: keep the old price until the hold ends or apply the new one. This is covered in [managing sales policies and discounts for property projects](/en/insights/real-estate-sales-policy-management).
+
+      ## Inventory metrics leadership should track
+
+      | Metric | Question it answers |
+      |---|---|
+      | Units by status | How many units can we sell right now? |
+      | Weekly absorption | Are we selling faster or slower than plan? |
+      | Hold-to-deposit conversion | Do reservations turn into real purchases? |
+      | Remaining units by type, floor, view | Which products need a price or policy change? |
+      | Performance by agency | Which channels convert their allocation well? |
+
+      These numbers are only reliable when statuses are updated at the moment of each transaction, not re-keyed at the end of the day.
+
+      ## Common mistakes when digitizing inventory
+
+      - Uploading the spreadsheet as-is without defining status flows.
+      - Allowing many people to edit statuses manually without a reason.
+      - Separating inventory from finance, so "deposit paid" is set before the money arrives.
+      - Ignoring the agency experience, which pushes agents back to phone calls and fragmented data.
+      - Keeping no history, leaving no evidence of who reserved first.
+
+      A specialized platform such as [LandBase](/en/products/landbase) connects inventory, reservations, deposits, contracts, payments and commissions in one data flow, so every team works from a single source of truth. You can also explore the wider challenges on our [real estate industry page](/en/industries/real-estate).
+
+      ## Frequently asked questions
+
+      ### Does a small project need inventory software?
+
+      A project with a few dozen units sold by one in-house team can manage with a well-controlled spreadsheet. Once you sell through several agencies or run several projects at once, the risk of double selling rises quickly and a real-time system becomes necessary.
+
+      ### How long should a reservation last?
+
+      There is no universal answer. Base it on your buyers' behavior, product segment and sales phase, then adjust using your hold-to-deposit conversion.
+
+      ### How do we get agencies to follow reservation rules?
+
+      Let the system enforce them: automatic release at expiry, caps on concurrent holds and a visible action history. Rules applied consistently to every channel are easier for agencies to accept.
+
+      ### Should inventory be connected to accounting?
+
+      Yes. Deposit and contract statuses should only be confirmed once finance records the payment, so units are not locked by transactions that have not really happened.
+
+      ## Next steps
+
+      Start by listing every unit status you use in practice, who may change each one and the disputes you have faced. That list is strong input for designing your inventory process in a system. To discuss your project with the xFlow AI team, [book a LandBase consultation](/en/consultation?product=landbase).
+
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-agency-network-management
+  category: real-estate-technology
+  date: "2026-09-14"
+  sort: 126
+  cover: /images/blog/real-estate-agency-network-management.webp
+  coverIcon: Handshake
+  vi:
+    slug: quan-ly-san-dai-ly-phan-phoi
+    title: "Quản lý sàn và đại lý phân phối bất động sản: từ tuyển chọn đến đối soát hoa hồng"
+    seoTitle: "Quản lý sàn, đại lý phân phối bất động sản hiệu quả"
+    seoDescription: "Cách chủ đầu tư quản lý sàn và đại lý phân phối bất động sản: tiêu chí chọn đối tác, phân quyền giỏ hàng, chống tranh khách và đối soát hoa hồng minh bạch."
+    summary: "Một mạng lưới đại lý mạnh giúp dự án bán nhanh, nhưng chỉ khi chủ đầu tư kiểm soát được giỏ hàng, khách hàng và hoa hồng. Bài viết đưa ra chu trình quản lý sàn khép kín."
+    tags: "Bất động sản, Đại lý phân phối, Quản lý sàn, Hoa hồng, LandBase"
+    figure:
+      type: cycle
+      title: "Chu trình quản lý sàn và đại lý phân phối bất động sản"
+      alt: "Sơ đồ vòng lặp quản lý sàn và đại lý phân phối bất động sản: tuyển chọn, phân bổ giỏ hàng, theo dõi giao dịch, đối soát hoa hồng, đánh giá"
+      caption: "Kết quả đánh giá mỗi đợt bán quay lại quyết định tuyển chọn và mức phân bổ của đợt tiếp theo."
+      items:
+        - { title: "Tuyển chọn và ký kết", text: "Đánh giá năng lực sàn, ký hợp đồng phân phối với điều khoản rõ ràng" }
+        - { title: "Phân bổ giỏ hàng", text: "Giao quỹ căn, chính sách và chỉ tiêu theo từng đợt mở bán" }
+        - { title: "Theo dõi giao dịch", text: "Ghi nhận khách, giữ chỗ, đặt cọc và hợp đồng do sàn mang về" }
+        - { title: "Đối soát hoa hồng", text: "Tính hoa hồng theo điều kiện, đối chiếu và thanh toán đúng hạn" }
+        - { title: "Đánh giá hiệu quả", text: "So sánh tốc độ bán, tỷ lệ chuyển đổi và tuân thủ của từng sàn" }
+    body: |
+      Quản lý sàn và đại lý phân phối bất động sản là bài toán mà hầu hết chủ đầu tư đều gặp khi dự án bước vào giai đoạn mở bán. Đại lý mang lại lực lượng bán hàng lớn, tệp khách hàng sẵn có và khả năng phủ thị trường nhanh. Đổi lại, chủ đầu tư phải xử lý hàng loạt câu hỏi: sàn nào được bán căn nào, khách thuộc về ai khi hai sàn cùng giới thiệu, hoa hồng tính theo điều kiện gì và trả khi nào. Nếu các câu hỏi này được giải quyết bằng email, nhóm chat và bảng tính rời rạc, mâu thuẫn giữa chủ đầu tư và đối tác gần như là điều khó tránh.
+
+      Bài viết đề xuất một chu trình quản lý mạng lưới phân phối khép kín, kèm bảng phân vai, tiêu chí đánh giá và những lỗi thường gặp.
+
+      ![Sơ đồ vòng lặp quản lý sàn và đại lý phân phối bất động sản: tuyển chọn, phân bổ giỏ hàng, theo dõi giao dịch, đối soát hoa hồng, đánh giá](/images/blog/real-estate-agency-network-management-vi.webp)
+
+      ## Các mô hình phân phối phổ biến
+
+      Trước khi bàn về công cụ, chủ đầu tư cần xác định rõ cấu trúc kênh bán của mình:
+
+      - **Tổng đại lý (F1):** một hoặc vài đơn vị nhận quyền phân phối chính, có thể tự phát triển mạng lưới sàn cấp dưới.
+      - **Đại lý cấp 2 (F2):** các sàn nhỏ hơn bán thông qua tổng đại lý hoặc trực tiếp với chủ đầu tư theo chính sách chung.
+      - **Phòng kinh doanh nội bộ:** đội bán hàng thuộc chủ đầu tư, thường giữ một phần giỏ hàng chiến lược.
+      - **Cộng tác viên và môi giới tự do:** nguồn khách bổ sung, cần quy tắc ghi nhận và chi trả riêng.
+
+      Mỗi cấp có quyền hạn, mức phí và nghĩa vụ báo cáo khác nhau. Hệ thống quản lý phải mô tả được cấu trúc cây này để biết giao dịch nào thuộc nhánh nào và hoa hồng được chia ra sao.
+
+      ## Bước 1: Tuyển chọn và ký kết với tiêu chí rõ ràng
+
+      Việc chọn đại lý không nên chỉ dựa vào quan hệ hay quy mô quảng cáo. Một bộ tiêu chí cơ bản có thể gồm:
+
+      | Tiêu chí | Câu hỏi đánh giá |
+      |---|---|
+      | Năng lực bán hàng | Sàn có bao nhiêu nhân viên kinh doanh thực sự hoạt động trong phân khúc này? |
+      | Kinh nghiệm phân khúc | Sàn đã từng bán sản phẩm tương tự về giá và đối tượng khách chưa? |
+      | Pháp lý | Sàn có đầy đủ điều kiện kinh doanh dịch vụ môi giới theo quy định hiện hành không? |
+      | Tuân thủ | Sàn có lịch sử vi phạm chính sách giá hoặc tranh khách ở các dự án trước không? |
+      | Năng lực công nghệ | Sàn có sẵn sàng làm việc trên hệ thống chung của chủ đầu tư không? |
+
+      Hợp đồng phân phối cần nêu rõ phạm vi sản phẩm, thời hạn, chỉ tiêu, điều kiện hưởng hoa hồng, quy tắc xác định khách hàng và cơ chế xử lý tranh chấp. Những điều khoản này sau đó phải được "cài đặt" vào hệ thống chứ không chỉ nằm trên giấy.
+
+      ## Bước 2: Phân bổ giỏ hàng và chính sách theo đợt
+
+      Mỗi đợt mở bán, chủ đầu tư phân bổ quỹ căn, bảng giá và chính sách bán hàng cho từng sàn. Một số nguyên tắc nên áp dụng:
+
+      - Mỗi sàn chỉ nhìn thấy phần giỏ hàng được phép, cùng trạng thái thời gian thực của căn.
+      - Chỉ tiêu được giao gắn với quỹ căn và thời hạn; hết hạn chưa bán, căn được thu hồi theo quy tắc đã thỏa thuận.
+      - Chính sách riêng cho từng sàn (nếu có) phải được phê duyệt và lưu vết.
+
+      Cách thiết kế trạng thái căn và quy tắc giữ chỗ được trình bày chi tiết trong bài [quản lý giỏ hàng bất động sản](/vi/kien-thuc/quan-ly-gio-hang-bat-dong-san).
+
+      ## Bước 3: Theo dõi khách hàng và giao dịch, chống tranh khách
+
+      Tranh khách là nguyên nhân gây mâu thuẫn hàng đầu trong mạng lưới phân phối. Để hạn chế, chủ đầu tư nên thống nhất quy tắc "khách thuộc về ai" ngay từ đầu, chẳng hạn:
+
+      1. Khách được ghi nhận cho sàn đăng ký trước trên hệ thống, kèm thông tin định danh tối thiểu.
+      2. Quyền sở hữu khách có thời hạn; quá hạn không phát sinh hoạt động thì khách được giải phóng.
+      3. Khi phát hiện trùng khách, hệ thống cảnh báo ngay và chuyển cho người điều phối xử lý theo quy trình.
+      4. Mọi tương tác quan trọng như dẫn khách xem nhà mẫu, giữ chỗ, đặt cọc đều được ghi nhận với thời gian cụ thể.
+
+      Khi dữ liệu khách hàng nằm trên một hệ thống chung, chủ đầu tư còn có lợi ích dài hạn: hiểu rõ chân dung người mua của dự án thay vì phụ thuộc hoàn toàn vào dữ liệu của đối tác.
+
+      ## Bước 4: Đối soát và thanh toán hoa hồng minh bạch
+
+      Hoa hồng thường được chia theo nhiều mốc: một phần khi ký hợp đồng mua bán, phần còn lại khi khách thanh toán đến một tỷ lệ nhất định. Ngoài ra còn có thưởng nóng, thưởng vượt chỉ tiêu và các khoản khấu trừ khi giao dịch bị hủy. Nếu tính tay, sai sót và tranh luận là điều dễ xảy ra.
+
+      Một quy trình đối soát tốt cần:
+
+      - Tự động tính hoa hồng dự kiến dựa trên chính sách áp dụng cho từng giao dịch.
+      - Chỉ chuyển sang trạng thái "đủ điều kiện chi trả" khi mốc thanh toán của khách đã được kế toán xác nhận.
+      - Cho phép sàn xem bảng đối soát, phản hồi chênh lệch trên hệ thống thay vì qua email.
+      - Lưu lại toàn bộ lịch sử điều chỉnh, người duyệt và chứng từ thanh toán.
+
+      Vì hoa hồng gắn chặt với tiến độ thu tiền, chủ đầu tư nên kết nối module này với lịch thanh toán của khách. Xem thêm bài [quản lý tiến độ thanh toán của khách mua](/vi/kien-thuc/quan-ly-tien-do-thanh-toan-khach-mua).
+
+      ## Bước 5: Đánh giá hiệu quả và điều chỉnh mạng lưới
+
+      Sau mỗi đợt bán, chủ đầu tư nên đánh giá từng đối tác trên cùng một bộ chỉ số: số giao dịch, tốc độ chuyển quỹ căn thành hợp đồng, tỷ lệ hủy cọc, mức độ tuân thủ chính sách và chất lượng khách hàng. Kết quả này là cơ sở để tăng, giảm quỹ căn hoặc thay đổi đối tác ở đợt tiếp theo, khép lại chu trình.
+
+      ## Phân vai trong quản lý mạng lưới phân phối
+
+      | Vai trò | Trách nhiệm chính |
+      |---|---|
+      | Giám đốc kinh doanh chủ đầu tư | Quyết định cấu trúc kênh, phân bổ quỹ căn và chính sách |
+      | Bộ phận quản lý đại lý | Tuyển chọn, đào tạo, điều phối và xử lý tranh chấp khách |
+      | Kế toán bán hàng | Xác nhận tiền về, đối soát và chi trả hoa hồng |
+      | Pháp chế | Soạn thảo và kiểm soát hợp đồng phân phối |
+      | Quản lý sàn đối tác | Phân công nhân viên, đảm bảo tuân thủ quy định của dự án |
+
+      ## Sai lầm thường gặp
+
+      - Mỗi sàn dùng một bảng giá và tài liệu khác nhau, dẫn đến thông tin sai cho khách.
+      - Không có quy tắc ghi nhận khách bằng văn bản và trên hệ thống.
+      - Tính hoa hồng sau khi kết thúc đợt bán, khiến đối tác chờ lâu và mất động lực.
+      - Đánh giá đại lý chỉ dựa trên doanh số, bỏ qua tỷ lệ hủy và mức độ tuân thủ.
+
+      Nền tảng [LandBase](/vi/san-pham/landbase) cung cấp các phân hệ giỏ hàng, CRM bán hàng, quản lý đại lý, giữ chỗ, hợp đồng, thanh toán và hoa hồng trên cùng một dữ liệu, phù hợp với chủ đầu tư làm việc với nhiều đối tác phân phối.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên cho đại lý truy cập trực tiếp hệ thống của chủ đầu tư?
+
+      Nên, với phân quyền chặt chẽ. Đại lý chỉ thấy giỏ hàng, khách và giao dịch của mình. Việc làm chung trên một hệ thống giúp giảm trao đổi thủ công và hạn chế tranh chấp.
+
+      ### Làm sao xử lý khi hai sàn cùng giới thiệu một khách?
+
+      Áp dụng quy tắc ghi nhận đã thống nhất trong hợp đồng, dựa trên dữ liệu thời gian ghi nhận trên hệ thống. Người điều phối ra quyết định và lưu lại lý do để làm tiền lệ.
+
+      ### Khi nào nên trả hoa hồng cho đại lý?
+
+      Thời điểm chi trả phụ thuộc vào chính sách của từng dự án, nhưng nên gắn với mốc thanh toán đã được kế toán xác nhận để tránh chi trả cho giao dịch có thể bị hủy.
+
+      ## Bước tiếp theo
+
+      Hãy rà soát hợp đồng phân phối hiện tại và liệt kê các điều khoản chưa được theo dõi trên hệ thống: quy tắc ghi nhận khách, điều kiện hoa hồng, thời hạn thu hồi quỹ căn. Đây là những điểm nên số hóa trước. Để được tư vấn về mô hình quản lý kênh phân phối, hãy [đăng ký tư vấn cùng xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: real-estate-agency-network-management
+    title: "Real estate agency management: running a distribution network end to end"
+    seoTitle: "Real estate agency management for developers"
+    seoDescription: "How developers manage real estate agencies and distribution networks: partner selection, inventory access, lead ownership rules and transparent commissions."
+    summary: "A strong agency network sells units faster, but only when the developer controls inventory, buyer ownership and commissions. This guide lays out a closed-loop agency management cycle."
+    tags: "Real estate, Agency management, Distribution, Commissions, LandBase"
+    figure:
+      type: cycle
+      title: "The real estate agency and distribution management cycle"
+      alt: "Cycle diagram of real estate agency management: onboarding, inventory allocation, deal tracking, commission settlement and performance review"
+      caption: "The review at the end of each sales phase feeds the selection and allocation decisions for the next one."
+      items:
+        - { title: "Select and contract", text: "Assess agency capability and sign a distribution agreement with clear terms" }
+        - { title: "Allocate inventory", text: "Assign units, policies and targets for each launch phase" }
+        - { title: "Track deals", text: "Record leads, holds, deposits and contracts brought by each agency" }
+        - { title: "Settle commission", text: "Calculate by conditions met, reconcile and pay on time" }
+        - { title: "Review performance", text: "Compare speed, conversion and compliance across agencies" }
+    body: |
+      Real estate agency management is a challenge almost every developer meets when a project goes on sale. Agencies bring a large sales force, existing buyer networks and fast market coverage. In return, the developer must answer a stream of questions: which agency can sell which units, who owns a buyer when two agencies introduce the same person, what triggers commission and when it is paid. When these questions are handled through email, chat groups and scattered spreadsheets, friction between developer and partners is almost guaranteed.
+
+      This article proposes a closed-loop cycle for managing a distribution network, with a role matrix, evaluation criteria and common pitfalls.
+
+      ![Cycle diagram of real estate agency management: onboarding, inventory allocation, deal tracking, commission settlement and performance review](/images/blog/real-estate-agency-network-management-en.webp)
+
+      ## Common distribution models
+
+      Before choosing tools, be clear about your channel structure:
+
+      - **Master agency:** one or a few partners hold primary distribution rights and may build their own sub-agent network.
+      - **Sub-agencies:** smaller firms selling through the master agency or directly under a common policy.
+      - **In-house sales team:** the developer's own team, often keeping a strategic share of inventory.
+      - **Freelance brokers and referrers:** extra lead sources that need their own registration and payout rules.
+
+      Each tier has different rights, fees and reporting duties. Your system must model this tree so it knows which branch a deal belongs to and how commission is split.
+
+      ## Step 1: Select and contract with clear criteria
+
+      Agency selection should not rest only on relationships or advertising volume. A basic scorecard:
+
+      | Criterion | Question to ask |
+      |---|---|
+      | Sales capacity | How many active salespeople work in this segment? |
+      | Segment experience | Have they sold similar products at similar price points? |
+      | Legal standing | Do they meet brokerage requirements under current regulations? |
+      | Compliance | Any history of price policy breaches or lead disputes? |
+      | Technology readiness | Will they work on the developer's shared system? |
+
+      The distribution agreement should define product scope, term, targets, commission conditions, buyer ownership rules and dispute handling. These terms then need to be configured in the system, not just filed away.
+
+      Onboarding does not end with a signature. Give every agency the same starter kit: project fact sheet, approved price list, policy summary, sales scripts, legal documents buyers will ask about and a short training on the shared system. Record who attended training and require new salespeople to be registered before they can hold units. This keeps the message to buyers consistent and makes it clear which individual is responsible for each deal, which matters when disputes or compliance issues arise later.
+
+      ## Step 2: Allocate inventory and policies by phase
+
+      For each launch, the developer allocates units, price lists and sales policies to every agency. Useful principles:
+
+      - Each agency sees only its permitted inventory, with real-time unit status.
+      - Targets are tied to allocated units and deadlines; unsold units are recalled under agreed rules.
+      - Any agency-specific policy must be approved and logged.
+
+      Status design and reservation rules are covered in [real estate inventory management](/en/insights/real-estate-inventory-management).
+
+      ## Step 3: Track buyers and deals, prevent lead conflicts
+
+      Lead disputes are the top source of conflict in agency networks. Agree on ownership rules from day one, for example:
+
+      1. A buyer belongs to the agency that registers them first in the system, with minimum identifying details.
+      2. Ownership expires if there is no activity within an agreed period.
+      3. Duplicate registrations trigger an immediate alert and go to a coordinator.
+      4. Key interactions such as show-flat visits, holds and deposits are timestamped.
+
+      With buyer data in a shared system, the developer also gains long-term insight into who actually buys its projects instead of depending entirely on partners' data.
+
+      ## Step 4: Reconcile and pay commission transparently
+
+      Commission is often split across milestones: part at contract signing, the rest when the buyer has paid a defined portion. Add spot bonuses, target bonuses and clawbacks for cancelled deals, and manual calculation quickly breaks down. A good process:
+
+      - Calculates expected commission automatically from the policy attached to each deal.
+      - Marks commission as payable only when finance confirms the buyer's payment milestone.
+      - Lets agencies view statements and raise discrepancies inside the system.
+      - Keeps a full history of adjustments, approvers and payment documents.
+
+      Because commission depends on collections, link it to buyer payment schedules. See [managing buyer payment schedules in real estate](/en/insights/property-buyer-payment-schedule).
+
+      ## Step 5: Review performance and adjust the network
+
+      After each phase, assess every partner on the same metrics: deals closed, speed of converting allocation into contracts, cancellation rate, policy compliance and buyer quality. The results drive larger or smaller allocations, or partner changes, in the next phase.
+
+      ## Roles in distribution management
+
+      | Role | Main responsibility |
+      |---|---|
+      | Developer sales director | Channel structure, allocation and policy decisions |
+      | Agency management team | Onboarding, training, coordination and lead disputes |
+      | Sales accounting | Payment confirmation, reconciliation and commission payout |
+      | Legal | Drafting and controlling distribution agreements |
+      | Agency manager | Staffing and compliance with project rules |
+
+      ## Common mistakes
+
+      - Each agency uses its own price list and materials, so buyers get inconsistent information.
+      - Buyer ownership rules are not written down or enforced in the system.
+      - Commission is calculated only after the phase ends, leaving partners waiting.
+      - Agencies are judged on sales volume alone, ignoring cancellations and compliance.
+
+      [LandBase](/en/products/landbase) brings inventory, sales CRM, agency management, reservations, contracts, payments and commissions onto one dataset, which suits developers working with many distribution partners.
+
+      ## Frequently asked questions
+
+      ### Should agencies access the developer's system directly?
+
+      Yes, with strict permissions. Agencies see only their own inventory, buyers and deals. Working in one system reduces manual exchanges and disputes.
+
+      ### What if two agencies introduce the same buyer?
+
+      Apply the ownership rule in the agreement, using the registration timestamps in the system. A coordinator decides and records the reasoning as precedent.
+
+      ### When should agency commission be paid?
+
+      It depends on each project's policy, but it is safer to tie payout to payment milestones confirmed by finance, so you do not pay for deals that may still be cancelled.
+
+      ## Next steps
+
+      Review your current distribution agreements and list the terms not yet tracked in any system: buyer ownership, commission conditions, recall deadlines. Those are the first things to digitize. To discuss your channel model, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+
+- type: post
+  postKind: knowledge
+  key: blog-real-estate-sales-policy-management
+  category: real-estate-technology
+  date: "2026-09-18"
+  sort: 127
+  cover: /images/blog/real-estate-sales-policy-management.webp
+  coverIcon: Receipt
+  vi:
+    slug: quan-ly-chinh-sach-ban-hang-bat-dong-san
+    title: "Quản lý chính sách bán hàng bất động sản: chiết khấu, ưu đãi và kiểm soát giá"
+    seoTitle: "Quản lý chính sách bán hàng bất động sản, chiết khấu"
+    seoDescription: "Cách quản lý chính sách bán hàng bất động sản và chiết khấu dự án: cấu trúc chính sách, quy tắc cộng dồn, phê duyệt ngoại lệ và đo lường hiệu quả ưu đãi."
+    summary: "Chính sách bán hàng thay đổi liên tục theo từng đợt mở bán. Bài viết hướng dẫn cách cấu trúc, phê duyệt, áp dụng và đo lường chiết khấu để tránh sai giá và thất thoát doanh thu."
+    tags: "Bất động sản, Chính sách bán hàng, Chiết khấu, Bảng giá, LandBase"
+    figure:
+      type: compare
+      title: "Quản lý chính sách bán hàng: thủ công và tập trung trên hệ thống"
+      alt: "So sánh quản lý chính sách bán hàng bất động sản bằng văn bản và bảng tính với quản lý tập trung trên hệ thống"
+      caption: "Khi chính sách được cấu hình như quy tắc trên hệ thống, phiếu tính giá luôn đúng và mọi ngoại lệ đều có người phê duyệt."
+      left:
+        title: "Văn bản và bảng tính rời rạc"
+        points:
+          - "Mỗi sàn giữ một phiên bản chính sách khác nhau"
+          - "Nhân viên tự tính chiết khấu, dễ cộng dồn sai"
+          - "Ngoại lệ duyệt qua tin nhắn, khó truy vết"
+          - "Không đo được ưu đãi nào thực sự hiệu quả"
+      right:
+        title: "Chính sách tập trung"
+        points:
+          - "Một nguồn chính sách duy nhất, có hiệu lực theo thời gian"
+          - "Phiếu tính giá tự động áp đúng quy tắc cộng dồn"
+          - "Ngoại lệ đi qua luồng phê duyệt có hạn mức"
+          - "Báo cáo chi phí ưu đãi theo dự án và theo kênh"
+    body: |
+      Quản lý chính sách bán hàng bất động sản là một trong những việc tốn nhiều công sức nhất của phòng kinh doanh chủ đầu tư. Mỗi đợt mở bán đi kèm một bảng giá mới, các mức chiết khấu thanh toán nhanh, ưu đãi cho khách mua sớm, hỗ trợ lãi suất, quà tặng nội thất, miễn phí dịch vụ và hàng loạt chương trình riêng cho đại lý. Khi những chính sách này được ban hành bằng văn bản rồi mỗi người tự diễn giải, sai giá trên phiếu tính, tranh chấp với khách và thất thoát doanh thu là những rủi ro rất thực tế.
+
+      Bài viết này giúp ban lãnh đạo và bộ phận kinh doanh xây dựng một cách quản lý chính sách và chiết khấu có cấu trúc, minh bạch và đo lường được.
+
+      ![So sánh quản lý chính sách bán hàng bất động sản bằng văn bản và bảng tính với quản lý tập trung trên hệ thống](/images/blog/real-estate-sales-policy-management-vi.webp)
+
+      ## Chính sách bán hàng gồm những thành phần nào?
+
+      Để quản lý được, trước hết cần tách chính sách thành các thành phần rõ ràng thay vì một văn bản dài:
+
+      - **Bảng giá gốc:** giá niêm yết của từng căn theo đợt, có hiệu lực từ ngày đến ngày.
+      - **Chiết khấu theo phương thức thanh toán:** khách thanh toán nhanh hoặc vay ngân hàng có thể được hưởng mức khác nhau.
+      - **Ưu đãi theo thời điểm:** dành cho khách đặt cọc trong ngày mở bán hoặc trong một khung thời gian.
+      - **Ưu đãi theo sản phẩm:** áp dụng cho một nhóm căn cụ thể như tầng thấp, căn góc hay căn tồn.
+      - **Ưu đãi theo đối tượng:** khách hàng thân thiết, cán bộ nhân viên, khách mua nhiều căn.
+      - **Quà tặng và hỗ trợ:** gói nội thất, phí quản lý miễn phí một thời gian, hỗ trợ lãi suất.
+      - **Chính sách cho kênh bán:** thưởng đại lý, hoa hồng bổ sung, thưởng vượt chỉ tiêu.
+
+      Mỗi thành phần cần có phạm vi áp dụng, thời gian hiệu lực, điều kiện và cách tính. Khi được cấu trúc như vậy, hệ thống có thể tự xác định chính sách nào hợp lệ với một giao dịch cụ thể.
+
+      ## Quy tắc cộng dồn: nơi sai sót xảy ra nhiều nhất
+
+      Câu hỏi khó nhất không phải là "chiết khấu bao nhiêu" mà là "chiết khấu nào được cộng với chiết khấu nào, và tính trên giá nào". Doanh nghiệp nên quy định rõ:
+
+      | Câu hỏi | Ví dụ cách quy định |
+      |---|---|
+      | Ưu đãi nào loại trừ nhau? | Ưu đãi thanh toán nhanh không áp dụng chung với hỗ trợ lãi suất |
+      | Thứ tự tính chiết khấu? | Chiết khấu theo thời điểm tính trước, chiết khấu thanh toán tính sau trên giá đã giảm |
+      | Giá trị quà tặng có quy đổi tiền không? | Khách có thể chọn nhận quà hoặc quy đổi theo mức đã công bố |
+      | Mức giảm tối đa của một căn? | Tổng ưu đãi không vượt mức trần đã được ban điều hành phê duyệt |
+      | Chính sách nào áp cho căn đã giữ chỗ khi bảng giá đổi? | Giữ chính sách tại thời điểm giữ chỗ đến hết thời hạn |
+
+      Những quy tắc này nên được thể hiện thành logic trên hệ thống, để phiếu tính giá luôn cho cùng một kết quả dù nhân viên nào lập.
+
+      ## Vòng đời của một chính sách
+
+      Một chính sách nên đi qua các bước rõ ràng:
+
+      1. **Đề xuất:** phòng kinh doanh hoặc marketing đề xuất kèm mục tiêu, phạm vi và chi phí dự kiến.
+      2. **Thẩm định:** tài chính đánh giá tác động lên doanh thu và biên lợi nhuận của dự án; pháp chế kiểm tra nội dung cam kết với khách.
+      3. **Phê duyệt:** cấp có thẩm quyền ký duyệt theo hạn mức.
+      4. **Cấu hình và công bố:** chính sách được nhập vào hệ thống với thời gian hiệu lực và tự động hiển thị cho các kênh được áp dụng.
+      5. **Theo dõi:** đo số giao dịch áp dụng, chi phí ưu đãi thực tế và tác động đến tốc độ bán.
+      6. **Kết thúc hoặc điều chỉnh:** chính sách hết hiệu lực tự động; mọi điều chỉnh tạo phiên bản mới thay vì ghi đè.
+
+      Nguyên tắc phiên bản rất quan trọng: khi có tranh chấp, doanh nghiệp phải biết chính xác khách được áp dụng phiên bản chính sách nào tại thời điểm ký.
+
+      ## Kiểm soát ngoại lệ và hạn mức phê duyệt
+
+      Trên thực tế, luôn có khách đề nghị mức giảm thêm hoặc điều kiện riêng. Cấm hoàn toàn ngoại lệ thường không khả thi, nhưng ngoại lệ cần được quản lý:
+
+      - Thiết lập hạn mức: trưởng nhóm, giám đốc sàn, giám đốc kinh doanh và ban điều hành mỗi cấp được duyệt đến một mức nhất định.
+      - Mọi ngoại lệ phải có lý do, người đề xuất, người duyệt và được gắn với căn, khách cụ thể.
+      - Báo cáo định kỳ tổng giá trị ngoại lệ theo nhân viên và theo đại lý để phát hiện bất thường.
+
+      ## Liên kết chính sách với giỏ hàng, hợp đồng và thanh toán
+
+      Chính sách không đứng riêng lẻ. Nó ảnh hưởng đến giá trên phiếu giữ chỗ, giá trị hợp đồng, lịch thanh toán và cả hoa hồng đại lý. Nếu chiết khấu thanh toán nhanh được duyệt, lịch thanh toán của khách phải phản ánh đúng điều kiện đó; nếu khách không thanh toán đúng hạn, hệ thống cần biết ưu đãi có bị thu hồi hay không.
+
+      Vì vậy, hãy thiết kế chính sách cùng lúc với [quản lý giỏ hàng bất động sản](/vi/kien-thuc/quan-ly-gio-hang-bat-dong-san) và [quản lý tiến độ thanh toán của khách mua](/vi/kien-thuc/quan-ly-tien-do-thanh-toan-khach-mua) để dữ liệu nhất quán từ đầu đến cuối.
+
+      ## Đo lường hiệu quả chính sách
+
+      Chiết khấu là chi phí, nên cần được đo như một khoản đầu tư. Một số câu hỏi ban điều hành nên đặt ra sau mỗi đợt bán:
+
+      - Tổng chi phí ưu đãi của đợt là bao nhiêu, phân bổ theo loại chính sách và theo kênh?
+      - Nhóm căn được áp ưu đãi có bán nhanh hơn rõ rệt so với nhóm không áp dụng không?
+      - Có chính sách nào hầu như không được dùng, cần loại bỏ để đơn giản hóa?
+      - Ngoại lệ tập trung ở nhân viên hay đại lý nào?
+
+      Những câu trả lời này chỉ có được khi mỗi giao dịch lưu đúng chính sách đã áp dụng thay vì chỉ lưu giá cuối cùng.
+
+      ## Phân vai trong quản lý chính sách bán hàng
+
+      | Vai trò | Trách nhiệm |
+      |---|---|
+      | Ban điều hành | Phê duyệt khung giá, mức trần ưu đãi và chính sách lớn |
+      | Giám đốc kinh doanh | Đề xuất chính sách, duyệt ngoại lệ trong hạn mức |
+      | Tài chính | Thẩm định tác động, theo dõi chi phí ưu đãi thực tế |
+      | Pháp chế | Kiểm tra nội dung cam kết trong chính sách và hợp đồng |
+      | Vận hành hệ thống bán hàng | Cấu hình chính sách, quản lý phiên bản và hiệu lực |
+
+      Phân hệ chính sách bán hàng của [LandBase](/vi/san-pham/landbase) cho phép cấu hình bảng giá, chiết khấu, quy tắc cộng dồn và luồng phê duyệt ngoại lệ, đồng thời liên kết với giỏ hàng, hợp đồng và hoa hồng.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên cho nhân viên kinh doanh tự nhập mức chiết khấu?
+
+      Không nên. Nhân viên chỉ nên chọn chính sách có sẵn mà hệ thống xác định là hợp lệ. Mọi mức giảm ngoài chính sách cần đi qua luồng phê duyệt ngoại lệ.
+
+      ### Khi bảng giá thay đổi, khách đang giữ chỗ được áp giá nào?
+
+      Doanh nghiệp tự quy định, nhưng quy tắc phải được công bố trước và thực thi nhất quán. Cách phổ biến là giữ chính sách tại thời điểm giữ chỗ đến khi hết thời hạn.
+
+      ### Làm sao biết chính sách ưu đãi có hiệu quả?
+
+      So sánh tốc độ bán và chi phí ưu đãi giữa nhóm căn được áp và không được áp chính sách, trong cùng giai đoạn. Điều kiện cần là mỗi giao dịch phải lưu đúng chính sách đã sử dụng.
+
+      ## Bước tiếp theo
+
+      Hãy tập hợp tất cả chính sách đang hiệu lực của một dự án, tách thành các thành phần như đã mô tả và viết ra quy tắc cộng dồn. Bạn sẽ thấy ngay những điểm mơ hồ cần làm rõ trước khi số hóa. Để trao đổi về cách triển khai trên hệ thống, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase), hoặc tìm hiểu thêm về [giải pháp cho ngành bất động sản](/vi/nganh-nghe/bat-dong-san).
+  en:
+    slug: real-estate-sales-policy-management
+    title: "Real estate sales policy management: discounts, incentives and price control"
+    seoTitle: "Real estate sales policy and discount management"
+    seoDescription: "How to manage real estate sales policies and project discounts: policy structure, stacking rules, exception approvals and measuring the return on incentives."
+    summary: "Sales policies change with every launch phase. This guide shows how to structure, approve, apply and measure discounts so quotes stay correct and revenue does not leak."
+    tags: "Real estate, Sales policy, Discounts, Price lists, LandBase"
+    figure:
+      type: compare
+      title: "Sales policy management: manual versus centralized in a system"
+      alt: "Comparison of real estate sales policy management with documents and spreadsheets versus centralized management in a system"
+      caption: "When policies are configured as rules in a system, every quote is correct and every exception has an approver."
+      left:
+        title: "Scattered documents and sheets"
+        points:
+          - "Each agency holds a different policy version"
+          - "Salespeople calculate discounts and stack them wrongly"
+          - "Exceptions approved in chat with no audit trail"
+          - "No way to tell which incentives actually work"
+      right:
+        title: "Centralized policy rules"
+        points:
+          - "One source of policies with effective dates"
+          - "Quotes apply stacking rules automatically"
+          - "Exceptions follow an approval flow with limits"
+          - "Incentive cost reported by project and channel"
+    body: |
+      Real estate sales policy management is one of the most labor-intensive jobs in a developer's sales department. Every launch phase brings a new price list, early payment discounts, early bird offers, interest rate support, furniture packages, service fee waivers and a range of agency programs. When these policies are issued as documents and everyone interprets them in their own way, wrong quotes, buyer disputes and revenue leakage become very real risks.
+
+      This guide helps leadership and sales teams build a structured, transparent and measurable way to manage policies and discounts.
+
+      ![Comparison of real estate sales policy management with documents and spreadsheets versus centralized management in a system](/images/blog/real-estate-sales-policy-management-en.webp)
+
+      ## What makes up a sales policy?
+
+      To manage policies, break them into clear components instead of one long document:
+
+      - **Base price list:** list price per unit for each phase, with start and end dates.
+      - **Payment method discounts:** different terms for fast payment or bank financing.
+      - **Time-based offers:** for buyers who pay a deposit on launch day or within a window.
+      - **Product-based offers:** for a group of units such as low floors, corner units or slow sellers.
+      - **Buyer-based offers:** loyal customers, employees or multi-unit buyers.
+      - **Gifts and support:** furniture packages, free management fees for a period, interest support.
+      - **Channel policies:** agency bonuses, extra commission, target incentives.
+
+      Each component needs a scope, validity period, conditions and calculation method. Structured this way, the system can determine which policies are valid for a given deal.
+
+      ## Stacking rules: where most errors happen
+
+      The hardest question is not "how much discount" but "which discounts combine, and on which price". Define it explicitly:
+
+      | Question | Example rule |
+      |---|---|
+      | Which offers exclude each other? | Fast payment discount cannot combine with interest support |
+      | In what order are discounts applied? | Time-based discount first, payment discount on the reduced price |
+      | Can gifts be converted to cash? | Buyer may take the gift or a published cash equivalent |
+      | What is the maximum reduction per unit? | Total incentives stay under a ceiling approved by leadership |
+      | Which policy applies to held units after a price change? | The policy at reservation time, until the hold expires |
+
+      Express these rules as system logic so every quote produces the same result, whoever prepares it.
+
+      ## The lifecycle of a policy
+
+      1. **Proposal:** sales or marketing proposes the policy with goals, scope and expected cost.
+      2. **Assessment:** finance reviews the impact on project revenue and margin; legal checks commitments made to buyers.
+      3. **Approval:** signed off by the right authority level.
+      4. **Configuration and release:** entered into the system with effective dates and shown automatically to eligible channels.
+      5. **Monitoring:** track deals using it, actual incentive cost and effect on sales velocity.
+      6. **Expiry or revision:** policies expire automatically; changes create a new version rather than overwriting.
+
+      Versioning matters: in a dispute, you must know exactly which policy version applied when the buyer signed.
+
+      ## Control exceptions with approval limits
+
+      Some buyers will always ask for an extra reduction or special terms. Banning exceptions is rarely realistic, but they must be managed:
+
+      - Set approval limits for team leads, agency managers, the sales director and the executive team.
+      - Every exception records a reason, requester, approver, unit and buyer.
+      - Report total exception value by salesperson and agency regularly to spot anomalies.
+
+      ## Communicate policies consistently to every channel
+
+      A policy that is correct in the system but explained differently by each agency still causes disputes. Publish every policy from the same source, with a short buyer-facing summary, the conditions in plain language and the exact validity dates. When a policy changes, notify all channels at the same moment and show the new version directly in the quoting screen, so nobody keeps selling from an old brochure. For buyers, print the applied policies and their conditions on the quote and the reservation form. This one habit prevents many later arguments, because the buyer, the agent and the developer all refer to the same document. It also protects salespeople, who no longer have to remember which offer ends on which day.
+
+      ## Connect policies to inventory, contracts and payments
+
+      A policy affects the price on the reservation form, the contract value, the payment schedule and agency commission. If a fast payment discount is approved, the buyer's schedule must reflect it; if the buyer pays late, the system must know whether the discount is withdrawn. Design policies together with [real estate inventory management](/en/insights/real-estate-inventory-management) and [buyer payment schedules](/en/insights/property-buyer-payment-schedule) so data stays consistent end to end.
+
+      ## Measure policy effectiveness
+
+      Discounts are a cost and should be measured like an investment. After each phase, ask:
+
+      - What was the total incentive cost, by policy type and by channel?
+      - Did units with an incentive sell noticeably faster than comparable units without one?
+      - Which policies were hardly used and can be removed to simplify?
+      - Are exceptions concentrated with particular salespeople or agencies?
+
+      You can only answer these if each deal stores the policies applied, not just the final price.
+
+      ## Roles in sales policy management
+
+      | Role | Responsibility |
+      |---|---|
+      | Executive team | Approves price frameworks, incentive ceilings and major policies |
+      | Sales director | Proposes policies, approves exceptions within limits |
+      | Finance | Assesses impact and tracks actual incentive cost |
+      | Legal | Reviews commitments in policies and contracts |
+      | Sales operations | Configures policies, versions and effective dates |
+
+      The sales policy module in [LandBase](/en/products/landbase) lets you configure price lists, discounts, stacking rules and exception approvals, linked to inventory, contracts and commissions.
+
+      ## Frequently asked questions
+
+      ### Should salespeople enter discount amounts themselves?
+
+      No. They should choose from policies the system identifies as valid. Any reduction outside policy goes through the exception approval flow.
+
+      ### When prices change, which price applies to held units?
+
+      That is your decision, but the rule must be published in advance and applied consistently. A common approach is to honor the policy at reservation time until the hold expires.
+
+      ### How do we know whether an incentive works?
+
+      Compare sales velocity and incentive cost between units with and without the policy over the same period. This requires each deal to record the policies actually used.
+
+      ## Next steps
+
+      Gather every active policy for one project, break it into the components above and write down the stacking rules. The ambiguities that need clarifying before digitization will surface quickly. To discuss implementation, [book a consultation with xFlow AI](/en/consultation?product=landbase) or explore our [real estate industry solutions](/en/industries/real-estate).
+
+- type: post
+  postKind: knowledge
+  key: blog-property-buyer-payment-schedule
+  category: real-estate-technology
+  date: "2026-09-22"
+  sort: 128
+  cover: /images/blog/property-buyer-payment-schedule.webp
+  coverIcon: CalendarCheck
+  vi:
+    slug: quan-ly-tien-do-thanh-toan-khach-mua
+    title: "Quản lý tiến độ thanh toán của khách mua bất động sản: lịch thu, nhắc nợ và đối soát"
+    seoTitle: "Quản lý tiến độ thanh toán khách mua bất động sản"
+    seoDescription: "Hướng dẫn quản lý tiến độ thanh toán của khách mua bất động sản: lập lịch theo hợp đồng, nhắc hạn tự động, đối soát ngân hàng và xử lý chậm thanh toán."
+    summary: "Dòng tiền của dự án phụ thuộc vào việc khách mua thanh toán đúng hạn. Bài viết trình bày chu trình lập lịch, thông báo, thu tiền, đối soát và xử lý trễ hạn có thể áp dụng ngay."
+    tags: "Bất động sản, Tiến độ thanh toán, Công nợ khách hàng, Dòng tiền dự án, LandBase"
+    figure:
+      type: cycle
+      title: "Chu trình quản lý tiến độ thanh toán của khách mua bất động sản"
+      alt: "Sơ đồ chu trình quản lý tiến độ thanh toán khách mua bất động sản: lập lịch, thông báo, thu tiền, đối soát, xử lý trễ hạn"
+      caption: "Chu trình lặp lại cho từng đợt thanh toán đến khi khách hoàn tất nghĩa vụ và nhận bàn giao."
+      items:
+        - { title: "Lập lịch thanh toán", text: "Sinh các đợt thu từ hợp đồng, chính sách và mốc tiến độ dự án" }
+        - { title: "Thông báo đến hạn", text: "Gửi thông báo và nhắc hạn tự động qua nhiều kênh" }
+        - { title: "Ghi nhận thu tiền", text: "Nhận tiền qua ngân hàng, ghi nhận theo đúng hợp đồng và đợt" }
+        - { title: "Đối soát", text: "Khớp sao kê ngân hàng với công nợ, xử lý khoản chưa định danh" }
+        - { title: "Xử lý trễ hạn", text: "Tính phạt theo hợp đồng, nhắc nợ theo cấp độ, cập nhật dự báo" }
+    body: |
+      Quản lý tiến độ thanh toán của khách mua bất động sản là mắt xích quyết định dòng tiền của dự án. Sau khi ký hợp đồng, mỗi khách hàng có một lịch thanh toán gồm nhiều đợt, gắn với mốc thời gian hoặc mốc tiến độ xây dựng, kèm theo các điều kiện ưu đãi, hỗ trợ vay và điều khoản phạt chậm trả. Với hàng nghìn hợp đồng, việc theo dõi bằng bảng tính khiến kế toán mất nhiều ngày để đối soát, khách nhận thông báo sai số tiền và ban lãnh đạo không có dự báo dòng tiền đáng tin cậy.
+
+      Bài viết đưa ra một chu trình quản lý tiến độ thanh toán, các tình huống đặc thù cần lường trước và những chỉ số nên theo dõi.
+
+      ![Sơ đồ chu trình quản lý tiến độ thanh toán khách mua bất động sản: lập lịch, thông báo, thu tiền, đối soát, xử lý trễ hạn](/images/blog/property-buyer-payment-schedule-vi.webp)
+
+      ## Vì sao tiến độ thanh toán bất động sản phức tạp?
+
+      Khác với bán hàng thông thường, một giao dịch bất động sản kéo dài nhiều tháng, có khi nhiều năm. Các yếu tố làm tăng độ phức tạp:
+
+      - **Nhiều phương thức thanh toán:** theo tiến độ chuẩn, thanh toán nhanh, vay ngân hàng, mỗi phương thức có lịch khác nhau.
+      - **Mốc gắn với tiến độ xây dựng:** một số đợt chỉ đến hạn khi công trình đạt mốc nhất định, nên ngày đến hạn có thể thay đổi.
+      - **Ưu đãi có điều kiện:** chiết khấu thanh toán nhanh có thể bị thu hồi nếu khách không thanh toán đúng cam kết.
+      - **Phụ lục và chuyển nhượng:** khách đổi căn, đổi phương thức hoặc chuyển nhượng hợp đồng làm lịch thay đổi giữa chừng.
+      - **Các khoản ngoài giá bán:** phí bảo trì, thuế, phí và các khoản thu hộ có quy định riêng theo quy định hiện hành.
+      - **Nhiều bên liên quan:** kế toán, kinh doanh, chăm sóc khách hàng, pháp chế, ngân hàng và đại lý (hoa hồng phụ thuộc mốc thu tiền).
+
+      ## Bước 1: Lập lịch thanh toán tự động từ hợp đồng
+
+      Lịch thanh toán nên được sinh tự động từ dữ liệu hợp đồng, chính sách bán hàng đã áp dụng và mẫu tiến độ của dự án, thay vì nhập tay. Mỗi đợt cần có:
+
+      | Thông tin | Ghi chú |
+      |---|---|
+      | Số thứ tự đợt và nội dung | Ví dụ: đặt cọc, ký hợp đồng, đợt theo tiến độ, nhận bàn giao |
+      | Cách xác định ngày đến hạn | Ngày cố định hoặc "sau khi đạt mốc tiến độ" |
+      | Số tiền hoặc cách tính | Theo giá trị hợp đồng sau chiết khấu, tách các khoản ngoài giá bán |
+      | Điều kiện ưu đãi gắn kèm | Ưu đãi nào bị ảnh hưởng nếu đợt này trễ |
+      | Bên thanh toán | Khách hàng hay ngân hàng giải ngân |
+
+      Khi chính sách hoặc hợp đồng thay đổi qua phụ lục, hệ thống tạo phiên bản lịch mới và giữ lại lịch cũ để đối chiếu. Cách cấu trúc chính sách và chiết khấu được trình bày trong bài [quản lý chính sách bán hàng bất động sản](/vi/kien-thuc/quan-ly-chinh-sach-ban-hang-bat-dong-san).
+
+      ## Bước 2: Thông báo và nhắc hạn chủ động
+
+      Phần lớn trường hợp chậm thanh toán đến từ việc khách quên hoặc không rõ số tiền, chứ không phải không có khả năng chi trả. Một quy trình thông báo tốt gồm:
+
+      1. Gửi thông báo đến hạn trước một khoảng thời gian thống nhất, kèm số tiền, tài khoản nhận và nội dung chuyển khoản chuẩn.
+      2. Nhắc lại gần ngày đến hạn qua kênh khách ưa dùng: email, tin nhắn, ứng dụng khách hàng.
+      3. Với đợt gắn mốc tiến độ, gửi kèm xác nhận đạt mốc để khách hiểu căn cứ thu tiền.
+      4. Lưu lại toàn bộ lịch sử gửi thông báo để làm căn cứ khi có tranh chấp.
+
+      ## Bước 3: Ghi nhận thu tiền và định danh giao dịch
+
+      Khó khăn lớn của kế toán là định danh khoản tiền: khách chuyển khoản thiếu nội dung, chuyển gộp nhiều đợt, hoặc người khác chuyển thay. Một số cách giảm thiểu:
+
+      - Cấp cho mỗi hợp đồng một mã thanh toán hoặc tài khoản định danh riêng, nếu ngân hàng hỗ trợ.
+      - Quy định nội dung chuyển khoản chuẩn và in sẵn trên thông báo.
+      - Thiết lập quy tắc phân bổ khi khách trả thừa, trả thiếu hoặc trả gộp: ưu tiên khoản phạt, khoản đến hạn trước hay theo yêu cầu của khách.
+
+      ## Bước 4: Đối soát với ngân hàng
+
+      Đối soát nên diễn ra hằng ngày thay vì cuối tháng. Khi sao kê ngân hàng được đưa vào hệ thống, các giao dịch khớp tự động được ghi nhận ngay vào công nợ của khách; giao dịch không khớp được đưa vào danh sách chờ xử lý cho kế toán. Nhờ đó, trạng thái thanh toán mà bộ phận kinh doanh và chăm sóc khách hàng nhìn thấy luôn là trạng thái thực.
+
+      ## Bước 5: Xử lý chậm thanh toán theo cấp độ
+
+      Chậm thanh toán cần được xử lý nhất quán, công bằng và đúng hợp đồng:
+
+      | Cấp độ | Hành động gợi ý | Người phụ trách |
+      |---|---|---|
+      | Sắp đến hạn | Nhắc hạn tự động | Hệ thống |
+      | Quá hạn ngắn | Gọi điện, tìm hiểu nguyên nhân | Chăm sóc khách hàng |
+      | Quá hạn kéo dài | Gửi thông báo chính thức, tính lãi phạt theo hợp đồng | Kế toán công nợ |
+      | Vi phạm nghiêm trọng | Xem xét các biện pháp theo điều khoản hợp đồng | Pháp chế, ban điều hành |
+
+      Lãi chậm trả và các biện pháp xử lý phải tuân thủ điều khoản hợp đồng và quy định hiện hành; doanh nghiệp nên tham vấn chuyên gia pháp lý khi xây dựng quy trình này.
+
+      ## Liên kết với hoa hồng, bàn giao và dự báo dòng tiền
+
+      Tiến độ thanh toán là dữ liệu đầu vào của nhiều quy trình khác:
+
+      - **Hoa hồng đại lý:** chỉ chi trả khi khách đạt mốc thanh toán quy định. Xem thêm [quản lý sàn và đại lý phân phối](/vi/kien-thuc/quan-ly-san-dai-ly-phan-phoi).
+      - **Bàn giao:** khách chỉ đủ điều kiện nhận nhà khi hoàn thành các nghĩa vụ tài chính tương ứng.
+      - **Dự báo dòng tiền:** cộng dồn lịch thanh toán của mọi hợp đồng, điều chỉnh theo xác suất thu đúng hạn, giúp tài chính lên kế hoạch giải ngân xây dựng và trả nợ vay.
+
+      ## Cho khách hàng tự tra cứu
+
+      Nhiều cuộc gọi đến bộ phận chăm sóc khách hàng chỉ để hỏi: đợt tới phải trả bao nhiêu, hạn ngày nào, khoản chuyển hôm trước đã nhận chưa. Một cổng thông tin hoặc ứng dụng cho khách hiển thị lịch thanh toán, các khoản đã nhận, số dư còn lại và cho phép tải phiếu thu sẽ trả lời những câu hỏi này mà không cần gọi điện. Khách nhìn thấy cùng con số với kế toán nên sai lệch cũng giảm. Dữ liệu tài chính trên cổng chỉ nên ở chế độ xem; mọi yêu cầu thay đổi như đổi phương thức thanh toán cần đi qua quy trình có theo dõi.
+
+      ## Chỉ số nên theo dõi
+
+      - Tổng công nợ đến hạn và quá hạn, phân theo tuổi nợ.
+      - Tỷ lệ đợt thanh toán đúng hạn theo dự án, theo phương thức thanh toán.
+      - Số giao dịch chưa định danh tồn đọng.
+      - Dòng tiền dự kiến theo tháng so với kế hoạch tài chính dự án.
+
+      Phân hệ hợp đồng và thanh toán của [LandBase](/vi/san-pham/landbase) giúp sinh lịch thanh toán tự động, nhắc hạn, đối soát và kết nối với hoa hồng, bàn giao trên cùng một dữ liệu.
+
+      ## Câu hỏi thường gặp
+
+      ### Có thể tự động đối soát với ngân hàng không?
+
+      Có, nếu ngân hàng cung cấp sao kê điện tử hoặc kết nối trực tiếp. Mức độ tự động phụ thuộc vào cách định danh giao dịch; dùng mã thanh toán riêng cho từng hợp đồng giúp tăng khả năng khớp tự động.
+
+      ### Khách vay ngân hàng thì theo dõi thế nào?
+
+      Tách bên thanh toán trong lịch: phần khách tự trả và phần ngân hàng giải ngân. Theo dõi riêng hồ sơ vay để biết đợt giải ngân đang chờ ở bước nào.
+
+      ### Khi đổi căn hoặc chuyển nhượng, lịch thanh toán xử lý ra sao?
+
+      Tạo phụ lục và phiên bản lịch mới, chuyển các khoản đã thanh toán theo quy tắc đã thống nhất và giữ lịch cũ để đối chiếu.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một dự án, liệt kê các phương thức thanh toán, các khoản ngoài giá bán và các tình huống phát sinh như đổi căn, chuyển nhượng. Đây là bộ yêu cầu cốt lõi để thiết kế phân hệ công nợ khách hàng. Nếu cần đội ngũ tư vấn cùng rà soát, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: property-buyer-payment-schedule
+    title: "Managing property buyer payment schedules: billing, reminders and reconciliation"
+    seoTitle: "Property buyer payment schedule management"
+    seoDescription: "How to manage property buyer payment schedules: generate installments from contracts, automate reminders, reconcile bank receipts and handle late payment."
+    summary: "Project cash flow depends on buyers paying on time. This guide lays out a practical cycle of scheduling, notification, collection, reconciliation and late payment handling."
+    tags: "Real estate, Payment schedule, Receivables, Project cash flow, LandBase"
+    figure:
+      type: cycle
+      title: "The property buyer payment schedule management cycle"
+      alt: "Cycle diagram of property buyer payment schedule management: schedule, notify, collect, reconcile and handle late payments"
+      caption: "The cycle repeats for each installment until the buyer completes all obligations and receives the unit."
+      items:
+        - { title: "Build the schedule", text: "Generate installments from the contract, policy and construction milestones" }
+        - { title: "Notify before due", text: "Send due notices and reminders automatically across channels" }
+        - { title: "Record collections", text: "Receive bank payments and post them to the right contract and installment" }
+        - { title: "Reconcile", text: "Match bank statements to receivables and resolve unidentified receipts" }
+        - { title: "Handle late payment", text: "Apply contract penalties, escalate by stage and update forecasts" }
+    body: |
+      Managing property buyer payment schedules is the link that decides a project's cash flow. After signing, each buyer has a schedule of installments tied to dates or construction milestones, along with discount conditions, mortgage arrangements and late payment terms. Across thousands of contracts, spreadsheet tracking means finance spends days reconciling, buyers receive wrong amounts and leadership lacks a reliable cash forecast.
+
+      This article sets out a payment management cycle, the special cases to plan for and the metrics worth tracking.
+
+      ![Cycle diagram of property buyer payment schedule management: schedule, notify, collect, reconcile and handle late payments](/images/blog/property-buyer-payment-schedule-en.webp)
+
+      ## Why property payment schedules are complex
+
+      Unlike ordinary sales, a property transaction runs for months or years. Complexity comes from:
+
+      - **Several payment methods:** standard schedule, accelerated payment or bank financing, each with different installments.
+      - **Milestone-linked installments:** some payments fall due only when construction reaches a stage, so due dates can move.
+      - **Conditional incentives:** a fast payment discount may be withdrawn if the buyer misses commitments.
+      - **Amendments and transfers:** unit swaps, method changes or contract transfers alter the schedule midway.
+      - **Charges outside the price:** maintenance funds, taxes and fees handled under current regulations.
+      - **Many stakeholders:** finance, sales, customer care, legal, banks and agencies whose commission depends on collections.
+
+      ## Step 1: Generate schedules from the contract
+
+      Schedules should be generated from contract data, applied sales policies and the project's milestone template rather than typed in. Each installment needs:
+
+      | Field | Note |
+      |---|---|
+      | Number and description | For example: deposit, signing, construction stage, handover |
+      | Due date rule | Fixed date or "after milestone is reached" |
+      | Amount or formula | Based on contract value after discounts, with other charges separated |
+      | Linked incentive conditions | Which incentives are affected if this installment is late |
+      | Payer | Buyer or lending bank |
+
+      When an amendment changes the policy or contract, the system creates a new schedule version and keeps the old one for reference. Policy structure is discussed in [managing sales policies and discounts](/en/insights/real-estate-sales-policy-management).
+
+      ## Step 2: Notify and remind proactively
+
+      Many late payments happen because buyers forget or are unsure of the amount, not because they cannot pay. A good notification process:
+
+      1. Sends a due notice a set period in advance, with amount, receiving account and a standard transfer reference.
+      2. Reminds again close to the due date through the buyer's preferred channel: email, text message or customer app.
+      3. For milestone installments, attaches confirmation that the milestone was reached.
+      4. Keeps a full history of notices as evidence in case of dispute.
+
+      ## Step 3: Record and identify payments
+
+      Finance's biggest headache is identifying receipts: transfers without a reference, combined installments or payments made by a relative. To reduce this:
+
+      - Give each contract its own payment code or virtual account where the bank supports it.
+      - Standardize the transfer reference and print it on every notice.
+      - Define allocation rules for overpayments, underpayments and combined payments: penalties first, oldest due first, or as the buyer requests.
+
+      ## Step 4: Reconcile with the bank daily
+
+      Reconcile daily rather than at month end. When bank statements are imported, matched transactions post straight to the buyer's account and unmatched ones go to a review queue. Sales and customer care then always see the real payment status.
+
+      ## Step 5: Escalate late payments consistently
+
+      | Stage | Suggested action | Owner |
+      |---|---|---|
+      | Approaching due date | Automatic reminder | System |
+      | Slightly overdue | Phone call to understand the cause | Customer care |
+      | Long overdue | Formal notice, late interest under the contract | Receivables accounting |
+      | Serious breach | Consider remedies under contract terms | Legal and executive team |
+
+      Late interest and remedies must follow the contract and current regulations; involve legal specialists when designing this process.
+
+      ## Link payments to commission, handover and cash forecasting
+
+      - **Agency commission:** payable only when buyers reach the agreed milestone. See [managing real estate agencies and distribution networks](/en/insights/real-estate-agency-network-management).
+      - **Handover:** buyers qualify for handover only after meeting the corresponding financial obligations.
+      - **Cash forecasting:** summing every contract's schedule, adjusted for on-time likelihood, helps finance plan construction spending and loan repayments.
+
+      ## Give buyers self-service visibility
+
+      Many calls to customer care are simple questions: how much is due, when, and has my last transfer arrived? A buyer portal or app that shows the live schedule, payments received, outstanding balance and downloadable receipts answers these questions without a phone call. It also reduces errors, because the buyer sees the same figures finance sees. Keep the portal read-only for financial data and route any change requests, such as a new payment method, into a tracked workflow.
+
+      Self-service works best when it is introduced at contract signing. Walk the buyer through the portal, confirm their preferred notification channel and explain how milestone-linked installments are triggered. Buyers who understand the schedule from day one tend to raise fewer disputes later.
+
+      ## Who owns what in the payment cycle
+
+      | Role | Responsibility |
+      |---|---|
+      | Receivables accounting | Schedules, postings, reconciliation, late interest |
+      | Customer care | Reminders, buyer questions, first contact on overdue items |
+      | Sales | Explaining schedules at signing, supporting amendments |
+      | Legal | Contract terms, formal notices, remedies |
+      | Project finance | Cash forecasts and funding plans based on schedules |
+
+      ## Metrics to track
+
+      - Receivables due and overdue, by aging bucket.
+      - On-time installment rate by project and payment method.
+      - Number of unidentified receipts outstanding.
+      - Expected monthly cash inflow versus the project finance plan.
+
+      The contracts and payments module in [LandBase](/en/products/landbase) generates schedules, sends reminders, supports reconciliation and connects to commission and handover on one dataset.
+
+      ## Frequently asked questions
+
+      ### Can bank reconciliation be automated?
+
+      Yes, if the bank provides electronic statements or a direct connection. How much matches automatically depends on payment identification; a unique code per contract helps a great deal.
+
+      ### How do we track buyers with a mortgage?
+
+      Split the payer in the schedule between the buyer's own payments and bank disbursements, and track the loan file so you know where each disbursement stands.
+
+      ### What happens to the schedule after a unit swap or transfer?
+
+      Create an amendment and a new schedule version, carry over amounts already paid under agreed rules and keep the old schedule for reference.
+
+      ## Next steps
+
+      Pick one project and list its payment methods, charges outside the price and special cases such as unit swaps and transfers. That is the core requirement set for a buyer receivables module. To review it with our team, [book a consultation with xFlow AI](/en/consultation?product=landbase).
+
+- type: post
+  postKind: knowledge
+  key: blog-property-management-after-handover
+  category: real-estate-technology
+  date: "2026-09-26"
+  sort: 129
+  cover: /images/blog/property-management-after-handover.webp
+  coverIcon: Building2
+  vi:
+    slug: van-hanh-toa-nha-sau-ban-giao
+    title: "Vận hành tòa nhà sau bàn giao: quy trình, phân vai và dữ liệu cần chuẩn bị"
+    seoTitle: "Vận hành tòa nhà sau bàn giao: quy trình và dữ liệu"
+    seoDescription: "Hướng dẫn vận hành tòa nhà sau bàn giao: chuyển giao dữ liệu căn hộ, quản lý yêu cầu cư dân, bảo trì, thu phí dịch vụ và xử lý bảo hành hiệu quả, minh bạch."
+    summary: "Bàn giao không phải điểm kết thúc. Bài viết trình bày các lớp vận hành tòa nhà, dữ liệu cần chuyển giao từ giai đoạn bán hàng và cách tổ chức bảo hành, bảo trì, thu phí."
+    tags: "Bất động sản, Vận hành tòa nhà, Bàn giao căn hộ, Bảo trì, LandBase"
+    figure:
+      type: layers
+      title: "Các lớp vận hành tòa nhà sau bàn giao"
+      alt: "Sơ đồ các lớp vận hành tòa nhà sau bàn giao: trải nghiệm cư dân, dịch vụ và yêu cầu, kỹ thuật và bảo trì, tài chính phí, dữ liệu căn hộ"
+      caption: "Mỗi lớp dựa trên lớp bên dưới; dữ liệu căn hộ và chủ sở hữu chuyển giao từ giai đoạn bán hàng là nền móng của toàn bộ vận hành."
+      items:
+        - { title: "Trải nghiệm cư dân", text: "Ứng dụng, thông báo, đặt tiện ích và kênh phản hồi cho cư dân" }
+        - { title: "Dịch vụ và yêu cầu", text: "Tiếp nhận, phân công và theo dõi yêu cầu, khiếu nại, bảo hành" }
+        - { title: "Kỹ thuật và bảo trì", text: "Hồ sơ thiết bị, lịch bảo trì định kỳ và xử lý sự cố" }
+        - { title: "Tài chính phí", text: "Phí dịch vụ, gửi xe, tiện ích, công nợ và đối soát" }
+        - { title: "Dữ liệu căn hộ", text: "Căn, chủ sở hữu, người ở, hợp đồng, hiện trạng bàn giao" }
+    body: |
+      Vận hành tòa nhà sau bàn giao là giai đoạn quyết định cư dân đánh giá dự án và thương hiệu chủ đầu tư như thế nào trong nhiều năm. Trong khi giai đoạn bán hàng có hệ thống quản lý giỏ hàng, hợp đồng và thanh toán khá đầy đủ, nhiều dự án lại bước vào giai đoạn vận hành với hồ sơ rời rạc: danh sách chủ sở hữu trên bảng tính, biên bản bàn giao trên giấy, yêu cầu sửa chữa qua nhóm chat và phí dịch vụ được theo dõi trên một phần mềm kế toán riêng. Kết quả là cư dân phải nhắc đi nhắc lại một vấn đề, ban quản lý không có bức tranh tổng thể và chủ đầu tư khó kiểm soát chất lượng dịch vụ.
+
+      Bài viết này mô tả các lớp vận hành tòa nhà, dữ liệu cần chuyển giao, quy trình cốt lõi và cách phân vai giữa các bên.
+
+      ![Sơ đồ các lớp vận hành tòa nhà sau bàn giao: trải nghiệm cư dân, dịch vụ và yêu cầu, kỹ thuật và bảo trì, tài chính phí, dữ liệu căn hộ](/images/blog/property-management-after-handover-vi.webp)
+
+      ## Bàn giao: điểm nối giữa bán hàng và vận hành
+
+      Bàn giao căn là thời điểm dữ liệu chuyển từ "khách mua" sang "cư dân". Nếu dữ liệu không được chuyển giao đúng, đội vận hành phải thu thập lại từ đầu và cư dân có cảm giác bị hỏi lại những thông tin đã cung cấp. Những dữ liệu cần chuyển giao:
+
+      | Nhóm dữ liệu | Nội dung chính | Nguồn |
+      |---|---|---|
+      | Thông tin căn | Mã căn, diện tích, loại hình, tiện ích đi kèm, chỗ đỗ xe | Giỏ hàng, hợp đồng |
+      | Chủ sở hữu | Thông tin liên hệ, đồng sở hữu, người được ủy quyền | Hợp đồng mua bán |
+      | Nghĩa vụ tài chính | Tình trạng thanh toán, các khoản còn lại, kinh phí bảo trì | Tiến độ thanh toán |
+      | Hiện trạng bàn giao | Biên bản, hình ảnh, danh sách lỗi ghi nhận khi nhận nhà | Biên bản bàn giao |
+      | Bảo hành | Thời hạn bảo hành hạng mục, thiết bị, nhà cung cấp | Hồ sơ xây dựng |
+
+      Điều kiện bàn giao thường gắn với việc khách hoàn tất các nghĩa vụ tài chính tương ứng, vì vậy dữ liệu từ [quản lý tiến độ thanh toán của khách mua](/vi/kien-thuc/quan-ly-tien-do-thanh-toan-khach-mua) cần được kết nối trực tiếp với lịch bàn giao.
+
+      ## Quy trình bàn giao căn có kiểm soát
+
+      1. **Lập lịch bàn giao:** chỉ mời khách đủ điều kiện, phân bổ khung giờ để tránh quá tải.
+      2. **Kiểm tra trước bàn giao:** đội kỹ thuật kiểm tra căn theo danh mục chuẩn, khắc phục lỗi trước khi khách đến.
+      3. **Bàn giao cùng khách:** đi kiểm tra theo danh mục, chụp ảnh, ghi nhận lỗi trên thiết bị di động.
+      4. **Xử lý lỗi sau bàn giao:** mỗi lỗi trở thành một yêu cầu bảo hành có người phụ trách và thời hạn.
+      5. **Kích hoạt tài khoản cư dân:** cấp quyền truy cập ứng dụng, thẻ ra vào, đăng ký phương tiện.
+
+      Danh mục kiểm tra chuẩn giúp kết quả bàn giao nhất quán giữa các căn và giữa các nhân viên.
+
+      ## Quản lý yêu cầu, khiếu nại và bảo hành
+
+      Đây là lớp mà cư dân cảm nhận rõ nhất. Một quy trình hiệu quả có các đặc điểm:
+
+      - **Một cửa tiếp nhận:** cư dân gửi yêu cầu qua ứng dụng, tổng đài hoặc quầy lễ tân, nhưng mọi yêu cầu đều được ghi vào cùng một hệ thống.
+      - **Phân loại rõ ràng:** bảo hành của chủ đầu tư, sửa chữa trong căn do cư dân chi trả, sự cố khu vực chung, góp ý dịch vụ.
+      - **Cam kết thời gian xử lý:** mỗi loại yêu cầu có thời hạn phản hồi và xử lý; hệ thống cảnh báo khi sắp quá hạn.
+      - **Phản hồi minh bạch:** cư dân theo dõi được trạng thái và đánh giá sau khi hoàn thành.
+
+      Với yêu cầu bảo hành, cần phân định rõ trách nhiệm giữa chủ đầu tư, nhà thầu và nhà cung cấp thiết bị. Dữ liệu hồ sơ thầu phụ và vật tư từ giai đoạn thi công rất hữu ích ở bước này.
+
+      ## Kỹ thuật và bảo trì định kỳ
+
+      Bảo trì phòng ngừa luôn rẻ hơn sửa chữa khẩn cấp. Ban quản lý nên có:
+
+      - Danh mục thiết bị (thang máy, máy bơm, máy phát, hệ thống phòng cháy, điều hòa trung tâm) với thông số, vị trí, nhà cung cấp và lịch sử sửa chữa.
+      - Kế hoạch bảo trì định kỳ sinh công việc tự động cho kỹ thuật viên.
+      - Phiếu công việc trên thiết bị di động, có ảnh trước và sau khi xử lý.
+      - Theo dõi chi phí bảo trì theo hạng mục để lập kế hoạch ngân sách hằng năm.
+
+      Các yêu cầu về kiểm định, an toàn phòng cháy và sử dụng kinh phí bảo trì phải tuân theo quy định hiện hành; ban quản lý nên phối hợp với đơn vị chuyên môn để cập nhật.
+
+      ## Tài chính: phí dịch vụ và các khoản thu
+
+      Thu phí dịch vụ, phí gửi xe, phí tiện ích và các khoản thu hộ cần chính xác và dễ đối soát:
+
+      - Tính phí tự động theo diện tích, loại căn và đăng ký dịch vụ của từng căn.
+      - Gửi thông báo phí định kỳ qua ứng dụng, cho phép thanh toán trực tuyến.
+      - Theo dõi công nợ theo căn, nhắc nợ theo cấp độ.
+      - Báo cáo thu chi minh bạch cho ban quản trị và cư dân theo quy định của tòa nhà.
+
+      ## Kế hoạch theo giai đoạn cho thời gian đầu vận hành
+
+      Giai đoạn đầu sau bàn giao định hình kỳ vọng của cư dân. Chia việc theo giai đoạn giúp đội ngũ tập trung:
+
+      | Giai đoạn | Trọng tâm | Kết quả mong muốn |
+      |---|---|---|
+      | Trước đợt bàn giao đầu tiên | Nhập dữ liệu căn và chủ sở hữu, thiết lập danh mục yêu cầu, hồ sơ thiết bị, quy tắc tính phí | Bắt đầu vận hành với hồ sơ đầy đủ |
+      | Cao điểm bàn giao | Kiểm tra căn, ghi nhận lỗi, kích hoạt tài khoản cư dân | Mỗi lỗi có người phụ trách và thời hạn |
+      | Ổn định ban đầu | Giải quyết tồn đọng bảo hành, khởi động bảo trì định kỳ, phát hành thông báo phí đầu tiên | Giảm khiếu nại lặp lại, chi phí dự đoán được |
+      | Vận hành ổn định | Rà soát chất lượng dịch vụ cùng ban quản trị, điều chỉnh ngân sách và quy trình | Cải tiến liên tục dựa trên dữ liệu |
+
+      Trong những tháng đầu, nên coi việc xử lý tồn đọng bảo hành là một dự án riêng: rà soát hằng tuần với nhà thầu, nhóm các lỗi tương tự để tìm nguyên nhân gốc và thông báo rõ cho cư dân thời điểm xử lý. Cư dân thường kiên nhẫn với lỗi được ghi nhận và theo dõi minh bạch; họ mất niềm tin khi yêu cầu bị "chìm" mà không có phản hồi.
+
+      ## Phân vai giữa các bên
+
+      | Bên | Vai trò chính |
+      |---|---|
+      | Chủ đầu tư | Bàn giao căn, chịu trách nhiệm bảo hành trong thời hạn cam kết |
+      | Đơn vị quản lý vận hành | Vận hành hằng ngày, kỹ thuật, an ninh, vệ sinh, thu phí |
+      | Ban quản trị tòa nhà | Đại diện cư dân, giám sát đơn vị vận hành theo quy định hiện hành |
+      | Nhà thầu và nhà cung cấp | Xử lý bảo hành hạng mục và thiết bị |
+      | Cư dân | Sử dụng dịch vụ, thanh toán phí, phản hồi chất lượng |
+
+      ## Sai lầm thường gặp
+
+      - Không chuyển dữ liệu từ hệ thống bán hàng sang vận hành, phải nhập lại thủ công.
+      - Tiếp nhận yêu cầu qua nhiều kênh không đồng bộ, dẫn đến bỏ sót.
+      - Không tách bạch bảo hành của chủ đầu tư và sửa chữa thông thường, gây tranh cãi về chi phí.
+      - Chỉ bảo trì khi hỏng, không có kế hoạch phòng ngừa.
+
+      [LandBase](/vi/san-pham/landbase) giúp quản lý vòng đời sản phẩm bất động sản từ giỏ hàng, hợp đồng, thanh toán đến bàn giao. Với các nhu cầu vận hành đặc thù, doanh nghiệp có thể mở rộng bằng [phần mềm thiết kế theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau) để kết nối dữ liệu liền mạch.
+
+      ## Câu hỏi thường gặp
+
+      ### Chủ đầu tư có nên tự vận hành tòa nhà?
+
+      Tùy chiến lược. Tự vận hành giúp kiểm soát chất lượng và trải nghiệm thương hiệu, nhưng đòi hỏi đội ngũ chuyên môn. Thuê đơn vị chuyên nghiệp vẫn cần hệ thống dữ liệu chung để giám sát.
+
+      ### Cần chuẩn bị gì trước bàn giao?
+
+      Danh mục kiểm tra căn chuẩn, dữ liệu chủ sở hữu đầy đủ, hồ sơ thiết bị và bảo hành, lịch bàn giao theo khung giờ, cùng ứng dụng cư dân sẵn sàng kích hoạt.
+
+      ### Làm sao đo chất lượng vận hành?
+
+      Theo dõi thời gian phản hồi và xử lý yêu cầu, số yêu cầu quá hạn, mức độ hài lòng sau xử lý, tỷ lệ hoàn thành bảo trì định kỳ và tình trạng công nợ phí dịch vụ.
+
+      ## Bước tiếp theo
+
+      Hãy rà soát dữ liệu mà đội vận hành đang phải thu thập lại sau bàn giao và các kênh đang tiếp nhận yêu cầu cư dân. Đây là hai điểm nên chuẩn hóa đầu tiên. Để trao đổi về giải pháp kết nối bán hàng và vận hành, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=landbase).
+  en:
+    slug: property-management-after-handover
+    title: "Property management after handover: processes, roles and the data you need"
+    seoTitle: "Property management after handover: a guide"
+    seoDescription: "A guide to property management after handover: transferring unit data, resident requests, warranty, preventive maintenance and service fee collection."
+    summary: "Handover is not the finish line. This guide covers the layers of building operations, the data to carry over from sales and how to organize warranty, maintenance and fee collection."
+    tags: "Real estate, Property management, Unit handover, Maintenance, LandBase"
+    figure:
+      type: layers
+      title: "The layers of property operations after handover"
+      alt: "Layered diagram of property management after handover: resident experience, services and requests, maintenance, fee finance and unit data"
+      caption: "Each layer rests on the one below; unit and owner data carried over from sales is the foundation of all operations."
+      items:
+        - { title: "Resident experience", text: "Resident app, announcements, amenity booking and feedback" }
+        - { title: "Services and requests", text: "Intake, assignment and tracking of requests, complaints and warranty" }
+        - { title: "Maintenance", text: "Equipment records, preventive schedules and incident handling" }
+        - { title: "Fee finance", text: "Service, parking and amenity fees, receivables and reconciliation" }
+        - { title: "Unit data", text: "Units, owners, occupants, contracts and handover condition" }
+    body: |
+      Property management after handover is the phase that shapes how residents judge a project and the developer's brand for years. The sales phase usually runs on solid systems for inventory, contracts and payments, yet many projects enter operations with fragmented records: owner lists in spreadsheets, paper handover reports, repair requests in chat groups and service fees in a separate accounting tool. Residents end up repeating the same complaint, the management team lacks an overall picture and the developer struggles to control service quality.
+
+      This article describes the layers of building operations, the data to transfer, the core processes and how responsibilities are shared.
+
+      ![Layered diagram of property management after handover: resident experience, services and requests, maintenance, fee finance and unit data](/images/blog/property-management-after-handover-en.webp)
+
+      ## Handover: where sales meets operations
+
+      Handover is the moment data moves from "buyer" to "resident". If it is not transferred properly, the operations team must collect it again and residents are asked for information they already provided. Data to carry over:
+
+      | Data group | Main content | Source |
+      |---|---|---|
+      | Unit details | Code, area, type, included amenities, parking | Inventory, contract |
+      | Owners | Contacts, co-owners, authorized representatives | Sale contract |
+      | Financial obligations | Payment status, remaining amounts, maintenance fund | Payment schedule |
+      | Handover condition | Report, photos, defects noted at handover | Handover record |
+      | Warranty | Warranty periods for works and equipment, suppliers | Construction records |
+
+      Handover eligibility usually depends on the buyer meeting the corresponding financial obligations, so data from [buyer payment schedules](/en/insights/property-buyer-payment-schedule) should connect directly to the handover calendar.
+
+      ## A controlled handover process
+
+      1. **Schedule handover:** invite only eligible buyers and assign time slots to avoid overload.
+      2. **Pre-handover inspection:** the technical team checks each unit against a standard checklist and fixes defects before the buyer arrives.
+      3. **Joint inspection:** walk the unit with the buyer, take photos and log defects on a mobile device.
+      4. **Post-handover defects:** each defect becomes a warranty request with an owner and a deadline.
+      5. **Activate the resident account:** app access, access cards and vehicle registration.
+
+      A standard checklist keeps results consistent across units and staff.
+
+      ## Requests, complaints and warranty
+
+      This is the layer residents feel most directly. An effective process has:
+
+      - **One intake point:** residents can use the app, hotline or front desk, but every request lands in the same system.
+      - **Clear categories:** developer warranty, in-unit repairs paid by the resident, common area incidents and service feedback.
+      - **Response commitments:** each category has response and resolution times, with alerts before deadlines.
+      - **Transparent feedback:** residents follow the status and rate the work when it is done.
+
+      For warranty work, responsibility between developer, contractors and equipment suppliers must be clear. Subcontractor and materials records from construction are very useful here.
+
+      ## Preventive maintenance
+
+      Preventive maintenance is cheaper than emergency repair. The management team should have:
+
+      - An equipment register (lifts, pumps, generators, fire systems, central air conditioning) with specs, location, supplier and repair history.
+      - A preventive plan that generates work orders for technicians automatically.
+      - Mobile work orders with before and after photos.
+      - Maintenance cost tracking by category to build the annual budget.
+
+      Inspection, fire safety and use of the maintenance fund must follow current regulations; work with qualified specialists to stay up to date.
+
+      ## Finance: service fees and other charges
+
+      Collecting service, parking and amenity fees must be accurate and easy to reconcile:
+
+      - Calculate fees automatically by area, unit type and subscribed services.
+      - Send periodic fee notices through the app and allow online payment.
+      - Track receivables per unit and escalate reminders by stage.
+      - Report income and spending transparently to the owners' board and residents, as building rules require.
+
+      ## A phased plan for the first period of operations
+
+      The early period after handover sets residents' expectations. A phased approach keeps the team focused:
+
+      | Phase | Focus | Outcome |
+      |---|---|---|
+      | Before the first handovers | Load unit and owner data, set up request categories, equipment register and fee rules | Operations start with complete records |
+      | During peak handover | Run inspections, log defects, activate resident accounts | Every defect has an owner and a deadline |
+      | Early settling-in | Clear warranty backlog, launch preventive schedules, issue the first fee notices | Fewer repeat complaints, predictable costs |
+      | Steady state | Review service levels with the owners' board, refine budgets and processes | Continuous improvement based on data |
+
+      Treat the warranty backlog as a project in its own right during the early months. Review open items weekly with contractors, group similar defects to find root causes and tell residents clearly when each issue will be resolved. Residents are usually patient with defects that are acknowledged and tracked; they lose trust when requests disappear without an answer.
+
+      ## Roles across the parties
+
+      | Party | Main role |
+      |---|---|
+      | Developer | Hands over units and honors warranty within the committed period |
+      | Property management company | Daily operations, technical, security, cleaning, fee collection |
+      | Owners' board | Represents residents and oversees the operator under current regulations |
+      | Contractors and suppliers | Resolve warranty issues for works and equipment |
+      | Residents | Use services, pay fees and give feedback |
+
+      ## Common mistakes
+
+      - Not transferring data from the sales system, so everything is re-keyed by hand.
+      - Taking requests through several unconnected channels, so some are missed.
+      - Not separating developer warranty from ordinary repairs, which leads to cost disputes.
+      - Maintaining only after breakdowns, with no preventive plan.
+
+      [LandBase](/en/products/landbase) manages the property lifecycle from inventory, contracts and payments through to handover. For operation-specific needs, you can extend it with [custom enterprise software](/en/solutions/custom-enterprise-software) to keep data connected end to end.
+
+      ## Frequently asked questions
+
+      ### Should developers run buildings themselves?
+
+      It depends on strategy. Running operations in-house gives control over quality and brand experience but needs a specialist team. Hiring a professional operator still requires a shared data system for oversight.
+
+      ### What should be ready before handover?
+
+      A standard unit checklist, complete owner data, equipment and warranty records, a time-slotted handover calendar and a resident app ready to activate.
+
+      ### How do we measure operational quality?
+
+      Track request response and resolution times, overdue requests, satisfaction after resolution, completion of preventive maintenance and service fee receivables.
+
+      ## Next steps
+
+      Review the data your operations team has to collect again after handover and the channels currently used for resident requests. Those are the first two things to standardize. To discuss connecting sales and operations, [book a consultation with xFlow AI](/en/consultation?product=landbase).

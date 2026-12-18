@@ -59,6 +59,32 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
 {
     public string BaseUrl => (config["Site:BaseUrl"] ?? "http://localhost:5080").TrimEnd('/');
 
+    private static readonly System.Text.RegularExpressions.Regex FaqHeading =
+        new(@"^##\s+(Câu hỏi thường gặp|Frequently asked questions|FAQ)\s*$", System.Text.RegularExpressions.RegexOptions.Multiline | System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+    /// <summary>Extracts "### question" + answer paragraphs from an article's FAQ section (for FAQPage structured data).</summary>
+    public static List<(string Q, string A)> MarkdownFaq(string? body)
+    {
+        var result = new List<(string, string)>();
+        if (string.IsNullOrEmpty(body)) return result;
+        var m = FaqHeading.Match(body);
+        if (!m.Success) return result;
+        var rest = body[(m.Index + m.Length)..];
+        var end = System.Text.RegularExpressions.Regex.Match(rest, @"^##\s", System.Text.RegularExpressions.RegexOptions.Multiline);
+        if (end.Success) rest = rest[..end.Index];
+        foreach (var block in System.Text.RegularExpressions.Regex.Split(rest, @"^###\s+", System.Text.RegularExpressions.RegexOptions.Multiline).Skip(1))
+        {
+            var nl = block.IndexOf('\n');
+            if (nl < 0) continue;
+            var q = block[..nl].Trim();
+            var a = System.Text.RegularExpressions.Regex.Replace(block[nl..], @"\[([^\]]+)\]\([^)]*\)", "$1");
+            a = System.Text.RegularExpressions.Regex.Replace(a, @"[*_`>#]", "").Trim();
+            a = System.Text.RegularExpressions.Regex.Replace(a, @"\s+", " ");
+            if (q.Length > 0 && a.Length > 0) result.Add((q, a));
+        }
+        return result;
+    }
+
     public async Task<List<CategoryDto>> GetCategoriesAsync(string lang)
     {
         return await cache.GetOrCreateAsync($"cats:{lang}:{version.Current}", async e =>
@@ -308,11 +334,14 @@ public sealed class PublicContentService(ContentRepository repo, SiteService sit
                 ["provider"] = new Dictionary<string, string> { ["@type"] = "Organization", ["name"] = siteName }, ["url"] = canonical,
             });
         var faq = dto.Sections.FirstOrDefault(s => s.Type == "faq" && s.Items is { Count: > 0 });
-        if (faq is not null)
+        var faqPairs = faq is not null
+            ? faq.Items!.Select(i => (Q: i.Title ?? "", A: i.Description ?? "")).ToList()
+            : row.Type == ContentTypes.Post ? MarkdownFaq(row.Body) : [];
+        if (faqPairs.Count > 0)
             jsonLd.Add(new Dictionary<string, object>
             {
                 ["@context"] = "https://schema.org", ["@type"] = "FAQPage",
-                ["mainEntity"] = faq.Items!.Select(i => new Dictionary<string, object> { ["@type"] = "Question", ["name"] = i.Title ?? "", ["acceptedAnswer"] = new Dictionary<string, string> { ["@type"] = "Answer", ["text"] = i.Description ?? "" } }).ToArray(),
+                ["mainEntity"] = faqPairs.Select(p => new Dictionary<string, object> { ["@type"] = "Question", ["name"] = p.Q, ["acceptedAnswer"] = new Dictionary<string, string> { ["@type"] = "Answer", ["text"] = p.A } }).ToArray(),
             });
 
         return new SeoDto(title, desc, canonical, og, row.NoIndex || row.Key == "thank-you", row.Type == ContentTypes.Post ? "article" : "website", jsonLd);

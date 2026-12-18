@@ -6,6 +6,7 @@ using XFlow.Api.Endpoints;
 using XFlow.Api.Infrastructure;
 using XFlow.Api.Leads;
 using XFlow.Api.Seed;
+using System.Text.RegularExpressions;
 
 namespace XFlow.Api.Tests;
 
@@ -154,4 +155,35 @@ public class SeedContentTests
     [Fact]
     public void Demo_projects_are_flagged() =>
         Assert.All(Items.Where(i => i.Type == "project"), p => Assert.True(p.Demo, $"Project {p.Key} must be flagged demo"));
+}
+
+public class BlogContentTests
+{
+    private static readonly string FrontendPublic = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", "..", "..", "frontend", "public"));
+    private static readonly List<SeedItem> Posts = Seeder.LoadContent().Where(i => i.Type == "post").ToList();
+
+    [Fact]
+    public void Every_post_cover_and_inline_image_exists_in_the_repository()
+    {
+        foreach (var p in Posts.Where(p => p.Cover is not null))
+        {
+            Assert.True(File.Exists(Path.Combine(FrontendPublic, p.Cover!.TrimStart('/'))), p.Cover);
+            foreach (var t in new[] { p.Vi, p.En }.Where(t => t?.Body is not null))
+                foreach (Match m in Regex.Matches(t!.Body!, @"!\[[^\]]+\]\((/images/[^)\s]+)\)"))
+                    Assert.True(File.Exists(Path.Combine(FrontendPublic, m.Groups[1].Value.TrimStart('/'))), m.Groups[1].Value);
+        }
+    }
+
+    [Fact]
+    public void Blog_articles_have_seo_fields_and_faq_structured_data()
+    {
+        var blog = Posts.Where(p => p.Key?.StartsWith("blog-") == true).ToList();
+        Assert.Equal(50, blog.Count);
+        foreach (var t in blog.SelectMany(p => new[] { p.Vi!, p.En! }))
+        {
+            Assert.InRange(t.SeoTitle!.Length, 30, 60);
+            Assert.InRange(t.SeoDescription!.Length, 120, 160);
+            Assert.InRange(PublicContentService.MarkdownFaq(t.Body).Count, 3, 6);
+        }
+    }
 }

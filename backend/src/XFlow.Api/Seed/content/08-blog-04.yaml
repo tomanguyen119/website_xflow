@@ -1,0 +1,1355 @@
+- type: post
+  postKind: knowledge
+  key: blog-hr-digitalization-roadmap
+  category: hrm
+  date: "2026-08-01"
+  sort: 115
+  cover: /images/blog/hr-digitalization-roadmap.webp
+  coverIcon: Route
+  vi:
+    slug: lo-trinh-so-hoa-quan-tri-nhan-su
+    title: "Lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh: 5 giai đoạn thực tế"
+    seoTitle: "Lộ trình số hóa quản trị nhân sự nhiều chi nhánh"
+    seoDescription: "Lộ trình số hóa quản trị nhân sự 5 giai đoạn cho doanh nghiệp nhiều chi nhánh: chuẩn hóa dữ liệu, chấm công, tính lương, đánh giá và phân tích nhân sự."
+    summary: "Năm giai đoạn số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh, kèm checklist, phân vai trò, chỉ số theo dõi và những sai lầm thường gặp khi triển khai HRM."
+    tags: "Số hóa nhân sự, HRM, Chuyển đổi số, Đa chi nhánh, HrOnline"
+    figure:
+      type: steps
+      title: "Lộ trình 5 giai đoạn số hóa quản trị nhân sự"
+      alt: "Sơ đồ lộ trình số hóa quản trị nhân sự 5 giai đoạn cho doanh nghiệp nhiều chi nhánh, từ chuẩn hóa dữ liệu đến phân tích nhân sự"
+      caption: "Mỗi giai đoạn tạo nền dữ liệu cho giai đoạn sau; không nên bỏ qua bước chuẩn hóa hồ sơ và cơ cấu tổ chức."
+      items:
+        - { title: "Chuẩn hóa nền tảng", text: "Cơ cấu tổ chức, chức danh, hồ sơ nhân viên thống nhất toàn hệ thống" }
+        - { title: "Chấm công và ca làm", text: "Dữ liệu công tự động từ máy chấm công, ứng dụng di động theo chi nhánh" }
+        - { title: "Lương, bảo hiểm, thuế", text: "Công thức lương cấu hình được, bảng lương đối chiếu theo đơn vị" }
+        - { title: "Tuyển dụng và phát triển", text: "Tuyển dụng, onboarding, đào tạo, đánh giá trên cùng hồ sơ" }
+        - { title: "Phân tích và AI", text: "Dashboard nhân sự hợp nhất, cảnh báo và trợ lý AI cho HR" }
+    body: |
+      Khi doanh nghiệp mở rộng từ một trụ sở lên năm, mười hay hai mươi chi nhánh, bài toán nhân sự thay đổi về bản chất. Mỗi chi nhánh có cách chấm công, cách lưu hồ sơ và cách lập bảng lương riêng; phòng nhân sự ở trụ sở mất nhiều ngày chỉ để gom số liệu. Một **lộ trình số hóa quản trị nhân sự** rõ ràng giúp ban lãnh đạo tránh hai thái cực: hoặc mua phần mềm rồi để đó, hoặc cố triển khai mọi thứ cùng lúc và khiến các chi nhánh quá tải.
+
+      Bài viết này đề xuất lộ trình năm giai đoạn, kèm checklist cho từng giai đoạn, cách phân vai trò giữa trụ sở và chi nhánh, cùng những sai lầm hay gặp. Mục tiêu không phải là "có phần mềm", mà là có một nguồn dữ liệu nhân sự duy nhất, đáng tin cậy, phục vụ được việc ra quyết định.
+
+      ![Sơ đồ lộ trình số hóa quản trị nhân sự 5 giai đoạn cho doanh nghiệp nhiều chi nhánh](/images/blog/hr-digitalization-roadmap-vi.webp)
+
+      ## Vì sao doanh nghiệp nhiều chi nhánh cần lộ trình riêng
+
+      Với doanh nghiệp một địa điểm, số hóa nhân sự đôi khi chỉ là chuyển bảng tính sang phần mềm. Với mô hình nhiều chi nhánh, có thêm ba lớp phức tạp:
+
+      - **Phân quyền theo đơn vị:** quản lý chi nhánh chỉ được xem nhân viên của mình, trong khi trụ sở cần nhìn toàn cảnh.
+      - **Chính sách vừa thống nhất vừa khác biệt:** cùng một khung lương, nhưng phụ cấp khu vực, ca làm và lịch nghỉ có thể khác nhau giữa các địa bàn.
+      - **Năng lực vận hành không đồng đều:** có chi nhánh có cán bộ nhân sự chuyên trách, có nơi chỉ có kế toán kiêm nhiệm.
+
+      Nếu không có lộ trình, doanh nghiệp dễ triển khai theo kiểu "chi nhánh nào sẵn sàng thì làm trước", dẫn đến mỗi nơi cấu hình một kiểu và dữ liệu lại phân mảnh, chỉ là trên phần mềm thay vì trên giấy.
+
+      ## Giai đoạn 1: Chuẩn hóa nền tảng dữ liệu nhân sự
+
+      Đây là giai đoạn ít "hào nhoáng" nhất nhưng quyết định thành bại. Trước khi nói đến chấm công hay tính lương tự động, doanh nghiệp cần thống nhất:
+
+      - Cây cơ cấu tổ chức: công ty, chi nhánh, phòng ban, tổ nhóm và quan hệ báo cáo.
+      - Danh mục chức danh, cấp bậc, loại hợp đồng, nơi làm việc.
+      - Mẫu hồ sơ nhân viên chuẩn: thông tin bắt buộc, giấy tờ cần lưu, quy tắc đặt mã nhân viên.
+      - Quy tắc phân quyền: ai được xem, ai được sửa, ai được duyệt.
+
+      Sau đó mới tiến hành làm sạch và nhập dữ liệu hồ sơ từ các chi nhánh. Một mẹo thực tế là chọn một chi nhánh đại diện để thử nhập trước, phát hiện các trường thông tin bị thiếu hoặc ghi không nhất quán, rồi mới mở rộng.
+
+      ## Giai đoạn 2: Số hóa chấm công và quản lý ca
+
+      Chấm công là nơi phát sinh nhiều dữ liệu nhất và cũng nhiều tranh chấp nhất. Với nhiều chi nhánh, doanh nghiệp có thể kết hợp nhiều nguồn: máy chấm công tại văn phòng, ứng dụng di động có định vị cho nhân viên thị trường, bảng phân ca cho bộ phận vận hành.
+
+      Điều quan trọng là quy tắc tính công phải được cấu hình một lần tại hệ thống, thay vì mỗi chi nhánh tự diễn giải. Đơn từ như nghỉ phép, đi muộn, làm thêm giờ, công tác cũng nên được chuyển sang luồng phê duyệt trực tuyến để dữ liệu công cuối tháng đã "sạch" trước khi sang bước tính lương.
+
+      ## Giai đoạn 3: Tính lương, bảo hiểm và thuế
+
+      Khi dữ liệu công đáng tin cậy, việc tự động hóa bảng lương trở nên khả thi. Doanh nghiệp cấu hình các thành phần lương, phụ cấp, khấu trừ và công thức theo từng nhóm đối tượng. Các khoản bảo hiểm và thuế thu nhập cá nhân cần tuân theo quy định hiện hành; nên có bước rà soát cùng bộ phận kế toán hoặc chuyên gia trước khi áp dụng chính thức.
+
+      Chúng tôi đã phân tích chi tiết luồng này trong bài [tự động hóa tính lương từ chấm công đến phiếu lương](/vi/kien-thuc/tu-dong-hoa-tinh-luong).
+
+      ## Giai đoạn 4: Tuyển dụng, onboarding, đào tạo và đánh giá
+
+      Khi nền vận hành đã ổn định, doanh nghiệp mở rộng sang các nghiệp vụ phát triển con người. Lợi ích lớn nhất ở giai đoạn này đến từ việc mọi hoạt động gắn vào cùng một hồ sơ: ứng viên trúng tuyển trở thành nhân viên mà không phải nhập lại, kết quả đào tạo và đánh giá được lưu theo thời gian để phục vụ đề bạt.
+
+      Các bài viết liên quan có thể hữu ích: [quy trình đánh giá hiệu suất định kỳ minh bạch](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat) và [onboarding nhân viên mới trên nền tảng số](/vi/kien-thuc/onboarding-nhan-vien-moi).
+
+      ## Giai đoạn 5: Phân tích nhân sự và ứng dụng AI
+
+      Chỉ khi bốn giai đoạn trước vận hành ổn định, dashboard nhân sự mới thực sự có ý nghĩa. Ban điều hành có thể xem biến động nhân sự theo chi nhánh, chi phí nhân công so với kế hoạch, tình trạng tuyển dụng và kết quả đánh giá trên một màn hình. Ở bước này, các tính năng AI như trợ lý trả lời câu hỏi chính sách, gợi ý sàng lọc hồ sơ hay cảnh báo bất thường về công mới có dữ liệu đủ tốt để hoạt động.
+
+      ## Phân vai trò giữa trụ sở và chi nhánh
+
+      Một lộ trình chỉ chạy được khi mỗi bên biết rõ việc của mình. Bảng dưới đây là gợi ý phân vai có thể điều chỉnh theo mô hình tổ chức.
+
+      | Vai trò | Trách nhiệm chính | Giai đoạn tham gia nhiều nhất |
+      |---|---|---|
+      | Ban giám đốc | Phê duyệt phạm vi, ưu tiên, chính sách thống nhất | 1, 5 |
+      | Trưởng phòng nhân sự trụ sở | Chủ trì dự án, thiết kế danh mục và quy tắc chung | Tất cả |
+      | Cán bộ nhân sự chi nhánh | Làm sạch dữ liệu, vận hành hằng ngày, phản hồi lỗi | 1, 2, 3 |
+      | Quản lý trực tiếp | Duyệt đơn từ, đánh giá nhân viên, onboarding | 2, 4 |
+      | Kế toán | Đối chiếu lương, bảo hiểm, thuế, hạch toán chi phí | 3 |
+      | IT hoặc đối tác triển khai | Tích hợp máy chấm công, phân quyền, bảo mật | 1, 2, 5 |
+
+      ## Checklist trước khi chuyển giai đoạn
+
+      Đừng chuyển sang giai đoạn tiếp theo chỉ vì đã hết thời gian dự kiến. Hãy dùng các câu hỏi sau làm "cổng kiểm soát":
+
+      - Dữ liệu của giai đoạn hiện tại đã được dùng thực tế ít nhất một chu kỳ (ví dụ một kỳ lương) chưa?
+      - Các chi nhánh còn duy trì song song bảng tính cũ không? Nếu có, vì sao?
+      - Số lượng yêu cầu hỗ trợ có giảm dần qua từng tuần không?
+      - Quản lý chi nhánh có tự tra cứu được thông tin cần thiết mà không phải hỏi trụ sở không?
+      - Có danh sách các điểm cần cải tiến được ghi nhận và có người chịu trách nhiệm không?
+
+      ## Những sai lầm thường gặp
+
+      **Triển khai đồng loạt tất cả chi nhánh.** Cách làm này tạo áp lực hỗ trợ rất lớn trong cùng một thời điểm. Nên đi theo đợt: một chi nhánh thí điểm, sau đó nhóm chi nhánh có đặc điểm giống nhau.
+
+      **Sao chép nguyên quy trình giấy lên phần mềm.** Số hóa là cơ hội rút gọn các bước duyệt không cần thiết. Nếu một đơn nghỉ phép cần bốn chữ ký trên giấy, hãy đặt câu hỏi có thực sự cần bốn cấp duyệt trên hệ thống hay không.
+
+      **Bỏ qua đào tạo quản lý trực tiếp.** Nhân viên thường dùng hệ thống nhanh, nhưng nếu quản lý không duyệt đơn đúng hạn, toàn bộ dữ liệu công sẽ bị trễ.
+
+      **Không có người "sở hữu" dữ liệu.** Mỗi danh mục và mỗi loại dữ liệu cần có người chịu trách nhiệm cập nhật, nếu không chất lượng dữ liệu sẽ giảm dần theo thời gian.
+
+      ## Chọn nền tảng phù hợp cho lộ trình dài hạn
+
+      Vì lộ trình kéo dài qua nhiều giai đoạn, nền tảng được chọn cần hỗ trợ đa công ty, đa chi nhánh, phân quyền theo đơn vị và có thể mở rộng module theo nhu cầu. [HrOnline](/vi/san-pham/hronline) được thiết kế theo hướng này, bao phủ hồ sơ, chấm công, tính lương, bảo hiểm và thuế, tuyển dụng, đào tạo, KPI/OKR và các tính năng AI cho nhân sự. Với doanh nghiệp đang triển khai đồng thời nhiều hệ thống, có thể tham khảo thêm [lộ trình chuyển đổi số tổng thể](/vi/giai-phap/chuyen-doi-so) để đặt số hóa nhân sự vào bức tranh chung.
+
+      ## Câu hỏi thường gặp
+
+      ### Nên bắt đầu số hóa nhân sự từ chấm công hay từ hồ sơ?
+
+      Nên bắt đầu từ hồ sơ và cơ cấu tổ chức. Chấm công và tính lương đều phụ thuộc vào việc nhân viên thuộc đơn vị nào, chức danh gì, hưởng chính sách nào. Nền tảng chưa chuẩn thì các bước sau sẽ phải làm lại.
+
+      ### Mỗi giai đoạn nên kéo dài bao lâu?
+
+      Không có con số cố định. Thời gian phụ thuộc vào số chi nhánh, chất lượng dữ liệu hiện có và nguồn lực nội bộ. Tiêu chí chuyển giai đoạn nên dựa trên checklist vận hành, không chỉ dựa trên lịch.
+
+      ### Chi nhánh nhỏ không có cán bộ nhân sự thì làm thế nào?
+
+      Có thể giao quyền hạn chế cho quản lý chi nhánh hoặc kế toán kiêm nhiệm, trong khi trụ sở xử lý các nghiệp vụ phức tạp. Ứng dụng di động tự phục vụ cho nhân viên cũng giúp giảm khối lượng việc tại chỗ.
+
+      ### Có cần thay toàn bộ máy chấm công hiện có không?
+
+      Không nhất thiết. Nhiều loại máy chấm công có thể kết nối hoặc xuất dữ liệu sang phần mềm. Nên kiểm kê thiết bị hiện có ngay ở giai đoạn 1 để đánh giá khả năng tích hợp.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc liệt kê các chi nhánh, số nhân viên, cách chấm công và cách tính lương hiện tại của từng nơi. Bức tranh này giúp xác định giai đoạn nào cần ưu tiên và chi nhánh nào nên thí điểm. Nếu cần trao đổi cụ thể với chuyên gia, bạn có thể [đăng ký tư vấn lộ trình số hóa nhân sự](/vi/dang-ky-tu-van?product=hronline) cùng đội ngũ xFlow AI.
+  en:
+    slug: hr-digitalization-roadmap
+    title: "HR digitalization roadmap for multi-branch organizations: five practical phases"
+    seoTitle: "HR digitalization roadmap for multi-branch companies"
+    seoDescription: "A five-phase HR digitalization roadmap for multi-branch organizations: master data, attendance, payroll, talent processes and HR analytics, with checklists."
+    summary: "A five-phase HR digitalization roadmap for multi-branch organizations, with phase-gate checklists, a roles table, and the pitfalls that derail HRM rollouts."
+    tags: "HR digitalization, HRM, Digital transformation, Multi-branch, HrOnline"
+    figure:
+      type: steps
+      title: "Five phases of HR digitalization"
+      alt: "Diagram of a five-phase HR digitalization roadmap for multi-branch organizations, from master data to HR analytics and AI"
+      caption: "Each phase builds the data foundation for the next; never skip standardizing records and the organizational structure."
+      items:
+        - { title: "Standardize foundations", text: "One org structure, job catalog and employee record format across branches" }
+        - { title: "Attendance and shifts", text: "Time data captured automatically from devices and mobile apps per branch" }
+        - { title: "Payroll, insurance, tax", text: "Configurable pay formulas and payroll reconciled by entity" }
+        - { title: "Talent processes", text: "Recruitment, onboarding, training and reviews on one employee record" }
+        - { title: "Analytics and AI", text: "Consolidated HR dashboards, alerts and AI assistants for HR" }
+    body: |
+      When a company grows from one head office to five, ten or twenty branches, the HR problem changes in kind. Each branch tracks attendance its own way, files records differently and builds its own payroll spreadsheet, and head office HR spends days just collecting numbers. A clear **HR digitalization roadmap** helps leadership avoid two extremes: buying software that nobody uses, or trying to roll out everything at once and overwhelming the branches.
+
+      This article proposes a five-phase roadmap, with a checklist for each phase gate, a split of responsibilities between head office and branches, and the most common mistakes. The goal is not simply to "have software" but to have one trusted source of HR data that supports real decisions.
+
+      ![Diagram of a five-phase HR digitalization roadmap for multi-branch organizations](/images/blog/hr-digitalization-roadmap-en.webp)
+
+      ## Why multi-branch organizations need their own roadmap
+
+      For a single-site company, HR digitalization can be little more than moving spreadsheets into software. A multi-branch model adds three layers of complexity:
+
+      - **Permissions by entity:** branch managers should only see their own people, while head office needs the full picture.
+      - **Policies that are both shared and local:** one salary framework, but regional allowances, shift patterns and holidays may differ.
+      - **Uneven operational capacity:** some branches have a dedicated HR officer, others rely on an accountant wearing two hats.
+
+      Without a roadmap, companies tend to roll out wherever a branch seems ready. Each site configures things differently and the data ends up fragmented again, just inside software instead of on paper.
+
+      ## Phase 1: Standardize the HR data foundation
+
+      This is the least glamorous phase and the one that decides success. Before automating attendance or payroll, agree on:
+
+      - The organizational tree: companies, branches, departments, teams and reporting lines.
+      - Catalogs of job titles, grades, contract types and work locations.
+      - A standard employee record: mandatory fields, documents to keep, and employee ID rules.
+      - Permission rules: who can view, who can edit, who approves.
+
+      Only then clean and import records from the branches. A practical tip is to pilot the import with one representative branch, find missing or inconsistent fields, and fix the template before scaling.
+
+      ## Phase 2: Digitize attendance and shift management
+
+      Attendance generates the most data and the most disputes. A multi-branch company can combine sources: biometric devices at offices, a location-aware mobile app for field staff and shift rosters for operations teams.
+
+      The key is that timekeeping rules are configured once in the system rather than interpreted differently at each site. Leave, late arrival, overtime and business trip requests should move to online approval flows, so that attendance data is already clean before payroll begins.
+
+      ## Phase 3: Payroll, insurance and tax
+
+      Once attendance data is trustworthy, payroll automation becomes realistic. Configure pay components, allowances, deductions and formulas by employee group. Social insurance and personal income tax must follow current regulations, so review the setup with accounting or a specialist before going live.
+
+      We walk through this flow in detail in [payroll automation from attendance to payslips](/en/insights/payroll-automation).
+
+      ## Phase 4: Recruitment, onboarding, training and reviews
+
+      With stable operations in place, extend into people development. The biggest benefit here is that every activity attaches to the same record: a successful candidate becomes an employee without re-entry, and training and review history accumulates to inform promotions. See also [building a transparent performance review process](/en/insights/performance-review-process) and [digital onboarding for new employees](/en/insights/digital-employee-onboarding).
+
+      ## Phase 5: HR analytics and AI
+
+      Only when the first four phases run smoothly do HR dashboards become meaningful. Leadership can see headcount movement by branch, labor cost against plan, hiring status and review outcomes on one screen. AI features such as a policy assistant, CV screening suggestions or attendance anomaly alerts finally have good enough data to work with.
+
+      ## Splitting roles between head office and branches
+
+      A roadmap only works when everyone knows their part. Adapt this split to your structure.
+
+      | Role | Main responsibility | Most active phases |
+      |---|---|---|
+      | Executive board | Approve scope, priorities and shared policies | 1, 5 |
+      | Head office HR lead | Own the project, design catalogs and shared rules | All |
+      | Branch HR officer | Clean data, run daily operations, report issues | 1, 2, 3 |
+      | Line managers | Approve requests, review staff, onboard hires | 2, 4 |
+      | Accounting | Reconcile payroll, insurance, tax and cost posting | 3 |
+      | IT or implementation partner | Device integration, permissions, security | 1, 2, 5 |
+
+      ## Phase-gate checklist
+
+      Do not move to the next phase just because the planned time is up. Use these questions as a gate:
+
+      - Has the current phase's data been used for real for at least one full cycle, such as one payroll period?
+      - Are branches still running the old spreadsheets in parallel? If so, why?
+      - Is the volume of support requests falling week by week?
+      - Can branch managers find what they need without asking head office?
+      - Is there a list of improvement items, each with an owner?
+
+      ## Common pitfalls
+
+      **Rolling out to every branch at once.** This concentrates the support load into one moment. Go in waves: one pilot branch, then groups of similar branches.
+
+      **Copying paper processes into software.** Digitalization is a chance to remove unnecessary approval steps. If a leave form needs four signatures on paper, ask whether four approval levels are really needed.
+
+      **Skipping line manager training.** Employees adopt systems quickly, but if managers approve late, attendance data is late for everyone.
+
+      **No data ownership.** Every catalog and data type needs an owner responsible for keeping it current; otherwise quality decays.
+
+      ## Choosing a platform for the long run
+
+      Because the roadmap spans several phases, the platform should support multiple companies and branches, entity-level permissions and modular expansion. [HrOnline](/en/products/hronline) is designed this way, covering records, attendance, payroll, insurance and tax, recruitment, training, KPI/OKR and AI features for HR. If you are running several system projects at once, place HR inside your wider [digital transformation](/en/solutions/digital-transformation) plan.
+
+      ## Frequently asked questions
+
+      ### Should we start with attendance or with employee records?
+
+      Start with records and the organizational structure. Attendance and payroll both depend on which unit an employee belongs to, their title and their policy group. If the foundation is wrong, later phases must be redone.
+
+      ### How long should each phase take?
+
+      There is no fixed answer. It depends on the number of branches, the quality of existing data and internal capacity. Base phase transitions on operational checklists, not the calendar alone.
+
+      ### What about small branches without an HR officer?
+
+      Give limited rights to the branch manager or a part-time accountant while head office handles complex tasks. An employee self-service mobile app also reduces local workload.
+
+      ### Do we need to replace our existing attendance devices?
+
+      Not necessarily. Many devices can connect to or export data into HR software. Inventory your devices during phase 1 to assess integration options.
+
+      ## Next steps
+
+      Start by listing each branch with its headcount, current attendance method and payroll process. That picture shows which phase to prioritize and which branch should pilot. To discuss your situation with a specialist, [book an HR digitalization consultation](/en/consultation?product=hronline) with the xFlow AI team.
+
+- type: post
+  postKind: knowledge
+  key: blog-payroll-automation
+  category: hrm
+  date: "2026-08-05"
+  sort: 116
+  cover: /images/blog/payroll-automation.webp
+  coverIcon: Calculator
+  vi:
+    slug: tu-dong-hoa-tinh-luong
+    title: "Tự động hóa tính lương: quy trình từ chấm công đến phiếu lương không sai sót"
+    seoTitle: "Tự động hóa tính lương: từ chấm công đến phiếu lương"
+    seoDescription: "Hướng dẫn tự động hóa tính lương: chốt công, cấu hình công thức, bảo hiểm, thuế, kiểm soát chênh lệch và gửi phiếu lương điện tử cho doanh nghiệp."
+    summary: "Cách xây dựng luồng tự động hóa tính lương liền mạch: dữ liệu công sạch, công thức cấu hình được, các lớp kiểm soát trước khi chi trả và phiếu lương điện tử bảo mật."
+    tags: "Tự động hóa tính lương, Bảng lương, Chấm công, HRM, HrOnline"
+    figure:
+      type: layers
+      title: "Bốn lớp của hệ thống tự động hóa tính lương"
+      alt: "Sơ đồ bốn lớp tự động hóa tính lương: dữ liệu đầu vào, quy tắc và công thức, tính toán và kiểm tra, phê duyệt và phát hành phiếu lương"
+      caption: "Lỗi ở lớp dưới sẽ lan lên các lớp trên; vì vậy dữ liệu công và danh mục chính sách phải được kiểm soát trước tiên."
+      items:
+        - { title: "Phê duyệt và phát hành", text: "Duyệt bảng lương, xuất file ngân hàng, gửi phiếu lương điện tử" }
+        - { title: "Tính toán và kiểm tra", text: "Chạy bảng lương, so sánh kỳ trước, cảnh báo chênh lệch bất thường" }
+        - { title: "Quy tắc và công thức", text: "Thành phần lương, phụ cấp, khấu trừ, bảo hiểm, thuế theo nhóm" }
+        - { title: "Dữ liệu đầu vào", text: "Hồ sơ, hợp đồng, công đã chốt, làm thêm giờ, doanh số, thưởng" }
+    body: |
+      Ở nhiều doanh nghiệp, mỗi kỳ lương là một "chiến dịch": cán bộ nhân sự xuất dữ liệu từ máy chấm công, dò từng đơn nghỉ phép, nhận bảng doanh số từ phòng kinh doanh, rồi ghép tất cả vào một bảng tính có hàng chục cột công thức. Chỉ cần một ô bị kéo sai, cả bảng lương phải rà lại. **Tự động hóa tính lương** không chỉ là thay bảng tính bằng phần mềm, mà là thiết kế lại cả luồng dữ liệu từ chấm công đến phiếu lương sao cho mỗi con số đều truy vết được nguồn gốc.
+
+      Bài viết này mô tả luồng tự động hóa theo bốn lớp, các điểm kiểm soát cần có trước khi chi trả, cách phân vai giữa nhân sự và kế toán, cùng những lỗi thường gặp khi chuyển đổi.
+
+      ![Sơ đồ bốn lớp tự động hóa tính lương từ dữ liệu đầu vào đến phát hành phiếu lương](/images/blog/payroll-automation-vi.webp)
+
+      ## Vì sao tính lương thủ công dễ sai và khó kiểm soát
+
+      Sai sót trong bảng lương hiếm khi đến từ một nguyên nhân duy nhất. Thường đó là tổ hợp của nhiều điểm yếu nhỏ:
+
+      - **Dữ liệu đến từ nhiều nguồn rời rạc:** máy chấm công, đơn từ giấy, tin nhắn duyệt làm thêm, bảng doanh số.
+      - **Công thức nằm trong đầu người lập:** khi cán bộ phụ trách nghỉ việc, người mới khó hiểu vì sao một khoản phụ cấp lại được tính như vậy.
+      - **Thay đổi chính sách không được ghi lại:** tăng lương giữa tháng, đổi phòng ban, thay đổi mức phụ cấp nhưng bảng tính không lưu lịch sử.
+      - **Thiếu bước đối chiếu có hệ thống:** việc kiểm tra phụ thuộc vào kinh nghiệm cá nhân thay vì quy tắc rõ ràng.
+
+      Hệ quả không chỉ là chi sai tiền, mà còn là khiếu nại của nhân viên, mất thời gian giải trình và rủi ro khi quyết toán bảo hiểm, thuế.
+
+      ## Lớp 1: Dữ liệu đầu vào phải "sạch" trước khi tính
+
+      Nguyên tắc quan trọng nhất của tự động hóa tính lương là: không tính lương trên dữ liệu chưa chốt. Các nhóm dữ liệu đầu vào gồm:
+
+      - Hồ sơ và hợp đồng: mức lương, ngày hiệu lực, loại hợp đồng, nhóm chính sách.
+      - Dữ liệu công đã chốt: ngày công, giờ làm thêm, ca đêm, nghỉ phép, nghỉ không lương.
+      - Dữ liệu biến động: doanh số, sản lượng, thưởng, truy thu, truy lĩnh.
+      - Các khoản khấu trừ: tạm ứng, đoàn phí, các khoản theo quyết định nội bộ.
+
+      Để có dữ liệu công sạch, đơn từ cần được duyệt trực tuyến trong kỳ, và nên có một mốc "chốt công" rõ ràng. Sau mốc này, mọi điều chỉnh phải qua luồng điều chỉnh riêng có ghi nhận lý do.
+
+      ## Lớp 2: Quy tắc và công thức cấu hình được
+
+      Thay vì công thức nằm rải rác trong bảng tính, hệ thống tính lương nên cho phép khai báo:
+
+      - **Thành phần lương:** lương cơ bản, lương theo hiệu quả, các loại phụ cấp, thưởng.
+      - **Nhóm đối tượng:** khối văn phòng, khối sản xuất, nhân viên kinh doanh, cộng tác viên; mỗi nhóm có bộ công thức riêng.
+      - **Hiệu lực theo thời gian:** khi chính sách thay đổi, phiên bản mới áp dụng từ ngày hiệu lực, phiên bản cũ vẫn được lưu.
+      - **Bảo hiểm và thuế:** cấu hình theo quy định hiện hành, có thể cập nhật khi quy định thay đổi. Doanh nghiệp nên đối chiếu với kế toán hoặc chuyên gia pháp lý trước mỗi lần thay đổi tham số.
+
+      Khi công thức được khai báo tập trung, người mới có thể đọc hiểu, kiểm toán viên có thể truy vết, và doanh nghiệp không còn phụ thuộc vào một cá nhân.
+
+      ## Lớp 3: Tính toán và các điểm kiểm tra tự động
+
+      Một bảng lương tự động chạy trong vài phút, nhưng giá trị thực sự nằm ở các kiểm tra đi kèm. Gợi ý những cảnh báo nên có:
+
+      | Điểm kiểm tra | Ý nghĩa | Ai xử lý |
+      |---|---|---|
+      | Chênh lệch lớn so với kỳ trước | Phát hiện lỗi nhập liệu hoặc chính sách áp sai | Nhân sự |
+      | Nhân viên có công nhưng thiếu hợp đồng hiệu lực | Tránh chi trả khi hồ sơ chưa đầy đủ | Nhân sự |
+      | Nhân viên đã nghỉ việc vẫn có lương | Ngăn chi trả nhầm | Nhân sự, kế toán |
+      | Làm thêm giờ vượt mức chính sách nội bộ | Cảnh báo tuân thủ và chi phí | Quản lý trực tiếp |
+      | Thu nhập thực nhận âm hoặc bằng không | Phát hiện khấu trừ sai | Nhân sự |
+      | Tổng quỹ lương lệch kế hoạch theo đơn vị | Kiểm soát ngân sách nhân sự | Kế toán, ban giám đốc |
+
+      Những cảnh báo này giúp cán bộ nhân sự tập trung vào các trường hợp bất thường, thay vì dò lại toàn bộ bảng lương.
+
+      ## Lớp 4: Phê duyệt, chi trả và phiếu lương điện tử
+
+      Sau khi kiểm tra, bảng lương đi qua luồng duyệt: trưởng phòng nhân sự, kế toán trưởng, giám đốc tùy quy mô. Hệ thống ghi lại ai duyệt, duyệt lúc nào và phiên bản nào được duyệt. Từ bảng lương đã duyệt, doanh nghiệp có thể xuất file chi lương theo định dạng ngân hàng, bút toán hạch toán chi phí và phiếu lương điện tử.
+
+      Phiếu lương điện tử nên được gửi qua ứng dụng hoặc cổng tự phục vụ có đăng nhập, thay vì gửi file đính kèm qua email. Cách này bảo mật hơn và cho phép nhân viên xem lại lịch sử, đặt câu hỏi ngay trên từng dòng thu nhập.
+
+      ## Phân vai trò trong quy trình tính lương tự động
+
+      - **Nhân viên:** gửi đơn từ đúng hạn, kiểm tra công cá nhân trước mốc chốt, phản hồi phiếu lương.
+      - **Quản lý trực tiếp:** duyệt đơn từ, xác nhận làm thêm giờ, xác nhận dữ liệu hiệu quả của đội.
+      - **Cán bộ nhân sự:** chốt công, chạy bảng lương, xử lý cảnh báo, giải đáp thắc mắc.
+      - **Kế toán:** đối chiếu bảo hiểm, thuế, hạch toán và chi trả.
+      - **Ban giám đốc:** duyệt cuối, theo dõi quỹ lương so với kế hoạch.
+
+      ## Lộ trình chuyển đổi từ bảng tính sang tự động
+
+      1. **Lập bản đồ công thức hiện tại.** Liệt kê mọi cột trong bảng tính, ghi rõ nguồn dữ liệu và cách tính.
+      2. **Chuẩn hóa chính sách.** Gộp các trường hợp đặc biệt thành quy tắc; loại bỏ những ngoại lệ không còn áp dụng.
+      3. **Cấu hình và chạy song song.** Chạy bảng lương trên hệ thống mới song song với cách cũ trong một đến hai kỳ để đối chiếu.
+      4. **Xử lý chênh lệch.** Mỗi chênh lệch cần được giải thích: do hệ thống, do dữ liệu hay do bảng tính cũ vốn đã sai.
+      5. **Chuyển chính thức và tắt bảng tính cũ.** Duy trì song song quá lâu khiến đội ngũ mất tập trung.
+
+      ## Những sai lầm thường gặp
+
+      - **Tự động hóa khi dữ liệu công chưa sạch:** phần mềm sẽ tính sai nhanh hơn, chứ không tính đúng hơn.
+      - **Mã hóa mọi ngoại lệ vào hệ thống:** nhiều ngoại lệ là di sản cần được rà soát và loại bỏ.
+      - **Không phân quyền xem lương:** dữ liệu lương là thông tin nhạy cảm, cần giới hạn theo vai trò và đơn vị.
+      - **Bỏ qua lịch sử thay đổi:** không có nhật ký điều chỉnh thì khó giải trình khi có khiếu nại.
+
+      Nếu doanh nghiệp đang ở giai đoạn đầu, có thể tham khảo bài [lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su) để xác định thứ tự triển khai. Phân hệ tính lương trong [HrOnline](/vi/san-pham/hronline) kết nối trực tiếp với chấm công, hồ sơ, bảo hiểm và thuế, giúp giảm nhập liệu lặp lại giữa các bước. Với những quy trình duyệt phức tạp, giải pháp [AI và tự động hóa](/vi/giai-phap/ai-automation) có thể hỗ trợ thêm phần đối chiếu và cảnh báo.
+
+      ## Câu hỏi thường gặp
+
+      ### Tự động hóa tính lương có thay thế được cán bộ nhân sự không?
+
+      Không. Hệ thống thay thế phần thao tác lặp lại như ghép dữ liệu và tính toán; cán bộ nhân sự chuyển sang kiểm soát ngoại lệ, giải đáp nhân viên và cải tiến chính sách.
+
+      ### Nên chạy song song hệ thống cũ và mới bao lâu?
+
+      Thông thường một đến hai kỳ lương là đủ để phát hiện chênh lệch, miễn là mọi chênh lệch đều được giải thích. Nếu sau hai kỳ vẫn còn nhiều chênh lệch chưa rõ nguyên nhân, cần xem lại bước chuẩn hóa chính sách.
+
+      ### Khi quy định bảo hiểm hoặc thuế thay đổi thì xử lý thế nào?
+
+      Hệ thống nên cho phép cập nhật tham số kèm ngày hiệu lực. Doanh nghiệp cần cập nhật theo quy định hiện hành và xác nhận lại với kế toán hoặc chuyên gia trước khi áp dụng.
+
+      ### Phiếu lương điện tử có cần chữ ký không?
+
+      Tùy chính sách nội bộ. Nhiều doanh nghiệp dùng xác nhận đã xem trên ứng dụng thay cho chữ ký. Với các yêu cầu pháp lý cụ thể, nên tham khảo ý kiến chuyên gia.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc in ra bảng tính lương hiện tại và đánh dấu những cột đang phải nhập tay. Đó chính là danh sách ưu tiên cho tự động hóa. Để được tư vấn cách áp dụng cho mô hình của doanh nghiệp, bạn có thể [đăng ký tư vấn HrOnline](/vi/dang-ky-tu-van?product=hronline) cùng xFlow AI.
+  en:
+    slug: payroll-automation
+    title: "Payroll automation: an error-proof flow from attendance to payslips"
+    seoTitle: "Payroll automation: from attendance to payslips"
+    seoDescription: "A practical guide to payroll automation: closing attendance, configurable pay rules, insurance and tax, variance checks and secure digital payslips."
+    summary: "How to build an end-to-end payroll automation flow: clean attendance data, configurable formulas, control checks before payment and secure digital payslips."
+    tags: "Payroll automation, Payroll, Attendance, HRM, HrOnline"
+    figure:
+      type: layers
+      title: "The four layers of payroll automation"
+      alt: "Diagram of the four layers of payroll automation: input data, rules and formulas, calculation and checks, approval and payslip release"
+      caption: "Errors in a lower layer spread upward, so attendance data and policy catalogs must be controlled first."
+      items:
+        - { title: "Approval and release", text: "Approve payroll, export bank files, send digital payslips" }
+        - { title: "Calculation and checks", text: "Run payroll, compare to last period, flag unusual variances" }
+        - { title: "Rules and formulas", text: "Pay components, allowances, deductions, insurance and tax by group" }
+        - { title: "Input data", text: "Records, contracts, closed attendance, overtime, sales, bonuses" }
+    body: |
+      In many companies every payroll run is a campaign. HR exports data from attendance devices, checks leave forms one by one, receives sales figures from the commercial team and stitches it all into a spreadsheet with dozens of formula columns. One wrongly dragged cell means rechecking the whole sheet. **Payroll automation** is not just replacing spreadsheets with software; it means redesigning the data flow from attendance to payslip so that every number can be traced back to its source.
+
+      This article describes the flow in four layers, the controls needed before payment, how HR and accounting share the work and the mistakes that commonly appear during the switch.
+
+      ![Diagram of the four layers of payroll automation from input data to payslip release](/images/blog/payroll-automation-en.webp)
+
+      ## Why manual payroll goes wrong
+
+      Payroll errors rarely have a single cause. They usually come from several small weaknesses:
+
+      - **Data from scattered sources:** devices, paper forms, chat approvals for overtime, sales spreadsheets.
+      - **Formulas that live in one person's head:** when that person leaves, nobody knows why an allowance is calculated the way it is.
+      - **Untracked policy changes:** mid-month raises, department transfers or new allowance levels with no history.
+      - **No systematic reconciliation:** checks rely on personal experience rather than explicit rules.
+
+      The result is not just incorrect payments but employee complaints, time spent explaining, and risk at insurance and tax settlement.
+
+      ## Layer 1: Clean input data before you calculate
+
+      The first rule of payroll automation is never to calculate on data that has not been closed. Inputs include:
+
+      - Records and contracts: salary, effective dates, contract type, policy group.
+      - Closed attendance: workdays, overtime, night shifts, paid and unpaid leave.
+      - Variable data: sales, output, bonuses, back pay and recoveries.
+      - Deductions: advances, union fees and internal deductions.
+
+      Requests should be approved online during the period, and there should be a clear attendance cut-off. After it, any change goes through a separate adjustment flow with a recorded reason.
+
+      ## Layer 2: Configurable rules and formulas
+
+      Instead of formulas scattered across spreadsheet cells, a payroll system should let you define:
+
+      - **Pay components:** base pay, performance pay, allowances, bonuses.
+      - **Employee groups:** office, production, sales, contractors, each with its own formula set.
+      - **Effective dating:** when a policy changes, the new version applies from its effective date while the old one is kept.
+      - **Insurance and tax:** configured under current regulations and updatable when they change. Confirm parameter changes with accounting or a legal specialist.
+
+      Centralized rules mean a new hire can read them, an auditor can trace them, and the company no longer depends on one individual.
+
+      ## Layer 3: Calculation and automated checks
+
+      An automated payroll runs in minutes, but the real value lies in the checks around it:
+
+      | Check | Purpose | Owner |
+      |---|---|---|
+      | Large variance from last period | Catch input errors or wrong policy | HR |
+      | Attendance without a valid contract | Avoid paying on incomplete records | HR |
+      | Pay for employees who have left | Prevent erroneous payments | HR, accounting |
+      | Overtime above internal limits | Compliance and cost warning | Line manager |
+      | Zero or negative net pay | Detect wrong deductions | HR |
+      | Payroll total off plan by unit | Control the people budget | Accounting, executives |
+
+      These flags let HR focus on exceptions rather than re-reading the entire payroll.
+
+      ## Layer 4: Approval, payment and digital payslips
+
+      After checks, payroll goes through approval by the HR lead, chief accountant and director, depending on size. The system logs who approved which version and when. From the approved payroll you can export bank payment files, cost postings and digital payslips.
+
+      Payslips are best delivered through an app or self-service portal with login, not as email attachments. It is more secure, and employees can review their history and raise questions on specific lines.
+
+      A clear payslip also cuts the number of questions HR receives. As a minimum it should show:
+
+      - Workdays, overtime hours and leave taken in the period, matching the closed attendance.
+      - Each earning component and allowance on its own line rather than one lump sum.
+      - Insurance, tax and other deductions, each labelled.
+      - Any adjustments from previous periods, with a short reason.
+      - Net pay and the account it was paid to.
+
+      ## Who does what
+
+      - **Employees:** submit requests on time, check personal attendance before cut-off, respond to payslips.
+      - **Line managers:** approve requests and overtime, confirm team performance data.
+      - **HR:** close attendance, run payroll, resolve flags, answer questions.
+      - **Accounting:** reconcile insurance and tax, post costs, make payments.
+      - **Executives:** final approval and payroll versus plan.
+
+      ## Moving from spreadsheets to automation
+
+      1. **Map current formulas.** List every spreadsheet column with its source and logic.
+      2. **Standardize policies.** Turn special cases into rules and drop exceptions that no longer apply.
+      3. **Configure and run in parallel** for one or two periods.
+      4. **Explain every variance:** system, data, or an old spreadsheet that was already wrong.
+      5. **Go live and retire the spreadsheet.** Long parallel runs drain focus.
+
+      ## Common mistakes
+
+      - **Automating before attendance is clean:** software will just be wrong faster.
+      - **Encoding every exception:** many are legacy and should be retired.
+      - **Weak access control:** salary data is sensitive and must be restricted by role and entity.
+      - **No change log:** without one, complaints are hard to resolve.
+
+      If you are early in the journey, the [HR digitalization roadmap for multi-branch organizations](/en/insights/hr-digitalization-roadmap) helps set the order of work. The payroll module in [HrOnline](/en/products/hronline) connects directly to attendance, records, insurance and tax to remove re-entry between steps, and our [AI and automation](/en/solutions/ai-automation) work can add reconciliation and alerting for complex approval chains.
+
+      ## Frequently asked questions
+
+      ### Will payroll automation replace HR staff?
+
+      No. It removes repetitive work such as merging data and calculating; HR shifts to handling exceptions, answering employees and improving policies.
+
+      ### How long should we run old and new systems in parallel?
+
+      Usually one or two pay periods, provided every variance is explained. If unexplained variances remain after two runs, revisit policy standardization.
+
+      ### What happens when insurance or tax rules change?
+
+      The system should let you update parameters with an effective date. Update in line with current regulations and confirm with accounting or a specialist before applying.
+
+      ### Do digital payslips need a signature?
+
+      It depends on internal policy. Many companies use an in-app acknowledgement instead. For specific legal requirements, seek specialist advice.
+
+      ## Next steps
+
+      Print your current payroll spreadsheet and highlight every column that is typed in by hand. That is your automation priority list. To discuss how this applies to your organization, [request an HrOnline consultation](/en/consultation?product=hronline) with xFlow AI.
+
+- type: post
+  postKind: knowledge
+  key: blog-performance-review-process
+  category: hrm
+  date: "2026-08-09"
+  sort: 117
+  cover: /images/blog/performance-review-process.webp
+  coverIcon: ClipboardCheck
+  vi:
+    slug: quy-trinh-danh-gia-hieu-suat
+    title: "Quy trình đánh giá hiệu suất định kỳ minh bạch: 6 bước, vai trò và biểu mẫu"
+    seoTitle: "Quy trình đánh giá hiệu suất định kỳ minh bạch"
+    seoDescription: "Xây dựng quy trình đánh giá hiệu suất định kỳ minh bạch: lịch đánh giá, tự đánh giá, hiệu chỉnh kết quả, buổi phản hồi 1:1 và kế hoạch phát triển."
+    summary: "Hướng dẫn thiết kế quy trình đánh giá hiệu suất định kỳ công bằng và minh bạch: sáu bước của một chu kỳ, phân vai trò, thang đánh giá, họp hiệu chỉnh và các lỗi thiên lệch cần tránh."
+    tags: "Đánh giá hiệu suất, Quản trị nhân sự, HRM, Phản hồi 1:1, HrOnline"
+    figure:
+      type: cycle
+      title: "Chu kỳ đánh giá hiệu suất định kỳ"
+      alt: "Sơ đồ vòng lặp quy trình đánh giá hiệu suất định kỳ gồm sáu bước từ thống nhất kỳ vọng đến kế hoạch phát triển"
+      caption: "Kết quả của mỗi chu kỳ trở thành đầu vào cho kỳ vọng của chu kỳ tiếp theo, giúp đánh giá gắn liền với phát triển."
+      items:
+        - { title: "Thống nhất kỳ vọng", text: "Mục tiêu, tiêu chí và trọng số được thống nhất từ đầu kỳ" }
+        - { title: "Theo dõi trong kỳ", text: "Ghi nhận kết quả, phản hồi thường xuyên, cập nhật tiến độ" }
+        - { title: "Tự đánh giá", text: "Nhân viên tự đánh giá kèm bằng chứng công việc cụ thể" }
+        - { title: "Quản lý đánh giá", text: "Quản lý trực tiếp chấm điểm và nhận xét theo tiêu chí" }
+        - { title: "Hiệu chỉnh kết quả", text: "Họp hiệu chỉnh giữa các quản lý để đảm bảo nhất quán" }
+        - { title: "Phản hồi và phát triển", text: "Buổi 1:1 trao đổi kết quả, lập kế hoạch phát triển" }
+    body: |
+      Đánh giá cuối năm thường là thời điểm căng thẳng nhất trong quan hệ giữa quản lý và nhân viên. Nhân viên không rõ mình được chấm theo tiêu chí nào; quản lý phải nhớ lại cả năm làm việc chỉ trong vài ngày; phòng nhân sự nhận về những bảng điểm mà cùng một mức "tốt" lại mang ý nghĩa khác nhau giữa các phòng ban. Một **quy trình đánh giá hiệu suất định kỳ** minh bạch giải quyết vấn đề không phải bằng biểu mẫu phức tạp hơn, mà bằng cách làm rõ ai làm gì, khi nào và dựa trên bằng chứng nào.
+
+      Bài viết này tập trung vào bản thân quy trình đánh giá: lịch trình, các bước, vai trò, cách hiệu chỉnh và cách trao đổi kết quả. Phần thiết kế chỉ tiêu KPI và OKR đã được trình bày trong bài [KPI và OKR trong phần mềm quản trị nhân sự](/vi/kien-thuc/kpi-va-okr-trong-phan-mem-quan-tri-nhan-su).
+
+      ![Sơ đồ vòng lặp quy trình đánh giá hiệu suất định kỳ sáu bước](/images/blog/performance-review-process-vi.webp)
+
+      ## Thế nào là một quy trình đánh giá "minh bạch"?
+
+      Minh bạch không có nghĩa là công khai điểm số của mọi người. Một quy trình được xem là minh bạch khi đáp ứng được năm điều kiện:
+
+      - **Tiêu chí được biết trước:** nhân viên biết mình được đánh giá theo những tiêu chí nào ngay từ đầu kỳ, không phải đến cuối kỳ mới biết.
+      - **Thang điểm có mô tả hành vi:** mỗi mức điểm đi kèm mô tả cụ thể, hạn chế cách hiểu tùy tiện.
+      - **Có bằng chứng:** nhận xét dựa trên kết quả và sự kiện được ghi nhận, không dựa trên ấn tượng.
+      - **Có cơ chế hiệu chỉnh và khiếu nại:** kết quả được rà soát chéo, nhân viên có kênh phản hồi nếu chưa đồng ý.
+      - **Kết quả được sử dụng nhất quán:** cách kết quả ảnh hưởng đến thưởng, tăng lương, đào tạo được công bố rõ ràng.
+
+      ## Chọn chu kỳ đánh giá phù hợp
+
+      Không có chu kỳ đúng cho mọi doanh nghiệp. Lựa chọn phụ thuộc vào tính chất công việc và năng lực vận hành của đội ngũ quản lý.
+
+      | Chu kỳ | Phù hợp với | Lưu ý |
+      |---|---|---|
+      | Hằng năm | Công việc ổn định, chu kỳ kinh doanh dài | Dễ bị thiên lệch gần đây; cần ghi nhận trong kỳ |
+      | Nửa năm | Đa số khối văn phòng | Cân bằng giữa công sức và tần suất phản hồi |
+      | Hằng quý | Kinh doanh, dự án, môi trường thay đổi nhanh | Cần biểu mẫu gọn, hệ thống hỗ trợ tốt |
+      | Theo dự án | Tư vấn, xây dựng, công nghệ | Kết hợp với đánh giá tổng hợp cuối năm |
+
+      Nhiều doanh nghiệp chọn mô hình kết hợp: trao đổi ngắn hằng quý để điều chỉnh mục tiêu, và đánh giá chính thức nửa năm hoặc cuối năm để làm căn cứ cho lương thưởng.
+
+      ## Sáu bước của một chu kỳ đánh giá
+
+      ### Bước 1: Thống nhất kỳ vọng đầu kỳ
+
+      Quản lý và nhân viên cùng xác nhận mục tiêu, tiêu chí năng lực và trọng số. Kết quả của bước này cần được lưu lại trên hệ thống để làm mốc so sánh cuối kỳ.
+
+      ### Bước 2: Theo dõi và phản hồi trong kỳ
+
+      Đây là bước thường bị bỏ qua nhất. Quản lý nên ghi chú ngắn các sự kiện đáng chú ý, cả tích cực và cần cải thiện, ngay khi chúng xảy ra. Những ghi chú này giúp giảm phụ thuộc vào trí nhớ khi đánh giá.
+
+      ### Bước 3: Nhân viên tự đánh giá
+
+      Tự đánh giá không phải để nhân viên "tự chấm điểm cho mình", mà để họ trình bày kết quả, bằng chứng và khó khăn từ góc nhìn của họ. Nên yêu cầu ví dụ cụ thể cho từng tiêu chí.
+
+      ### Bước 4: Quản lý trực tiếp đánh giá
+
+      Quản lý chấm điểm theo thang đã thống nhất, viết nhận xét gắn với bằng chứng và so sánh với phần tự đánh giá. Với vai trò làm việc liên phòng ban, có thể bổ sung ý kiến từ người phối hợp.
+
+      ### Bước 5: Họp hiệu chỉnh
+
+      Các quản lý cùng cấp ngồi lại, rà soát phân bổ kết quả giữa các nhóm và thảo luận những trường hợp lệch chuẩn. Mục tiêu là đảm bảo mức "tốt" ở phòng này tương đương mức "tốt" ở phòng khác.
+
+      ### Bước 6: Buổi phản hồi 1:1 và kế hoạch phát triển
+
+      Kết quả cuối cùng được trao đổi trực tiếp, không chỉ gửi qua email. Buổi trao đổi nên dành phần lớn thời gian cho kế hoạch phát triển: kỹ năng cần bổ sung, khóa đào tạo, mục tiêu kỳ tới.
+
+      ## Tổ chức buổi phản hồi 1:1 hiệu quả
+
+      Buổi 1:1 là lúc nhân viên cảm nhận quy trình có công bằng hay không. Một cấu trúc đơn giản giúp quản lý, đặc biệt là quản lý mới, tự tin hơn:
+
+      1. **Mở đầu bằng góc nhìn của nhân viên.** Hỏi nhân viên tự nhìn nhận kỳ vừa qua thế nào trước khi chia sẻ kết quả.
+      2. **Đưa kết quả kèm bằng chứng.** Không thông báo mức đánh giá mà thiếu hai, ba sự kiện cụ thể làm căn cứ.
+      3. **Tách điểm mạnh và điểm cần cải thiện.** Mỗi nội dung đều có ví dụ, tránh nhận xét chung chung.
+      4. **Thống nhất hai đến ba hành động phát triển.** Mỗi hành động có người phụ trách, sự hỗ trợ từ quản lý và mốc kiểm tra lại.
+      5. **Kết thúc bằng kỳ vọng cho kỳ tới.** Đây chính là bước 1 của chu kỳ tiếp theo.
+
+      Các hành động đã thống nhất nên được ghi lên hệ thống ngay sau buổi trao đổi để cả hai bên cùng theo dõi.
+
+      ## Phân vai trò trong quy trình
+
+      - **Ban giám đốc:** phê duyệt chính sách đánh giá, cách liên kết kết quả với đãi ngộ, chủ trì hiệu chỉnh cấp cao.
+      - **Phòng nhân sự:** thiết kế quy trình, biểu mẫu, lịch trình; đào tạo quản lý; giám sát tiến độ và chất lượng.
+      - **Quản lý trực tiếp:** thống nhất mục tiêu, phản hồi trong kỳ, đánh giá, tham gia hiệu chỉnh, tổ chức buổi 1:1.
+      - **Nhân viên:** chủ động cập nhật kết quả, tự đánh giá có bằng chứng, đề xuất nhu cầu phát triển.
+
+      ## Các thiên lệch thường gặp và cách giảm thiểu
+
+      | Thiên lệch | Biểu hiện | Cách giảm thiểu |
+      |---|---|---|
+      | Gần đây | Chỉ nhớ những gì xảy ra vài tuần cuối kỳ | Ghi chú sự kiện trong suốt kỳ |
+      | Hào quang | Một điểm mạnh nổi bật kéo cao mọi tiêu chí | Chấm từng tiêu chí độc lập, có bằng chứng riêng |
+      | Dễ dãi hoặc khắt khe | Một quản lý chấm cao hoặc thấp cho cả nhóm | Họp hiệu chỉnh, xem phân bổ điểm theo nhóm |
+      | Xu hướng trung bình | Ai cũng nhận mức "đạt" | Mô tả hành vi rõ cho từng mức điểm |
+      | Tương đồng | Đánh giá cao người giống mình | Đào tạo quản lý, đa dạng nguồn nhận xét |
+
+      ## Checklist chuẩn bị trước mỗi kỳ đánh giá
+
+      - Lịch trình từng bước đã được công bố, có hạn chót rõ ràng.
+      - Biểu mẫu và thang điểm đã được cập nhật, mô tả hành vi rõ ràng.
+      - Quản lý mới đã được hướng dẫn cách đánh giá và cách tổ chức buổi 1:1.
+      - Danh sách nhân viên thuộc diện đánh giá đã được đối chiếu với hồ sơ: nhân viên mới, chuyển bộ phận, nghỉ dài ngày.
+      - Quy tắc sử dụng kết quả cho lương thưởng và đào tạo đã được truyền thông.
+      - Kênh phản hồi hoặc khiếu nại đã sẵn sàng.
+
+      ## Vai trò của phần mềm trong quy trình đánh giá
+
+      Quy trình tốt có thể vận hành bằng giấy, nhưng sẽ rất tốn công khi doanh nghiệp có hàng trăm nhân viên ở nhiều đơn vị. Một hệ thống quản trị nhân sự như [HrOnline](/vi/san-pham/hronline) hỗ trợ tạo kỳ đánh giá theo đơn vị, tự động nhắc hạn, lưu ghi chú trong kỳ, tổng hợp kết quả phục vụ họp hiệu chỉnh và lưu lịch sử đánh giá để làm căn cứ cho đào tạo, đề bạt. Với doanh nghiệp đang xây dựng nền tảng dữ liệu nhân sự, bài [lộ trình số hóa quản trị nhân sự](/vi/kien-thuc/lo-trinh-so-hoa-quan-tri-nhan-su) gợi ý thời điểm phù hợp để đưa đánh giá lên hệ thống.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên công khai điểm đánh giá của mọi người không?
+
+      Thường là không cần. Minh bạch nằm ở tiêu chí, quy trình và cách sử dụng kết quả. Điểm số cá nhân nên được chia sẻ giữa nhân viên, quản lý trực tiếp và những người có thẩm quyền.
+
+      ### Có nên áp dụng phân phối bắt buộc theo tỷ lệ?
+
+      Phân phối bắt buộc giúp hạn chế chấm dễ dãi nhưng có thể gây cạnh tranh tiêu cực trong nhóm nhỏ. Nhiều doanh nghiệp chọn dùng phân phối tham khảo kết hợp họp hiệu chỉnh thay vì áp tỷ lệ cứng.
+
+      ### Nhân viên mới vào giữa kỳ được đánh giá thế nào?
+
+      Nên đặt quy tắc thời gian làm việc tối thiểu để tham gia kỳ đánh giá chính thức. Nhân viên chưa đủ thời gian có thể được đánh giá theo kết quả thử việc hoặc onboarding.
+
+      ### Đánh giá hiệu suất có nên gắn trực tiếp với tăng lương?
+
+      Nên có liên kết rõ ràng nhưng tách thời điểm trao đổi. Buổi 1:1 tập trung vào phát triển sẽ hiệu quả hơn khi không bị chi phối hoàn toàn bởi con số tăng lương.
+
+      ## Bước tiếp theo
+
+      Hãy rà soát kỳ đánh giá gần nhất theo năm điều kiện minh bạch ở trên và đánh dấu điều kiện nào còn thiếu. Đó là điểm bắt đầu cải tiến cho kỳ tới. Nếu doanh nghiệp muốn đưa quy trình đánh giá lên nền tảng số, bạn có thể [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline) cùng đội ngũ xFlow AI.
+  en:
+    slug: performance-review-process
+    title: "Building a transparent performance review process: six steps, roles and pitfalls"
+    seoTitle: "Transparent performance review process: a guide"
+    seoDescription: "Design a transparent periodic performance review process: review calendar, self-assessment, calibration meetings, one-on-one feedback and development plans."
+    summary: "How to design a fair, transparent performance review process: the six steps of a review cycle, roles, rating scales, calibration meetings and the rater biases to avoid."
+    tags: "Performance review, HR management, HRM, One-on-one feedback, HrOnline"
+    figure:
+      type: cycle
+      title: "The periodic performance review cycle"
+      alt: "Cycle diagram of a periodic performance review process in six steps, from agreeing expectations to development planning"
+      caption: "The output of each cycle feeds the expectations of the next, keeping reviews tied to development."
+      items:
+        - { title: "Agree expectations", text: "Goals, criteria and weights agreed at the start of the period" }
+        - { title: "Track during period", text: "Record results, give regular feedback, update progress" }
+        - { title: "Self-assessment", text: "Employees assess themselves with concrete evidence" }
+        - { title: "Manager review", text: "Line manager rates and comments against each criterion" }
+        - { title: "Calibration", text: "Managers compare results to keep ratings consistent" }
+        - { title: "Feedback and growth", text: "One-on-one discussion and a development plan" }
+    body: |
+      Year-end reviews are often the most tense moment in the manager and employee relationship. Employees are unsure which criteria they are judged on, managers try to recall a whole year in a few days, and HR receives scorecards where "good" means something different in every department. A transparent **performance review process** fixes this not with more complex forms, but by making clear who does what, when, and on what evidence.
+
+      This article focuses on the review process itself: calendar, steps, roles, calibration and feedback conversations. Designing KPI and OKR targets is covered separately in [KPI and OKR in HR management software](/en/insights/kpi-and-okr-in-hr-management-software).
+
+      ![Cycle diagram of a six-step periodic performance review process](/images/blog/performance-review-process-en.webp)
+
+      ## What makes a review process transparent?
+
+      Transparency does not mean publishing everyone's scores. A process is transparent when it meets five conditions:
+
+      - **Criteria are known in advance:** employees know how they will be assessed from the start of the period.
+      - **Rating levels describe behavior:** each level comes with concrete descriptions, limiting arbitrary interpretation.
+      - **Evidence is required:** comments rest on recorded results and events, not impressions.
+      - **Calibration and appeal exist:** results are cross-checked and employees have a channel to disagree.
+      - **Results are used consistently:** how ratings affect bonuses, raises and training is published.
+
+      ## Choosing the right review cycle
+
+      There is no single correct cycle. It depends on the nature of the work and managers' capacity.
+
+      | Cycle | Suits | Watch out for |
+      |---|---|---|
+      | Annual | Stable roles, long business cycles | Recency bias; needs in-period notes |
+      | Semi-annual | Most office functions | Balances effort and feedback frequency |
+      | Quarterly | Sales, projects, fast-changing settings | Needs lean forms and good tooling |
+      | Per project | Consulting, construction, technology | Combine with a year-end summary |
+
+      Many companies mix models: short quarterly check-ins to adjust goals, and a formal semi-annual or annual review as the basis for pay decisions.
+
+      ## The six steps of a review cycle
+
+      ### Step 1: Agree expectations
+
+      Manager and employee confirm goals, competency criteria and weights. Store this in the system as the baseline for the end of the period.
+
+      ### Step 2: Track and give feedback during the period
+
+      This is the most skipped step. Managers should jot down notable events, positive and negative, as they happen. These notes reduce reliance on memory later.
+
+      ### Step 3: Self-assessment
+
+      Self-assessment is not employees grading themselves; it lets them present results, evidence and obstacles from their point of view. Ask for concrete examples per criterion.
+
+      ### Step 4: Manager review
+
+      The manager rates against the agreed scale, writes evidence-based comments and compares them with the self-assessment. For cross-functional roles, add input from key collaborators.
+
+      ### Step 5: Calibration meeting
+
+      Peer managers review the spread of ratings across teams and discuss outliers, so that "strong" in one department means the same as "strong" in another.
+
+      ### Step 6: One-on-one feedback and development plan
+
+      Results are discussed in person, not just emailed. Spend most of the conversation on development: skills to build, training, and goals for the next period.
+
+      ## Running the feedback conversation well
+
+      The one-on-one is where employees decide whether the process felt fair. A simple structure helps managers who are new to it:
+
+      1. **Open with the employee's view.** Ask how they see the period before sharing the rating.
+      2. **Share the result and the evidence together.** Never give a rating without the two or three facts behind it.
+      3. **Separate strengths from gaps.** Discuss each with specific examples rather than general labels.
+      4. **Agree on two or three development actions.** Each should have an owner, support from the manager and a check-in date.
+      5. **Close by confirming next-period expectations.** This becomes step 1 of the next cycle.
+
+      Record the agreed actions in the system straight after the meeting, so they are visible at the next check-in.
+
+      ## Roles in the process
+
+      - **Executives:** approve the review policy and its link to rewards; lead senior calibration.
+      - **HR:** design the process, forms and calendar; train managers; monitor progress and quality.
+      - **Line managers:** set expectations, give ongoing feedback, rate, calibrate, run one-on-ones.
+      - **Employees:** keep results updated, self-assess with evidence, raise development needs.
+
+      ## Common rater biases and how to reduce them
+
+      | Bias | What it looks like | Mitigation |
+      |---|---|---|
+      | Recency | Only the last few weeks are remembered | Keep notes throughout the period |
+      | Halo | One strength lifts every criterion | Rate each criterion separately with evidence |
+      | Leniency or severity | A manager rates a whole team high or low | Calibration and team-level distributions |
+      | Central tendency | Everyone gets "meets expectations" | Clear behavioral anchors per level |
+      | Similarity | Favoring people like oneself | Manager training, multiple input sources |
+
+      ## Pre-cycle checklist
+
+      - The calendar for each step is published with clear deadlines.
+      - Forms and rating scales are updated with clear behavioral descriptions.
+      - New managers have been coached on rating and on running one-on-ones.
+      - The list of employees in scope has been checked against records: new hires, transfers, long leave.
+      - Rules on how results feed pay and training have been communicated.
+      - A feedback or appeal channel is ready.
+
+      ## Where software helps
+
+      A good process can run on paper, but it becomes heavy with hundreds of employees across several units. An HR platform such as [HrOnline](/en/products/hronline) can create review cycles by unit, send deadline reminders, keep in-period notes, consolidate results for calibration and store review history for training and promotion decisions. If you are still building your HR data foundation, the [HR digitalization roadmap](/en/insights/hr-digitalization-roadmap) suggests when to bring reviews into the system.
+
+      ## Frequently asked questions
+
+      ### Should everyone's ratings be made public?
+
+      Usually not. Transparency lives in the criteria, the process and how results are used. Individual ratings belong to the employee, their manager and authorized people.
+
+      ### Should we use forced distribution?
+
+      It curbs lenient rating but can create unhealthy competition in small teams. Many companies use a reference distribution with calibration rather than hard quotas.
+
+      ### How do we review employees who joined mid-period?
+
+      Set a minimum tenure for the formal cycle. Those below it can be assessed through probation or onboarding outcomes instead.
+
+      ### Should reviews link directly to pay raises?
+
+      There should be a clear link, but hold the conversations separately. A development-focused one-on-one works better when it is not dominated by the raise figure.
+
+      ## Next steps
+
+      Check your last review cycle against the five transparency conditions above and mark which are missing. That is your improvement plan for the next cycle. To bring your review process onto a digital platform, [book a consultation](/en/consultation?product=hronline) with the xFlow AI team.
+
+- type: post
+  postKind: knowledge
+  key: blog-recruitment-management-system
+  category: hrm
+  date: "2026-08-13"
+  sort: 118
+  cover: /images/blog/recruitment-management-system.webp
+  coverIcon: UserPlus
+  vi:
+    slug: phan-mem-quan-ly-tuyen-dung
+    title: "Phần mềm quản lý tuyển dụng: quy trình số từ đề xuất nhu cầu đến nhận việc"
+    seoTitle: "Phần mềm quản lý tuyển dụng: từ nhu cầu đến nhận việc"
+    seoDescription: "Quản lý tuyển dụng trên phần mềm: phê duyệt nhu cầu, đăng tin, sàng lọc hồ sơ, phỏng vấn, đề nghị nhận việc và chuyển ứng viên thành nhân viên liền mạch."
+    summary: "Cách số hóa toàn bộ quy trình tuyển dụng bằng phần mềm quản lý tuyển dụng: sáu bước từ đề xuất nhu cầu đến nhận việc, phân vai trò, chỉ số theo dõi và checklist lựa chọn hệ thống."
+    tags: "Phần mềm tuyển dụng, Quản lý tuyển dụng, ATS, HRM, HrOnline"
+    figure:
+      type: steps
+      title: "Quy trình tuyển dụng số từ nhu cầu đến nhận việc"
+      alt: "Sơ đồ sáu bước quy trình quản lý tuyển dụng trên phần mềm, từ đề xuất nhu cầu, đăng tin, sàng lọc, phỏng vấn đến đề nghị và nhận việc"
+      caption: "Mỗi bước đều để lại dữ liệu trên cùng một hồ sơ ứng viên, giúp đo được thời gian và chất lượng tuyển dụng."
+      items:
+        - { title: "Đề xuất nhu cầu", text: "Bộ phận đề xuất vị trí, ngân sách, lý do; ban lãnh đạo phê duyệt" }
+        - { title: "Đăng tin, thu hút", text: "Đăng tin đa kênh, nhận hồ sơ và giới thiệu nội bộ về một nơi" }
+        - { title: "Sàng lọc hồ sơ", text: "Lọc theo tiêu chí đã thống nhất, phân loại và phản hồi ứng viên" }
+        - { title: "Phỏng vấn, đánh giá", text: "Lịch phỏng vấn, phiếu đánh giá chuẩn, tổng hợp nhận xét hội đồng" }
+        - { title: "Đề nghị nhận việc", text: "Duyệt mức đãi ngộ, gửi thư mời, theo dõi phản hồi ứng viên" }
+        - { title: "Nhận việc", text: "Chuyển ứng viên thành hồ sơ nhân viên, kích hoạt onboarding" }
+    body: |
+      Ở nhiều doanh nghiệp, quy trình tuyển dụng vẫn vận hành bằng email, bảng tính và tin nhắn. Hồ sơ ứng viên nằm rải rác trong hộp thư của nhiều người, trưởng bộ phận hỏi "vị trí của tôi đến đâu rồi" mà phòng nhân sự phải mất cả buổi để trả lời, còn ứng viên giỏi thì đã nhận lời nơi khác vì chờ phản hồi quá lâu. **Phần mềm quản lý tuyển dụng** giải quyết vấn đề này bằng cách đưa toàn bộ hành trình, từ đề xuất nhu cầu đến ngày nhận việc, lên một luồng dữ liệu thống nhất.
+
+      Bài viết mô tả sáu bước của quy trình tuyển dụng số, cách phân vai giữa các bên, những chỉ số nên theo dõi và checklist để lựa chọn hệ thống phù hợp.
+
+      ![Sơ đồ sáu bước quy trình quản lý tuyển dụng trên phần mềm từ nhu cầu đến nhận việc](/images/blog/recruitment-management-system-vi.webp)
+
+      ## Những điểm nghẽn của tuyển dụng thủ công
+
+      - **Nhu cầu tuyển không được phê duyệt rõ ràng:** bộ phận đề xuất qua lời nói hoặc tin nhắn, dẫn đến tuyển vượt định biên hoặc tuyển sai mô tả công việc.
+      - **Hồ sơ phân tán:** ứng viên nộp qua nhiều kênh, không có kho dữ liệu chung, dễ bỏ sót hoặc trùng lặp.
+      - **Phỏng vấn thiếu chuẩn:** mỗi người phỏng vấn hỏi một kiểu, nhận xét bằng lời, khó so sánh giữa các ứng viên.
+      - **Phản hồi chậm:** không ai biết ứng viên đang chờ ở bước nào, trải nghiệm ứng viên kém.
+      - **Nhập liệu lặp lại:** khi ứng viên nhận việc, phòng nhân sự phải nhập lại toàn bộ thông tin vào hồ sơ nhân viên.
+
+      ## Bước 1: Đề xuất và phê duyệt nhu cầu tuyển dụng
+
+      Mọi đợt tuyển dụng nên bắt đầu bằng một phiếu đề xuất trên hệ thống: vị trí, số lượng, lý do (thay thế hay tăng mới), mức đãi ngộ dự kiến, thời điểm cần. Phiếu được chuyển qua luồng duyệt theo cấp, đối chiếu với định biên và ngân sách nhân sự đã được phê duyệt. Bước này giúp ban lãnh đạo kiểm soát chi phí nhân sự ngay từ gốc.
+
+      ## Bước 2: Đăng tin và thu hút ứng viên
+
+      Từ nhu cầu đã duyệt, phòng nhân sự tạo tin tuyển dụng dựa trên mô tả công việc chuẩn. Hồ sơ từ các kênh khác nhau, trang tuyển dụng của doanh nghiệp, các trang việc làm, giới thiệu nội bộ, được tập trung về một kho duy nhất. Việc ghi nhận nguồn của từng hồ sơ giúp sau này đánh giá kênh nào mang lại ứng viên phù hợp.
+
+      ## Bước 3: Sàng lọc hồ sơ
+
+      Tiêu chí sàng lọc cần được thống nhất giữa nhân sự và bộ phận tuyển trước khi đọc hồ sơ, bao gồm tiêu chí bắt buộc và tiêu chí ưu tiên. Hệ thống hỗ trợ phân loại hồ sơ theo trạng thái, gắn thẻ, và gửi phản hồi tự động cho ứng viên không phù hợp. Các công cụ AI có thể gợi ý mức độ phù hợp, nhưng quyết định cuối cùng vẫn cần con người; xem thêm bài [ứng dụng AI trong tuyển dụng có trách nhiệm](/vi/kien-thuc/ai-trong-tuyen-dung).
+
+      ## Bước 4: Phỏng vấn và đánh giá
+
+      Đây là bước cần chuẩn hóa nhiều nhất. Gợi ý:
+
+      - Xây dựng bộ câu hỏi và phiếu đánh giá theo năng lực cho từng nhóm vị trí.
+      - Đặt lịch phỏng vấn trên hệ thống, đồng bộ lịch với người phỏng vấn, gửi thư mời tự động.
+      - Mỗi người phỏng vấn ghi nhận xét độc lập trước khi thảo luận với hội đồng, tránh bị ảnh hưởng bởi ý kiến người khác.
+      - Tổng hợp điểm và nhận xét trên một màn hình để ra quyết định.
+
+      ## Bước 5: Đề nghị nhận việc
+
+      Mức đãi ngộ đề xuất được duyệt theo luồng, đối chiếu với khung lương của vị trí. Thư mời nhận việc được tạo từ mẫu chuẩn, gửi cho ứng viên và theo dõi trạng thái phản hồi. Nếu ứng viên từ chối, lý do nên được ghi lại để cải thiện chính sách tuyển dụng.
+
+      ## Bước 6: Nhận việc và chuyển sang onboarding
+
+      Khi ứng viên chấp nhận, hồ sơ ứng viên được chuyển thành hồ sơ nhân viên mà không cần nhập lại. Hệ thống kích hoạt danh sách công việc chuẩn bị: thiết bị, tài khoản, chỗ ngồi, lịch hội nhập. Chi tiết về giai đoạn này có trong bài [onboarding nhân viên mới trên nền tảng số](/vi/kien-thuc/onboarding-nhan-vien-moi).
+
+      ## Trải nghiệm ứng viên cũng là một phần của quy trình
+
+      Ứng viên đánh giá doanh nghiệp qua cách họ được đối xử trong lúc chờ đợi. Phần mềm chỉ phát huy tác dụng khi quy trình được thiết kế phù hợp:
+
+      - **Xác nhận đã nhận hồ sơ** ngay, kể cả bằng thư tự động kèm mô tả các bước tiếp theo.
+      - **Đặt hạn phản hồi nội bộ** cho từng bước và cảnh báo khi ứng viên chờ quá hạn.
+      - **Cho phép ứng viên tự chọn lịch phỏng vấn** thay vì trao đổi email qua lại nhiều lần.
+      - **Phản hồi cả ứng viên không trúng tuyển** bằng thông điệp ngắn gọn, tôn trọng để bảo vệ thương hiệu tuyển dụng.
+
+      ## Những sai lầm thường gặp
+
+      - **Chỉ số hóa bước đăng tin:** điểm chậm nhất thường nằm ở khâu phê duyệt và nhận xét phỏng vấn.
+      - **Mỗi bộ phận tự đặt các bước riêng:** báo cáo tổng hợp trở nên bất khả thi. Nên thống nhất bộ bước chung và chỉ cho phép bổ sung ít bước đặc thù.
+      - **Nhận xét phỏng vấn nằm ngoài hệ thống:** nếu người phỏng vấn vẫn gửi nhận xét qua tin nhắn, dấu vết ra quyết định sẽ bị mất.
+
+      ## Phân vai trò trong quy trình tuyển dụng
+
+      | Vai trò | Trách nhiệm trên hệ thống |
+      |---|---|
+      | Trưởng bộ phận | Đề xuất nhu cầu, tham gia phỏng vấn, chốt ứng viên |
+      | Ban giám đốc | Phê duyệt nhu cầu vượt định biên và mức đãi ngộ đặc biệt |
+      | Chuyên viên tuyển dụng | Đăng tin, sàng lọc, điều phối lịch, liên hệ ứng viên |
+      | Hội đồng phỏng vấn | Đánh giá độc lập theo phiếu chuẩn |
+      | Nhân sự tổng hợp | Chuyển hồ sơ, hợp đồng, onboarding |
+
+      ## Chỉ số tuyển dụng nên theo dõi
+
+      Khi dữ liệu nằm trên một hệ thống, doanh nghiệp có thể theo dõi các chỉ số mà trước đây rất khó tổng hợp:
+
+      - **Thời gian tuyển:** từ khi nhu cầu được duyệt đến khi ứng viên nhận lời.
+      - **Thời gian ở từng bước:** phát hiện bước nào đang bị tắc, ví dụ hồ sơ chờ trưởng bộ phận xem quá lâu.
+      - **Hiệu quả theo kênh:** kênh nào mang lại nhiều ứng viên vào vòng phỏng vấn và nhận việc.
+      - **Tỷ lệ chấp nhận đề nghị:** phản ánh mức cạnh tranh của đãi ngộ và trải nghiệm ứng viên.
+      - **Tình trạng sau thử việc:** liên kết với dữ liệu nhân sự để đánh giá chất lượng tuyển dụng.
+
+      ## Checklist lựa chọn phần mềm quản lý tuyển dụng
+
+      - Có luồng phê duyệt nhu cầu gắn với định biên và ngân sách không?
+      - Có thu nhận hồ sơ từ nhiều kênh và phát hiện hồ sơ trùng không?
+      - Phiếu đánh giá phỏng vấn có cấu hình theo vị trí được không?
+      - Có phân quyền để người phỏng vấn chỉ thấy ứng viên liên quan không?
+      - Hồ sơ ứng viên có chuyển thẳng thành hồ sơ nhân viên, kết nối hợp đồng và onboarding không?
+      - Có cơ chế lưu trữ, xóa dữ liệu ứng viên theo chính sách bảo vệ dữ liệu cá nhân hiện hành không?
+
+      Phân hệ tuyển dụng trong [HrOnline](/vi/san-pham/hronline) được thiết kế để nối liền với hồ sơ, hợp đồng và đào tạo, giúp dữ liệu ứng viên không bị đứt gãy khi trở thành nhân viên.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp tuyển ít người mỗi năm có cần phần mềm tuyển dụng không?
+
+      Nếu số lượng nhỏ, quy trình đơn giản có thể đủ. Tuy nhiên, phần phê duyệt nhu cầu và chuyển hồ sơ sang nhân viên vẫn mang lại giá trị, đặc biệt khi doanh nghiệp có nhiều chi nhánh.
+
+      ### Dữ liệu ứng viên không trúng tuyển nên xử lý thế nào?
+
+      Doanh nghiệp nên có chính sách lưu trữ rõ ràng, thông báo cho ứng viên và tuân thủ quy định hiện hành về bảo vệ dữ liệu cá nhân. Nên tham khảo ý kiến chuyên gia pháp lý khi xây dựng chính sách.
+
+      ### AI có thể thay thế bước sàng lọc hồ sơ không?
+
+      AI có thể hỗ trợ gợi ý và tóm tắt, nhưng không nên tự động loại ứng viên mà không có người xem xét. Tiêu chí và kết quả cần được kiểm tra định kỳ để tránh thiên lệch.
+
+      ### Làm sao để trưởng bộ phận chịu dùng hệ thống?
+
+      Giữ cho phần việc của họ thật gọn: duyệt nhu cầu, xem hồ sơ đã lọc, chấm phiếu phỏng vấn trên điện thoại. Khi họ thấy tiến độ vị trí của mình rõ ràng hơn, việc sử dụng sẽ tự nhiên hơn.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một vị trí vừa tuyển gần đây và vẽ lại hành trình của nó: ai đề xuất, mất bao lâu ở mỗi bước, hồ sơ đi qua những kênh nào. Bức tranh đó sẽ chỉ ra điểm cần số hóa trước. Để trao đổi cụ thể, bạn có thể [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline) cùng xFlow AI.
+  en:
+    slug: recruitment-management-system
+    title: "Recruitment management software: a digital flow from requisition to hire"
+    seoTitle: "Recruitment management software: requisition to hire"
+    seoDescription: "Manage recruitment in software: requisition approval, job posting, CV screening, structured interviews, offers and a seamless candidate-to-employee handover."
+    summary: "How to digitize the full hiring process with recruitment management software: six steps from requisition to hire, roles, metrics worth tracking and a checklist for choosing a system."
+    tags: "Recruitment software, Recruitment management, ATS, HRM, HrOnline"
+    figure:
+      type: steps
+      title: "Digital recruitment from requisition to hire"
+      alt: "Diagram of a six-step recruitment management process in software, from requisition and posting to screening, interviews, offer and hire"
+      caption: "Every step leaves data on the same candidate record, so time and quality of hiring can be measured."
+      items:
+        - { title: "Requisition", text: "Department requests a role, budget and reason; leadership approves" }
+        - { title: "Post and attract", text: "Multi-channel posting, applications and referrals in one place" }
+        - { title: "Screen applications", text: "Filter by agreed criteria, classify and reply to candidates" }
+        - { title: "Interview and assess", text: "Scheduling, structured scorecards, panel feedback in one view" }
+        - { title: "Offer", text: "Approve the package, send the offer letter, track the response" }
+        - { title: "Hire", text: "Convert the candidate into an employee record, start onboarding" }
+    body: |
+      In many companies, hiring still runs on email, spreadsheets and chat. CVs sit in several inboxes, department heads ask "where is my role at?" and HR needs half a day to answer, while strong candidates accept other offers because they waited too long. **Recruitment management software** solves this by putting the whole journey, from requisition to first day, on one consistent data flow.
+
+      This article walks through the six steps of a digital recruitment process, how to split roles, which metrics to track and a checklist for choosing a system.
+
+      ![Diagram of a six-step recruitment management process from requisition to hire](/images/blog/recruitment-management-system-en.webp)
+
+      ## Where manual recruitment breaks down
+
+      - **Unclear requisition approval:** roles are requested verbally, leading to hiring above headcount or against the wrong job description.
+      - **Scattered applications:** candidates arrive through many channels with no shared pool, so some are missed or duplicated.
+      - **Unstructured interviews:** every interviewer asks different questions and gives verbal feedback, making comparison hard.
+      - **Slow responses:** nobody knows which stage a candidate is waiting at.
+      - **Re-entry:** when a candidate is hired, HR types everything again into the employee record.
+
+      ## Step 1: Requisition and approval
+
+      Every hire should start with a requisition in the system: role, number, reason (replacement or new), expected pay range and target date. It goes through tiered approval and is checked against approved headcount and the people budget. This gives leadership cost control at the source.
+
+      ## Step 2: Posting and attracting candidates
+
+      From the approved requisition, HR creates a posting based on a standard job description. Applications from the careers page, job boards and employee referrals land in one pool. Recording the source of each application later shows which channels bring suitable candidates.
+
+      ## Step 3: Screening
+
+      Agree screening criteria, both mandatory and preferred, between HR and the hiring department before reading CVs. The system lets you classify by status, tag candidates and send automatic replies to those who are not a fit. AI can suggest a match level, but a person should make the decision; see [responsible AI in recruitment](/en/insights/responsible-ai-in-recruitment).
+
+      ## Step 4: Interviews and assessment
+
+      This step needs the most structure:
+
+      - Build question sets and competency scorecards for each role family.
+      - Schedule interviews in the system, sync calendars and send invitations automatically.
+      - Have each interviewer record feedback independently before the panel discusses, to avoid anchoring.
+      - Consolidate scores and comments on one screen for the decision.
+
+      ## Step 5: Offer
+
+      The proposed package is approved through a workflow and checked against the role's pay band. The offer letter is generated from a template, sent and tracked. If a candidate declines, record the reason to improve your hiring policy.
+
+      ## Step 6: Hire and hand over to onboarding
+
+      Once accepted, the candidate record becomes an employee record without re-entry. The system triggers preparation tasks: equipment, accounts, desk and the induction schedule. We cover this stage in [digital onboarding for new employees](/en/insights/digital-employee-onboarding).
+
+      ## Candidate experience is part of the process
+
+      Candidates judge your company by how they are treated while they wait. Software helps, but only if the process is designed for it:
+
+      - **Acknowledge every application** promptly, even with an automated message that explains the next steps.
+      - **Set an internal response deadline** for each stage, and flag candidates who have waited past it.
+      - **Offer self-service scheduling** so candidates can pick an interview slot without long email threads.
+      - **Close the loop** with candidates who are not selected; a short, respectful message protects your employer brand.
+      - **Keep one point of contact** so candidates do not have to repeat themselves to different people.
+
+      ## Common pitfalls
+
+      - **Digitizing only the posting step.** The biggest delays usually sit in approval and interview feedback, not in publishing the job.
+      - **Too many custom stages.** Each department inventing its own pipeline makes reporting impossible. Agree on a shared core of stages and allow a few role-specific additions.
+      - **Feedback kept outside the system.** If interviewers still send comments by chat, the decision trail is lost.
+      - **No link to headcount planning.** Without it, the system tracks hiring but cannot control it.
+
+      ## Roles in the recruitment process
+
+      | Role | Responsibility in the system |
+      |---|---|
+      | Department head | Raise requisitions, interview, select the candidate |
+      | Executives | Approve requests above headcount and special packages |
+      | Recruiter | Post jobs, screen, coordinate schedules, contact candidates |
+      | Interview panel | Assess independently with standard scorecards |
+      | HR administration | Records, contracts and onboarding |
+
+      ## Recruitment metrics worth tracking
+
+      With data in one system, you can follow metrics that used to be hard to compile:
+
+      - **Time to hire:** from approved requisition to accepted offer.
+      - **Time in each stage:** reveals bottlenecks, such as CVs waiting too long for a department head.
+      - **Channel effectiveness:** which sources produce interviewed and hired candidates.
+      - **Offer acceptance:** reflects how competitive your packages and candidate experience are.
+      - **Post-probation outcomes:** linked with HR data to judge hiring quality.
+
+      ## Checklist for choosing recruitment software
+
+      - Is requisition approval linked to headcount and budget?
+      - Can it collect applications from multiple channels and detect duplicates?
+      - Are interview scorecards configurable by role?
+      - Can interviewers be limited to the candidates relevant to them?
+      - Does a candidate record convert directly into an employee record, connected to contracts and onboarding?
+      - Does it support retention and deletion of candidate data in line with current personal data protection rules?
+
+      The recruitment module in [HrOnline](/en/products/hronline) connects to records, contracts and training, so candidate data carries straight through once someone becomes an employee.
+
+      ## Frequently asked questions
+
+      ### Do companies that hire only a few people a year need recruitment software?
+
+      If volumes are small, a simple process may be enough. Requisition approval and the candidate-to-employee handover still add value, especially across several branches.
+
+      ### What should we do with data from unsuccessful candidates?
+
+      Set a clear retention policy, inform candidates and follow current personal data protection regulations. Involve a legal specialist when drafting the policy.
+
+      ### Can AI replace CV screening?
+
+      AI can suggest and summarize, but it should not reject candidates without human review. Check criteria and outcomes regularly for bias.
+
+      ### How do we get department heads to use the system?
+
+      Keep their part lean: approve requisitions, review shortlisted CVs and fill scorecards on a phone. Once they see clearer progress on their own roles, adoption follows.
+
+      ## Next steps
+
+      Pick a role you filled recently and map its journey: who requested it, how long each step took and which channels candidates came from. That map shows where to digitize first. To discuss your hiring process, [book a consultation](/en/consultation?product=hronline) with xFlow AI.
+
+- type: post
+  postKind: knowledge
+  key: blog-digital-employee-onboarding
+  category: hrm
+  date: "2026-08-17"
+  sort: 119
+  cover: /images/blog/digital-employee-onboarding.webp
+  coverIcon: UserCheck
+  vi:
+    slug: onboarding-nhan-vien-moi
+    title: "Onboarding nhân viên mới trên nền tảng số: quy trình 90 ngày và checklist chi tiết"
+    seoTitle: "Onboarding nhân viên mới trên nền tảng số"
+    seoDescription: "Hướng dẫn onboarding nhân viên mới trên nền tảng số: chuẩn bị trước ngày đầu, tuần đầu tiên, lộ trình 90 ngày, phân vai trò và checklist cho HR, quản lý."
+    summary: "Cách xây dựng quy trình onboarding nhân viên mới trên nền tảng số: từ khi ứng viên nhận lời đến hết 90 ngày đầu, kèm checklist theo giai đoạn, phân vai trò và các lỗi thường gặp."
+    tags: "Onboarding, Nhân viên mới, Hội nhập, HRM, HrOnline"
+    figure:
+      type: compare
+      title: "Onboarding thủ công và onboarding trên nền tảng số"
+      alt: "Sơ đồ so sánh onboarding nhân viên mới thủ công với onboarding trên nền tảng số về chuẩn bị, giấy tờ, đào tạo và theo dõi tiến độ"
+      caption: "Onboarding số không thay thế sự quan tâm của con người, mà giải phóng thời gian để quản lý và người hướng dẫn tập trung vào nhân viên mới."
+      left:
+        title: "Onboarding thủ công"
+        points:
+          - "Giấy tờ in, ký tay, nộp lại nhiều lần"
+          - "Thiết bị, tài khoản chuẩn bị muộn sau ngày đầu"
+          - "Mỗi quản lý hướng dẫn theo cách riêng"
+          - "Không biết nhân viên mới đang ở bước nào"
+      right:
+        title: "Onboarding trên nền tảng số"
+        points:
+          - "Hồ sơ, giấy tờ khai báo trực tuyến trước ngày đầu"
+          - "Checklist tự động giao việc cho IT, hành chính"
+          - "Lộ trình 30-60-90 ngày chuẩn theo vị trí"
+          - "Theo dõi tiến độ, phản hồi định kỳ trên hệ thống"
+    body: |
+      Ngày làm việc đầu tiên để lại ấn tượng rất lâu. Nếu nhân viên mới đến nơi mà chưa có máy tính, chưa có tài khoản, quản lý bận họp và không ai biết phải hướng dẫn gì, họ sẽ bắt đầu tự hỏi mình có chọn đúng nơi hay không. **Onboarding nhân viên mới trên nền tảng số** giúp doanh nghiệp biến quá trình hội nhập từ một chuỗi việc ngẫu hứng thành một quy trình có kế hoạch, có người chịu trách nhiệm và có thể đo lường.
+
+      Bài viết đề xuất cách thiết kế onboarding theo bốn giai đoạn, từ khi ứng viên nhận lời đến hết 90 ngày đầu, kèm checklist chi tiết và cách phân vai giữa nhân sự, quản lý trực tiếp, IT và người hướng dẫn.
+
+      ![Sơ đồ so sánh onboarding nhân viên mới thủ công với onboarding trên nền tảng số](/images/blog/digital-employee-onboarding-vi.webp)
+
+      ## Onboarding không chỉ là thủ tục ngày đầu
+
+      Nhiều doanh nghiệp đồng nhất onboarding với việc ký hợp đồng, nhận thẻ và nghe giới thiệu công ty trong buổi sáng đầu tiên. Thực tế, hội nhập hiệu quả gồm bốn lớp:
+
+      - **Thủ tục:** hồ sơ, hợp đồng, bảo hiểm, tài khoản, thiết bị.
+      - **Thông tin:** chính sách, quy trình, công cụ làm việc, cơ cấu tổ chức.
+      - **Công việc:** mục tiêu, kỳ vọng, nhiệm vụ đầu tiên, tiêu chí hoàn thành thử việc.
+      - **Kết nối:** đồng nghiệp, người hướng dẫn, văn hóa và cách làm việc chung.
+
+      Nền tảng số xử lý tốt nhất lớp thủ tục và thông tin, từ đó giải phóng thời gian để quản lý tập trung vào lớp công việc và kết nối.
+
+      ## Giai đoạn 1: Trước ngày đầu tiên
+
+      Khoảng thời gian từ khi ứng viên nhận lời đến ngày đi làm thường bị bỏ trống, trong khi đây là lúc chuẩn bị tốt nhất.
+
+      - Gửi đường dẫn để nhân viên mới tự khai báo thông tin cá nhân, tải lên giấy tờ, tài khoản ngân hàng.
+      - Hệ thống tự động giao việc cho IT (máy tính, email, quyền truy cập), hành chính (chỗ ngồi, thẻ ra vào), quản lý (lịch tuần đầu).
+      - Gửi thư chào mừng kèm thông tin ngày đầu: giờ đến, địa điểm, người đón, cần mang gì.
+      - Chỉ định người hướng dẫn và thông báo cho cả nhóm về đồng nghiệp mới.
+
+      Khi hồ sơ ứng viên được chuyển thẳng từ hệ thống tuyển dụng, bước này gần như không cần nhập liệu lại. Xem thêm bài [quản lý tuyển dụng trên phần mềm từ nhu cầu đến nhận việc](/vi/kien-thuc/phan-mem-quan-ly-tuyen-dung).
+
+      ## Giai đoạn 2: Ngày đầu và tuần đầu tiên
+
+      Mục tiêu của tuần đầu là giúp nhân viên mới cảm thấy được chào đón và biết rõ mình cần làm gì.
+
+      - Ngày đầu: nhận thiết bị đã sẵn sàng, gặp quản lý và người hướng dẫn, đi một vòng giới thiệu đội nhóm.
+      - Hoàn tất ký hợp đồng và các xác nhận chính sách trực tuyến.
+      - Học các khóa bắt buộc trên hệ thống: nội quy, an toàn thông tin, quy trình nội bộ cơ bản.
+      - Buổi 1:1 với quản lý để thống nhất kỳ vọng thử việc và nhiệm vụ đầu tiên.
+      - Cuối tuần: phiếu phản hồi ngắn để nhân viên mới chia sẻ những điểm còn vướng.
+
+      ## Giai đoạn 3: Lộ trình 30-60-90 ngày
+
+      Sau tuần đầu, onboarding chuyển sang hội nhập công việc. Một lộ trình 30-60-90 ngày theo vị trí giúp cả hai bên có chung mốc tham chiếu.
+
+      | Mốc | Trọng tâm | Kết quả mong đợi | Hoạt động trên hệ thống |
+      |---|---|---|---|
+      | 30 ngày | Học hỏi: hiểu sản phẩm, quy trình, công cụ | Hoàn thành khóa đào tạo bắt buộc, tham gia công việc có hướng dẫn | Theo dõi tiến độ khóa học, check-in với quản lý |
+      | 60 ngày | Đóng góp: tự xử lý nhiệm vụ thường xuyên | Hoàn thành một số nhiệm vụ độc lập | Ghi nhận kết quả, phản hồi hai chiều |
+      | 90 ngày | Chủ động: đề xuất cải tiến, đạt chuẩn vị trí | Đáp ứng tiêu chí kết thúc thử việc | Đánh giá thử việc, quyết định chính thức |
+
+      Thời gian thử việc thực tế cần tuân theo hợp đồng và quy định hiện hành; lộ trình 90 ngày ở đây là khung tham chiếu cho hội nhập, có thể điều chỉnh theo vị trí.
+
+      ## Giai đoạn 4: Đánh giá thử việc và chuyển tiếp
+
+      Cuối giai đoạn hội nhập, quản lý đánh giá theo tiêu chí đã thống nhất từ tuần đầu. Kết quả được lưu trên hồ sơ, là đầu vào cho mục tiêu của kỳ đánh giá đầu tiên. Cách tổ chức đánh giá định kỳ sau đó được trình bày trong bài [quy trình đánh giá hiệu suất định kỳ minh bạch](/vi/kien-thuc/quy-trinh-danh-gia-hieu-suat).
+
+      ## Phân vai trò trong onboarding
+
+      | Vai trò | Trách nhiệm chính |
+      |---|---|
+      | Phòng nhân sự | Thiết kế quy trình, mẫu checklist theo vị trí, theo dõi tiến độ tổng thể |
+      | Quản lý trực tiếp | Thống nhất kỳ vọng, giao việc, check-in định kỳ, đánh giá thử việc |
+      | Người hướng dẫn | Hỗ trợ hằng ngày, giải đáp câu hỏi, giới thiệu cách làm việc |
+      | IT | Chuẩn bị thiết bị, tài khoản, quyền truy cập trước ngày đầu |
+      | Hành chính | Chỗ ngồi, thẻ ra vào, đồng phục, văn phòng phẩm |
+      | Nhân viên mới | Hoàn tất khai báo, khóa học, phản hồi định kỳ |
+
+      ### Chọn và hỗ trợ người hướng dẫn
+
+      Người hướng dẫn không phải là quản lý thứ hai. Nên chọn đồng nghiệp hiểu rõ công việc hằng ngày, giao tiếp kiên nhẫn và có thời gian trong tháng đầu. Hãy cung cấp cho họ một hướng dẫn ngắn trên hệ thống: mỗi tuần cần chia sẻ nội dung gì, câu hỏi nào cần chuyển cho quản lý và khi nào nên hỏi thăm. Vai trò này cũng nên được ghi nhận trong đánh giá của chính người hướng dẫn, nếu không nó sẽ trở thành việc thêm không ai muốn nhận.
+
+      ## Checklist onboarding số cho phòng nhân sự
+
+      - Mẫu checklist đã được thiết lập theo nhóm vị trí: văn phòng, kinh doanh, sản xuất, công trường.
+      - Mỗi đầu việc có người phụ trách và hạn hoàn thành tính theo ngày bắt đầu làm việc.
+      - Tài liệu chính sách và khóa học bắt buộc đã được cập nhật trên hệ thống.
+      - Nhân viên mới có thể truy cập qua điện thoại, đặc biệt với lực lượng không ngồi văn phòng.
+      - Có cảnh báo khi đầu việc trễ hạn, ví dụ thiết bị chưa được chuẩn bị trước ngày đầu.
+      - Có phiếu phản hồi ở các mốc tuần đầu, 30 ngày và 90 ngày.
+
+      ## Những sai lầm thường gặp
+
+      - **Dồn toàn bộ thông tin vào ngày đầu:** nhân viên mới không thể ghi nhớ hết; nên chia nhỏ theo tuần.
+      - **Chỉ có checklist cho phòng nhân sự:** onboarding thất bại thường do IT, hành chính hoặc quản lý chưa làm phần việc của mình.
+      - **Một mẫu cho mọi vị trí:** nhân viên kinh doanh và kỹ sư công trường cần lộ trình rất khác nhau.
+      - **Không thu phản hồi:** thiếu tiếng nói của nhân viên mới, doanh nghiệp không biết cần cải thiện gì.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhiều chi nhánh triển khai onboarding số thế nào?
+
+      Trụ sở thiết kế khung quy trình và mẫu checklist chung, chi nhánh bổ sung đầu việc đặc thù như địa điểm, người đón, quy định an toàn tại chỗ. Hệ thống giúp trụ sở theo dõi tiến độ onboarding ở mọi đơn vị.
+
+      ### Nhân viên không ngồi văn phòng có dùng được onboarding số không?
+
+      Có, nếu nền tảng hỗ trợ ứng dụng di động. Nội dung nên ngắn gọn, ưu tiên video và hướng dẫn trực quan, có thể hoàn thành trong giờ nghỉ.
+
+      ### Có nên dùng trợ lý AI cho nhân viên mới?
+
+      Trợ lý AI trả lời câu hỏi về chính sách, quy trình có thể giảm tải cho phòng nhân sự, với điều kiện nội dung nguồn được cập nhật và phân quyền đúng. Nó bổ trợ, không thay thế người hướng dẫn.
+
+      ### Làm sao biết onboarding có hiệu quả?
+
+      Theo dõi mức độ hoàn thành checklist đúng hạn, phản hồi của nhân viên mới ở các mốc và tình trạng sau thử việc. Những dữ liệu này cho thấy giai đoạn nào cần cải thiện.
+
+      ## Bước tiếp theo
+
+      Hãy hỏi những nhân viên vào làm gần đây nhất: điều gì khiến họ bối rối nhất trong tuần đầu? Câu trả lời là điểm bắt đầu tốt để thiết kế lại onboarding. Phân hệ hồ sơ, đào tạo và tuyển dụng của [HrOnline](/vi/san-pham/hronline) hỗ trợ kết nối liền mạch từ ứng viên đến nhân viên chính thức. Để trao đổi cụ thể, bạn có thể [đăng ký tư vấn](/vi/dang-ky-tu-van?product=hronline) cùng đội ngũ xFlow AI.
+  en:
+    slug: digital-employee-onboarding
+    title: "Digital employee onboarding: a 90-day process and practical checklist"
+    seoTitle: "Digital employee onboarding: a 90-day guide"
+    seoDescription: "A guide to digital employee onboarding: preparing before day one, the first week, a 30-60-90 day plan, clear roles and checklists for HR and line managers."
+    summary: "How to build digital onboarding for new employees, from accepted offer to the end of the first 90 days, with stage checklists, a roles table and common pitfalls."
+    tags: "Onboarding, New employees, Induction, HRM, HrOnline"
+    figure:
+      type: compare
+      title: "Manual onboarding versus digital onboarding"
+      alt: "Comparison diagram of manual employee onboarding versus digital onboarding across preparation, paperwork, training and progress tracking"
+      caption: "Digital onboarding does not replace human attention; it frees managers and buddies to focus on the new hire."
+      left:
+        title: "Manual onboarding"
+        points:
+          - "Printed forms, wet signatures, repeated submissions"
+          - "Laptop and accounts ready only after day one"
+          - "Every manager onboards in their own way"
+          - "No visibility of where a new hire is stuck"
+      right:
+        title: "Digital onboarding"
+        points:
+          - "Personal details and documents submitted before day one"
+          - "Checklists assign tasks to IT and admin automatically"
+          - "Standard 30-60-90 day plan per role"
+          - "Progress and regular feedback tracked in one system"
+    body: |
+      The first day at work leaves a lasting impression. If a new hire arrives to find no laptop, no account, a manager stuck in meetings and nobody sure what to show them, they start wondering whether they chose the right company. **Digital employee onboarding** turns induction from a string of improvised tasks into a planned process with owners and measurable progress.
+
+      This article proposes a four-stage design, from accepted offer to the end of the first 90 days, with detailed checklists and a split of responsibilities between HR, line managers, IT and buddies.
+
+      ![Comparison diagram of manual onboarding versus digital employee onboarding](/images/blog/digital-employee-onboarding-en.webp)
+
+      ## Onboarding is more than day-one paperwork
+
+      Many companies equate onboarding with signing a contract, collecting a badge and a company presentation on the first morning. Effective onboarding has four layers:
+
+      - **Administration:** records, contract, insurance, accounts, equipment.
+      - **Information:** policies, processes, tools, organizational structure.
+      - **Work:** goals, expectations, first assignments, probation criteria.
+      - **Connection:** colleagues, a buddy, culture and shared ways of working.
+
+      A digital platform handles administration and information best, freeing managers to focus on work and connection.
+
+      ## Stage 1: Before day one
+
+      The gap between accepted offer and start date is often wasted, yet it is the best time to prepare.
+
+      - Send a link so the new hire can enter personal details, upload documents and bank information.
+      - Let the system assign tasks to IT (laptop, email, access rights), admin (desk, access card) and the manager (first-week schedule).
+      - Send a welcome message with day-one details: time, place, who will meet them, what to bring.
+      - Assign a buddy and tell the team who is joining.
+
+      When the candidate record flows straight from the recruitment system, this step needs almost no re-entry. See [recruitment management software from requisition to hire](/en/insights/recruitment-management-system).
+
+      ## Stage 2: Day one and the first week
+
+      The first week should leave the new hire feeling welcome and clear about what to do.
+
+      - Day one: equipment ready, meet the manager and buddy, a tour of the team.
+      - Sign the contract and policy acknowledgements online.
+      - Complete mandatory courses in the system: workplace rules, information security, core internal processes.
+      - A one-on-one with the manager to agree probation expectations and first tasks.
+      - End of week: a short feedback form so the new hire can flag anything unclear.
+
+      ## Stage 3: The 30-60-90 day plan
+
+      After the first week, onboarding shifts to integration into the work. A role-based 30-60-90 day plan gives both sides shared milestones.
+
+      | Milestone | Focus | Expected outcome | In the system |
+      |---|---|---|---|
+      | 30 days | Learn: product, process, tools | Mandatory training done, guided work started | Course progress, manager check-in |
+      | 60 days | Contribute: handle routine tasks | Several tasks completed independently | Results logged, two-way feedback |
+      | 90 days | Own: suggest improvements, meet role standard | Probation criteria met | Probation review and confirmation |
+
+      Actual probation periods must follow the employment contract and current regulations; the 90-day plan here is an integration framework you can adjust by role.
+
+      ## Stage 4: Probation review and transition
+
+      At the end of integration, the manager reviews against the criteria agreed in week one. The result is stored on the employee record and feeds the goals for the first regular review cycle, described in [building a transparent performance review process](/en/insights/performance-review-process).
+
+      ## Roles in onboarding
+
+      | Role | Main responsibility |
+      |---|---|
+      | HR | Design the process and role-based checklists, track overall progress |
+      | Line manager | Set expectations, assign work, regular check-ins, probation review |
+      | Buddy | Day-to-day support, answer questions, explain how things work |
+      | IT | Equipment, accounts and access ready before day one |
+      | Admin | Desk, access card, uniform, supplies |
+      | New hire | Complete forms and courses, give regular feedback |
+
+      ### Choosing and supporting a buddy
+
+      A buddy is not a second manager. Pick a colleague who knows the daily work well, communicates patiently and has time in the first month. Give them a short guide in the system: which topics to cover each week, which questions to escalate to the manager and when to check in. Recognize the role in their own review, otherwise it becomes invisible extra work that people avoid.
+
+      ## Digital onboarding checklist for HR
+
+      - Checklist templates exist per role family: office, sales, production, site staff.
+      - Every task has an owner and a due date relative to the start date.
+      - Policy documents and mandatory courses are up to date in the system.
+      - New hires can access everything by phone, especially non-desk workers.
+      - Overdue tasks trigger alerts, for example equipment not ready before day one.
+      - Feedback forms run at week one, day 30 and day 90.
+
+      ## Common pitfalls
+
+      - **Packing everything into day one:** nobody retains it all; spread content across weeks.
+      - **Checklists only for HR:** onboarding usually fails because IT, admin or the manager did not finish their part.
+      - **One template for every role:** a salesperson and a site engineer need very different plans.
+      - **No feedback loop:** without the new hire's voice, you cannot know what to improve.
+      - **No owner after week one:** if nobody owns the 30, 60 and 90 day check-ins, they quietly disappear from calendars.
+
+      ## Frequently asked questions
+
+      ### How does a multi-branch company run digital onboarding?
+
+      Head office designs the shared process and checklist templates; branches add local tasks such as location, greeter and on-site safety rules. The system gives head office visibility of onboarding across all units.
+
+      ### Can non-desk employees use digital onboarding?
+
+      Yes, if the platform has a mobile app. Keep content short and visual, ideally completable during breaks.
+
+      ### Should we offer an AI assistant to new hires?
+
+      An AI assistant that answers policy and process questions can lighten HR's load, provided the source content is current and permissions are correct. It supports the buddy rather than replacing them.
+
+      ### How do we know onboarding is working?
+
+      Track on-time checklist completion, new hire feedback at each milestone and post-probation outcomes. These show which stage needs attention.
+
+      ## Next steps
+
+      Ask your most recent hires what confused them most in their first week. Their answers are the best starting point for redesigning onboarding. The records, training and recruitment modules in [HrOnline](/en/products/hronline) connect the journey from candidate to confirmed employee. To discuss your onboarding process, [book a consultation](/en/consultation?product=hronline) with the xFlow AI team.

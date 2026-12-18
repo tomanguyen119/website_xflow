@@ -1,0 +1,51 @@
+# batch	name(en-slug & image base)	category	date	vi_slug	vi_topic	en_topic
+1	erp-implementation-checklist	erp	2026-06-02	checklist-trien-khai-erp	Checklist triển khai ERP: các bước từ khảo sát đến vận hành	ERP implementation checklist: from discovery to go-live
+1	how-to-choose-an-erp-vendor	erp	2026-06-06	cach-chon-nha-cung-cap-erp	Tiêu chí chọn nhà cung cấp ERP cho doanh nghiệp vừa và lớn	How to choose an ERP vendor for mid-sized and large enterprises
+1	erp-data-migration-guide	erp	2026-06-10	chuyen-doi-du-lieu-khi-trien-khai-erp	Chuyển đổi dữ liệu khi triển khai ERP: làm sạch, đối chiếu, nghiệm thu	ERP data migration: cleansing, reconciliation and sign-off
+1	why-erp-projects-fail	erp	2026-06-14	vi-sao-du-an-erp-that-bai	Vì sao dự án ERP thất bại và cách phòng tránh	Why ERP projects fail and how to prevent it
+1	multi-company-erp-consolidated-reporting	erp	2026-06-18	erp-da-cong-ty-hop-nhat-bao-cao	ERP cho tập đoàn đa công ty: hợp nhất báo cáo quản trị	Multi-company ERP: consolidated management reporting for groups
+2	inventory-management-with-erp	business-management	2026-06-22	quan-ly-ton-kho-bang-erp	Quản lý tồn kho bằng ERP: định mức, cảnh báo và kiểm kê	Inventory management with ERP: stock levels, alerts and cycle counts
+2	purchase-approval-workflow	business-management	2026-06-26	quy-trinh-mua-hang-va-phe-duyet	Số hóa quy trình mua hàng và phê duyệt nhiều cấp	Digitizing purchasing and multi-level approval workflows
+2	executive-dashboard-design	business-management	2026-06-30	thiet-ke-dashboard-dieu-hanh	Thiết kế dashboard điều hành cho ban giám đốc	Designing an executive dashboard for leadership teams
+2	cash-flow-management-integrated-systems	business-management	2026-07-04	quan-tri-dong-tien-doanh-nghiep	Quản trị dòng tiền khi dữ liệu bán hàng, mua hàng và kế toán liên thông	Cash flow management with integrated sales, purchasing and accounting data
+2	master-data-governance	enterprise-technology	2026-07-08	quan-tri-du-lieu-danh-muc	Quản trị dữ liệu danh mục (master data): nền móng của mọi hệ thống	Master data governance: the foundation of every enterprise system
+3	choosing-a-b2b-crm	crm	2026-07-12	chon-crm-cho-doanh-nghiep-b2b	Chọn CRM cho doanh nghiệp B2B: những gì thực sự quan trọng	Choosing a B2B CRM: what really matters
+3	sales-pipeline-management	crm	2026-07-16	quan-ly-pipeline-ban-hang	Quản lý pipeline bán hàng: giai đoạn, tiêu chí chuyển bước và dự báo	Sales pipeline management: stages, exit criteria and forecasting
+3	customer-360-profile	crm	2026-07-20	ho-so-khach-hang-360	Hồ sơ khách hàng 360 độ: hợp nhất dữ liệu từ nhiều kênh	Customer 360: unifying customer data across channels
+3	lead-scoring-for-b2b	crm	2026-07-24	cham-diem-lead-b2b	Chấm điểm lead (lead scoring) cho doanh nghiệp B2B	Lead scoring for B2B companies
+3	crm-adoption-by-sales-teams	crm	2026-07-28	de-doi-sales-su-dung-crm	Làm sao để đội ngũ sales thực sự sử dụng CRM	How to get sales teams to actually use the CRM
+4	hr-digitalization-roadmap	hrm	2026-08-01	lo-trinh-so-hoa-quan-tri-nhan-su	Lộ trình số hóa quản trị nhân sự cho doanh nghiệp nhiều chi nhánh	HR digitalization roadmap for multi-branch organizations
+4	payroll-automation	hrm	2026-08-05	tu-dong-hoa-tinh-luong	Tự động hóa tính lương: từ chấm công đến phiếu lương	Payroll automation: from attendance to payslips
+4	performance-review-process	hrm	2026-08-09	quy-trinh-danh-gia-hieu-suat	Xây dựng quy trình đánh giá hiệu suất định kỳ minh bạch	Building a transparent periodic performance review process
+4	recruitment-management-system	hrm	2026-08-13	phan-mem-quan-ly-tuyen-dung	Quản lý tuyển dụng trên phần mềm: từ nhu cầu đến nhận việc	Recruitment management software: from requisition to hire
+4	digital-employee-onboarding	hrm	2026-08-17	onboarding-nhan-vien-moi	Onboarding nhân viên mới trên nền tảng số	Digital onboarding for new employees
+5	construction-schedule-tracking	construction-technology	2026-08-21	quan-ly-tien-do-cong-trinh	Quản lý tiến độ công trình theo thời gian thực	Real-time construction schedule tracking
+5	construction-materials-management	construction-technology	2026-08-25	quan-ly-vat-tu-cong-trinh	Quản lý vật tư công trình: đề xuất, cấp phát, đối chiếu định mức	Construction materials management: requests, issuing and norm reconciliation
+5	subcontractor-management	construction-technology	2026-08-29	quan-ly-thau-phu	Quản lý thầu phụ: hợp đồng, khối lượng và thanh toán	Subcontractor management: contracts, quantities and payments
+5	digital-site-diary	construction-technology	2026-09-02	nhat-ky-cong-truong-so	Nhật ký công trường số: ghi nhận hiện trường bằng di động	Digital site diary: capturing site activity on mobile
+5	construction-progress-payment	construction-technology	2026-09-06	nghiem-thu-va-thanh-toan-khoi-luong	Nghiệm thu và thanh toán khối lượng công trình trên hệ thống	Progress measurement and payment claims in construction
+6	real-estate-inventory-management	real-estate-technology	2026-09-10	quan-ly-gio-hang-bat-dong-san	Quản lý giỏ hàng bất động sản: trạng thái căn, giữ chỗ và phân bổ	Real estate inventory management: unit status, reservations and allocation
+6	real-estate-agency-network-management	real-estate-technology	2026-09-14	quan-ly-san-dai-ly-phan-phoi	Quản lý sàn và đại lý phân phối bất động sản	Managing real estate agencies and distribution networks
+6	real-estate-sales-policy-management	real-estate-technology	2026-09-18	quan-ly-chinh-sach-ban-hang-bat-dong-san	Quản lý chính sách bán hàng và chiết khấu dự án bất động sản	Managing sales policies and discounts for property projects
+6	property-buyer-payment-schedule	real-estate-technology	2026-09-22	quan-ly-tien-do-thanh-toan-khach-mua	Quản lý tiến độ thanh toán của khách mua bất động sản	Managing buyer payment schedules in real estate
+6	property-management-after-handover	real-estate-technology	2026-09-26	van-hanh-toa-nha-sau-ban-giao	Vận hành và quản lý tòa nhà sau bàn giao	Property operations after handover
+7	ai-document-processing	ai-automation	2026-09-30	ai-xu-ly-chung-tu	AI xử lý chứng từ: trích xuất hóa đơn, hợp đồng, hồ sơ	AI document processing: extracting data from invoices, contracts and forms
+7	internal-knowledge-ai-assistant	ai-automation	2026-10-04	tro-ly-ai-tra-cuu-tri-thuc-noi-bo	Trợ lý AI tra cứu tri thức nội bộ (RAG) cho doanh nghiệp	Building an internal knowledge AI assistant with RAG
+7	rpa-vs-ai-automation	ai-automation	2026-10-08	rpa-hay-ai-automation	RPA hay AI Automation: khi nào dùng công cụ nào	RPA or AI automation: when to use which
+7	ai-governance-and-data-security	ai-automation	2026-10-12	quan-tri-ai-va-bao-mat-du-lieu	Quản trị AI và bảo mật dữ liệu khi đưa AI vào doanh nghiệp	AI governance and data security in the enterprise
+7	prioritizing-ai-use-cases	ai-automation	2026-10-16	chon-use-case-ai-hieu-qua	Cách chọn use case AI mang lại giá trị thực	How to prioritize AI use cases that deliver real value
+8	ai-sales-forecasting	ai-automation	2026-10-20	du-bao-doanh-so-bang-ai	Dự báo doanh số bằng AI: dữ liệu cần có và cách bắt đầu	AI sales forecasting: the data you need and how to start
+8	ai-in-customer-service	ai-automation	2026-10-24	ai-trong-cham-soc-khach-hang	AI trong chăm sóc khách hàng: chatbot, phân loại yêu cầu, gợi ý trả lời	AI in customer service: chatbots, ticket triage and reply suggestions
+8	ai-generated-management-reports	ai-automation	2026-10-28	ai-tao-bao-cao-quan-tri	Dùng AI để tạo và diễn giải báo cáo quản trị	Using AI to generate and explain management reports
+8	approval-workflow-automation	business-management	2026-11-01	tu-dong-hoa-quy-trinh-phe-duyet	Tự động hóa quy trình phê duyệt nội bộ (BPM)	Automating internal approval workflows with BPM
+8	responsible-ai-in-recruitment	hrm	2026-11-05	ai-trong-tuyen-dung	Ứng dụng AI trong tuyển dụng một cách có trách nhiệm	Responsible use of AI in recruitment
+9	digital-transformation-readiness-assessment	digital-transformation	2026-11-09	danh-gia-muc-do-san-sang-chuyen-doi-so	Đánh giá mức độ sẵn sàng chuyển đổi số của doanh nghiệp	Assessing your organization's digital transformation readiness
+9	change-management-for-software-rollout	digital-transformation	2026-11-13	quan-tri-thay-doi-khi-trien-khai-phan-mem	Quản trị thay đổi khi triển khai phần mềm quản trị	Change management for enterprise software rollouts
+9	system-integration-with-apis	enterprise-technology	2026-11-17	tich-hop-he-thong-qua-api	Tích hợp hệ thống doanh nghiệp qua API: nguyên tắc và mô hình	Enterprise system integration with APIs: principles and patterns
+9	cloud-vs-on-premise	enterprise-technology	2026-11-21	cloud-hay-on-premise	Cloud hay on-premise: chọn mô hình triển khai phần mềm quản trị	Cloud or on-premise: choosing a deployment model for business software
+9	enterprise-data-security-essentials	enterprise-technology	2026-11-25	bao-mat-du-lieu-doanh-nghiep	Những nguyên tắc bảo mật dữ liệu doanh nghiệp không thể bỏ qua	Enterprise data security essentials
+10	writing-software-requirements	digital-transformation	2026-11-29	cach-viet-yeu-cau-phan-mem	Cách viết tài liệu yêu cầu khi đặt làm phần mềm riêng	How to write requirements for custom software
+10	custom-software-cost-factors	digital-transformation	2026-12-02	chi-phi-phat-trien-phan-mem-theo-yeu-cau	Chi phí phát triển phần mềm theo yêu cầu gồm những gì	What drives the cost of custom software development
+10	transport-management-for-logistics	enterprise-technology	2026-12-06	quan-ly-van-tai-logistics	Quản lý vận tải cho doanh nghiệp logistics: điều phối, theo dõi, chi phí chuyến	Transport management for logistics: dispatching, tracking and trip costs
+10	production-planning-for-manufacturers	enterprise-technology	2026-12-10	lap-ke-hoach-san-xuat	Lập kế hoạch sản xuất trên hệ thống: nhu cầu, năng lực, vật tư	Production planning in software: demand, capacity and materials
+10	distribution-management-system	enterprise-technology	2026-12-14	quan-ly-kenh-phan-phoi-dms	Quản lý kênh phân phối (DMS) cho doanh nghiệp bán lẻ – phân phối	Distribution management systems for retail and distribution companies

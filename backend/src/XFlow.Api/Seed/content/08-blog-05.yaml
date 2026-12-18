@@ -1,0 +1,1326 @@
+- type: post
+  postKind: knowledge
+  key: blog-construction-schedule-tracking
+  category: construction-technology
+  date: "2026-08-21"
+  sort: 120
+  cover: /images/blog/construction-schedule-tracking.webp
+  coverIcon: CalendarCheck
+  vi:
+    slug: quan-ly-tien-do-cong-trinh
+    title: "Quản lý tiến độ công trình theo thời gian thực: từ kế hoạch đến cảnh báo trễ hạn"
+    seoTitle: "Quản lý tiến độ công trình theo thời gian thực"
+    seoDescription: "Hướng dẫn quản lý tiến độ công trình theo thời gian thực: lập kế hoạch cơ sở, cập nhật từ hiện trường, đo chênh lệch và cảnh báo sớm để bàn giao đúng hạn."
+    summary: "Cách xây dựng hệ thống quản lý tiến độ công trình theo thời gian thực: kế hoạch cơ sở, cập nhật hằng ngày từ công trường, chỉ số chênh lệch và cơ chế cảnh báo sớm."
+    tags: "Quản lý tiến độ, Xây dựng, ERP xây dựng, Quản lý dự án"
+    figure:
+      type: cycle
+      title: "Vòng lặp kiểm soát tiến độ công trình theo thời gian thực"
+      alt: "Sơ đồ vòng lặp quản lý tiến độ công trình: lập kế hoạch cơ sở, cập nhật hiện trường, so sánh chênh lệch, cảnh báo và điều chỉnh"
+      caption: "Tiến độ chỉ được kiểm soát khi vòng lặp kế hoạch – cập nhật – so sánh – xử lý chạy liên tục, không phải chỉ trong cuộc họp giao ban."
+      items:
+        - { title: "Kế hoạch cơ sở", text: "Chia hạng mục, gán khối lượng, thời hạn và người phụ trách" }
+        - { title: "Cập nhật hiện trường", text: "Chỉ huy trưởng báo cáo khối lượng hoàn thành hằng ngày trên di động" }
+        - { title: "So sánh chênh lệch", text: "Hệ thống đối chiếu thực tế với kế hoạch theo từng hạng mục" }
+        - { title: "Cảnh báo sớm", text: "Hạng mục trễ hoặc có nguy cơ trễ được đẩy lên người có thẩm quyền" }
+        - { title: "Điều chỉnh", text: "Bổ sung nhân lực, vật tư, thầu phụ hoặc tái lập kế hoạch có kiểm soát" }
+    body: |
+      Quản lý tiến độ công trình là bài toán mà hầu hết doanh nghiệp xây dựng đều nghĩ mình đang làm, nhưng ít đơn vị thực sự nhìn thấy tiến độ ở thời điểm hiện tại. Kế hoạch thường được lập trên một file riêng, báo cáo hiện trường gửi qua tin nhắn, còn số liệu tổng hợp chỉ xuất hiện trong cuộc họp giao ban hằng tuần. Khi ban điều hành phát hiện một hạng mục bị chậm, độ trễ thường đã lan sang các hạng mục phía sau. Bài viết này trình bày cách xây dựng cơ chế quản lý tiến độ công trình theo thời gian thực: dữ liệu nào cần thu thập, ai chịu trách nhiệm, chỉ số nào cần theo dõi và những sai lầm thường gặp khi triển khai.
+
+      ![Sơ đồ vòng lặp quản lý tiến độ công trình theo thời gian thực gồm lập kế hoạch cơ sở, cập nhật hiện trường, so sánh, cảnh báo và điều chỉnh](/images/blog/construction-schedule-tracking-vi.webp)
+
+      ## Vì sao tiến độ công trình thường "vỡ" mà không ai biết sớm?
+
+      Tiến độ hiếm khi trễ vì một sự cố lớn. Phần lớn các trường hợp là do nhiều độ trễ nhỏ cộng dồn: vật tư về muộn hai ngày, thầu phụ thiếu người một tuần, bản vẽ điều chỉnh chưa được phê duyệt. Mỗi sự việc riêng lẻ đều có vẻ xử lý được, nhưng khi không ai nhìn thấy bức tranh tổng thể, chúng tích tụ thành độ trễ của cả dự án.
+
+      Có ba nguyên nhân gốc thường gặp:
+
+      - **Kế hoạch không đủ chi tiết**: chỉ có mốc lớn như "xong phần thô" mà không chia thành hạng mục có khối lượng đo được, nên không thể biết đang đạt đến đâu.
+      - **Dữ liệu hiện trường đến chậm và không chuẩn**: mỗi chỉ huy trưởng báo cáo theo một kiểu, văn phòng phải gọi điện hỏi lại và tự tổng hợp.
+      - **Không có ngưỡng cảnh báo**: không ai định nghĩa thế nào là "chậm đáng lo", nên vấn đề chỉ được nêu ra khi đã quá rõ ràng.
+
+      Một hệ thống quản lý tiến độ tốt phải giải quyết đồng thời cả ba điểm này, chứ không chỉ thay file bảng tính bằng một phần mềm vẽ biểu đồ Gantt.
+
+      ## Bước 1: Lập kế hoạch cơ sở có thể đo lường
+
+      Kế hoạch cơ sở (baseline) là mốc so sánh cho mọi báo cáo sau này. Để dùng được cho quản lý thời gian thực, kế hoạch cần có cấu trúc rõ ràng:
+
+      1. **Cấu trúc phân chia công việc (WBS)** theo hạng mục, khu vực, tầng hoặc phân đoạn thi công, đủ nhỏ để chỉ huy trưởng có thể báo cáo hằng ngày.
+      2. **Khối lượng kế hoạch và đơn vị đo** cho từng hạng mục, lấy từ dự toán để tiến độ và chi phí dùng chung một ngôn ngữ.
+      3. **Thời gian bắt đầu, kết thúc và quan hệ phụ thuộc** giữa các hạng mục, để biết hạng mục nào nằm trên đường găng.
+      4. **Người chịu trách nhiệm** cho từng hạng mục: chỉ huy trưởng, kỹ sư phụ trách hoặc thầu phụ.
+      5. **Nguồn lực chính đi kèm**: vật tư chủ yếu, máy móc, tổ đội hoặc thầu phụ thực hiện.
+
+      Một nguyên tắc quan trọng: sau khi được phê duyệt, kế hoạch cơ sở phải được "khóa". Mọi thay đổi về sau cần đi qua quy trình điều chỉnh có lý do và người duyệt, để doanh nghiệp luôn biết được tiến độ đã thay đổi bao nhiêu lần và vì sao.
+
+      ## Bước 2: Thu thập dữ liệu tiến độ từ hiện trường
+
+      "Thời gian thực" trong xây dựng không có nghĩa là từng phút. Với phần lớn công trình, cập nhật cuối mỗi ngày làm việc là đủ để ban điều hành phản ứng kịp. Điều quan trọng là dữ liệu phải đến đều đặn, theo cùng một chuẩn và có bằng chứng đi kèm.
+
+      Một mẫu cập nhật tiến độ hằng ngày nên gồm:
+
+      | Trường dữ liệu | Ví dụ | Mục đích |
+      |---|---|---|
+      | Hạng mục / khu vực | Đổ bê tông sàn tầng 5, trục A–D | Gắn với WBS của kế hoạch |
+      | Khối lượng hoàn thành trong ngày | Theo đơn vị của dự toán | Tính tỷ lệ hoàn thành tự động |
+      | Nhân lực và máy móc có mặt | Số người theo tổ đội, thiết bị chính | Phát hiện thiếu nguồn lực |
+      | Vướng mắc | Chờ vật tư, chờ bản vẽ, thời tiết | Phân loại nguyên nhân trễ |
+      | Hình ảnh có định vị và thời gian | Ảnh chụp từ điện thoại | Làm bằng chứng, giảm tranh cãi |
+
+      Việc ghi nhận nên được thực hiện ngay trên điện thoại tại công trường, gắn với [nhật ký công trường số](/vi/kien-thuc/nhat-ky-cong-truong-so), thay vì ghi giấy rồi nhập lại vào buổi tối.
+
+      ## Bước 3: Đo chênh lệch bằng chỉ số đơn giản, dễ hiểu
+
+      Có nhiều phương pháp đo tiến độ, từ đơn giản đến phức tạp. Với ban điều hành, nên bắt đầu bằng một bộ chỉ số nhỏ mà ai cũng đọc được:
+
+      - **Tỷ lệ hoàn thành kế hoạch và thực tế** của từng hạng mục và của toàn công trình tại cùng một ngày.
+      - **Số ngày chênh lệch dự kiến**: nếu giữ nhịp độ hiện tại, hạng mục sẽ xong sớm hay muộn bao nhiêu ngày so với kế hoạch.
+      - **Hạng mục găng đang trễ**: danh sách các hạng mục trên đường găng có thực tế thấp hơn kế hoạch.
+      - **Nguyên nhân trễ theo nhóm**: vật tư, nhân lực, thiết kế, thời tiết, thầu phụ, chủ đầu tư.
+
+      Khi doanh nghiệp đã quen với cách làm này, có thể nâng lên phương pháp giá trị thu được (Earned Value), kết hợp tiến độ với chi phí. Phần chi phí được trình bày chi tiết trong bài [kiểm soát chi phí công trình bằng ERP xây dựng](/vi/kien-thuc/kiem-soat-chi-phi-cong-trinh-bang-erp-xay-dung); ở đây chỉ cần lưu ý rằng tiến độ và chi phí nên dùng chung cấu trúc hạng mục để có thể ghép lại về sau.
+
+      ## Bước 4: Thiết lập cơ chế cảnh báo sớm và phân quyền xử lý
+
+      Cảnh báo chỉ có giá trị khi được gửi đúng người và đúng lúc. Doanh nghiệp nên thống nhất các ngưỡng cảnh báo theo mức độ, ví dụ:
+
+      | Mức | Điều kiện gợi ý | Người nhận | Hành động |
+      |---|---|---|---|
+      | Theo dõi | Hạng mục thường chậm nhẹ, còn dư thời gian | Chỉ huy trưởng | Tự điều chỉnh tại hiện trường |
+      | Cảnh báo | Hạng mục găng chậm vài ngày hoặc thiếu báo cáo liên tiếp | Giám đốc dự án | Họp xử lý, điều phối nguồn lực |
+      | Nghiêm trọng | Ảnh hưởng mốc bàn giao hoặc mốc thanh toán | Ban điều hành | Quyết định tăng ca, bổ sung thầu phụ, làm việc với chủ đầu tư |
+
+      Các ngưỡng cụ thể tùy vào loại công trình và hợp đồng, nhưng nguyên tắc là phải được viết ra và cấu hình trong hệ thống, không để phụ thuộc vào cảm nhận của từng người. Một cảnh báo cũng cần đi kèm yêu cầu phản hồi: ai xác nhận đã xem, biện pháp gì, hạn xử lý đến khi nào.
+
+      ## Bước 5: Kết nối tiến độ với vật tư, thầu phụ và thanh toán
+
+      Tiến độ không đứng một mình. Khi tiến độ được quản lý trên cùng hệ thống với các nghiệp vụ khác, doanh nghiệp có thể chủ động thay vì bị động:
+
+      - **Vật tư**: từ kế hoạch tiến độ, hệ thống gợi ý thời điểm cần đề xuất vật tư cho hạng mục sắp thi công. Xem thêm cách làm trong bài [quản lý vật tư công trình](/vi/kien-thuc/quan-ly-vat-tu-cong-trinh).
+      - **Thầu phụ**: khối lượng thầu phụ thực hiện được cập nhật vào tiến độ chung, giúp phát hiện đơn vị nào đang kéo chậm dự án.
+      - **Nghiệm thu và thanh toán**: khối lượng hoàn thành được xác nhận là đầu vào cho hồ sơ nghiệm thu và đề nghị thanh toán, tránh việc mỗi phòng ban giữ một con số khác nhau.
+
+      ## Vai trò và trách nhiệm trong quản lý tiến độ
+
+      Một phân công trách nhiệm tham khảo:
+
+      - **Chỉ huy trưởng công trường**: cập nhật khối lượng và vướng mắc hằng ngày, chịu trách nhiệm về độ chính xác của dữ liệu hiện trường.
+      - **Kỹ sư kế hoạch hoặc phòng kỹ thuật**: lập và duy trì kế hoạch cơ sở, rà soát chênh lệch, đề xuất điều chỉnh.
+      - **Giám đốc dự án**: xử lý cảnh báo, điều phối nguồn lực giữa các hạng mục, phê duyệt thay đổi kế hoạch.
+      - **Ban điều hành**: theo dõi danh mục công trình trên [dashboard điều hành](/vi/kien-thuc/thiet-ke-dashboard-dieu-hanh), ra quyết định với các cảnh báo nghiêm trọng.
+
+      ## Những sai lầm thường gặp khi số hóa quản lý tiến độ
+
+      - **Chia hạng mục quá chi tiết ngay từ đầu**: chỉ huy trưởng phải cập nhật hàng trăm dòng mỗi ngày và sớm bỏ cuộc. Nên bắt đầu ở mức vừa đủ rồi chi tiết dần.
+      - **Báo cáo theo cảm tính**: nhập "gần xong" thay vì khối lượng đo được. Hãy yêu cầu khối lượng theo đơn vị dự toán.
+      - **Không khóa kế hoạch cơ sở**: kế hoạch được sửa liên tục để "khớp" với thực tế, khiến chênh lệch luôn bằng không trên giấy.
+      - **Cảnh báo quá nhiều**: khi mọi thứ đều đỏ, không ai còn chú ý. Cần ngưỡng rõ ràng và phân cấp.
+      - **Tách rời khỏi chi phí và vật tư**: tiến độ đẹp nhưng chi phí vượt vẫn là một dự án có vấn đề.
+
+      ## Câu hỏi thường gặp
+
+      ### Có cần dùng phương pháp đường găng (CPM) mới quản lý được tiến độ?
+
+      Không bắt buộc ngay từ đầu. Tuy nhiên, ít nhất doanh nghiệp nên xác định được các hạng mục quan trọng ảnh hưởng trực tiếp đến mốc bàn giao, để tập trung cảnh báo vào những hạng mục này.
+
+      ### Bao lâu nên cập nhật tiến độ một lần?
+
+      Với phần lớn công trình, cập nhật cuối mỗi ngày là hợp lý. Báo cáo tổng hợp cho ban điều hành có thể theo tuần, nhưng dữ liệu gốc nên được ghi nhận hằng ngày.
+
+      ### Làm sao để chỉ huy trưởng chịu cập nhật đều đặn?
+
+      Giữ mẫu báo cáo ngắn, dùng được trên điện thoại, và cho họ thấy lợi ích trực tiếp: ít cuộc gọi hỏi lại, đề xuất vật tư được xử lý nhanh hơn, khối lượng làm căn cứ thanh toán rõ ràng hơn.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một công trình đang thi công, chuẩn hóa danh sách hạng mục và mẫu cập nhật hằng ngày, rồi chạy thử trong vài tuần trước khi mở rộng. [ConBase](/vi/san-pham/conbase) kết nối kế hoạch, nhật ký hiện trường, vật tư, thầu phụ và tài chính dự án trên cùng một nền tảng, phù hợp với doanh nghiệp trong [ngành xây dựng](/vi/nganh-nghe/xay-dung). Nếu bạn muốn rà soát quy trình quản lý tiến độ hiện tại, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-schedule-tracking
+    title: "Real-time construction schedule tracking: from baseline to early delay warnings"
+    seoTitle: "Real-time construction schedule tracking guide"
+    seoDescription: "A practical guide to real-time construction schedule tracking: measurable baselines, daily site updates, variance metrics and early warnings."
+    summary: "How to build real-time construction schedule tracking: a locked baseline, daily updates from site, simple variance metrics and an escalation model that reaches the right people."
+    tags: "Schedule tracking, Construction, Construction ERP, Project management"
+    figure:
+      type: cycle
+      title: "The real-time construction schedule control loop"
+      alt: "Cycle diagram of construction schedule tracking: set the baseline, capture site updates, compare variance, raise alerts and adjust the plan"
+      caption: "Schedules stay under control only when the plan, update, compare and act loop runs continuously, not just in the weekly site meeting."
+      items:
+        - { title: "Baseline plan", text: "Break down work items with quantities, dates and owners" }
+        - { title: "Site updates", text: "Site managers report completed quantities daily on mobile" }
+        - { title: "Variance check", text: "The system compares actual against plan for every work item" }
+        - { title: "Early warning", text: "Late or at-risk items escalate to the person who can act" }
+        - { title: "Adjust", text: "Add crews, materials or subcontractors, or re-plan with approval" }
+    body: |
+      Real-time construction schedule tracking is something most contractors believe they already do, yet few can say where a project actually stands today. The programme lives in a separate file, site reports arrive as chat messages, and consolidated figures only appear at the weekly progress meeting. By the time leadership notices that a work item is late, the delay has usually rippled into the items that follow. This guide explains how to set up genuine real-time schedule control: what data to capture, who owns it, which metrics to watch and the pitfalls that derail most rollouts.
+
+      ![Cycle diagram of real-time construction schedule tracking showing baseline, site updates, variance check, early warning and adjustment](/images/blog/construction-schedule-tracking-en.webp)
+
+      ## Why schedules slip without anyone noticing early
+
+      Projects rarely run late because of one big event. More often, many small delays add up: materials arrive two days late, a subcontractor is short-staffed for a week, a revised drawing waits for approval. Each issue looks manageable on its own, but when nobody sees the whole picture, they compound into a project-level delay.
+
+      Three root causes come up again and again:
+
+      - **Plans are not granular enough**: only big milestones such as "structure complete", with no measurable work items, so nobody can say how far along the work really is.
+      - **Site data is late and inconsistent**: every site manager reports differently, and the office has to call back and consolidate by hand.
+      - **There are no warning thresholds**: nobody has defined what "worryingly late" means, so problems surface only when they are obvious.
+
+      A good schedule tracking system addresses all three at once. Replacing a spreadsheet with a prettier Gantt chart is not enough.
+
+      ## Step 1: Build a measurable baseline
+
+      The baseline is the reference point for every later report. To support real-time control, it needs a clear structure:
+
+      1. **A work breakdown structure (WBS)** by work item, zone, floor or construction segment, small enough for the site manager to report on daily.
+      2. **Planned quantities and units** for each item, taken from the estimate so that schedule and cost share one language.
+      3. **Start and finish dates plus dependencies**, so you know which items sit on the critical path.
+      4. **A named owner** for each item: site manager, responsible engineer or subcontractor.
+      5. **Key resources**: main materials, equipment, crews or subcontractors.
+
+      Once approved, the baseline should be locked. Any later change goes through a controlled revision with a reason and an approver, so you always know how often the programme has moved and why.
+
+      ## Step 2: Capture progress data from site
+
+      "Real time" in construction does not mean minute by minute. For most projects, an update at the end of each working day is enough for leadership to react in time. What matters is that data arrives consistently, in one format, with evidence attached.
+
+      A daily progress update should include:
+
+      | Field | Example | Purpose |
+      |---|---|---|
+      | Work item / zone | Level 5 slab pour, grid A to D | Link to the baseline WBS |
+      | Quantity completed today | In the estimate's unit | Calculate completion automatically |
+      | Labour and equipment on site | Headcount by crew, main plant | Spot resource shortfalls |
+      | Blockers | Waiting for materials, drawings, weather | Classify causes of delay |
+      | Time-stamped, geotagged photos | Taken on a phone | Evidence that reduces disputes |
+
+      Updates should be entered on a phone on site, as part of a [digital site diary](/en/insights/digital-site-diary), rather than written on paper and typed up in the evening. Every re-entry adds delay and room for error.
+
+      ## Step 3: Measure variance with simple metrics
+
+      There are many ways to measure progress. For leadership, start with a small set that everyone can read:
+
+      - **Planned versus actual completion** for each work item and for the whole project on the same date.
+      - **Forecast days of slippage**: at the current pace, how many days early or late will the item finish?
+      - **Late critical items**: critical-path work where actual progress trails the plan.
+      - **Causes of delay by group**: materials, labour, design, weather, subcontractors, client.
+
+      Once the team is comfortable, you can move to earned value, which combines schedule and cost. Cost control is covered in our article on [construction cost control with an industry ERP](/en/insights/construction-cost-control-with-industry-erp). The key point here is that schedule and cost should share the same work item structure so they can be joined later.
+
+      ## Step 4: Set up early warnings and clear escalation
+
+      An alert only helps if it reaches the right person at the right time. Agree on tiered thresholds, for example:
+
+      | Level | Suggested condition | Recipient | Action |
+      |---|---|---|---|
+      | Watch | Non-critical item slightly behind, float remaining | Site manager | Adjust on site |
+      | Warning | Critical item several days behind, or missed reports | Project director | Resolve in a meeting, reallocate resources |
+      | Severe | Handover or payment milestone at risk | Executive team | Approve overtime, extra subcontractors, talk to the client |
+
+      Exact thresholds depend on the project type and contract, but they must be written down and configured in the system rather than left to individual judgement. Each alert should also require a response: who acknowledged it, what action was taken and by when.
+
+      ## Step 5: Connect the schedule to materials, subcontractors and payments
+
+      When the schedule runs on the same platform as other processes, the team can act ahead of problems:
+
+      - **Materials**: the programme signals when to raise material requests for upcoming items. See our guide to [construction materials management](/en/insights/construction-materials-management).
+      - **Subcontractors**: quantities completed by subcontractors feed the overall schedule, exposing who is holding the project back.
+      - **Measurement and payment**: confirmed quantities become the input for progress claims, so departments stop working from different numbers.
+
+      ## Roles and responsibilities
+
+      Software does not replace clear ownership. A reference split:
+
+      - **Site manager**: updates quantities and blockers daily and owns the accuracy of site data.
+      - **Planning engineer or technical department**: builds and maintains the baseline, reviews variance and proposes revisions.
+      - **Project director**: handles warnings, reallocates resources and approves plan changes.
+      - **Executive team**: watches the project portfolio on an [executive dashboard](/en/insights/executive-dashboard-design) and decides on severe alerts.
+
+      ## Common pitfalls when digitizing schedule tracking
+
+      - **Too much detail too soon**: site managers asked to update hundreds of lines a day will give up. Start at a workable level and refine.
+      - **Gut-feel reporting**: "nearly done" instead of measured quantities. Require quantities in the estimate's units.
+      - **An unlocked baseline**: the plan is edited to match reality, so variance is always zero on paper.
+      - **Alert overload**: when everything is red, nobody pays attention. Use clear, tiered thresholds.
+      - **Isolation from cost and materials**: a project on schedule but over budget is still a project in trouble.
+
+      ## Frequently asked questions
+
+      ### Do we need the critical path method to track schedules?
+
+      Not on day one. But you should at least identify the items that directly affect handover milestones, so warnings focus on what matters.
+
+      ### How often should progress be updated?
+
+      For most projects, at the end of each working day. Executive summaries can be weekly, but the underlying data should be captured daily.
+
+      ### How do we get site managers to update consistently?
+
+      Keep the form short and mobile-friendly, and show them direct benefits: fewer follow-up calls, faster material approvals and clearer quantities for payment claims.
+
+      ### Can we keep using our existing scheduling tool?
+
+      Yes. Many contractors still plan in a familiar tool and import the work item structure into their project system for actual tracking. The essential thing is consistent work item codes.
+
+      ## Next steps
+
+      Pick one active project, standardize its work items and daily update form, and run a pilot for a few weeks before scaling. [ConBase](/en/products/conbase) connects planning, site diaries, materials, subcontractors and project finance on one platform built for [construction companies](/en/industries/construction). To review your current schedule tracking process, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+
+
+- type: post
+  postKind: knowledge
+  key: blog-construction-materials-management
+  category: construction-technology
+  date: "2026-08-25"
+  sort: 121
+  cover: /images/blog/construction-materials-management.webp
+  coverIcon: PackageCheck
+  vi:
+    slug: quan-ly-vat-tu-cong-trinh
+    title: "Quản lý vật tư công trình: đề xuất, cấp phát và đối chiếu định mức trên một luồng"
+    seoTitle: "Quản lý vật tư công trình: đề xuất, cấp phát, định mức"
+    seoDescription: "Quản lý vật tư công trình từ đề xuất, phê duyệt, nhập kho đến cấp phát và đối chiếu định mức, giúp phát hiện hao hụt sớm và tránh thiếu vật tư làm chậm tiến độ."
+    summary: "Quy trình quản lý vật tư công trình khép kín: định mức từ dự toán, đề xuất theo tiến độ, cấp phát có kiểm soát và đối chiếu định mức định kỳ để phát hiện hao hụt sớm."
+    tags: "Quản lý vật tư, Xây dựng, Định mức vật tư, Kho công trường, ERP xây dựng"
+    figure:
+      type: steps
+      title: "Luồng quản lý vật tư công trình khép kín"
+      alt: "Sơ đồ các bước quản lý vật tư công trình: định mức, đề xuất, phê duyệt mua, nhập kho công trường, cấp phát và đối chiếu định mức"
+      caption: "Mỗi bước đều gắn với hạng mục dự toán, nên vật tư xuất dùng luôn có thể so sánh với định mức."
+      items:
+        - { title: "Định mức từ dự toán", text: "Khối lượng vật tư cho phép theo từng hạng mục công việc" }
+        - { title: "Đề xuất vật tư", text: "Công trường đề xuất theo tiến độ, hệ thống kiểm tra hạn mức còn lại" }
+        - { title: "Phê duyệt và mua", text: "Duyệt theo cấp, chuyển thành đơn mua hoặc điều chuyển nội bộ" }
+        - { title: "Nhập kho công trường", text: "Thủ kho kiểm đếm, ghi nhận số lượng thực nhận và chứng từ" }
+        - { title: "Cấp phát", text: "Xuất cho tổ đội hoặc thầu phụ, ghi rõ hạng mục sử dụng" }
+        - { title: "Đối chiếu định mức", text: "So sánh thực dùng với định mức, giải trình chênh lệch" }
+    body: |
+      Quản lý vật tư công trình là nơi lợi nhuận của nhà thầu thường bị bào mòn một cách âm thầm. Vật tư chiếm phần lớn giá trị nhiều công trình, nhưng dữ liệu lại nằm rải rác: đề xuất trên giấy hoặc tin nhắn, đơn mua ở phòng vật tư, phiếu nhập xuất ở kho công trường, định mức trong file dự toán. Đến khi quyết toán, doanh nghiệp mới thấy vật tư thực dùng vượt xa định mức mà không biết vượt ở hạng mục nào, từ lúc nào. Bài viết này đưa ra một quy trình khép kín từ đề xuất, cấp phát đến đối chiếu định mức, kèm vai trò, chứng từ cần có và các điểm kiểm soát quan trọng.
+
+      ![Sơ đồ quy trình quản lý vật tư công trình từ định mức, đề xuất, phê duyệt, nhập kho, cấp phát đến đối chiếu định mức](/images/blog/construction-materials-management-vi.webp)
+
+      ## Những "lỗ hổng" vật tư phổ biến ở công trường
+
+      Trước khi thiết kế quy trình, cần gọi tên chính xác vật tư thất thoát ở đâu. Một số tình huống điển hình:
+
+      - **Đề xuất không có căn cứ**: công trường đề xuất theo kinh nghiệm, không ai đối chiếu với khối lượng còn lại của hạng mục.
+      - **Mua dư để "phòng thân"**: sợ thiếu làm chậm tiến độ nên đặt nhiều hơn nhu cầu, vật tư tồn đọng rồi hư hỏng hoặc thất lạc.
+      - **Nhận hàng không kiểm đếm kỹ**: số lượng trên phiếu giao khác thực nhận, nhưng không ai lập biên bản.
+      - **Cấp phát không ghi hạng mục**: vật tư xuất ra nhưng không biết dùng cho hạng mục nào, nên không thể so sánh với định mức.
+      - **Vật tư giao cho thầu phụ không được trừ lại**: doanh nghiệp cấp vật tư cho thầu phụ nhưng khi thanh toán lại quên khấu trừ.
+      - **Hoàn trả và điều chuyển không được ghi nhận**: vật tư thừa chuyển sang công trình khác nhưng sổ sách vẫn tính cho công trình cũ.
+
+      Mỗi lỗ hổng đều nhỏ, nhưng lặp lại ở nhiều hạng mục và nhiều công trình thì tác động lên chi phí là đáng kể.
+
+      ## Bước 1: Biến dự toán thành định mức vật tư sử dụng được
+
+      Định mức là "trần" vật tư cho mỗi hạng mục. Nếu dự toán chỉ nằm trong một file tổng, công trường không thể biết mình còn được đề xuất bao nhiêu. Vì vậy cần:
+
+      1. Tách bảng phân tích vật tư của dự toán theo từng hạng mục và mã vật tư thống nhất với danh mục kho.
+      2. Xác định khối lượng định mức cho phép, kèm hệ số hao hụt được chấp nhận theo quy định nội bộ hoặc theo hợp đồng.
+      3. Gắn mỗi hạng mục với tiến độ để biết thời điểm cần vật tư.
+
+      Bước này đòi hỏi một danh mục vật tư sạch: cùng một loại thép không được có ba mã khác nhau. Nếu dữ liệu danh mục đang lộn xộn, nên chuẩn hóa trước, theo hướng dẫn trong bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc).
+
+      ## Bước 2: Đề xuất vật tư theo tiến độ, có kiểm tra hạn mức
+
+      Đề xuất vật tư nên được lập ngay tại công trường trên điện thoại hoặc máy tính bảng, và luôn gắn với hạng mục. Khi lập đề xuất, hệ thống hiển thị:
+
+      - Định mức của hạng mục, số đã đề xuất, đã cấp phát và phần còn lại.
+      - Tồn kho hiện tại tại kho công trường và các kho lân cận, để ưu tiên điều chuyển nội bộ trước khi mua mới.
+      - Ngày cần hàng dựa trên kế hoạch [quản lý tiến độ công trình](/vi/kien-thuc/quan-ly-tien-do-cong-trinh), giúp phòng mua hàng có đủ thời gian.
+
+      Nếu đề xuất vượt định mức còn lại, hệ thống không chặn cứng nhưng bắt buộc nhập lý do và chuyển lên cấp duyệt cao hơn. Cách này vừa giữ được tính linh hoạt ở công trường, vừa tạo dữ liệu để phân tích nguyên nhân vượt định mức.
+
+      ## Bước 3: Phê duyệt, mua hàng và nhập kho công trường
+
+      Sau khi đề xuất được duyệt, phòng vật tư quyết định mua mới hay điều chuyển từ kho khác. Luồng phê duyệt nên phân cấp theo giá trị và theo mức vượt định mức, tương tự nguyên tắc trong bài [quy trình mua hàng và phê duyệt](/vi/kien-thuc/quy-trinh-mua-hang-va-phe-duyet).
+
+      Khi hàng về công trường, thủ kho thực hiện:
+
+      - Kiểm đếm, đối chiếu với đơn mua và phiếu giao hàng.
+      - Ghi nhận số lượng thực nhận, lập biên bản nếu thiếu hoặc sai quy cách, chụp ảnh làm bằng chứng.
+      - Nhập kho trên hệ thống ngay trong ngày, để kế toán và phòng vật tư thấy cùng một con số.
+
+      ## Bước 4: Cấp phát có kiểm soát
+
+      Cấp phát là điểm kiểm soát quan trọng nhất nhưng thường bị làm qua loa. Mỗi phiếu xuất cần trả lời được ba câu hỏi: **xuất cho ai, cho hạng mục nào, bao nhiêu**.
+
+      | Hình thức cấp phát | Điểm cần kiểm soát | Chứng từ |
+      |---|---|---|
+      | Cho tổ đội của nhà thầu | Hạng mục sử dụng, người nhận ký xác nhận | Phiếu xuất kho có mã hạng mục |
+      | Cho thầu phụ (vật tư bên A cấp) | Ghi công nợ vật tư để khấu trừ khi thanh toán | Phiếu xuất kèm biên bản giao nhận |
+      | Điều chuyển sang công trình khác | Ghi giảm công trình gửi, ghi tăng công trình nhận | Phiếu điều chuyển nội bộ |
+      | Hoàn trả vật tư thừa | Nhập lại kho, giảm số thực dùng của hạng mục | Phiếu nhập hoàn trả |
+
+      Riêng vật tư cấp cho thầu phụ, dữ liệu này cần chạy thẳng sang quy trình [quản lý thầu phụ](/vi/kien-thuc/quan-ly-thau-phu) để được khấu trừ đúng khi thanh toán khối lượng.
+
+      ## Bước 5: Đối chiếu định mức định kỳ
+
+      Đối chiếu định mức không nên đợi đến khi quyết toán. Doanh nghiệp có thể chọn chu kỳ theo tuần hoặc theo tháng, hoặc khi một hạng mục hoàn thành. Công thức cơ bản:
+
+      - **Thực dùng của hạng mục** = Cấp phát − Hoàn trả − Tồn tại hiện trường (nếu kiểm kê).
+      - **Định mức theo khối lượng đã thi công** = Định mức đơn vị × Khối lượng hoàn thành được xác nhận.
+      - **Chênh lệch** = Thực dùng − Định mức theo khối lượng đã thi công.
+
+      Điểm quan trọng là so sánh với **khối lượng đã thi công**, không phải tổng định mức của cả hạng mục. Ví dụ, một hạng mục mới thi công một nửa khối lượng mà đã dùng gần hết định mức thép là tín hiệu cần kiểm tra ngay, dù tổng số chưa vượt.
+
+      Mọi chênh lệch vượt ngưỡng cần được chỉ huy trưởng giải trình: thay đổi thiết kế, sai số đo bóc, hao hụt bất thường hay thất thoát. Dữ liệu giải trình tích lũy qua nhiều công trình sẽ giúp doanh nghiệp điều chỉnh định mức nội bộ sát thực tế hơn.
+
+      ## Phân vai trong quản lý vật tư công trình
+
+      - **Chỉ huy trưởng**: lập đề xuất, xác nhận khối lượng thi công, giải trình chênh lệch.
+      - **Thủ kho công trường**: nhập, xuất, kiểm kê, lưu chứng từ và hình ảnh.
+      - **Phòng vật tư hoặc mua hàng**: xử lý đề xuất, chọn nhà cung cấp, điều phối điều chuyển giữa các công trình.
+      - **Phòng kỹ thuật hoặc dự toán**: duy trì định mức, đánh giá các đề xuất vượt định mức.
+      - **Kế toán dự án**: đối chiếu chứng từ, ghi nhận chi phí vật tư theo công trình và hạng mục.
+
+      ## Checklist triển khai
+
+      - Danh mục vật tư đã chuẩn hóa mã, đơn vị tính và quy cách.
+      - Định mức đã được tách theo hạng mục và gắn với tiến độ.
+      - Mẫu đề xuất, phiếu nhập, phiếu xuất đều bắt buộc mã hạng mục.
+      - Có quy định về ngưỡng vượt định mức và cấp duyệt tương ứng.
+      - Có lịch kiểm kê kho công trường và lịch đối chiếu định mức.
+      - Vật tư cấp cho thầu phụ được tự động ghi công nợ.
+
+      Khi các nghiệp vụ trên chạy trên cùng hệ thống, chi phí vật tư sẽ tự động chảy về báo cáo chi phí dự án đã được mô tả trong bài [kiểm soát chi phí công trình bằng ERP xây dựng](/vi/kien-thuc/kiem-soat-chi-phi-cong-trinh-bang-erp-xay-dung), thay vì phải tổng hợp thủ công cuối kỳ.
+
+      ## Câu hỏi thường gặp
+
+      ### Có nên chặn cứng mọi đề xuất vượt định mức?
+
+      Thường là không. Chặn cứng dễ làm chậm thi công. Cách hợp lý hơn là cho phép vượt nhưng bắt buộc lý do và chuyển lên cấp duyệt cao hơn, đồng thời ghi nhận để phân tích.
+
+      ### Kho công trường có cần phần mềm riêng không?
+
+      Không nhất thiết. Điều cần là kho công trường được quản lý như một kho trong cùng hệ thống, có thể thao tác trên di động và đồng bộ với phòng vật tư và kế toán.
+
+      ### Làm sao xử lý vật tư luân chuyển như cốp pha, giàn giáo?
+
+      Nên quản lý như tài sản hoặc công cụ luân chuyển, theo dõi số lượng đang ở công trình nào, tình trạng và chi phí phân bổ, thay vì coi là vật tư tiêu hao.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng một công trình thí điểm: chuẩn hóa danh mục, tách định mức theo hạng mục và áp dụng bắt buộc mã hạng mục trên phiếu xuất. [ConBase](/vi/san-pham/conbase) hỗ trợ trọn luồng đề xuất, mua hàng, kho công trường, cấp phát và đối chiếu định mức. Để được tư vấn quy trình phù hợp với doanh nghiệp, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-materials-management
+    title: "Construction materials management: requests, issuing and norm reconciliation in one flow"
+    seoTitle: "Construction materials management: requests to norms"
+    seoDescription: "Manage construction materials from site request and approval to receipt, issuing and norm reconciliation, so you catch overuse early and avoid shortages."
+    summary: "A closed-loop process for construction materials management: norms from the estimate, schedule-driven requests, controlled issuing and regular norm reconciliation."
+    tags: "Materials management, Construction, Material norms, Site warehouse, Construction ERP"
+    figure:
+      type: steps
+      title: "A closed-loop construction materials flow"
+      alt: "Step diagram of construction materials management: norms, site request, approval and purchasing, site receipt, issuing and norm reconciliation"
+      caption: "Every step is tied to an estimate work item, so materials used can always be compared with the norm."
+      items:
+        - { title: "Norms from estimate", text: "Allowed material quantities for each work item" }
+        - { title: "Site request", text: "Site requests by schedule; the system checks remaining allowance" }
+        - { title: "Approve and buy", text: "Tiered approval, then a purchase order or internal transfer" }
+        - { title: "Site receipt", text: "Storekeeper counts, records quantities received and documents" }
+        - { title: "Issue", text: "Issue to crews or subcontractors with the work item recorded" }
+        - { title: "Reconcile norms", text: "Compare actual use with norms and explain variances" }
+    body: |
+      Construction materials management is where contractors' margins are often eroded quietly. Materials make up a large share of the value of many projects, yet the data is scattered: requests on paper or in chat, purchase orders in the procurement team, receipts and issues at the site store, norms in the estimate file. Only at the final account does the company discover that actual usage far exceeded the norm, without knowing which work item caused it or when. This guide sets out a closed-loop process from request and issuing to norm reconciliation, with roles, documents and key control points.
+
+      ![Step diagram of construction materials management from norms, request, approval, site receipt and issuing to norm reconciliation](/images/blog/construction-materials-management-en.webp)
+
+      ## Where materials leak on site
+
+      Before designing a process, name precisely where materials are lost. Typical situations:
+
+      - **Requests without a basis**: site teams request by experience and nobody checks against the remaining quantity for the work item.
+      - **Buying extra "just in case"**: fear of delays leads to over-ordering; surplus stock deteriorates or goes missing.
+      - **Receipts not properly counted**: the delivery note differs from what actually arrived, but no discrepancy record is made.
+      - **Issues without a work item**: materials leave the store but nobody knows where they were used, so they cannot be compared with norms.
+      - **Free-issue materials not recovered from subcontractors**: the contractor supplies materials to a subcontractor but forgets to deduct them at payment.
+      - **Returns and transfers not recorded**: surplus moves to another project while the books still charge the original one.
+
+      Each leak is small, but repeated across many items and projects the cost impact is significant.
+
+      ## Step 1: Turn the estimate into usable material norms
+
+      Norms are the ceiling for materials on each work item. If the estimate is a single file, site teams cannot know how much they may still request. So:
+
+      1. Split the estimate's material analysis by work item, using material codes consistent with the warehouse catalogue.
+      2. Define the allowed quantity, including an accepted wastage factor set by internal policy or the contract.
+      3. Link each work item to the schedule so you know when materials are needed.
+
+      This requires a clean material catalogue: the same rebar must not exist under three different codes. If your master data is messy, clean it first, as described in our guide to [master data governance](/en/insights/master-data-governance).
+
+      ## Step 2: Request by schedule, with allowance checks
+
+      Material requests should be raised on site from a phone or tablet and always tied to a work item. While the request is being prepared, the system shows:
+
+      - The item's norm, quantity already requested, quantity issued and what remains.
+      - Current stock at the site store and nearby stores, so internal transfers are considered before new purchases.
+      - The required date, based on the [construction schedule](/en/insights/construction-schedule-tracking), giving procurement enough lead time.
+
+      If a request exceeds the remaining allowance, the system should not block it outright. Instead, it requires a reason and routes it to a higher approver. This keeps the site flexible while generating data to analyse why norms are exceeded.
+
+      ## Step 3: Approval, purchasing and site receipt
+
+      Once approved, the procurement team decides whether to buy or transfer from another store. Approval should be tiered by value and by how far the request exceeds the norm, following the principles in our article on [purchase approval workflows](/en/insights/purchase-approval-workflow).
+
+      When goods arrive, the storekeeper:
+
+      - Counts and checks them against the purchase order and delivery note.
+      - Records the quantity actually received, raises a discrepancy record if short or off-spec, and takes photos as evidence.
+      - Posts the receipt in the system the same day, so accounting and procurement see the same number.
+
+      ## Step 4: Controlled issuing
+
+      Issuing is the most important control point and the one most often treated casually. Every issue slip must answer three questions: **to whom, for which work item, how much**.
+
+      | Issue type | What to control | Document |
+      |---|---|---|
+      | To the contractor's own crews | Work item, recipient sign-off | Issue slip with work item code |
+      | To a subcontractor (free issue) | Record a material balance to deduct at payment | Issue slip plus handover record |
+      | Transfer to another project | Reduce the sending project, increase the receiving one | Internal transfer note |
+      | Return of surplus | Back into stock, reduce actual use of the item | Return receipt |
+
+      Free-issue data must flow directly into [subcontractor management](/en/insights/subcontractor-management) so it is deducted correctly when quantities are paid.
+
+      ## Step 5: Reconcile against norms regularly
+
+      Reconciliation should not wait for the final account. Choose a weekly or monthly cycle, or reconcile when a work item is completed. The basic logic:
+
+      - **Actual use** = Issued minus returned minus stock still on site (if counted).
+      - **Earned norm** = Unit norm times confirmed completed quantity.
+      - **Variance** = Actual use minus earned norm.
+
+      The key is comparing against **work actually completed**, not the item's total norm. For example, if half of an item has been built but almost all of its rebar allowance is used, that warrants immediate investigation even though the total has not been exceeded.
+
+      Any variance above the threshold should be explained by the site manager: design change, take-off error, abnormal wastage or loss. Over several projects, these explanations help the company calibrate its internal norms.
+
+      ## Roles in construction materials management
+
+      - **Site manager**: raises requests, confirms completed quantities, explains variances.
+      - **Site storekeeper**: receipts, issues, stock counts, documents and photos.
+      - **Procurement team**: processes requests, selects suppliers, coordinates transfers between projects.
+      - **Technical or estimating team**: maintains norms and reviews requests above norm.
+      - **Project accountant**: matches documents and records material costs by project and work item.
+
+      ## Implementation checklist
+
+      - Material catalogue standardized with codes, units and specifications.
+      - Norms split by work item and linked to the schedule.
+      - Requests, receipts and issue slips all require a work item code.
+      - Rules for over-norm thresholds and matching approval levels.
+      - A schedule for site stock counts and norm reconciliation.
+      - Free-issue materials automatically recorded against subcontractors.
+
+      With these processes on one system, material costs flow straight into project cost reporting, as described in [construction cost control with an industry ERP](/en/insights/construction-cost-control-with-industry-erp), instead of being compiled by hand at period end.
+
+      ## Frequently asked questions
+
+      ### Should every over-norm request be blocked?
+
+      Usually not. Hard blocks slow construction. A better approach is to allow it with a mandatory reason and higher approval, and to record it for analysis.
+
+      ### Does the site store need separate software?
+
+      Not necessarily. What matters is that the site store is managed as a warehouse in the same system, usable on mobile and in sync with procurement and accounting.
+
+      ### How should reusable items such as formwork and scaffolding be handled?
+
+      Treat them as tools or rotating assets: track quantity by project, condition and allocated cost, rather than as consumables.
+
+      ## Next steps
+
+      Start with a pilot project: clean the catalogue, split norms by work item and make the work item code mandatory on every issue slip. [ConBase](/en/products/conbase) supports the full flow of requests, purchasing, site stores, issuing and norm reconciliation. To discuss a process that fits your company, [book a consultation](/en/consultation?product=conbase).
+
+
+- type: post
+  postKind: knowledge
+  key: blog-subcontractor-management
+  category: construction-technology
+  date: "2026-08-29"
+  sort: 122
+  cover: /images/blog/subcontractor-management.webp
+  coverIcon: Handshake
+  vi:
+    slug: quan-ly-thau-phu
+    title: "Quản lý thầu phụ: kiểm soát hợp đồng, khối lượng và thanh toán không vượt"
+    seoTitle: "Quản lý thầu phụ: hợp đồng, khối lượng, thanh toán"
+    seoDescription: "Cách quản lý thầu phụ hiệu quả: chuẩn hóa hợp đồng, giao và nghiệm thu khối lượng, khấu trừ tạm ứng, vật tư cấp và đánh giá năng lực để tránh thanh toán vượt."
+    summary: "Khung quản lý thầu phụ năm lớp dữ liệu: hồ sơ năng lực, hợp đồng, khối lượng nghiệm thu, thanh toán và công nợ, đánh giá sau công trình, kèm bảng kiểm soát và sai lầm thường gặp."
+    tags: "Quản lý thầu phụ, Xây dựng, Hợp đồng xây dựng, Thanh toán khối lượng, ERP xây dựng"
+    figure:
+      type: layers
+      title: "Năm lớp dữ liệu trong quản lý thầu phụ"
+      alt: "Sơ đồ năm lớp dữ liệu quản lý thầu phụ: hồ sơ năng lực, hợp đồng và đơn giá, khối lượng nghiệm thu, thanh toán và công nợ, đánh giá"
+      caption: "Mỗi lớp dựa trên lớp phía trên: không có hợp đồng rõ đơn giá thì không thể kiểm soát khối lượng, không có khối lượng nghiệm thu thì không có căn cứ thanh toán."
+      items:
+        - { title: "Hồ sơ năng lực", text: "Pháp lý, lĩnh vực, năng lực thi công, lịch sử hợp tác" }
+        - { title: "Hợp đồng và đơn giá", text: "Phạm vi, hạng mục, đơn giá, tạm ứng, giữ lại bảo hành" }
+        - { title: "Khối lượng nghiệm thu", text: "Khối lượng thực hiện được xác nhận theo từng kỳ" }
+        - { title: "Thanh toán và công nợ", text: "Giá trị kỳ, khấu trừ tạm ứng, vật tư cấp, phạt và giữ lại" }
+        - { title: "Đánh giá thầu phụ", text: "Chất lượng, tiến độ, an toàn và hồ sơ sau mỗi công trình" }
+    body: |
+      Quản lý thầu phụ là một trong những phần việc khó nhất của nhà thầu chính. Một công trình có thể có hàng chục thầu phụ ở nhiều hạng mục, mỗi đơn vị có hợp đồng, đơn giá, mức tạm ứng và điều kiện thanh toán riêng. Khi dữ liệu nằm rải rác trong file hợp đồng, bảng tính khối lượng và chứng từ kế toán, rủi ro thanh toán vượt khối lượng, quên khấu trừ tạm ứng hoặc vật tư cấp là rất thực tế. Bài viết này đề xuất một khung quản lý thầu phụ theo năm lớp dữ liệu, từ hợp đồng, khối lượng đến thanh toán, cùng bảng kiểm soát và các sai lầm thường gặp.
+
+      ![Sơ đồ năm lớp dữ liệu quản lý thầu phụ gồm hồ sơ năng lực, hợp đồng, khối lượng nghiệm thu, thanh toán và đánh giá](/images/blog/subcontractor-management-vi.webp)
+
+      ## Vì sao quản lý thầu phụ dễ mất kiểm soát?
+
+      Rủi ro trong quản lý thầu phụ hiếm khi nằm ở một khoản thanh toán lớn sai rõ ràng. Thường là những chênh lệch nhỏ lặp lại qua nhiều kỳ:
+
+      - Khối lượng đề nghị thanh toán lũy kế vượt khối lượng hợp đồng mà không có phụ lục phát sinh.
+      - Tạm ứng đã chi nhưng chưa được khấu trừ đủ ở các kỳ thanh toán.
+      - Vật tư nhà thầu chính cấp cho thầu phụ không được trừ lại.
+      - Cùng một khối lượng được hai thầu phụ cùng đề nghị thanh toán do phạm vi giao việc không rõ.
+      - Khoản giữ lại bảo hành bị bỏ sót hoặc hoàn trả sớm.
+
+      Gốc rễ chung là dữ liệu không được liên kết: phòng kỹ thuật giữ khối lượng, phòng hợp đồng giữ đơn giá, kế toán giữ công nợ, mỗi bên một file.
+
+      ## Lớp 1: Hồ sơ năng lực và lựa chọn thầu phụ
+
+      Quản lý tốt bắt đầu từ trước khi ký hợp đồng. Doanh nghiệp nên có một danh sách thầu phụ dùng chung toàn công ty, với các thông tin:
+
+      - Thông tin pháp lý, người đại diện, tài khoản ngân hàng.
+      - Lĩnh vực thi công: kết cấu, cơ điện, hoàn thiện, nhôm kính…
+      - Năng lực nhân sự, thiết bị, khu vực có thể đáp ứng.
+      - Lịch sử hợp tác và kết quả đánh giá ở các công trình trước.
+
+      Khi danh sách này có sẵn, việc mời chào giá và so sánh giữa các đơn vị trở nên nhanh và minh bạch hơn, thay vì phụ thuộc vào mối quan hệ của từng chỉ huy trưởng.
+
+      ## Lớp 2: Hợp đồng và đơn giá có cấu trúc
+
+      Hợp đồng thầu phụ không chỉ là văn bản ký kết, mà phải được "số hóa" thành dữ liệu có cấu trúc để kiểm soát về sau. Những thông tin tối thiểu cần nhập vào hệ thống:
+
+      | Thông tin | Vì sao cần |
+      |---|---|
+      | Danh sách hạng mục, đơn vị tính, khối lượng, đơn giá | Làm trần khối lượng và giá trị cho từng hạng mục |
+      | Mã hạng mục dự toán tương ứng | So sánh giá giao thầu phụ với dự toán, tính lãi gộp |
+      | Hình thức hợp đồng (đơn giá cố định, trọn gói, theo khối lượng) | Quyết định cách nghiệm thu và thanh toán |
+      | Tạm ứng và cách thu hồi | Tự động tính khấu trừ ở mỗi kỳ |
+      | Tỷ lệ giữ lại bảo hành, điều kiện hoàn trả | Theo dõi khoản giữ lại đến khi hết hạn |
+      | Vật tư do nhà thầu chính cấp | Ghi công nợ vật tư để khấu trừ |
+      | Phụ lục, phát sinh | Điều chỉnh trần khối lượng có phê duyệt |
+
+      Việc gắn hạng mục hợp đồng thầu phụ với hạng mục dự toán giúp ban điều hành nhìn thấy ngay chênh lệch giữa giá giao khoán và giá dự toán, một yếu tố quan trọng trong [kiểm soát chi phí công trình](/vi/kien-thuc/kiem-soat-chi-phi-cong-trinh-bang-erp-xay-dung).
+
+      ## Lớp 3: Giao việc và nghiệm thu khối lượng
+
+      Khối lượng là căn cứ của mọi khoản thanh toán. Quy trình nên gồm:
+
+      1. **Giao việc rõ phạm vi**: phiếu giao việc ghi hạng mục, khu vực, khối lượng dự kiến và thời hạn, tránh chồng lấn giữa các thầu phụ.
+      2. **Thầu phụ báo cáo khối lượng thực hiện** theo kỳ, kèm hình ảnh và biên bản hiện trường.
+      3. **Cán bộ kỹ thuật kiểm tra và xác nhận**: khối lượng được xác nhận có thể thấp hơn khối lượng thầu phụ đề nghị.
+      4. **Hệ thống đối chiếu lũy kế** với khối lượng hợp đồng: nếu vượt, bắt buộc có phụ lục phát sinh trước khi thanh toán.
+
+      Dữ liệu khối lượng xác nhận này cũng chính là dữ liệu cập nhật cho [quản lý tiến độ công trình](/vi/kien-thuc/quan-ly-tien-do-cong-trinh), nên chỉ cần ghi nhận một lần.
+
+      ## Lớp 4: Thanh toán và công nợ thầu phụ
+
+      Một hồ sơ thanh toán kỳ cho thầu phụ thường được tính theo logic:
+
+      - Giá trị khối lượng lũy kế được xác nhận đến kỳ này
+      - trừ giá trị đã thanh toán các kỳ trước
+      - trừ thu hồi tạm ứng theo điều khoản hợp đồng
+      - trừ giá trị vật tư, thiết bị do nhà thầu chính cấp trong kỳ
+      - trừ các khoản phạt, chi phí khắc phục (nếu có)
+      - trừ khoản giữ lại bảo hành
+      - bằng giá trị đề nghị thanh toán kỳ này.
+
+      Khi các thành phần trên đều lấy tự động từ hệ thống, kế toán chỉ cần kiểm tra chứng từ thay vì tính lại từ đầu. Ban điều hành cũng nhìn thấy được công nợ phải trả thầu phụ theo từng công trình, phục vụ [quản trị dòng tiền](/vi/kien-thuc/quan-tri-dong-tien-doanh-nghiep). Về phía chủ đầu tư, logic nghiệm thu và thanh toán tương tự được trình bày trong bài [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong).
+
+      ## Lớp 5: Đánh giá thầu phụ sau mỗi công trình
+
+      Đánh giá giúp lần lựa chọn sau tốt hơn. Nên dùng một bộ tiêu chí cố định, chấm theo thang điểm đơn giản:
+
+      - **Chất lượng**: số lần phải sửa chữa, khắc phục.
+      - **Tiến độ**: mức độ đáp ứng mốc được giao.
+      - **An toàn lao động**: vi phạm, sự cố.
+      - **Hồ sơ**: đầy đủ, đúng hạn khi nghiệm thu, thanh toán.
+      - **Hợp tác**: phản hồi, phối hợp với các bên.
+
+      Kết quả đánh giá được lưu vào hồ sơ thầu phụ ở lớp 1, khép kín vòng quản lý.
+
+      ## Phân vai và điểm kiểm soát
+
+      | Vai trò | Trách nhiệm chính | Điểm kiểm soát |
+      |---|---|---|
+      | Phòng hợp đồng | Soạn, nhập hợp đồng và phụ lục | Không thanh toán khi chưa có hợp đồng trên hệ thống |
+      | Chỉ huy trưởng, cán bộ kỹ thuật | Giao việc, xác nhận khối lượng | Khối lượng lũy kế không vượt hợp đồng |
+      | Phòng vật tư | Ghi nhận vật tư cấp cho thầu phụ | Mọi phiếu xuất cho thầu phụ đều ghi công nợ |
+      | Kế toán | Lập và kiểm tra hồ sơ thanh toán | Khấu trừ tạm ứng, vật tư, giữ lại đầy đủ |
+      | Giám đốc dự án | Phê duyệt thanh toán, phát sinh | Phát sinh có lý do và phụ lục |
+
+      ## Sai lầm thường gặp
+
+      - Ký hợp đồng trọn gói nhưng thanh toán theo khối lượng mà không quy định rõ, dẫn đến tranh chấp.
+      - Chấp nhận khối lượng thầu phụ đề nghị mà không kiểm tra hiện trường.
+      - Để phát sinh "nói miệng" rồi hợp thức hóa sau khi đã thi công.
+      - Không theo dõi hạn hoàn trả khoản giữ lại bảo hành.
+
+      ## Câu hỏi thường gặp
+
+      ### Thầu phụ có nên được truy cập trực tiếp vào hệ thống không?
+
+      Có thể, với quyền hạn giới hạn: gửi báo cáo khối lượng, hình ảnh và xem trạng thái thanh toán của chính mình. Cách này giảm trao đổi qua lại và tạo dấu vết rõ ràng.
+
+      ### Làm sao xử lý khối lượng phát sinh chưa kịp ký phụ lục?
+
+      Nên ghi nhận phát sinh trên hệ thống ngay khi được chỉ đạo thi công, ở trạng thái chờ duyệt, và chỉ thanh toán khi phụ lục được phê duyệt.
+
+      ### Tổ đội nhân công khoán có quản lý giống thầu phụ không?
+
+      Về nguyên tắc là có: cũng cần hợp đồng hoặc phiếu giao khoán, khối lượng được xác nhận và thanh toán theo kỳ, dù hồ sơ có thể đơn giản hơn.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng việc nhập toàn bộ hợp đồng thầu phụ đang hiệu lực của một công trình vào hệ thống với đầy đủ hạng mục, đơn giá, tạm ứng và giữ lại. [ConBase](/vi/san-pham/conbase) quản lý thầu phụ, khối lượng và thanh toán trong cùng luồng dữ liệu với dự toán và vật tư. Để trao đổi chi tiết, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: subcontractor-management
+    title: "Subcontractor management: control contracts, quantities and payments without overpaying"
+    seoTitle: "Subcontractor management: contracts and payments"
+    seoDescription: "Practical subcontractor management: structured contracts, measured and approved quantities, deductions for advances and free-issue materials, and ratings."
+    summary: "A five-layer framework for subcontractor management: prequalification, contracts, approved quantities, payments and balances, and post-project ratings, with control tables and pitfalls."
+    tags: "Subcontractor management, Construction, Construction contracts, Progress payments, Construction ERP"
+    figure:
+      type: layers
+      title: "Five data layers of subcontractor management"
+      alt: "Layer diagram of subcontractor management: prequalification, contract and rates, approved quantities, payments and balances, performance rating"
+      caption: "Each layer depends on the one above: without clear contract rates you cannot control quantities, and without approved quantities there is no basis for payment."
+      items:
+        - { title: "Prequalification", text: "Legal details, trades, capacity and track record" }
+        - { title: "Contract and rates", text: "Scope, work items, unit rates, advances and retention" }
+        - { title: "Approved quantities", text: "Work performed, verified and confirmed each period" }
+        - { title: "Payments and balances", text: "Period value less advances, free issue, penalties, retention" }
+        - { title: "Performance rating", text: "Quality, schedule, safety and paperwork after each project" }
+    body: |
+      Subcontractor management is one of the hardest jobs for a main contractor. A single project may involve dozens of subcontractors across many trades, each with its own contract, unit rates, advance and payment terms. When the data is spread across contract files, quantity spreadsheets and accounting records, the risks of paying beyond contract quantities or forgetting to recover advances and free-issue materials are very real. This article proposes a five-layer framework for subcontractor management, from contracts and quantities to payments, with control tables and common pitfalls.
+
+      ![Layer diagram of subcontractor management covering prequalification, contracts, approved quantities, payments and performance rating](/images/blog/subcontractor-management-en.webp)
+
+      ## Why subcontractor control slips
+
+      The risk rarely lies in one obviously wrong large payment. More often it is small discrepancies repeated over many periods:
+
+      - Cumulative claimed quantities exceed contract quantities with no variation order.
+      - Advances have been paid but not fully recovered in later payments.
+      - Materials supplied by the main contractor are never deducted.
+      - The same work is claimed by two subcontractors because scopes overlap.
+      - Retention is overlooked or released too early.
+
+      The common root cause is disconnected data: the technical team holds quantities, the contracts team holds rates, accounting holds balances, each in its own file.
+
+      ## Layer 1: Prequalification and selection
+
+      Good control starts before a contract is signed. Keep a company-wide subcontractor register with:
+
+      - Legal details, authorized representative and bank account.
+      - Trades: structure, MEP, finishes, facade and so on.
+      - Labour and equipment capacity and regions served.
+      - Track record and ratings from previous projects.
+
+      With this register, inviting quotations and comparing bidders becomes faster and more transparent, rather than depending on each site manager's personal network.
+
+      ## Layer 2: Structured contracts and rates
+
+      A subcontract is not just a signed document. It should be turned into structured data that can be controlled later. At a minimum, capture:
+
+      | Information | Why it matters |
+      |---|---|
+      | Work items, units, quantities, unit rates | Sets the quantity and value ceiling per item |
+      | Matching estimate work item code | Compares subcontract price with the estimate, shows margin |
+      | Contract type (fixed rate, lump sum, remeasured) | Determines how work is measured and paid |
+      | Advance and recovery method | Calculates deductions automatically each period |
+      | Retention and release conditions | Tracks retention until it falls due |
+      | Free-issue materials | Records a balance to deduct |
+      | Variations and amendments | Adjusts quantity ceilings with approval |
+
+      Linking subcontract items to estimate items shows leadership the gap between subcontract and estimate prices immediately, a key input to [construction cost control](/en/insights/construction-cost-control-with-industry-erp).
+
+      ## Layer 3: Work orders and quantity approval
+
+      Quantities are the basis of every payment. The process should include:
+
+      1. **Clear work orders**: work item, zone, expected quantity and deadline, avoiding overlap between subcontractors.
+      2. **Subcontractor reports quantities** each period, with photos and site records.
+      3. **The site engineer verifies and confirms**: confirmed quantities may be lower than claimed.
+      4. **The system checks cumulative totals** against the contract; if exceeded, a variation must be approved before payment.
+
+      Confirmed quantities also update [construction schedule tracking](/en/insights/construction-schedule-tracking), so the data is captured only once.
+
+      ## Layer 4: Payments and subcontractor balances
+
+      A periodic payment certificate typically follows this logic:
+
+      - Cumulative confirmed value to date
+      - less amounts paid in previous periods
+      - less advance recovery under the contract
+      - less free-issue materials and equipment supplied this period
+      - less penalties and remedial costs, if any
+      - less retention
+      - equals the amount payable this period.
+
+      For example, imagine a finishing subcontractor that received an advance at the start of the contract and is supplied with tiles by the main contractor. In the third period, the site engineer confirms less plastering than was claimed. Without a connected system, the accountant must find the advance terms in the contract file, ask the store for the tile issue slips and ask site for the confirmed quantities, then rebuild the certificate by hand. With connected data, all of these figures are already in place and the certificate is ready for review.
+
+      When every component comes from the system, accountants check documents instead of recalculating from scratch. Leadership also sees payables to subcontractors per project, which supports [cash flow management](/en/insights/cash-flow-management-integrated-systems). The mirror process on the client side is covered in [progress measurement and payment claims](/en/insights/construction-progress-payment).
+
+      ## Layer 5: Rating subcontractors after each project
+
+      Ratings improve the next selection. Use a fixed set of criteria and a simple scale:
+
+      - **Quality**: how often rework was needed.
+      - **Schedule**: how well milestones were met.
+      - **Safety**: incidents and violations.
+      - **Paperwork**: complete, timely documents for measurement and payment.
+      - **Collaboration**: responsiveness and coordination.
+
+      Ratings are stored in the register from Layer 1, closing the loop.
+
+      ## Roles and control points
+
+      | Role | Main responsibility | Control point |
+      |---|---|---|
+      | Contracts team | Draft and enter contracts and variations | No payment without a contract in the system |
+      | Site manager, site engineer | Issue work orders, confirm quantities | Cumulative quantity within contract |
+      | Procurement / stores | Record materials supplied to subcontractors | Every free-issue slip creates a balance |
+      | Accounting | Prepare and check payment certificates | Advances, materials and retention fully deducted |
+      | Project director | Approve payments and variations | Variations justified and documented |
+
+      ## Common pitfalls
+
+      - Signing a lump-sum contract but paying on remeasurement without clear terms, which leads to disputes.
+      - Accepting claimed quantities without checking on site.
+      - Allowing verbal variations and formalizing them after the work is done.
+      - Not tracking retention release dates.
+      - Letting each project keep its own subcontractor list, so a poor performer on one site is hired again on the next.
+      - Paying the final account before all free-issue materials and site damage have been reconciled.
+
+      ## Frequently asked questions
+
+      ### Should subcontractors have direct access to the system?
+
+      They can, with limited rights: submitting quantities and photos and viewing their own payment status. This reduces back-and-forth and leaves a clear audit trail.
+
+      ### How do we handle extra work before the variation is signed?
+
+      Record it in the system as soon as it is instructed, in a pending status, and pay only once the variation is approved.
+
+      ### Should labour-only gangs be managed like subcontractors?
+
+      In principle, yes: they also need a contract or work order, confirmed quantities and periodic payments, even if the paperwork is lighter.
+
+      ## Next steps
+
+      Start by entering every active subcontract on one project into the system with full work items, rates, advances and retention. [ConBase](/en/products/conbase) manages subcontractors, quantities and payments in the same data flow as estimates and materials. To discuss your situation, [book a consultation with xFlow AI](/en/consultation?product=conbase).
+
+
+- type: post
+  postKind: knowledge
+  key: blog-digital-site-diary
+  category: construction-technology
+  date: "2026-09-02"
+  sort: 123
+  cover: /images/blog/digital-site-diary.webp
+  coverIcon: Camera
+  vi:
+    slug: nhat-ky-cong-truong-so
+    title: "Nhật ký công trường số: ghi nhận hiện trường bằng di động, minh bạch từng ngày"
+    seoTitle: "Nhật ký công trường số trên di động"
+    seoDescription: "Nhật ký công trường số giúp ghi nhận nhân lực, khối lượng, thời tiết, sự cố và hình ảnh hiện trường bằng di động, tạo dữ liệu chuẩn cho tiến độ và nghiệm thu."
+    summary: "Nhật ký công trường số thay sổ giấy bằng ghi nhận trên di động: nội dung cần ghi, cách thiết kế mẫu nhập liệu, quy trình xác nhận, vai trò và cách kết nối với tiến độ, vật tư, nghiệm thu."
+    tags: "Nhật ký công trường, Xây dựng, Ứng dụng di động, Quản lý hiện trường, Chuyển đổi số"
+    figure:
+      type: compare
+      title: "Nhật ký giấy và nhật ký công trường số"
+      alt: "Sơ đồ so sánh nhật ký công trường giấy với nhật ký công trường số trên di động về tốc độ, bằng chứng, tìm kiếm và kết nối dữ liệu"
+      caption: "Nhật ký số không chỉ thay giấy bằng màn hình: mỗi ghi nhận trở thành dữ liệu dùng lại được cho tiến độ, vật tư và nghiệm thu."
+      left:
+        title: "Nhật ký giấy, tin nhắn rời"
+        points:
+          - "Ghi cuối ngày, dễ thiếu hoặc ghi bù"
+          - "Ảnh nằm trong điện thoại cá nhân, nhóm chat"
+          - "Khó tìm lại khi có tranh chấp"
+          - "Văn phòng phải gọi điện hỏi và nhập lại"
+      right:
+        title: "Nhật ký công trường số"
+        points:
+          - "Ghi ngay tại hiện trường theo mẫu chuẩn"
+          - "Ảnh có thời gian, vị trí, gắn hạng mục"
+          - "Tra cứu theo ngày, hạng mục, sự việc"
+          - "Tự động cập nhật tiến độ và báo cáo"
+    body: |
+      Nhật ký công trường số là cách ghi nhận mọi diễn biến tại hiện trường ngay trên điện thoại: nhân lực, máy móc, khối lượng thi công, thời tiết, sự cố, chỉ đạo của các bên và hình ảnh minh chứng. Với nhiều doanh nghiệp xây dựng, nhật ký vẫn là cuốn sổ giấy ghi bù vào cuối ngày, còn hình ảnh nằm rải rác trong các nhóm chat. Khi cần đối chiếu một sự việc vài tháng trước, ví dụ lý do chậm tiến độ hay một yêu cầu thay đổi của chủ đầu tư, việc tìm lại bằng chứng mất rất nhiều thời gian. Bài viết này hướng dẫn cách xây dựng nhật ký công trường số thực sự hữu ích: ghi gì, ai ghi, xác nhận thế nào và dùng dữ liệu đó vào việc gì.
+
+      ![Sơ đồ so sánh nhật ký công trường giấy và nhật ký công trường số trên di động](/images/blog/digital-site-diary-vi.webp)
+
+      ## Nhật ký công trường số khác gì một ứng dụng ghi chú?
+
+      Một ứng dụng ghi chú hay nhóm chat cũng cho phép chụp ảnh và gửi tin nhắn, nhưng dữ liệu không có cấu trúc. Nhật ký công trường số khác ở ba điểm:
+
+      - **Mẫu nhập liệu chuẩn**: mọi công trường ghi cùng một bộ trường thông tin, nên có thể tổng hợp và so sánh.
+      - **Gắn với dữ liệu dự án**: mỗi ghi nhận thuộc về một công trình, một ngày, một hoặc nhiều hạng mục cụ thể.
+      - **Có quy trình xác nhận**: nhật ký được người có trách nhiệm xem và xác nhận, có lịch sử chỉnh sửa, không thể sửa tùy ý sau khi đã khóa.
+
+      Lưu ý rằng nhật ký thi công là hồ sơ có yêu cầu riêng theo quy định hiện hành về quản lý chất lượng công trình. Doanh nghiệp nên làm việc với bộ phận pháp chế hoặc chuyên gia để xác định hình thức lưu trữ, ký xác nhận phù hợp, và coi nhật ký số là công cụ quản trị nội bộ bổ trợ nếu chưa chắc chắn về giá trị pháp lý.
+
+      ## Nội dung cần ghi trong nhật ký công trường số
+
+      Một nhật ký hằng ngày đầy đủ nhưng không quá nặng nên gồm các nhóm thông tin sau:
+
+      | Nhóm thông tin | Nội dung gợi ý | Dùng cho |
+      |---|---|---|
+      | Điều kiện chung | Thời tiết, giờ làm việc, ca làm | Giải trình tiến độ, an toàn |
+      | Nhân lực | Số người theo tổ đội, theo thầu phụ | Đối chiếu năng suất, thanh toán khoán |
+      | Máy móc, thiết bị | Thiết bị hoạt động, thiết bị hỏng | Chi phí máy, điều phối thiết bị |
+      | Công việc thực hiện | Hạng mục, vị trí, khối lượng hoàn thành | Cập nhật tiến độ, nghiệm thu |
+      | Vật tư | Vật tư nhập về, vật tư sử dụng chính | Đối chiếu kho và định mức |
+      | Sự cố, vướng mắc | Mô tả, nguyên nhân, biện pháp | Quản lý rủi ro, khiếu nại |
+      | Chỉ đạo, kiểm tra | Yêu cầu của chủ đầu tư, tư vấn giám sát | Bằng chứng phát sinh, thay đổi |
+      | An toàn lao động | Kiểm tra, vi phạm, nhắc nhở | Quản lý an toàn |
+      | Hình ảnh, video | Ảnh có thời gian, vị trí | Minh chứng cho tất cả nội dung trên |
+
+      Không phải công trình nào cũng cần ghi đủ mọi nhóm mỗi ngày. Có thể đặt một số nhóm là bắt buộc (điều kiện chung, nhân lực, công việc thực hiện, hình ảnh) và các nhóm còn lại chỉ ghi khi có phát sinh.
+
+      ## Thiết kế mẫu nhập liệu để người dùng chịu dùng
+
+      Người ghi nhật ký thường là chỉ huy trưởng hoặc kỹ sư hiện trường, vốn rất bận và làm việc trong điều kiện không thuận lợi. Mẫu nhập liệu cần:
+
+      - **Nhập nhanh**: chọn từ danh sách (hạng mục, tổ đội, thiết bị) thay vì gõ tay; điền sẵn dữ liệu từ hôm trước để chỉ sửa phần thay đổi.
+      - **Chụp ảnh ngay trong biểu mẫu**: ảnh tự gắn thời gian, vị trí và hạng mục, không cần đặt tên file.
+      - **Dùng được khi mạng yếu**: lưu tạm trên máy và đồng bộ khi có kết nối, vì nhiều công trường ở khu vực sóng kém hoặc ở tầng hầm.
+      - **Hỗ trợ ghi âm hoặc đọc chính tả**: hữu ích khi tay bận hoặc đang di chuyển. Các công cụ [AI và tự động hóa](/vi/giai-phap/ai-automation) có thể chuyển giọng nói thành văn bản và gợi ý phân loại nội dung.
+      - **Thời gian hoàn thành ngắn**: mục tiêu là vài phút cho một ngày bình thường.
+
+      ## Quy trình ghi nhận và xác nhận hằng ngày
+
+      1. **Trong ngày**: kỹ sư hiện trường ghi nhận sự việc, sự cố, chỉ đạo ngay khi xảy ra, kèm ảnh.
+      2. **Cuối ngày**: chỉ huy trưởng tổng hợp nhân lực, máy móc, khối lượng và kiểm tra lại các ghi nhận trong ngày.
+      3. **Xác nhận**: chỉ huy trưởng xác nhận nhật ký; nếu quy trình yêu cầu, tư vấn giám sát hoặc đại diện chủ đầu tư xem và xác nhận các nội dung liên quan.
+      4. **Khóa**: sau thời hạn quy định, nhật ký bị khóa; mọi chỉnh sửa sau đó phải tạo bản ghi bổ sung có lý do, không ghi đè.
+      5. **Tổng hợp**: hệ thống tự tạo báo cáo ngày, tuần cho giám đốc dự án và ban điều hành.
+
+      ## Kết nối nhật ký với các nghiệp vụ khác
+
+      Giá trị lớn nhất của nhật ký công trường số là dữ liệu chỉ cần ghi một lần và được dùng lại nhiều nơi:
+
+      - **Tiến độ**: khối lượng hoàn thành trong nhật ký cập nhật thẳng vào kế hoạch, như mô tả trong bài [quản lý tiến độ công trình theo thời gian thực](/vi/kien-thuc/quan-ly-tien-do-cong-trinh).
+      - **Vật tư**: vật tư nhập về và sử dụng được đối chiếu với phiếu kho và định mức.
+      - **Thầu phụ**: nhân lực và khối lượng của từng thầu phụ là căn cứ xác nhận khi thanh toán.
+      - **Nghiệm thu**: hình ảnh và ghi nhận theo hạng mục là hồ sơ minh chứng cho [nghiệm thu và thanh toán khối lượng](/vi/kien-thuc/nghiem-thu-va-thanh-toan-khoi-luong).
+      - **Phát sinh và tranh chấp**: chỉ đạo của chủ đầu tư được ghi nhận có ngày giờ và ảnh, là cơ sở để đề xuất phát sinh hoặc giải trình chậm trễ.
+
+      ## Vai trò và quyền hạn
+
+      - **Kỹ sư hiện trường**: ghi nhận sự việc, hình ảnh, khối lượng tại vị trí phụ trách.
+      - **Chỉ huy trưởng**: tổng hợp, kiểm tra và xác nhận nhật ký ngày.
+      - **Thầu phụ**: có thể được cấp quyền ghi nhân lực và khối lượng của chính mình, chờ nhà thầu chính xác nhận.
+      - **Giám đốc dự án và văn phòng**: xem, tra cứu, nhận cảnh báo khi nhật ký chưa được lập hoặc có sự cố.
+      - **Ban điều hành**: xem báo cáo tổng hợp và các sự cố nghiêm trọng trên toàn danh mục công trình.
+
+      ## Sai lầm thường gặp khi triển khai
+
+      - **Biểu mẫu quá dài**: muốn thu thập mọi thứ ngay từ đầu, khiến người dùng ghi qua loa hoặc bỏ dở.
+      - **Cho phép sửa tự do**: mất giá trị làm bằng chứng nếu nhật ký có thể bị sửa mà không để lại dấu vết.
+      - **Không có người theo dõi việc lập nhật ký**: cần cảnh báo tự động khi một công trường chưa lập nhật ký trong ngày.
+      - **Song song sổ giấy và số quá lâu**: làm hai lần khiến người dùng mệt mỏi. Cần xác định rõ thời điểm chuyển đổi và phạm vi vẫn giữ giấy (nếu có).
+
+      ## Câu hỏi thường gặp
+
+      ### Nhật ký công trường số có thay thế hoàn toàn sổ nhật ký thi công giấy không?
+
+      Điều này phụ thuộc vào yêu cầu của quy định hiện hành, hợp đồng và chủ đầu tư. Doanh nghiệp nên tham khảo ý kiến chuyên gia pháp lý. Kể cả khi vẫn phải duy trì sổ giấy, nhật ký số vẫn có giá trị lớn cho quản trị nội bộ.
+
+      ### Công trường không có mạng thì sao?
+
+      Ứng dụng nên hỗ trợ ghi ngoại tuyến và tự đồng bộ khi có kết nối, giữ nguyên thời gian ghi nhận gốc.
+
+      ### Có cần thiết bị chuyên dụng không?
+
+      Thông thường điện thoại thông minh là đủ. Với công trường có điều kiện khắc nghiệt, có thể cân nhắc máy tính bảng chống va đập cho chỉ huy trưởng.
+
+      ## Bước tiếp theo
+
+      Hãy thiết kế một mẫu nhật ký tối giản, chạy thử ở một công trình trong vài tuần, thu thập phản hồi của chỉ huy trưởng rồi mới mở rộng. [ConBase](/vi/san-pham/conbase) cung cấp nhật ký công trường trên di động kết nối với tiến độ, vật tư, thầu phụ và nghiệm thu. Để được tư vấn cách triển khai phù hợp, hãy [đăng ký tư vấn](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: digital-site-diary
+    title: "Digital site diary: capturing construction site activity on mobile, day by day"
+    seoTitle: "Digital site diary: mobile site reporting"
+    seoDescription: "A digital site diary captures labour, work done, weather, incidents and photos on mobile, creating reliable data for schedule tracking and progress claims."
+    summary: "How a digital site diary replaces paper logs with mobile capture: what to record, form design, daily sign-off, roles, and links to scheduling, materials and progress measurement."
+    tags: "Site diary, Construction, Mobile app, Site management, Digital transformation"
+    figure:
+      type: compare
+      title: "Paper site diary versus digital site diary"
+      alt: "Comparison diagram of a paper site diary and a mobile digital site diary on speed, evidence, search and connected data"
+      caption: "A digital diary is more than paper on a screen: every entry becomes reusable data for scheduling, materials and progress measurement."
+      left:
+        title: "Paper logs and loose chats"
+        points:
+          - "Written at day end, often incomplete"
+          - "Photos stuck on personal phones and chats"
+          - "Hard to find when a dispute arises"
+          - "Office has to call site and retype"
+      right:
+        title: "Digital site diary"
+        points:
+          - "Captured on site in a standard form"
+          - "Photos time-stamped, geotagged, linked to items"
+          - "Searchable by date, work item and event"
+          - "Feeds schedule and reports automatically"
+    body: |
+      A digital site diary records everything that happens on a construction site directly on a phone: labour, equipment, work completed, weather, incidents, instructions from other parties and photo evidence. In many construction companies, the diary is still a paper book filled in at the end of the day, while photos are scattered across chat groups. When someone needs to check an event from months ago, such as the reason for a delay or a client's change request, finding the evidence takes a long time. This guide explains how to build a digital site diary that is genuinely useful: what to record, who records it, how it is signed off and how the data is reused.
+
+      ![Comparison diagram of a paper site diary and a mobile digital site diary](/images/blog/digital-site-diary-en.webp)
+
+      ## How is a digital site diary different from a notes app?
+
+      A notes app or chat group also lets people send photos and messages, but the data has no structure. A digital site diary differs in three ways:
+
+      - **Standard forms**: every site records the same fields, so data can be consolidated and compared.
+      - **Linked to project data**: each entry belongs to a project, a date and one or more specific work items.
+      - **A sign-off process**: the diary is reviewed and confirmed by the responsible person, with change history, and cannot be freely edited after it is locked.
+
+      Note that the construction log is a regulated record under current construction quality regulations in Vietnam. Work with your legal team or specialists to decide the appropriate storage and sign-off format, and treat the digital diary as a complementary internal management tool if its legal standing is uncertain.
+
+      ## What to record in a digital site diary
+
+      A complete but manageable daily diary covers the following groups:
+
+      | Group | Suggested content | Used for |
+      |---|---|---|
+      | General conditions | Weather, working hours, shifts | Explaining delays, safety |
+      | Labour | Headcount by crew and subcontractor | Productivity, labour-only payments |
+      | Plant and equipment | Equipment working or broken down | Plant costs, equipment allocation |
+      | Work performed | Work item, location, quantity completed | Schedule updates, measurement |
+      | Materials | Deliveries, main materials used | Store and norm reconciliation |
+      | Incidents and blockers | Description, cause, action | Risk management, claims |
+      | Instructions and inspections | Client or supervisor requests | Evidence for variations |
+      | Health and safety | Inspections, violations, reminders | Safety management |
+      | Photos and video | Time-stamped, geotagged | Evidence for all of the above |
+
+      Not every group needs to be filled in every day. Make a few mandatory (general conditions, labour, work performed, photos) and record the rest only when something happens.
+
+      For example, on a day of heavy rain, a site manager might record that external works stopped at mid-morning, that the crew was moved to interior tasks and that the client's representative instructed a change to a drainage detail. Each of those three entries, with photos, could matter months later when the delay or the extra work is discussed.
+
+      ## Design forms that people will actually use
+
+      Diaries are usually kept by site managers or site engineers who are busy and working in tough conditions. The form should be:
+
+      - **Fast**: pick from lists (work items, crews, equipment) instead of typing; prefill from yesterday so users only change what is new.
+      - **Photo-first**: photos taken inside the form are automatically tagged with time, location and work item.
+      - **Offline-capable**: save on the device and sync later, because many sites, and basements, have poor coverage.
+      - **Voice-friendly**: dictation helps when hands are busy. [AI and automation](/en/solutions/ai-automation) tools can turn speech into text and suggest categories.
+      - **Short**: a normal day should take only a few minutes.
+
+      ## The daily capture and sign-off process
+
+      1. **During the day**: site engineers record events, incidents and instructions as they happen, with photos.
+      2. **End of day**: the site manager adds labour, equipment and quantities and reviews the day's entries.
+      3. **Sign-off**: the site manager confirms the diary; where required, the supervising consultant or client representative reviews relevant entries.
+      4. **Lock**: after a defined period the diary is locked; later corrections create an addendum with a reason rather than overwriting.
+      5. **Report**: the system generates daily and weekly summaries for the project director and leadership.
+
+      ## Connecting the diary to other processes
+
+      The biggest benefit is that data is captured once and reused many times:
+
+      - **Schedule**: quantities completed update the plan directly, as described in [real-time construction schedule tracking](/en/insights/construction-schedule-tracking).
+      - **Materials**: deliveries and usage are matched with store records and norms.
+      - **Subcontractors**: each subcontractor's labour and quantities support payment verification.
+      - **Measurement**: photos and records by work item form the evidence pack for [progress measurement and payment claims](/en/insights/construction-progress-payment).
+      - **Variations and disputes**: client instructions are logged with date, time and photos, supporting variation requests or delay explanations.
+
+      ## Roles and permissions
+
+      - **Site engineer**: records events, photos and quantities for their area.
+      - **Site manager**: consolidates, checks and signs off the daily diary.
+      - **Subcontractors**: may be allowed to record their own labour and quantities, pending confirmation by the main contractor.
+      - **Project director and office**: view, search and receive alerts when a diary is missing or an incident is logged.
+      - **Executive team**: sees summary reports and serious incidents across the whole project portfolio.
+
+      ## Common rollout pitfalls
+
+      - **Forms that are too long**: trying to capture everything from day one leads to sloppy or abandoned entries.
+      - **Free editing**: a diary that can be changed without a trace loses its value as evidence.
+      - **Nobody monitoring completion**: set up automatic alerts when a site has not filed its diary.
+      - **Running paper and digital in parallel for too long**: double work exhausts users. Set a clear cut-over date and define what, if anything, stays on paper.
+
+      ## Frequently asked questions
+
+      ### Can a digital site diary fully replace the paper construction log?
+
+      That depends on current regulations, the contract and the client. Seek legal advice. Even if a paper log must be kept, the digital diary still adds significant value for internal management.
+
+      ### What if the site has no internet connection?
+
+      The app should support offline capture and sync automatically when a connection is available, preserving the original timestamps.
+
+      ### Do we need special devices?
+
+      A smartphone is usually enough. For harsh sites, consider a rugged tablet for the site manager.
+
+      ## Next steps
+
+      Design a minimal diary form, pilot it on one project for a few weeks, gather feedback from site managers and then scale. [ConBase](/en/products/conbase) provides a mobile site diary linked to scheduling, materials, subcontractors and measurement. To plan a rollout that fits your sites, [book a consultation](/en/consultation?product=conbase).
+
+
+- type: post
+  postKind: knowledge
+  key: blog-construction-progress-payment
+  category: construction-technology
+  date: "2026-09-06"
+  sort: 124
+  cover: /images/blog/construction-progress-payment.webp
+  coverIcon: ClipboardCheck
+  vi:
+    slug: nghiem-thu-va-thanh-toan-khoi-luong
+    title: "Nghiệm thu và thanh toán khối lượng công trình trên hệ thống: rút ngắn vòng thu tiền"
+    seoTitle: "Nghiệm thu và thanh toán khối lượng công trình"
+    seoDescription: "Số hóa nghiệm thu và thanh toán khối lượng công trình: từ khối lượng hiện trường, hồ sơ nghiệm thu đến đề nghị thanh toán và theo dõi thu tiền với chủ đầu tư."
+    summary: "Quy trình nghiệm thu và thanh toán khối lượng trên hệ thống: chuẩn bị dữ liệu từ hiện trường, lập hồ sơ, đối chiếu lũy kế, đề nghị thanh toán và theo dõi thu tiền với chủ đầu tư."
+    tags: "Nghiệm thu khối lượng, Thanh toán công trình, Xây dựng, Dòng tiền dự án, ERP xây dựng"
+    figure:
+      type: steps
+      title: "Quy trình nghiệm thu và thanh toán khối lượng trên hệ thống"
+      alt: "Sơ đồ các bước nghiệm thu và thanh toán khối lượng công trình: khối lượng hiện trường, hồ sơ nghiệm thu, xác nhận, đề nghị thanh toán, theo dõi thu tiền"
+      caption: "Khi khối lượng được ghi nhận từ hiện trường và đi thẳng vào hồ sơ thanh toán, nhà thầu rút ngắn thời gian lập hồ sơ và giảm sai lệch số liệu."
+      items:
+        - { title: "Khối lượng hiện trường", text: "Khối lượng hoàn thành ghi nhận hằng ngày theo hạng mục hợp đồng" }
+        - { title: "Lập hồ sơ nghiệm thu", text: "Tổng hợp khối lượng kỳ, biên bản, bản vẽ và hình ảnh minh chứng" }
+        - { title: "Xác nhận với các bên", text: "Tư vấn giám sát và chủ đầu tư kiểm tra, điều chỉnh, ký xác nhận" }
+        - { title: "Đề nghị thanh toán", text: "Tính giá trị kỳ, khấu trừ tạm ứng, giữ lại, lập hồ sơ thanh toán" }
+        - { title: "Theo dõi thu tiền", text: "Theo dõi hạn thanh toán, công nợ và nhắc việc theo từng hợp đồng" }
+    body: |
+      Nghiệm thu và thanh toán khối lượng là "cửa thu tiền" của nhà thầu. Thi công tốt nhưng hồ sơ nghiệm thu chậm, số liệu sai lệch hoặc thiếu minh chứng thì tiền về chậm, dòng tiền dự án căng thẳng và doanh nghiệp phải vay nhiều hơn mức cần thiết. Ở nhiều đơn vị, mỗi kỳ thanh toán là một đợt "chạy hồ sơ": phòng kỹ thuật gom khối lượng từ các file, đối chiếu lại với hợp đồng, rồi chỉnh sửa nhiều vòng với tư vấn giám sát. Bài viết này trình bày cách đưa quy trình nghiệm thu và thanh toán khối lượng lên hệ thống, từ dữ liệu hiện trường đến theo dõi thu tiền, giúp rút ngắn thời gian lập hồ sơ và giảm tranh cãi số liệu.
+
+      ![Sơ đồ quy trình nghiệm thu và thanh toán khối lượng công trình trên hệ thống từ khối lượng hiện trường đến theo dõi thu tiền](/images/blog/construction-progress-payment-vi.webp)
+
+      ## Vì sao hồ sơ thanh toán thường bị chậm?
+
+      Nguyên nhân hiếm khi nằm ở việc thiếu người, mà ở cách dữ liệu được tổ chức:
+
+      - **Khối lượng không được ghi nhận liên tục**: đến kỳ mới đo bóc lại, phải đi hỏi từng chỉ huy trưởng.
+      - **Không bám theo cấu trúc hợp đồng**: khối lượng thi công được ghi theo cách hiện trường quen gọi, không khớp với mã hạng mục trong bảng khối lượng hợp đồng.
+      - **Minh chứng rời rạc**: ảnh, biên bản, bản vẽ hoàn công nằm ở nhiều nơi, mất thời gian sắp xếp.
+      - **Không kiểm soát lũy kế**: khó biết khối lượng đề nghị kỳ này cộng với các kỳ trước đã vượt khối lượng hợp đồng hay chưa.
+      - **Phát sinh chưa được chốt**: công việc phát sinh đã làm nhưng chưa có phụ lục, nên bị loại khỏi hồ sơ hoặc gây tranh luận kéo dài.
+
+      ## Bước 1: Chuẩn hóa cấu trúc hợp đồng với chủ đầu tư
+
+      Mọi thứ bắt đầu từ việc đưa bảng khối lượng hợp đồng (BOQ) lên hệ thống với cấu trúc rõ ràng:
+
+      - Mã hạng mục, mô tả, đơn vị tính, khối lượng và đơn giá hợp đồng.
+      - Liên kết với hạng mục dự toán nội bộ và hạng mục kế hoạch tiến độ.
+      - Điều khoản thanh toán: chu kỳ, tạm ứng và cách thu hồi, khoản giữ lại, điều kiện thanh toán theo mốc hoặc theo khối lượng.
+      - Hồ sơ yêu cầu cho mỗi lần thanh toán theo hợp đồng, để lập danh mục kiểm tra.
+
+      Khi cấu trúc này nhất quán, khối lượng từ hiện trường có thể "rơi" đúng vào hạng mục hợp đồng mà không cần chuyển đổi thủ công. Đây cũng là nền tảng để so sánh doanh thu với chi phí từng hạng mục, như phân tích trong bài [kiểm soát chi phí công trình bằng ERP xây dựng](/vi/kien-thuc/kiem-soat-chi-phi-cong-trinh-bang-erp-xay-dung).
+
+      ## Bước 2: Ghi nhận khối lượng và minh chứng ngay từ hiện trường
+
+      Thay vì đo bóc dồn vào cuối kỳ, khối lượng hoàn thành nên được ghi nhận hằng ngày hoặc hằng tuần qua [nhật ký công trường số](/vi/kien-thuc/nhat-ky-cong-truong-so), gắn với mã hạng mục hợp đồng. Kèm theo là:
+
+      - Hình ảnh có thời gian, vị trí.
+      - Biên bản nghiệm thu công việc, nghiệm thu vật liệu đầu vào khi có.
+      - Bản vẽ, bảng tính đo bóc cho các hạng mục phức tạp.
+
+      Đến kỳ thanh toán, phần lớn dữ liệu đã có sẵn; việc còn lại là kiểm tra và tổng hợp.
+
+      ## Bước 3: Lập hồ sơ nghiệm thu và đối chiếu lũy kế
+
+      Hệ thống tổng hợp khối lượng kỳ theo hạng mục hợp đồng và tự động đối chiếu:
+
+      | Kiểm tra | Câu hỏi cần trả lời | Xử lý khi có vấn đề |
+      |---|---|---|
+      | Lũy kế so với hợp đồng | Khối lượng lũy kế có vượt khối lượng hợp đồng? | Tách phần vượt sang phát sinh, chờ phụ lục |
+      | Khối lượng so với tiến độ | Khối lượng đề nghị có khớp với tiến độ đã báo cáo? | Kiểm tra lại số liệu hiện trường |
+      | Minh chứng | Mỗi hạng mục có đủ ảnh, biên bản, bản vẽ? | Bổ sung trước khi gửi |
+      | Phát sinh | Công việc phát sinh đã có phụ lục chưa? | Lập hồ sơ phát sinh riêng |
+      | Khấu trừ | Tạm ứng, giữ lại đã tính đúng điều khoản? | Rà soát với hợp đồng |
+
+      Việc kiểm tra trước khi gửi giúp giảm số vòng trả hồ sơ từ tư vấn giám sát và chủ đầu tư.
+
+      ## Bước 4: Xác nhận với các bên và lập đề nghị thanh toán
+
+      Hồ sơ được gửi cho tư vấn giám sát và chủ đầu tư kiểm tra. Trên hệ thống, nhà thầu nên ghi nhận lại mọi điều chỉnh: khối lượng đề nghị, khối lượng được chấp thuận, lý do chênh lệch. Dữ liệu này rất có giá trị: nếu một loại hạng mục thường xuyên bị cắt giảm, có thể do cách đo bóc nội bộ chưa thống nhất với cách hiểu của chủ đầu tư.
+
+      Sau khi khối lượng được xác nhận, giá trị đề nghị thanh toán được tính theo logic:
+
+      - Giá trị khối lượng lũy kế được xác nhận
+      - trừ giá trị đã được thanh toán các kỳ trước
+      - trừ thu hồi tạm ứng theo điều khoản
+      - trừ khoản giữ lại theo hợp đồng
+      - bằng giá trị đề nghị thanh toán kỳ này.
+
+      Các nghĩa vụ thuế và hóa đơn liên quan cần thực hiện theo quy định hiện hành; doanh nghiệp nên phối hợp với kế toán và chuyên gia thuế để xác định thời điểm và cách lập hóa đơn phù hợp.
+
+      ## Bước 5: Theo dõi thu tiền và dòng tiền dự án
+
+      Hồ sơ được ký chưa có nghĩa là tiền đã về. Nhà thầu cần theo dõi:
+
+      - Hạn thanh toán theo hợp đồng cho từng hồ sơ đã được xác nhận.
+      - Trạng thái: đã gửi, đang kiểm tra, đã xác nhận, đã xuất hóa đơn, đã thu một phần, đã thu đủ.
+      - Khoản giữ lại và thời điểm đủ điều kiện hoàn trả.
+      - Cảnh báo khi hồ sơ quá hạn mà chưa được thanh toán.
+
+      Dữ liệu thu tiền kết hợp với kế hoạch chi trả cho [thầu phụ](/vi/kien-thuc/quan-ly-thau-phu) và nhà cung cấp tạo thành bức tranh dòng tiền theo từng công trình, đầu vào quan trọng cho [quản trị dòng tiền doanh nghiệp](/vi/kien-thuc/quan-tri-dong-tien-doanh-nghiep).
+
+      ## Phân vai trong quy trình
+
+      - **Chỉ huy trưởng**: ghi nhận khối lượng và minh chứng tại hiện trường.
+      - **Phòng kỹ thuật hoặc QS**: lập hồ sơ nghiệm thu, đối chiếu lũy kế, làm việc với tư vấn giám sát.
+      - **Phòng hợp đồng**: quản lý phụ lục, phát sinh, điều khoản thanh toán.
+      - **Kế toán**: lập hóa đơn, theo dõi công nợ phải thu, đối chiếu tiền về.
+      - **Giám đốc dự án và ban điều hành**: theo dõi hồ sơ tồn đọng, can thiệp khi chậm thu tiền.
+
+      ## Sai lầm thường gặp
+
+      - Đo bóc theo cách nội bộ quen làm, khác với cách tính trong hợp đồng, dẫn đến tranh luận mỗi kỳ.
+      - Dồn phát sinh đến cuối dự án mới xử lý, khi bằng chứng đã khó thu thập.
+      - Không lưu lại lịch sử điều chỉnh của chủ đầu tư, nên lặp lại cùng một lỗi ở kỳ sau.
+      - Chỉ theo dõi hồ sơ đến lúc ký, không theo dõi đến khi tiền thực sự về tài khoản.
+
+      ## Câu hỏi thường gặp
+
+      ### Chủ đầu tư có cần dùng chung hệ thống với nhà thầu không?
+
+      Không bắt buộc. Nhà thầu vẫn có thể xuất hồ sơ theo mẫu chủ đầu tư yêu cầu. Nếu hai bên thống nhất, việc cấp quyền xem hồ sơ trực tuyến giúp rút ngắn thời gian kiểm tra.
+
+      ### Hợp đồng trọn gói có cần quản lý khối lượng chi tiết?
+
+      Vẫn nên. Dù thanh toán theo mốc hoặc tỷ lệ hoàn thành, khối lượng chi tiết là căn cứ chứng minh mức hoàn thành và để kiểm soát chi phí nội bộ.
+
+      ### Nên bắt đầu số hóa từ bước nào?
+
+      Thường là bước 1 và bước 2: đưa bảng khối lượng hợp đồng lên hệ thống và ghi nhận khối lượng từ hiện trường theo đúng mã hạng mục. Các bước sau sẽ dễ dàng hơn nhiều.
+
+      ## Bước tiếp theo
+
+      Hãy chọn một hợp đồng đang thi công, đưa bảng khối lượng và điều khoản thanh toán lên hệ thống, rồi chạy song song một kỳ thanh toán để so sánh. [ConBase](/vi/san-pham/conbase) kết nối khối lượng hiện trường, hồ sơ nghiệm thu, thanh toán và tài chính dự án trên một nền tảng. Để được tư vấn quy trình phù hợp, hãy [đăng ký tư vấn với xFlow AI](/vi/dang-ky-tu-van?product=conbase).
+  en:
+    slug: construction-progress-payment
+    title: "Progress measurement and payment claims in construction: shorten the cash cycle"
+    seoTitle: "Construction progress measurement and payment claims"
+    seoDescription: "Digitize construction progress measurement and payment claims: from site quantities and evidence to interim certificates and tracking cash from the client."
+    summary: "A system-based process for progress measurement and payment claims: capture site data, build the claim, check cumulative totals, certify and follow collections with the client."
+    tags: "Progress measurement, Payment claims, Construction, Project cash flow, Construction ERP"
+    figure:
+      type: steps
+      title: "System-based progress measurement and payment claims"
+      alt: "Step diagram of construction progress measurement and payment claims: site quantities, claim package, certification, payment application and cash collection"
+      caption: "When quantities are captured on site and flow straight into the claim, contractors prepare claims faster and with fewer disputed figures."
+      items:
+        - { title: "Site quantities", text: "Completed quantities logged daily against contract items" }
+        - { title: "Build the claim", text: "Period quantities, records, drawings and photo evidence" }
+        - { title: "Certification", text: "Supervising consultant and client review, adjust and certify" }
+        - { title: "Payment application", text: "Period value less advance recovery and retention" }
+        - { title: "Track collection", text: "Monitor due dates, receivables and reminders per contract" }
+    body: |
+      Progress measurement and payment claims are the contractor's cash gate. Good work on site means little if claims are late, figures are inconsistent or evidence is missing: cash arrives late, project cash flow tightens and the company borrows more than it needs to. In many firms, every claim period becomes a scramble: the technical team gathers quantities from several files, rechecks them against the contract and goes through multiple rounds of corrections with the supervising consultant. This article shows how to run progress measurement and payment claims on a system, from site data to cash collection, cutting preparation time and reducing disputes over numbers.
+
+      ![Step diagram of construction progress measurement and payment claims from site quantities to cash collection](/images/blog/construction-progress-payment-en.webp)
+
+      ## Why payment claims are often late
+
+      The cause is rarely a lack of people. It is how the data is organized:
+
+      - **Quantities are not captured continuously**: they are measured again at period end by chasing each site manager.
+      - **Data does not follow the contract structure**: site teams use their own names for work, which do not match the bill of quantities codes.
+      - **Evidence is scattered**: photos, inspection records and as-built drawings live in different places.
+      - **Cumulative totals are not controlled**: it is hard to tell whether this period plus previous ones exceeds the contract quantity.
+      - **Variations are not agreed**: extra work has been done without an approved variation, so it is excluded or argued over at length.
+
+      ## Step 1: Structure the client contract in the system
+
+      Everything starts with loading the bill of quantities (BOQ) with a clear structure:
+
+      - Item code, description, unit, contract quantity and rate.
+      - Links to internal estimate items and schedule work items.
+      - Payment terms: cycle, advance and recovery, retention, milestone-based or quantity-based conditions.
+      - Documents the contract requires for each claim, turned into a checklist.
+
+      With a consistent structure, site quantities land on the right contract item without manual conversion. It is also the basis for comparing revenue and cost per item, as discussed in [construction cost control with an industry ERP](/en/insights/construction-cost-control-with-industry-erp).
+
+      ## Step 2: Capture quantities and evidence on site
+
+      Instead of measuring everything at period end, record completed quantities daily or weekly through a [digital site diary](/en/insights/digital-site-diary), tagged with the contract item code. Attach:
+
+      - Time-stamped, geotagged photos.
+      - Work inspection records and incoming material inspections where applicable.
+      - Drawings and take-off sheets for complex items.
+
+      By the time the claim is due, most of the data already exists; what remains is review and consolidation.
+
+      ## Step 3: Build the claim and check cumulative totals
+
+      The system consolidates period quantities by contract item and runs automatic checks:
+
+      | Check | Question | Action if there is an issue |
+      |---|---|---|
+      | Cumulative vs contract | Does cumulative quantity exceed the contract? | Move the excess to a variation pending approval |
+      | Quantity vs schedule | Does the claim match reported progress? | Recheck site data |
+      | Evidence | Does each item have photos, records and drawings? | Complete before submission |
+      | Variations | Is extra work covered by an approved variation? | Prepare a separate variation claim |
+      | Deductions | Are advance recovery and retention per the contract? | Review against contract terms |
+
+      Checking before submission reduces the number of times the consultant and client send the claim back.
+
+      ## Step 4: Certification and payment application
+
+      The claim goes to the supervising consultant and the client for review. In the system, record every adjustment: quantity claimed, quantity certified and the reason for any difference. This history is valuable. If a type of item is regularly cut back, your internal measurement method may not match the client's interpretation.
+
+      For example, suppose a contractor's plastering quantities are trimmed in three consecutive claims because openings are deducted differently. Once the pattern is visible in the adjustment history, the team can agree a measurement rule with the consultant and apply it from the next period, instead of repeating the same discussion every month.
+
+      Once quantities are certified, the amount due follows this logic:
+
+      - Cumulative certified value
+      - less amounts certified in previous periods
+      - less advance recovery under the contract
+      - less retention under the contract
+      - equals the amount due this period.
+
+      Tax and invoicing obligations must follow current regulations. Work with your accountants and tax advisers on the right timing and invoice format.
+
+      ## Step 5: Track collection and project cash flow
+
+      A signed certificate does not mean the cash has arrived. Track:
+
+      - The contractual due date for each certified claim.
+      - Status: submitted, under review, certified, invoiced, partly paid, fully paid.
+      - Retention amounts and when they become releasable.
+      - Alerts when a claim is overdue.
+
+      Collections, combined with planned payments to [subcontractors](/en/insights/subcontractor-management) and suppliers, give a cash flow picture per project and feed [company-wide cash flow management](/en/insights/cash-flow-management-integrated-systems).
+
+      ## Roles in the process
+
+      - **Site manager**: records quantities and evidence on site.
+      - **Technical team or QS (cost) team**: prepares the claim, checks cumulative totals, works with the consultant.
+      - **Contracts team**: manages variations, amendments and payment terms.
+      - **Accounting**: issues invoices, tracks receivables and matches receipts.
+      - **Project director and leadership**: watch overdue claims and step in when collections slip.
+
+      ## Common pitfalls
+
+      - Measuring the way the team always has, rather than as the contract defines, leading to arguments every period.
+      - Leaving variations until the end of the project, when evidence is hard to gather.
+      - Not recording the client's adjustments, so the same issue repeats next period.
+      - Tracking claims only until certification, not until cash reaches the bank.
+
+      ## Frequently asked questions
+
+      ### Does the client need to use the same system?
+
+      No. The contractor can still export claims in the client's required format. If both parties agree, giving the client online view access can shorten review time.
+
+      ### Do lump-sum contracts need detailed quantities?
+
+      Yes, ideally. Even when payment is by milestone or completion stage, detailed quantities prove progress and support internal cost control.
+
+      ### Where should digitization start?
+
+      Usually with Steps 1 and 2: load the contract BOQ and capture site quantities against the right item codes. Everything after that becomes much easier.
+
+      ## Next steps
+
+      Pick one active contract, load its BOQ and payment terms, and run one claim period in parallel to compare. [ConBase](/en/products/conbase) connects site quantities, claims, payments and project finance on one platform. To discuss the right process for your company, [book a consultation with xFlow AI](/en/consultation?product=conbase).

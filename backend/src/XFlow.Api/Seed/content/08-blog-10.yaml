@@ -1,0 +1,1426 @@
+- type: post
+  postKind: knowledge
+  key: blog-writing-software-requirements
+  category: digital-transformation
+  date: "2026-11-29"
+  sort: 145
+  cover: /images/blog/writing-software-requirements.webp
+  coverIcon: FileText
+  vi:
+    slug: cach-viet-yeu-cau-phan-mem
+    title: "Cách viết tài liệu yêu cầu phần mềm khi đặt làm hệ thống riêng cho doanh nghiệp"
+    seoTitle: "Cách viết tài liệu yêu cầu phần mềm cho doanh nghiệp"
+    seoDescription: "Hướng dẫn viết tài liệu yêu cầu phần mềm khi đặt làm hệ thống riêng: cấu trúc khung, user story, tiêu chí nghiệm thu, ưu tiên và lỗi thường gặp."
+    summary: "Một tài liệu yêu cầu tốt giúp nhà phát triển hiểu đúng bài toán, báo giá sát thực tế và nghiệm thu rõ ràng. Bài viết đưa ra khung mẫu, ví dụ và checklist."
+    tags: "Tài liệu yêu cầu, Phần mềm theo yêu cầu, Phân tích nghiệp vụ, Chuyển đổi số"
+    figure:
+      type: steps
+      title: "5 bước viết tài liệu yêu cầu phần mềm"
+      alt: "Sơ đồ 5 bước viết tài liệu yêu cầu phần mềm: xác định mục tiêu, vẽ quy trình, viết yêu cầu chức năng, bổ sung phi chức năng, chốt phạm vi"
+      caption: "Tài liệu yêu cầu nên đi từ mục tiêu kinh doanh đến quy trình, rồi mới đến chức năng chi tiết và phạm vi bản phát hành đầu tiên."
+      items:
+        - { title: "Xác định mục tiêu", text: "Vấn đề kinh doanh cần giải quyết và cách đo lường thành công" }
+        - { title: "Vẽ quy trình", text: "Quy trình hiện tại, điểm nghẽn và quy trình mong muốn trên hệ thống" }
+        - { title: "Viết yêu cầu chức năng", text: "User story kèm tiêu chí nghiệm thu cụ thể, kiểm chứng được" }
+        - { title: "Bổ sung phi chức năng", text: "Phân quyền, bảo mật, hiệu năng, tích hợp và dữ liệu cần chuyển đổi" }
+        - { title: "Ưu tiên và chốt phạm vi", text: "Phân loại mức ưu tiên, thống nhất phạm vi bản phát hành đầu tiên" }
+    body: |
+      Khi quyết định đặt làm phần mềm riêng, nhiều doanh nghiệp bắt đầu bằng một email vài dòng hoặc một buổi trao đổi miệng với đơn vị phát triển. Kết quả thường là báo giá chênh lệch lớn giữa các nhà cung cấp, phạm vi bị hiểu khác nhau và tranh luận kéo dài lúc nghiệm thu. Cách viết tài liệu yêu cầu phần mềm đúng chuẩn không đòi hỏi doanh nghiệp phải có chuyên gia công nghệ; điều cần thiết là mô tả rõ vấn đề kinh doanh, quy trình và cách đánh giá thế nào là "làm xong".
+
+      Bài viết này đưa ra một khung tài liệu yêu cầu thực tế, cách viết từng yêu cầu sao cho đo được, cách ưu tiên và những lỗi phổ biến mà ban dự án nên tránh. Nếu doanh nghiệp còn đang cân nhắc giữa mua sẵn và đặt làm, hãy đọc trước bài [phần mềm đóng gói hay hệ thống thiết kế riêng](/vi/kien-thuc/phan-mem-dong-goi-hay-he-thong-thiet-ke-rieng).
+
+      ![Sơ đồ 5 bước viết tài liệu yêu cầu phần mềm từ mục tiêu kinh doanh đến chốt phạm vi](/images/blog/writing-software-requirements-vi.webp)
+
+      ## Tài liệu yêu cầu phần mềm là gì và vì sao quan trọng
+
+      Tài liệu yêu cầu (thường gọi là BRD – Business Requirements Document, hoặc SRS khi đi sâu vào đặc tả hệ thống) là bản mô tả hệ thống cần làm gì, cho ai, trong bối cảnh nào và được nghiệm thu ra sao. Nó không phải bản thiết kế kỹ thuật; phần đó là trách nhiệm của đơn vị phát triển.
+
+      Một tài liệu yêu cầu tốt mang lại bốn lợi ích:
+
+      - **Báo giá so sánh được:** các nhà cung cấp ước lượng trên cùng một phạm vi, thay vì mỗi bên tự hiểu một kiểu.
+      - **Giảm làm lại:** phần lớn chỉnh sửa tốn kém đến từ hiểu sai nghiệp vụ, không phải lỗi lập trình.
+      - **Cơ sở nghiệm thu:** mỗi chức năng có tiêu chí rõ ràng để kiểm tra, hạn chế tranh cãi cảm tính.
+      - **Tài sản tri thức:** quy trình được ghi lại, hữu ích cho đào tạo và các lần nâng cấp sau.
+
+      ## Ai nên tham gia viết yêu cầu
+
+      Tài liệu yêu cầu không nên giao hoàn toàn cho bộ phận IT. Người hiểu nghiệp vụ nhất là người đang làm công việc đó mỗi ngày. Bảng dưới đây gợi ý vai trò cho một dự án điển hình:
+
+      | Vai trò | Trách nhiệm chính |
+      |---|---|
+      | Nhà tài trợ dự án (CEO, giám đốc khối) | Xác định mục tiêu kinh doanh, phê duyệt phạm vi và ưu tiên |
+      | Chủ sở hữu nghiệp vụ (trưởng phòng) | Mô tả quy trình, quy tắc nghiệp vụ, quyết định khi có xung đột |
+      | Người dùng chính | Cung cấp tình huống thực tế, mẫu biểu, ngoại lệ thường gặp |
+      | Kế toán, kiểm soát nội bộ | Yêu cầu về chứng từ, phê duyệt, nhật ký và đối soát |
+      | IT nội bộ | Hệ thống hiện có, tích hợp, hạ tầng, bảo mật |
+      | Chuyên viên phân tích nghiệp vụ (BA) | Tổng hợp, chuẩn hóa ngôn ngữ, phát hiện chỗ thiếu và mâu thuẫn |
+
+      Nếu doanh nghiệp chưa có BA nội bộ, có thể đề nghị đơn vị phát triển tổ chức giai đoạn khảo sát nghiệp vụ trước khi báo giá chính thức.
+
+      ## Cấu trúc khung của một tài liệu yêu cầu
+
+      Không cần tài liệu dày hàng trăm trang. Một khung gọn, đủ các mục sau, thường hiệu quả hơn:
+
+      ### 1. Bối cảnh và mục tiêu
+
+      Mô tả vấn đề hiện tại bằng ngôn ngữ kinh doanh: điều gì đang chậm, sai sót ở đâu, quyết định nào đang thiếu dữ liệu. Sau đó nêu mục tiêu có thể đo lường, ví dụ "rút ngắn thời gian duyệt đề nghị thanh toán" hoặc "có báo cáo công nợ theo dự án mỗi ngày", và cách doanh nghiệp sẽ đo.
+
+      ### 2. Phạm vi: trong và ngoài
+
+      Liệt kê rõ những gì **thuộc** phạm vi và những gì **không thuộc** phạm vi của giai đoạn này. Mục "ngoài phạm vi" thường bị bỏ quên, nhưng lại là thứ giúp tránh tranh luận nhiều nhất.
+
+      ### 3. Người dùng và vai trò
+
+      Ai sẽ dùng hệ thống, mỗi nhóm cần xem gì, làm gì, duyệt gì. Ghi chú số lượng người dùng dự kiến theo từng nhóm và đặc thù như làm việc tại công trường hay trên điện thoại.
+
+      ### 4. Quy trình hiện tại và quy trình mong muốn
+
+      Vẽ quy trình bằng sơ đồ đơn giản (bước, người thực hiện, chứng từ, điểm phê duyệt). Đánh dấu các điểm nghẽn. Quy trình mong muốn không nên là bản sao quy trình giấy tờ, mà là cơ hội để tinh gọn.
+
+      ### 5. Yêu cầu chức năng
+
+      Danh sách chức năng theo nhóm nghiệp vụ, viết dưới dạng user story kèm tiêu chí nghiệm thu (xem phần tiếp theo).
+
+      ### 6. Yêu cầu phi chức năng
+
+      Phân quyền theo đơn vị, nhật ký thao tác, bảo mật dữ liệu, khả năng truy cập trên di động, thời gian phản hồi mong muốn, yêu cầu sao lưu và mô hình triển khai cloud hay máy chủ riêng.
+
+      ### 7. Dữ liệu, báo cáo và tích hợp
+
+      Danh mục cần chuyển đổi từ hệ thống cũ, các báo cáo bắt buộc (đính kèm mẫu thực tế), và hệ thống cần kết nối như kế toán, chấm công, ngân hàng. Tham khảo thêm bài [tích hợp hệ thống qua API](/vi/kien-thuc/tich-hop-he-thong-qua-api) để mô tả phần này rõ hơn.
+
+      ### 8. Ràng buộc và giả định
+
+      Ngân sách dự kiến, mốc thời gian mong muốn, quy định nội bộ, giả định về dữ liệu hoặc nhân sự tham gia.
+
+      ## Viết yêu cầu chức năng sao cho đo được
+
+      Cách viết phổ biến và dễ hiểu là user story: "Là [vai trò], tôi muốn [hành động], để [lợi ích]". Mỗi story cần đi kèm tiêu chí nghiệm thu dạng "Khi… thì…".
+
+      Ví dụ, với một quy trình mua hàng:
+
+      - **Story:** Là trưởng bộ phận, tôi muốn duyệt đề nghị mua hàng trên điện thoại, để không làm chậm tiến độ khi đang đi công tác.
+      - **Tiêu chí 1:** Khi có đề nghị mới cần tôi duyệt, tôi nhận được thông báo trong ứng dụng.
+      - **Tiêu chí 2:** Khi giá trị đề nghị vượt hạn mức của tôi, hệ thống tự chuyển cấp duyệt tiếp theo.
+      - **Tiêu chí 3:** Khi tôi từ chối, bắt buộc nhập lý do và người đề nghị nhận được thông báo.
+
+      Bảng so sánh dưới đây cho thấy sự khác biệt giữa yêu cầu mơ hồ và yêu cầu kiểm chứng được:
+
+      | Yêu cầu mơ hồ | Yêu cầu kiểm chứng được |
+      |---|---|
+      | Hệ thống dễ sử dụng | Nhân viên kho tạo phiếu nhập trong một màn hình, không cần chuyển trang |
+      | Báo cáo đầy đủ | Báo cáo tồn kho theo kho, theo mã hàng, lọc theo ngày, xuất Excel theo mẫu đính kèm |
+      | Phân quyền linh hoạt | Người dùng chỉ xem dữ liệu của chi nhánh được gán; quản trị viên gán quyền theo vai trò |
+      | Tích hợp kế toán | Phiếu chi đã duyệt được đẩy sang phần mềm kế toán kèm mã đối tượng và mã khoản mục |
+
+      ## Ưu tiên hóa: không phải mọi yêu cầu đều quan trọng như nhau
+
+      Danh sách yêu cầu luôn dài hơn ngân sách và thời gian. Phương pháp MoSCoW giúp phân loại nhanh:
+
+      - **Must have:** thiếu thì hệ thống không vận hành được.
+      - **Should have:** quan trọng nhưng có thể tạm làm thủ công.
+      - **Could have:** tiện ích bổ sung, làm nếu còn nguồn lực.
+      - **Won't have (lần này):** ghi nhận cho giai đoạn sau.
+
+      Bản phát hành đầu tiên nên tập trung vào nhóm Must have, đưa vào sử dụng thực tế, rồi điều chỉnh theo phản hồi. Mức ưu tiên cũng ảnh hưởng trực tiếp đến ngân sách – xem thêm bài [chi phí phát triển phần mềm theo yêu cầu gồm những gì](/vi/kien-thuc/chi-phi-phat-trien-phan-mem-theo-yeu-cau).
+
+      ## Những lỗi thường gặp khi viết yêu cầu
+
+      - **Mô tả giải pháp thay vì vấn đề:** "cần một nút xuất file" thay vì "kế toán cần đối chiếu số liệu với ngân hàng hằng ngày".
+      - **Chỉ viết luồng chuẩn:** bỏ quên trường hợp ngoại lệ như hủy đơn, trả hàng, sửa chứng từ đã duyệt.
+      - **Không có mẫu biểu thực tế:** báo cáo mô tả bằng lời luôn bị hiểu khác với mẫu Excel đang dùng.
+      - **Thiếu người quyết định:** khi hai phòng ban có yêu cầu mâu thuẫn mà không ai chốt, dự án sẽ đứng yên.
+      - **Đóng băng tài liệu quá sớm hoặc không bao giờ chốt:** cần có cơ chế quản lý thay đổi rõ ràng, mỗi thay đổi được đánh giá tác động trước khi chấp nhận.
+      - **Bỏ qua dữ liệu cũ:** chuyển đổi dữ liệu thường phức tạp hơn dự kiến nếu không được mô tả từ đầu.
+
+      ## Checklist trước khi gửi tài liệu cho nhà phát triển
+
+      - Mục tiêu kinh doanh và cách đo đã được nhà tài trợ dự án xác nhận.
+      - Phạm vi trong và ngoài đã ghi rõ.
+      - Mỗi nhóm nghiệp vụ có người chịu trách nhiệm trả lời câu hỏi.
+      - Các mẫu biểu, báo cáo thực tế đã được đính kèm.
+      - Yêu cầu đã được gắn mức ưu tiên.
+      - Có danh sách hệ thống cần tích hợp và dữ liệu cần chuyển đổi.
+
+      ## Câu hỏi thường gặp
+
+      ### Tài liệu yêu cầu nên dài bao nhiêu?
+
+      Không có độ dài chuẩn. Tài liệu đủ tốt khi một người ngoài doanh nghiệp đọc xong có thể hiểu hệ thống cần làm gì và kiểm tra được từng chức năng. Ngắn gọn, có ví dụ và mẫu biểu thường tốt hơn dài dòng.
+
+      ### Doanh nghiệp không có BA thì phải làm sao?
+
+      Có thể bắt đầu bằng khung trong bài này, giao cho từng trưởng bộ phận điền phần của mình, sau đó đề nghị đơn vị phát triển tổ chức buổi làm rõ yêu cầu trước khi báo giá.
+
+      ### Yêu cầu thay đổi giữa chừng có được không?
+
+      Có, nhưng cần quy trình: ghi nhận thay đổi, đánh giá ảnh hưởng đến chi phí và tiến độ, được người có thẩm quyền phê duyệt rồi mới thực hiện.
+
+      ### Có nên dùng mẫu tài liệu có sẵn trên mạng?
+
+      Mẫu giúp không bỏ sót mục, nhưng nội dung phải xuất phát từ quy trình thật của doanh nghiệp. Đừng điền cho đủ ô mà không hiểu vì sao cần mục đó.
+
+      ## Bước tiếp theo
+
+      Hãy bắt đầu bằng một trang mục tiêu và danh sách quy trình ưu tiên. Đội ngũ xFlow AI có thể cùng doanh nghiệp làm rõ nghiệp vụ, chuẩn hóa yêu cầu và đề xuất phương án phù hợp trong dịch vụ [thiết kế phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau). [Đăng ký tư vấn](/vi/dang-ky-tu-van) để trao đổi về bài toán của bạn.
+  en:
+    slug: writing-software-requirements
+    title: "How to write software requirements for a custom business system"
+    seoTitle: "How to Write Software Requirements for Custom Systems"
+    seoDescription: "Learn how to write software requirements for a custom system: a practical template, user stories, acceptance criteria, prioritization and common pitfalls."
+    summary: "Good requirements help developers understand the real problem, quote accurately and accept work objectively. Here is a practical template, examples and a checklist."
+    tags: "Software requirements, Custom software, Business analysis, Digital transformation"
+    figure:
+      type: steps
+      title: "5 steps to write software requirements"
+      alt: "Five-step diagram for writing software requirements: define goals, map processes, write functional requirements, add non-functional needs, agree scope"
+      caption: "Requirements should flow from business goals to processes, then to detailed functions and the scope of the first release."
+      items:
+        - { title: "Define goals", text: "The business problem to solve and how success will be measured" }
+        - { title: "Map processes", text: "Current process, bottlenecks and the target process in the system" }
+        - { title: "Write functional needs", text: "User stories with specific, testable acceptance criteria" }
+        - { title: "Add non-functional needs", text: "Permissions, security, performance, integrations and data migration" }
+        - { title: "Prioritize and agree scope", text: "Rank requirements and agree the scope of the first release" }
+    body: |
+      When companies decide to commission custom software, many start with a short email or a verbal briefing to a development partner. The usual result: quotes that vary wildly, scope that each side reads differently and long arguments at acceptance. Learning how to write software requirements properly does not require an in-house technologist. What it does require is a clear description of the business problem, the processes involved and what "done" looks like.
+
+      This guide offers a practical requirements template, a way to write each requirement so it can be tested, a prioritization method and the mistakes project teams should avoid. If you are still deciding whether to buy or build, read [packaged software or a custom-built system](/en/insights/packaged-software-or-custom-system) first.
+
+      ![Five-step diagram for writing software requirements from business goals to agreed scope](/images/blog/writing-software-requirements-en.webp)
+
+      ## What a requirements document is and why it matters
+
+      A requirements document (often called a BRD, or an SRS when it goes deeper into system specification) describes what the system must do, for whom, in what context and how it will be accepted. It is not a technical design; that is the developer's job.
+
+      Good requirements deliver four benefits:
+
+      - **Comparable quotes:** every vendor estimates the same scope instead of their own interpretation.
+      - **Less rework:** most expensive changes come from misunderstood business rules, not coding errors.
+      - **A basis for acceptance:** each function has clear criteria, so sign-off is not a matter of opinion.
+      - **Retained knowledge:** documented processes help with training and future upgrades.
+
+      ## Who should write the requirements
+
+      Requirements should not be left to IT alone. The people who understand a process best are the ones doing it every day.
+
+      | Role | Main responsibility |
+      |---|---|
+      | Project sponsor (CEO, division head) | Sets business goals, approves scope and priorities |
+      | Process owner (department head) | Describes processes and rules, resolves conflicts |
+      | Key users | Provide real scenarios, forms and common exceptions |
+      | Finance and internal control | Define documents, approvals, audit trails and reconciliation |
+      | Internal IT | Existing systems, integrations, infrastructure, security |
+      | Business analyst | Consolidates, standardizes language, spots gaps and contradictions |
+
+      If you have no in-house analyst, ask the development partner to run a discovery phase before a formal quote.
+
+      ## A practical requirements template
+
+      You do not need hundreds of pages. A compact document with these sections usually works better:
+
+      1. **Context and goals:** the current problem in business terms and measurable goals, such as "shorten payment approval time" or "see receivables by project every day", plus how you will measure them.
+      2. **Scope in and out:** what this phase includes and, just as important, what it excludes. The out-of-scope list prevents more disputes than any other section.
+      3. **Users and roles:** who uses the system, what each group sees, does and approves, how many users per group and whether they work on site or on mobile.
+      4. **Current and target processes:** simple flow diagrams showing steps, actors, documents and approval points, with bottlenecks marked. The target process should streamline, not copy paperwork.
+      5. **Functional requirements:** grouped by business area, written as user stories with acceptance criteria.
+      6. **Non-functional requirements:** permissions by entity, audit logs, data security, mobile access, expected response times, backup and cloud or on-premise deployment.
+      7. **Data, reports and integrations:** master data to migrate, mandatory reports (attach real samples) and systems to connect, such as accounting, time attendance or banking. Our guide to [system integration with APIs](/en/insights/system-integration-with-apis) helps describe this part.
+      8. **Constraints and assumptions:** budget expectations, target milestones, internal policies and assumptions about data or staff availability.
+
+      ## Writing functional requirements that can be tested
+
+      The most accessible format is the user story: "As a [role], I want to [action], so that [benefit]". Each story needs acceptance criteria written as "When... then...".
+
+      For example, in a purchasing process:
+
+      - **Story:** As a department head, I want to approve purchase requests on my phone, so that work is not delayed when I travel.
+      - **Criterion 1:** When a new request needs my approval, I receive an in-app notification.
+      - **Criterion 2:** When the request value exceeds my limit, the system routes it to the next approver.
+      - **Criterion 3:** When I reject, a reason is mandatory and the requester is notified.
+
+      | Vague requirement | Testable requirement |
+      |---|---|
+      | The system is easy to use | Warehouse staff create a goods receipt on one screen without switching pages |
+      | Complete reporting | Stock report by warehouse and item, filtered by date, exported to the attached template |
+      | Flexible permissions | Users only see data of their assigned branch; admins assign rights by role |
+      | Accounting integration | Approved payment vouchers are sent to accounting with partner and cost codes |
+
+      ## Prioritization: not every requirement is equal
+
+      The wish list is always longer than the budget. The MoSCoW method sorts it quickly:
+
+      - **Must have:** without it the system cannot operate.
+      - **Should have:** important, but a manual workaround exists for now.
+      - **Could have:** nice to have if resources allow.
+      - **Won't have (this time):** recorded for a later phase.
+
+      Focus the first release on the must-haves, put it into real use, then adjust based on feedback. Priorities also drive budget; see [what drives the cost of custom software development](/en/insights/custom-software-cost-factors).
+
+      ## Common mistakes
+
+      - **Describing a solution instead of a problem:** "we need an export button" rather than "finance must reconcile with bank statements daily".
+      - **Only covering the happy path:** forgetting cancellations, returns or edits to approved documents.
+      - **No real templates:** a report described in words is always read differently from the spreadsheet in use today.
+      - **No decision maker:** when two departments disagree and nobody decides, the project stalls.
+      - **Freezing too early, or never freezing:** you need a change control process in which each change is assessed for impact before it is accepted.
+      - **Ignoring legacy data:** migration gets harder when it is not described from the start.
+
+      ## Frequently asked questions
+
+      ### How long should a requirements document be?
+
+      There is no standard length. It is good enough when an outsider can read it, understand what the system must do and test each function. Concise documents with examples and real forms beat long prose.
+
+      ### What if we have no business analyst?
+
+      Start with the template above, ask each department head to fill in their part, then ask your development partner to run a clarification workshop before quoting.
+
+      ### Can requirements change during the project?
+
+      Yes, through a process: log the change, assess its effect on cost and schedule, get approval from the right person, then implement.
+
+      ### Should we use a template from the internet?
+
+      Templates help you avoid missing sections, but the content must come from your real processes. Do not fill in boxes without knowing why they matter.
+
+      ## Next steps
+
+      Start with one page of goals and a list of priority processes. The xFlow AI team can help clarify your business rules, structure requirements and propose a suitable approach through our [custom enterprise software](/en/solutions/custom-enterprise-software) service. [Book a consultation](/en/consultation) to discuss your project.
+
+- type: post
+  postKind: knowledge
+  key: blog-custom-software-cost-factors
+  category: digital-transformation
+  date: "2026-12-02"
+  sort: 146
+  cover: /images/blog/custom-software-cost-factors.webp
+  coverIcon: Calculator
+  vi:
+    slug: chi-phi-phat-trien-phan-mem-theo-yeu-cau
+    title: "Chi phí phát triển phần mềm theo yêu cầu gồm những gì? Các yếu tố quyết định ngân sách"
+    seoTitle: "Chi phí phát triển phần mềm theo yêu cầu gồm những gì"
+    seoDescription: "Phân tích các yếu tố tạo nên chi phí phát triển phần mềm theo yêu cầu: phạm vi, tích hợp, dữ liệu, đội ngũ, vận hành và cách kiểm soát ngân sách hiệu quả."
+    summary: "Vì sao báo giá phần mềm theo yêu cầu chênh lệch lớn? Bài viết giải thích từng yếu tố tạo nên chi phí, các chi phí ẩn thường bị bỏ sót và cách kiểm soát ngân sách."
+    tags: "Chi phí phần mềm, Phần mềm theo yêu cầu, Ngân sách dự án, Tổng chi phí sở hữu"
+    figure:
+      type: layers
+      title: "Các lớp chi phí của một dự án phần mềm theo yêu cầu"
+      alt: "Sơ đồ các lớp chi phí phát triển phần mềm theo yêu cầu: phạm vi nghiệp vụ, tích hợp và dữ liệu, yêu cầu phi chức năng, đội ngũ và phương pháp, vận hành"
+      caption: "Chi phí không chỉ nằm ở số màn hình cần lập trình; mỗi lớp từ nghiệp vụ đến vận hành đều góp phần vào tổng ngân sách."
+      items:
+        - { title: "Phạm vi nghiệp vụ", text: "Số phân hệ, quy tắc nghiệp vụ, vai trò người dùng và luồng phê duyệt" }
+        - { title: "Tích hợp và dữ liệu", text: "Kết nối hệ thống hiện có, chuyển đổi và làm sạch dữ liệu cũ" }
+        - { title: "Yêu cầu phi chức năng", text: "Bảo mật, hiệu năng, nền tảng web và di động, khả năng mở rộng" }
+        - { title: "Đội ngũ và phương pháp", text: "Thành phần đội dự án, kiểm thử, quản lý thay đổi phạm vi" }
+        - { title: "Vận hành và bảo trì", text: "Hạ tầng, hỗ trợ người dùng, nâng cấp và cải tiến liên tục" }
+    body: |
+      Khi nhận báo giá từ nhiều đơn vị cho cùng một ý tưởng hệ thống, không ít ban lãnh đạo bối rối vì sự chênh lệch giữa các con số. Nguyên nhân hiếm khi nằm ở việc bên nào "đắt" hay "rẻ", mà ở chỗ mỗi bên hiểu phạm vi khác nhau và tính đến những hạng mục khác nhau. Hiểu chi phí phát triển phần mềm theo yêu cầu gồm những gì giúp doanh nghiệp đọc báo giá đúng cách, đặt câu hỏi đúng và kiểm soát ngân sách trong suốt vòng đời hệ thống.
+
+      Bài viết không đưa ra mức giá cụ thể – vì mức giá phụ thuộc hoàn toàn vào bài toán của từng doanh nghiệp – mà tập trung vào các yếu tố quyết định chi phí và cách quản lý chúng.
+
+      ![Sơ đồ các lớp chi phí phát triển phần mềm theo yêu cầu từ phạm vi nghiệp vụ đến vận hành](/images/blog/custom-software-cost-factors-vi.webp)
+
+      ## Chi phí phần mềm được tạo ra từ đâu
+
+      Về bản chất, phần lớn chi phí phát triển phần mềm là công sức của con người: phân tích, thiết kế, lập trình, kiểm thử, triển khai và hỗ trợ. Vì vậy, bất kỳ yếu tố nào làm tăng khối lượng công việc hoặc mức độ rủi ro đều làm tăng chi phí. Có thể nhóm chi phí theo vòng đời dự án:
+
+      - **Khảo sát và phân tích:** làm rõ nghiệp vụ, viết đặc tả, thống nhất phạm vi.
+      - **Thiết kế:** kiến trúc hệ thống, mô hình dữ liệu, giao diện và trải nghiệm người dùng.
+      - **Xây dựng:** lập trình các phân hệ, tích hợp, báo cáo.
+      - **Kiểm thử:** kiểm thử chức năng, hiệu năng, bảo mật và kiểm thử nghiệm thu cùng người dùng.
+      - **Triển khai:** cài đặt hạ tầng, chuyển đổi dữ liệu, đào tạo, hỗ trợ vận hành ban đầu.
+      - **Vận hành và phát triển tiếp:** bảo trì, sửa lỗi, nâng cấp, bổ sung tính năng.
+
+      Doanh nghiệp thường chỉ chú ý đến giai đoạn xây dựng, trong khi các giai đoạn còn lại cũng chiếm phần đáng kể của tổng ngân sách.
+
+      ## Các yếu tố chính quyết định chi phí
+
+      ### Phạm vi và độ phức tạp nghiệp vụ
+
+      Số lượng phân hệ chỉ là một phần. Điều quan trọng hơn là độ phức tạp của quy tắc nghiệp vụ: công thức tính hoa hồng nhiều tầng, phê duyệt theo hạn mức và theo đơn vị, phân bổ chi phí theo dự án… Một màn hình nhìn đơn giản có thể ẩn sau nó hàng chục quy tắc cần lập trình và kiểm thử.
+
+      ### Số vai trò và mô hình tổ chức
+
+      Hệ thống cho một công ty khác rất nhiều so với hệ thống cho tập đoàn nhiều pháp nhân, nhiều chi nhánh. Phân quyền theo đơn vị, danh mục dùng chung, báo cáo hợp nhất đều đòi hỏi thiết kế cẩn thận ngay từ đầu.
+
+      ### Tích hợp với hệ thống hiện có
+
+      Mỗi kết nối với phần mềm kế toán, chấm công, ngân hàng, hóa đơn điện tử hay nền tảng thương mại điện tử là một hạng mục riêng. Chi phí phụ thuộc vào việc hệ thống kia có API rõ ràng hay không, dữ liệu trao đổi theo thời gian thực hay theo lô, và ai chịu trách nhiệm phía đối tác.
+
+      ### Chuyển đổi dữ liệu
+
+      Dữ liệu cũ nằm rải rác trong file Excel, phần mềm cũ hoặc giấy tờ thường cần làm sạch, chuẩn hóa mã và đối chiếu trước khi đưa vào hệ thống mới. Đây là hạng mục hay bị đánh giá thấp nhất.
+
+      ### Yêu cầu phi chức năng
+
+      Ứng dụng di động bên cạnh web, khả năng làm việc khi mất kết nối, mức độ bảo mật, yêu cầu nhật ký kiểm toán, số người dùng đồng thời – mỗi yêu cầu đều tăng khối lượng thiết kế và kiểm thử.
+
+      ### Thiết kế giao diện và trải nghiệm
+
+      Giao diện dùng bộ thành phần chuẩn sẽ tiết kiệm hơn nhiều so với thiết kế riêng từng màn hình. Với hệ thống nội bộ, ưu tiên sự rõ ràng và nhất quán thường hợp lý hơn hiệu ứng thị giác.
+
+      ### Thành phần đội ngũ và phương pháp
+
+      Một dự án cần nhiều vai trò: quản lý dự án, phân tích nghiệp vụ, kiến trúc sư, lập trình viên, kiểm thử viên, chuyên viên triển khai. Kinh nghiệm của đội ngũ ảnh hưởng đến đơn giá nhưng cũng ảnh hưởng đến tốc độ và số lần làm lại.
+
+      ### Mức độ rõ ràng của yêu cầu và sự tham gia của doanh nghiệp
+
+      Yêu cầu mơ hồ buộc nhà cung cấp phải cộng thêm dự phòng rủi ro. Người dùng không có thời gian phản hồi làm dự án kéo dài. Hướng dẫn chi tiết có trong bài [cách viết tài liệu yêu cầu phần mềm](/vi/kien-thuc/cach-viet-yeu-cau-phan-mem).
+
+      ## Bảng tóm tắt: yếu tố chi phí và cách kiểm soát
+
+      | Yếu tố | Vì sao làm tăng chi phí | Cách kiểm soát |
+      |---|---|---|
+      | Phạm vi nghiệp vụ | Nhiều quy tắc cần lập trình và kiểm thử | Ưu tiên theo giá trị, làm theo giai đoạn |
+      | Tích hợp | Phụ thuộc hệ thống bên ngoài, khó kiểm thử | Liệt kê đầy đủ từ đầu, xác nhận API sẵn có |
+      | Dữ liệu cũ | Làm sạch, chuẩn hóa, đối chiếu thủ công | Giao người chịu trách nhiệm, làm sạch sớm |
+      | Phi chức năng | Tăng khối lượng thiết kế và kiểm thử | Chỉ yêu cầu mức thực sự cần |
+      | Thay đổi phạm vi | Làm lại phần đã xong | Quy trình phê duyệt thay đổi rõ ràng |
+      | Vận hành | Chi phí lặp lại hằng năm | Tính tổng chi phí sở hữu nhiều năm |
+
+      ## Các mô hình báo giá phổ biến
+
+      - **Trọn gói (fixed price):** phù hợp khi phạm vi đã rõ và ít thay đổi. Doanh nghiệp biết trước ngân sách, nhưng mọi thay đổi đều phải đàm phán lại và nhà cung cấp thường cộng thêm dự phòng.
+      - **Theo thời gian và nguồn lực (time and material):** linh hoạt khi yêu cầu còn đang hình thành, nhưng đòi hỏi doanh nghiệp theo sát tiến độ và ưu tiên.
+      - **Kết hợp:** giai đoạn khảo sát tính riêng, sau đó báo giá trọn gói cho từng giai đoạn đã rõ phạm vi. Đây thường là cách cân bằng rủi ro cho cả hai bên.
+
+      Dù chọn mô hình nào, hãy đặt cùng một bộ câu hỏi cho mọi nhà cung cấp khi đọc báo giá:
+
+      - Những phân hệ, vai trò và báo cáo nào được bao gồm, những gì bị loại trừ rõ ràng?
+      - Kiểm thử, chuyển đổi dữ liệu, đào tạo và hỗ trợ sau triển khai đã được tính chưa?
+      - Yêu cầu thay đổi được đánh giá và tính phí như thế nào?
+      - Ai sở hữu mã nguồn và tài liệu sau khi bàn giao?
+      - Thời gian bảo hành bao gồm những gì và điều gì xảy ra khi hết bảo hành?
+
+      ## Những chi phí ẩn thường bị bỏ sót
+
+      - Thời gian của nhân sự nội bộ tham gia khảo sát, kiểm thử và nghiệm thu.
+      - Hạ tầng máy chủ hoặc dịch vụ cloud, tên miền, chứng chỉ bảo mật.
+      - Bản quyền phần mềm bên thứ ba như dịch vụ bản đồ, gửi tin nhắn, chữ ký số.
+      - Đào tạo người dùng mới khi nhân sự thay đổi.
+      - Chỉnh sửa theo thay đổi quy định hoặc quy trình nội bộ.
+      - Bảo trì, giám sát và sao lưu dữ liệu trong suốt vòng đời.
+
+      ## Cách tối ưu ngân sách mà không hy sinh chất lượng
+
+      1. **Bắt đầu bằng phiên bản tối thiểu khả dụng:** đưa nhóm chức năng cốt lõi vào sử dụng, rồi mở rộng dựa trên dữ liệu thực tế.
+      2. **Tận dụng nền tảng sẵn có:** dùng sản phẩm đã chuẩn hóa cho nghiệp vụ phổ biến và chỉ làm riêng phần đặc thù – cách tiếp cận được phân tích trong bài [phần mềm đóng gói hay hệ thống thiết kế riêng](/vi/kien-thuc/phan-mem-dong-goi-hay-he-thong-thiet-ke-rieng).
+      3. **Chuẩn hóa quy trình trước khi số hóa:** lập trình cho một quy trình lộn xộn sẽ tốn kém gấp nhiều lần.
+      4. **Chuẩn bị dữ liệu sớm:** bắt đầu làm sạch danh mục ngay khi dự án khởi động.
+      5. **Cử người quyết định:** một đầu mối có thẩm quyền giúp giảm vòng lặp trao đổi.
+
+      ## Câu hỏi thường gặp
+
+      ### Vì sao báo giá giữa các đơn vị lại chênh lệch nhiều?
+
+      Thường do mỗi bên hiểu phạm vi khác nhau, tính hoặc không tính kiểm thử, triển khai, chuyển đổi dữ liệu và bảo hành. Hãy yêu cầu báo giá chi tiết theo hạng mục để so sánh trên cùng một cơ sở.
+
+      ### Báo giá trọn gói có luôn an toàn hơn?
+
+      Không hẳn. Trọn gói an toàn khi phạm vi rõ ràng. Nếu yêu cầu còn thay đổi nhiều, chi phí phát sinh từ các yêu cầu thay đổi có thể khiến tổng ngân sách khó dự đoán hơn.
+
+      ### Có nên chọn phương án rẻ nhất?
+
+      Nên so sánh tổng chi phí sở hữu, năng lực đội ngũ và cam kết bảo trì thay vì chỉ nhìn chi phí ban đầu. Một hệ thống phải làm lại sẽ tốn kém hơn nhiều.
+
+      ### Chi phí bảo trì được tính thế nào?
+
+      Tùy thỏa thuận: theo gói hỗ trợ định kỳ, theo khối lượng yêu cầu thực tế hoặc kết hợp. Cần làm rõ phạm vi bảo trì gồm sửa lỗi, cập nhật bảo mật hay cả tính năng mới.
+
+      ## Bước tiếp theo
+
+      Trước khi xin báo giá, hãy chuẩn bị danh sách quy trình ưu tiên, hệ thống cần tích hợp và dữ liệu cần chuyển đổi. xFlow AI cung cấp dịch vụ [thiết kế phần mềm theo yêu cầu](/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau) với giai đoạn khảo sát giúp làm rõ phạm vi trước khi cam kết ngân sách. [Đăng ký tư vấn](/vi/dang-ky-tu-van) để được phân tích các yếu tố chi phí cho dự án của bạn.
+  en:
+    slug: custom-software-cost-factors
+    title: "What drives the cost of custom software development? A guide for business leaders"
+    seoTitle: "What Drives Custom Software Development Cost"
+    seoDescription: "Understand what drives custom software development cost: scope, integrations, data migration, team, operations and practical ways to keep budgets under control."
+    summary: "Why do custom software quotes differ so much? This guide explains each cost driver, the hidden costs companies often miss and how to keep the budget under control."
+    tags: "Software cost, Custom software, Project budget, Total cost of ownership"
+    figure:
+      type: layers
+      title: "Cost layers of a custom software project"
+      alt: "Layered diagram of custom software development cost: business scope, integration and data, non-functional needs, team and method, operations"
+      caption: "Cost is not just the number of screens to code; every layer from business scope to operations adds to the total budget."
+      items:
+        - { title: "Business scope", text: "Modules, business rules, user roles and approval flows" }
+        - { title: "Integration and data", text: "Connecting existing systems, migrating and cleansing legacy data" }
+        - { title: "Non-functional needs", text: "Security, performance, web and mobile platforms, scalability" }
+        - { title: "Team and method", text: "Project team mix, testing, managing scope changes" }
+        - { title: "Operations and upkeep", text: "Infrastructure, user support, upgrades and continuous improvement" }
+    body: |
+      When leaders collect quotes from several vendors for the same system idea, the spread between the numbers is often confusing. The cause is rarely that one vendor is "expensive" and another "cheap"; it is that each understood the scope differently and included different items. Knowing what drives custom software development cost lets you read quotes properly, ask the right questions and control the budget across the system's life.
+
+      This article deliberately gives no prices, because they depend entirely on each company's problem. Instead it explains the factors behind the cost and how to manage them.
+
+      ![Layered diagram of custom software development cost from business scope to operations](/images/blog/custom-software-cost-factors-en.webp)
+
+      ## Where software cost comes from
+
+      Most of the cost of building software is human effort: analysis, design, coding, testing, deployment and support. Anything that adds work or risk adds cost. It helps to view cost across the project lifecycle:
+
+      - **Discovery and analysis:** clarifying business rules, writing specifications, agreeing scope.
+      - **Design:** architecture, data model, user interface and experience.
+      - **Build:** modules, integrations and reports.
+      - **Testing:** functional, performance and security testing, plus user acceptance.
+      - **Deployment:** infrastructure, data migration, training and early support.
+      - **Operation and evolution:** maintenance, fixes, upgrades and new features.
+
+      Companies often focus on the build phase, while the others account for a substantial share of the total.
+
+      ## The main cost drivers
+
+      ### Scope and business complexity
+
+      The number of modules is only part of the story. Rule complexity matters more: multi-tier commission formulas, approvals by amount and entity, cost allocation by project. A simple-looking screen may hide dozens of rules to build and test.
+
+      ### Roles and organizational structure
+
+      A system for one company differs greatly from one for a multi-entity group with many branches. Entity-level permissions, shared master data and consolidated reporting need careful design from day one.
+
+      ### Integrations
+
+      Each connection to accounting, time attendance, banking, e-invoicing or e-commerce platforms is a work item of its own. Effort depends on whether the other system has a clean API, whether data flows in real time or in batches, and who is responsible on the other side.
+
+      ### Data migration
+
+      Legacy data spread across spreadsheets, old software and paper usually needs cleansing, code standardization and reconciliation. It is the most frequently underestimated item.
+
+      ### Non-functional requirements
+
+      A mobile app alongside the web app, offline capability, security level, audit trail requirements and concurrent users all add design and testing effort.
+
+      ### Interface design
+
+      Using a standard component library costs far less than bespoke design for every screen. For internal systems, clarity and consistency usually matter more than visual flair.
+
+      ### Team composition and method
+
+      Projects need several roles: project manager, business analyst, architect, developers, testers and implementation consultants. Experience affects rates, but also speed and the amount of rework.
+
+      ### Clarity of requirements and client involvement
+
+      Vague requirements force vendors to add risk contingency, and users who are too busy to give feedback stretch the project. See [how to write software requirements](/en/insights/writing-software-requirements) for a practical template.
+
+      ## Summary: cost drivers and how to control them
+
+      | Driver | Why it adds cost | How to control it |
+      |---|---|---|
+      | Business scope | More rules to build and test | Prioritize by value, deliver in phases |
+      | Integrations | External dependencies, harder testing | List them early, confirm available APIs |
+      | Legacy data | Cleansing and manual reconciliation | Assign an owner, start cleansing early |
+      | Non-functional needs | More design and testing | Ask only for the level you truly need |
+      | Scope changes | Rework of finished parts | A clear change approval process |
+      | Operations | Recurring yearly cost | Assess total cost of ownership over years |
+
+      ## Common pricing models
+
+      - **Fixed price:** suits a clear, stable scope. You know the budget upfront, but every change must be renegotiated and vendors usually add contingency.
+      - **Time and material:** flexible while requirements are still forming, but you must track progress and priorities closely.
+      - **Hybrid:** a separately priced discovery phase, then fixed prices for each well-defined phase. This often balances risk for both sides.
+
+      Whatever the model, ask each vendor the same questions when you read a quote:
+
+      - Which modules, roles and reports are included, and which are explicitly excluded?
+      - Are testing, data migration, training and post-launch support included?
+      - How are change requests assessed and priced?
+      - Who owns the source code and documentation after delivery?
+      - What does the warranty period cover, and what happens after it ends?
+
+      ## Hidden costs companies often miss
+
+      - Internal staff time for discovery, testing and acceptance.
+      - Servers or cloud services, domains and security certificates.
+      - Third-party licenses such as maps, messaging or digital signatures.
+      - Training new users as staff change.
+      - Adjustments for regulatory or internal process changes.
+      - Maintenance, monitoring and backups throughout the system's life.
+
+      ## How to optimize budget without sacrificing quality
+
+      1. **Start with a minimum viable release** and expand based on real usage.
+      2. **Build on an existing platform:** use a standardized product for common processes and customize only what is distinctive, an approach discussed in [packaged software or a custom-built system](/en/insights/packaged-software-or-custom-system).
+      3. **Standardize processes before digitizing them:** coding a messy process is many times more expensive.
+      4. **Prepare data early:** start cleansing master data as soon as the project kicks off.
+      5. **Appoint a decision maker** to cut down on back-and-forth.
+
+      ## Frequently asked questions
+
+      ### Why do vendor quotes differ so much?
+
+      Usually because each vendor reads the scope differently and includes or excludes testing, deployment, data migration and warranty. Ask for itemized quotes so you can compare like with like.
+
+      ### Is a fixed-price quote always safer?
+
+      Not necessarily. It is safe when scope is clear. If requirements keep changing, change requests can make the total budget harder to predict.
+
+      ### Should we pick the cheapest option?
+
+      Compare total cost of ownership, team capability and maintenance commitments rather than upfront cost alone. A system that must be rebuilt costs far more.
+
+      ### How is maintenance usually priced?
+
+      It depends on the agreement: a periodic support package, actual effort, or a mix. Clarify whether maintenance covers bug fixes, security updates or new features too.
+
+      ## Next steps
+
+      Before requesting quotes, prepare your priority processes, systems to integrate and data to migrate. xFlow AI offers [custom enterprise software](/en/solutions/custom-enterprise-software) development with a discovery phase that clarifies scope before you commit a budget. [Book a consultation](/en/consultation) to review the cost drivers of your project.
+
+- type: post
+  postKind: knowledge
+  key: blog-transport-management-for-logistics
+  category: enterprise-technology
+  date: "2026-12-06"
+  sort: 147
+  cover: /images/blog/transport-management-for-logistics.webp
+  coverIcon: Truck
+  vi:
+    slug: quan-ly-van-tai-logistics
+    title: "Quản lý vận tải cho doanh nghiệp logistics: điều phối, theo dõi và chi phí chuyến"
+    seoTitle: "Quản lý vận tải logistics: điều phối và chi phí chuyến"
+    seoDescription: "Hướng dẫn quản lý vận tải cho doanh nghiệp logistics trên hệ thống: tiếp nhận đơn, điều phối xe, theo dõi hành trình, xác nhận giao hàng và tính chi phí chuyến."
+    summary: "Từ đơn hàng đến quyết toán chuyến: cách tổ chức quy trình quản lý vận tải trên hệ thống để điều phối nhanh hơn, theo dõi minh bạch và biết chính xác lãi lỗ từng chuyến."
+    tags: "Quản lý vận tải, Logistics, Điều phối xe, Chi phí chuyến, TMS"
+    figure:
+      type: steps
+      title: "Quy trình quản lý vận tải từ đơn hàng đến quyết toán chuyến"
+      alt: "Sơ đồ 6 bước quản lý vận tải logistics: tiếp nhận đơn, lập kế hoạch, điều phối xe, theo dõi hành trình, xác nhận giao hàng, quyết toán chuyến"
+      caption: "Mỗi bước tạo ra dữ liệu cho bước sau: đơn hàng thành chuyến, chuyến thành điểm giao, điểm giao thành chứng từ và chi phí."
+      items:
+        - { title: "Tiếp nhận đơn", text: "Đơn từ khách hàng, kho hoặc CRM với địa chỉ, hàng hóa, khung giờ" }
+        - { title: "Lập kế hoạch", text: "Gom đơn, chọn loại xe, sắp xếp thứ tự điểm giao" }
+        - { title: "Điều phối xe", text: "Gán xe, tài xế hoặc nhà xe thuê ngoài, phát lệnh vận chuyển" }
+        - { title: "Theo dõi hành trình", text: "Trạng thái theo mốc, vị trí, cảnh báo trễ và sự cố" }
+        - { title: "Xác nhận giao hàng", text: "Ảnh, chữ ký, số lượng thực giao và chứng từ trả về" }
+        - { title: "Quyết toán chuyến", text: "Tổng hợp chi phí, đối soát cước, tính lãi lỗ từng chuyến" }
+    body: |
+      Với doanh nghiệp logistics, mỗi chuyến xe là một "dự án nhỏ" có doanh thu, chi phí và rủi ro riêng. Khi quy trình còn dựa vào điện thoại, nhóm chat và bảng tính, điều phối viên phải nhớ quá nhiều thứ, khách hàng liên tục gọi hỏi hàng đang ở đâu, còn kế toán chỉ biết lãi lỗ chuyến sau khi gom đủ hóa đơn nhiên liệu, phí cầu đường. Quản lý vận tải trên hệ thống giúp nối các mảnh rời rạc đó thành một luồng dữ liệu liên tục: từ đơn hàng, điều phối, theo dõi đến chi phí chuyến.
+
+      Bài viết mô tả quy trình chuẩn, dữ liệu cần có, vai trò của từng bộ phận và những sai lầm thường gặp khi số hóa quản lý vận tải.
+
+      ![Sơ đồ quy trình quản lý vận tải logistics 6 bước từ tiếp nhận đơn đến quyết toán chuyến](/images/blog/transport-management-for-logistics-vi.webp)
+
+      ## Vì sao quản lý vận tải thủ công nhanh chóng chạm giới hạn
+
+      Khi số xe và số đơn tăng, mô hình thủ công bộc lộ các vấn đề quen thuộc:
+
+      - **Điều phối phụ thuộc vào một vài người:** kinh nghiệm nằm trong đầu điều phối viên, khó chuyển giao và dễ sai khi khối lượng tăng.
+      - **Không biết trạng thái thực:** khách hỏi, điều phối gọi tài xế, rồi mới trả lời khách – mỗi vòng mất nhiều thời gian.
+      - **Chứng từ giao hàng thất lạc:** biên bản, phiếu giao trả về chậm làm chậm việc xuất hóa đơn và thu tiền.
+      - **Chi phí chuyến không rõ:** nhiên liệu, phí đường bộ, bồi dưỡng tài xế, chi phí bốc xếp ghi ở nhiều nơi, khó tính lãi lỗ theo chuyến, theo khách hay theo tuyến.
+
+      ## Mô hình dữ liệu cốt lõi: đơn hàng, chuyến và điểm dừng
+
+      Trước khi bàn về tính năng, cần thống nhất cách hệ thống tổ chức dữ liệu. Ba đối tượng trung tâm là:
+
+      - **Đơn vận chuyển:** yêu cầu của khách gồm điểm lấy, điểm giao, hàng hóa (số lượng, trọng lượng, thể tích), khung giờ, yêu cầu đặc biệt.
+      - **Chuyến:** một xe với một tài xế (hoặc một nhà xe thuê ngoài) thực hiện một hành trình. Một chuyến có thể chở nhiều đơn; một đơn lớn có thể chia thành nhiều chuyến.
+      - **Điểm dừng:** từng điểm lấy hoặc giao trong chuyến, có thời gian dự kiến, thời gian thực tế và kết quả.
+
+      Khi ba đối tượng này được liên kết đúng, doanh nghiệp có thể trả lời mọi câu hỏi vận hành: đơn này đang ở chuyến nào, chuyến này đã giao xong bao nhiêu điểm, chi phí chuyến được phân bổ cho từng đơn ra sao.
+
+      ## Điều phối: từ kinh nghiệm cá nhân sang quy tắc trên hệ thống
+
+      Điều phối hiệu quả là cân bằng giữa đáp ứng khách hàng và sử dụng đội xe tối ưu. Hệ thống hỗ trợ điều phối viên ở các điểm sau:
+
+      1. **Gom đơn:** nhóm các đơn cùng khu vực, cùng khung giờ để giảm số chuyến.
+      2. **Chọn phương tiện:** đối chiếu tải trọng, thể tích, loại thùng (thường, lạnh, container) với hàng hóa.
+      3. **Kiểm tra sẵn sàng:** xe có đang bảo dưỡng, giấy tờ còn hạn, tài xế có đủ giờ nghỉ theo quy định hiện hành hay không.
+      4. **Xe nhà hay thuê ngoài:** khi đội xe nhà không đủ, hệ thống gợi ý nhà xe đối tác với bảng cước đã thỏa thuận.
+      5. **Phát lệnh vận chuyển:** tài xế nhận lệnh trên ứng dụng di động với danh sách điểm dừng và ghi chú.
+
+      Điều phối viên vẫn là người quyết định, nhưng có đủ dữ liệu trên một màn hình thay vì phải tra cứu nhiều nguồn.
+
+      ## Theo dõi hành trình và xử lý ngoại lệ
+
+      Theo dõi không chỉ là xem vị trí xe trên bản đồ. Giá trị thực nằm ở **trạng thái theo mốc** và **cảnh báo ngoại lệ**:
+
+      - Tài xế cập nhật các mốc: nhận lệnh, đến điểm lấy, đã lấy hàng, đến điểm giao, đã giao.
+      - Dữ liệu định vị (từ thiết bị giám sát hành trình hoặc điện thoại) giúp ước tính thời gian đến.
+      - Hệ thống cảnh báo khi chuyến trễ so với kế hoạch, dừng lâu bất thường hoặc lệch tuyến.
+      - Sự cố như hàng hư hỏng, khách vắng mặt, từ chối nhận được ghi nhận kèm ảnh và lý do.
+
+      Khi có trạng thái theo mốc, bộ phận chăm sóc khách hàng có thể trả lời ngay hoặc cho khách tự tra cứu, giảm đáng kể các cuộc gọi hỏi thăm.
+
+      ## Xác nhận giao hàng điện tử (ePOD)
+
+      Bằng chứng giao hàng điện tử gồm ảnh chụp hàng, chữ ký hoặc mã xác nhận của người nhận, số lượng thực giao và ghi chú chênh lệch. Lợi ích trực tiếp là chứng từ có ngay khi giao xong, giúp đối soát cước và xuất hóa đơn sớm hơn. Bản gốc giấy tờ (nếu khách hàng yêu cầu) vẫn được theo dõi trạng thái thu hồi trên hệ thống.
+
+      ## Chi phí chuyến: biết lãi lỗ từng chuyến, từng khách hàng
+
+      Đây là phần nhiều doanh nghiệp vận tải mong muốn nhất nhưng cũng khó làm nhất, vì chi phí phát sinh từ nhiều nguồn. Bảng dưới đây gợi ý cách phân loại:
+
+      | Nhóm chi phí | Ví dụ | Cách ghi nhận trên hệ thống |
+      |---|---|---|
+      | Biến đổi theo chuyến | Nhiên liệu, phí đường bộ, bốc xếp, bồi dưỡng tài xế | Tài xế khai báo kèm ảnh chứng từ, kế toán duyệt |
+      | Thuê ngoài | Cước nhà xe đối tác | Theo bảng cước hợp đồng, đối soát theo chuyến |
+      | Cố định của xe | Khấu hao, bảo hiểm, đăng kiểm, lương cứng tài xế | Phân bổ theo ngày xe hoạt động hoặc theo quãng đường |
+      | Bảo dưỡng, sửa chữa | Thay lốp, sửa chữa đột xuất | Gắn với xe, phân bổ theo kỳ |
+
+      Khi doanh thu cước và chi phí đều gắn với chuyến, doanh nghiệp có thể xem lãi gộp theo chuyến, theo tuyến, theo khách hàng và theo xe – từ đó điều chỉnh bảng giá hoặc tái cơ cấu tuyến kém hiệu quả.
+
+      ## Vai trò và chỉ số theo dõi
+
+      | Vai trò | Dùng hệ thống để | Chỉ số quan tâm |
+      |---|---|---|
+      | Điều phối viên | Gom đơn, gán xe, xử lý ngoại lệ | Tỷ lệ sử dụng xe, số chuyến trễ |
+      | Tài xế | Nhận lệnh, cập nhật mốc, ePOD, khai chi phí | Số điểm giao hoàn thành |
+      | Chăm sóc khách hàng | Tra cứu trạng thái, ghi nhận khiếu nại | Thời gian phản hồi khách |
+      | Kế toán | Duyệt chi phí, đối soát cước, xuất hóa đơn | Thời gian từ giao hàng đến xuất hóa đơn |
+      | Ban giám đốc | Xem lãi lỗ, hiệu suất đội xe | Lãi gộp theo khách, theo tuyến, km rỗng |
+
+      ## Sai lầm thường gặp khi số hóa quản lý vận tải
+
+      - **Bắt đầu từ bản đồ thay vì quy trình:** GPS đẹp nhưng không có trạng thái mốc và chi phí thì giá trị hạn chế.
+      - **Ứng dụng tài xế quá phức tạp:** tài xế cần thao tác nhanh, ít bước, dùng được khi sóng yếu.
+      - **Tách rời bán hàng và vận hành:** báo giá, hợp đồng cước nằm ở CRM nhưng không liên kết với chuyến, dẫn đến đối soát thủ công.
+      - **Danh mục không chuẩn:** địa chỉ, mã khách hàng, mã tuyến không thống nhất làm báo cáo sai lệch.
+
+      ## Lộ trình triển khai theo giai đoạn
+
+      1. **Giai đoạn một:** đơn hàng, điều phối và ứng dụng tài xế với trạng thái mốc và ePOD – tạo nền dữ liệu cho mọi phần còn lại.
+      2. **Giai đoạn hai:** chi phí chuyến, bảng cước nhà xe và đối soát cước để chuyến nào cũng có lãi gộp.
+      3. **Giai đoạn ba:** cổng tra cứu cho khách hàng, kết nối kho và kế toán, dashboard điều hành.
+
+      Mỗi giai đoạn nên vận hành ổn định hằng ngày trước khi chuyển sang giai đoạn sau, để tài xế và điều phối viên hình thành thói quen từng bước.
+
+      Doanh nghiệp đang dùng nhiều phần mềm rời rạc nên tham khảo thêm bài [tích hợp hệ thống qua API](/vi/kien-thuc/tich-hop-he-thong-qua-api) để lên phương án kết nối.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp nhỏ có cần hệ thống quản lý vận tải không?
+
+      Khi số chuyến mỗi ngày vượt quá khả năng theo dõi bằng bảng tính và nhóm chat, hoặc khi không biết được lãi lỗ từng khách hàng, đó là lúc nên số hóa. Có thể bắt đầu với điều phối và ePOD trước.
+
+      ### Có cần lắp thiết bị định vị riêng?
+
+      Không bắt buộc. Nhiều doanh nghiệp kết hợp dữ liệu từ thiết bị giám sát hành trình sẵn có với cập nhật trạng thái từ ứng dụng của tài xế.
+
+      ### Quản lý nhà xe thuê ngoài thế nào?
+
+      Lưu hợp đồng và bảng cước của từng nhà xe, gán chuyến cho nhà xe như gán cho xe nhà, và đối soát cước theo chuyến đã hoàn thành.
+
+      ### Hệ thống vận tải có cần kết nối với kho?
+
+      Nên có. Khi lệnh xuất kho và chuyến xe liên kết, thời gian chờ bốc xếp và sai lệch số lượng giảm rõ rệt.
+
+      ## Bước tiếp theo
+
+      [CrmLogistics](/vi/san-pham/crmlogistics) kết nối khách hàng, báo giá, đơn hàng, vận chuyển, giao nhận, đội xe và kho trên một nền tảng, phù hợp với đặc thù [ngành logistics](/vi/nganh-nghe/logistics). [Đăng ký tư vấn](/vi/dang-ky-tu-van?product=crmlogistics) để cùng xFlow AI rà soát quy trình vận tải của doanh nghiệp bạn.
+  en:
+    slug: transport-management-for-logistics
+    title: "Transport management for logistics companies: dispatching, tracking and trip costs"
+    seoTitle: "Transport Management: Dispatching and Trip Costs"
+    seoDescription: "A practical guide to transport management for logistics companies: order intake, dispatching, trip tracking, electronic proof of delivery and trip costing."
+    summary: "From order to trip settlement: how to run transport management in one system so dispatching is faster, tracking is transparent and you know the margin of every trip."
+    tags: "Transport management, Logistics, Dispatching, Trip costs, TMS"
+    figure:
+      type: steps
+      title: "Transport management from order intake to trip settlement"
+      alt: "Six-step transport management diagram: order intake, planning, dispatching, trip tracking, proof of delivery and trip settlement"
+      caption: "Each step feeds the next: orders become trips, trips become stops, and stops become documents and costs."
+      items:
+        - { title: "Order intake", text: "Orders from customers, warehouse or CRM with address, goods, time window" }
+        - { title: "Planning", text: "Consolidate orders, choose vehicle type, sequence delivery stops" }
+        - { title: "Dispatching", text: "Assign truck, driver or subcontracted carrier and issue the job" }
+        - { title: "Trip tracking", text: "Milestone status, location, delay and incident alerts" }
+        - { title: "Proof of delivery", text: "Photos, signature, delivered quantity and returned documents" }
+        - { title: "Trip settlement", text: "Consolidate costs, reconcile freight, calculate trip margin" }
+    body: |
+      For a logistics company, every trip is a small project with its own revenue, cost and risk. When the process runs on phone calls, chat groups and spreadsheets, dispatchers have to remember too much, customers keep calling to ask where their goods are, and finance only learns a trip's margin once every fuel and toll receipt has been collected. Transport management in a proper system connects those fragments into one continuous data flow: from order to dispatch, tracking and trip cost.
+
+      This guide covers the standard process, the data you need, the role of each team and the common mistakes when digitizing transport operations.
+
+      ![Six-step transport management diagram from order intake to trip settlement](/images/blog/transport-management-for-logistics-en.webp)
+
+      ## Why manual transport management hits a ceiling
+
+      As trucks and orders grow, manual operations show familiar problems:
+
+      - **Dispatching depends on a few people:** know-how lives in dispatchers' heads, is hard to hand over and breaks under volume.
+      - **No real-time status:** a customer asks, the dispatcher calls the driver, then calls the customer back.
+      - **Lost delivery documents:** late paperwork delays invoicing and collections.
+      - **Unclear trip costs:** fuel, tolls, driver allowances and handling fees are recorded in different places, making margin by trip, customer or route hard to see.
+
+      ## The core data model: orders, trips and stops
+
+      Before features, agree how the system organizes data. Three objects sit at the center:
+
+      - **Transport order:** the customer request with pickup, delivery, goods (quantity, weight, volume), time window and special instructions.
+      - **Trip:** one vehicle and driver, or one subcontracted carrier, performing a journey. A trip may carry several orders; a large order may need several trips.
+      - **Stop:** each pickup or delivery point in a trip, with planned time, actual time and outcome.
+
+      With these linked correctly, you can answer any operational question: which trip carries this order, how many stops are done, and how trip cost is allocated to each order.
+
+      ## Dispatching: from personal experience to system rules
+
+      Good dispatching balances customer service with fleet utilization. A system supports dispatchers by helping them:
+
+      1. **Consolidate orders** in the same area and time window to reduce trips.
+      2. **Match vehicles** by payload, volume and body type (standard, refrigerated, container).
+      3. **Check readiness:** maintenance status, valid documents and driver rest time under current regulations.
+      4. **Choose own fleet or subcontractor:** when capacity runs short, suggest partner carriers with agreed rates.
+      5. **Issue jobs** to drivers through a mobile app with stop lists and notes.
+
+      The dispatcher still decides, but with all the data on one screen.
+
+      ## Tracking and exception handling
+
+      Tracking is more than a dot on a map. The real value lies in **milestone status** and **exception alerts**:
+
+      - Drivers update milestones: job accepted, arrived at pickup, loaded, arrived at delivery, delivered.
+      - Location data from telematics devices or phones supports arrival estimates.
+      - The system flags trips running late, unusual long stops or route deviations.
+      - Incidents such as damaged goods, absent or refusing recipients are logged with photos and reasons.
+
+      With milestone data, customer service can answer immediately or let customers check status themselves.
+
+      ## Electronic proof of delivery
+
+      Electronic proof of delivery (ePOD) captures photos, the recipient's signature or confirmation code, delivered quantities and discrepancy notes. Documents exist the moment delivery is complete, so freight reconciliation and invoicing start sooner. Where customers still require paper originals, their return status is tracked in the system too.
+
+      ## Trip costs: margin by trip and by customer
+
+      This is what many transport companies want most and find hardest, because costs come from many sources:
+
+      | Cost group | Examples | How the system records it |
+      |---|---|---|
+      | Variable per trip | Fuel, tolls, handling, driver allowances | Driver submits with receipt photos, finance approves |
+      | Subcontracted | Partner carrier freight | Contract rate card, reconciled per trip |
+      | Fixed vehicle cost | Depreciation, insurance, inspection, base salary | Allocated by operating days or distance |
+      | Maintenance | Tires, unplanned repairs | Linked to vehicle, allocated per period |
+
+      When freight revenue and costs both attach to trips, you can view gross margin by trip, route, customer and vehicle, then adjust pricing or restructure weak routes.
+
+      ## Roles and metrics
+
+      | Role | Uses the system to | Key metrics |
+      |---|---|---|
+      | Dispatcher | Consolidate, assign, handle exceptions | Fleet utilization, late trips |
+      | Driver | Receive jobs, update milestones, ePOD, expenses | Completed stops |
+      | Customer service | Check status, log complaints | Response time |
+      | Finance | Approve costs, reconcile freight, invoice | Time from delivery to invoice |
+      | Leadership | Review margins and fleet performance | Margin by customer and route, empty distance |
+
+      ## Common mistakes
+
+      - **Starting with the map instead of the process:** GPS without milestones and costs delivers limited value.
+      - **An overcomplicated driver app:** drivers need few taps and must work on weak signal.
+      - **Separating sales from operations:** quotes and freight contracts sit in a CRM but are not linked to trips, so reconciliation stays manual.
+      - **Inconsistent master data:** addresses, customer and route codes that do not match distort reports.
+
+      ## A phased rollout that works
+
+      1. **Phase one:** orders, dispatching and the driver app with milestones and ePOD. This creates the data everything else depends on.
+      2. **Phase two:** trip expenses, carrier rate cards and freight reconciliation, so every trip has a margin.
+      3. **Phase three:** customer self-service tracking, links to warehouse and accounting, and management dashboards.
+
+      Each phase should run in daily operations before the next one starts, so drivers and dispatchers build habits step by step.
+
+      If you run several disconnected tools, our guide to [system integration with APIs](/en/insights/system-integration-with-apis) helps plan the connections.
+
+      ## Frequently asked questions
+
+      ### Does a small transport company need a TMS?
+
+      When daily trips exceed what spreadsheets and chat groups can track, or you cannot see margin per customer, it is time. Start with dispatching and ePOD.
+
+      ### Do we need dedicated GPS devices?
+
+      Not necessarily. Many companies combine existing telematics data with status updates from the driver app.
+
+      ### How are subcontracted carriers managed?
+
+      Store each carrier's contract and rate card, assign trips to them like your own trucks, and reconcile freight per completed trip.
+
+      ### Should transport connect to the warehouse?
+
+      Yes. Linking dispatch orders with trips reduces loading wait times and quantity discrepancies.
+
+      ## Next steps
+
+      [CrmLogistics](/en/products/crmlogistics) connects customers, quotes, orders, transport, delivery, fleet and warehouse on one platform, designed for the [logistics industry](/en/industries/logistics). [Book a consultation](/en/consultation?product=crmlogistics) to review your transport process with xFlow AI.
+
+- type: post
+  postKind: knowledge
+  key: blog-production-planning-for-manufacturers
+  category: enterprise-technology
+  date: "2026-12-10"
+  sort: 148
+  cover: /images/blog/production-planning-for-manufacturers.webp
+  coverIcon: Factory
+  vi:
+    slug: lap-ke-hoach-san-xuat
+    title: "Lập kế hoạch sản xuất trên hệ thống: cân bằng nhu cầu, năng lực và vật tư"
+    seoTitle: "Lập kế hoạch sản xuất: nhu cầu, năng lực, vật tư"
+    seoDescription: "Hướng dẫn lập kế hoạch sản xuất trên hệ thống: từ dự báo nhu cầu, kế hoạch tổng thể, hoạch định vật tư đến kiểm tra năng lực và phát lệnh sản xuất."
+    summary: "Kế hoạch sản xuất chỉ khả thi khi nhu cầu, năng lực máy móc, nhân công và vật tư được tính trên cùng một dữ liệu. Bài viết giải thích quy trình, dữ liệu nền và lỗi thường gặp."
+    tags: "Lập kế hoạch sản xuất, MRP, Sản xuất, Quản lý vật tư, ERP"
+    figure:
+      type: cycle
+      title: "Chu trình lập kế hoạch sản xuất trên hệ thống"
+      alt: "Sơ đồ chu trình lập kế hoạch sản xuất: nhu cầu, kế hoạch tổng thể, hoạch định vật tư, kiểm tra năng lực, lệnh sản xuất, phản hồi từ xưởng"
+      caption: "Lập kế hoạch sản xuất là vòng lặp liên tục: dữ liệu thực tế từ xưởng quay lại điều chỉnh kế hoạch cho kỳ tiếp theo."
+      items:
+        - { title: "Nhu cầu", text: "Đơn hàng đã xác nhận cộng dự báo bán hàng theo kỳ" }
+        - { title: "Kế hoạch tổng thể", text: "Sản lượng thành phẩm cần làm theo tuần hoặc theo ngày" }
+        - { title: "Hoạch định vật tư", text: "Tính nhu cầu vật tư ròng từ định mức, tồn kho, hàng đang về" }
+        - { title: "Kiểm tra năng lực", text: "Đối chiếu tải với năng lực máy, dây chuyền và nhân công" }
+        - { title: "Lệnh sản xuất", text: "Phát lệnh, cấp phát vật tư, xếp lịch cho từng công đoạn" }
+        - { title: "Phản hồi từ xưởng", text: "Sản lượng thực tế, phế phẩm, dừng máy để điều chỉnh kế hoạch" }
+    body: |
+      Ở nhiều nhà máy, kế hoạch sản xuất vẫn được lập trên những bảng tính lớn do một hoặc hai người nắm giữ. Kế hoạch có thể đúng vào sáng thứ Hai, nhưng chỉ cần một đơn hàng gấp, một lô vật tư về trễ hoặc một máy dừng đột xuất là toàn bộ phải tính lại thủ công. Lập kế hoạch sản xuất trên hệ thống giúp doanh nghiệp cân bằng ba yếu tố cùng lúc – nhu cầu, năng lực và vật tư – và phản ứng nhanh khi thực tế thay đổi.
+
+      Bài viết giải thích các tầng kế hoạch, dữ liệu nền bắt buộc, cách chọn phương pháp phù hợp với mô hình sản xuất và những lỗi phổ biến khi chuyển từ bảng tính lên hệ thống.
+
+      ![Sơ đồ chu trình lập kế hoạch sản xuất gồm nhu cầu, kế hoạch tổng thể, vật tư, năng lực, lệnh sản xuất và phản hồi](/images/blog/production-planning-for-manufacturers-vi.webp)
+
+      ## Ba câu hỏi mà mọi kế hoạch sản xuất phải trả lời
+
+      - **Làm gì và bao nhiêu?** Xuất phát từ đơn hàng đã xác nhận và dự báo nhu cầu.
+      - **Có làm kịp không?** Phụ thuộc vào năng lực máy, dây chuyền, ca làm việc và nhân công.
+      - **Có đủ vật tư không?** Phụ thuộc vào định mức nguyên vật liệu, tồn kho, hàng đang về và thời gian mua hàng.
+
+      Bảng tính thường trả lời tốt từng câu riêng lẻ, nhưng rất khó trả lời cả ba cùng lúc khi dữ liệu thay đổi liên tục. Đây là chỗ hệ thống phát huy giá trị.
+
+      ## Các tầng kế hoạch: từ tổng thể đến chi tiết
+
+      ### Kế hoạch bán hàng và vận hành
+
+      Ở tầng cao nhất, ban điều hành thống nhất sản lượng theo nhóm sản phẩm trong các tháng tới, cân đối giữa kỳ vọng bán hàng và khả năng của nhà máy. Tầng này quyết định có cần thêm ca, thuê gia công hay tích trữ trước mùa cao điểm.
+
+      ### Kế hoạch sản xuất tổng thể (MPS)
+
+      MPS chuyển nhu cầu thành số lượng thành phẩm cụ thể cần hoàn thành theo tuần hoặc theo ngày. Đây là "lời hứa" của nhà máy với bộ phận bán hàng.
+
+      ### Hoạch định nhu cầu vật tư (MRP)
+
+      Từ MPS, hệ thống "bung" định mức nguyên vật liệu (BOM) để tính nhu cầu từng vật tư, trừ đi tồn kho và hàng đang về, ra nhu cầu ròng. Kết quả là đề xuất mua hàng và đề xuất sản xuất bán thành phẩm, kèm ngày cần có dựa trên thời gian chờ.
+
+      ### Kiểm tra và hoạch định năng lực
+
+      Mỗi sản phẩm đi qua quy trình công nghệ (routing) gồm các công đoạn trên những máy hoặc tổ sản xuất nhất định. Hệ thống cộng dồn tải theo từng nguồn lực và so với năng lực khả dụng để phát hiện điểm nghẽn.
+
+      ### Lập lịch chi tiết
+
+      Ở tầng xưởng, lệnh sản xuất được xếp lịch theo từng máy, từng ca, có tính đến thời gian chuyển đổi khuôn hoặc sản phẩm.
+
+      ## Dữ liệu nền: điều kiện tiên quyết
+
+      Hệ thống lập kế hoạch chỉ chính xác bằng dữ liệu đầu vào. Trước khi triển khai, cần rà soát:
+
+      | Dữ liệu | Nội dung | Rủi ro nếu sai |
+      |---|---|---|
+      | Định mức nguyên vật liệu (BOM) | Thành phần, số lượng, hao hụt định mức, các cấp bán thành phẩm | Thiếu hoặc thừa vật tư hàng loạt |
+      | Quy trình công nghệ (routing) | Công đoạn, máy, thời gian chuẩn, thời gian chuẩn bị | Kế hoạch không khả thi về năng lực |
+      | Năng lực nguồn lực | Lịch làm việc, ca, ngày nghỉ, bảo dưỡng định kỳ | Xếp lịch quá tải |
+      | Tồn kho | Số lượng theo kho, theo lô, hàng đang kiểm định | Mua thừa hoặc dừng chuyền vì thiếu |
+      | Thời gian chờ mua hàng | Theo vật tư và theo nhà cung cấp | Vật tư về trễ so với lệnh sản xuất |
+      | Tham số tồn kho | Tồn an toàn, lô mua tối thiểu, bội số đặt hàng | Đề xuất mua không thực tế |
+
+      Chất lượng dữ liệu danh mục là nền móng; bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc) hướng dẫn cách tổ chức trách nhiệm cho từng loại dữ liệu này.
+
+      ## Chọn phương pháp theo mô hình sản xuất
+
+      | Mô hình | Đặc điểm | Trọng tâm kế hoạch |
+      |---|---|---|
+      | Sản xuất để lưu kho | Sản phẩm chuẩn, bán từ tồn kho | Dự báo nhu cầu, tồn an toàn, sản xuất theo lô |
+      | Sản xuất theo đơn hàng | Sản phẩm chuẩn hoặc tùy chọn, làm khi có đơn | Cam kết ngày giao, vật tư dài ngày được chuẩn bị trước |
+      | Thiết kế theo đơn hàng | Mỗi đơn có thiết kế riêng | Quản lý theo dự án, BOM theo đơn, tiến độ từng hạng mục |
+      | Lắp ráp theo đơn hàng | Bán thành phẩm chuẩn, lắp ráp khi có đơn | Kế hoạch bán thành phẩm theo dự báo, lắp ráp theo đơn |
+
+      Nhiều nhà máy kết hợp nhiều mô hình cho các dòng sản phẩm khác nhau, nên hệ thống cần cho phép cấu hình theo từng nhóm sản phẩm.
+
+      ## Năng lực hữu hạn hay vô hạn?
+
+      MRP truyền thống giả định năng lực vô hạn: tính vật tư và ngày cần mà không kiểm tra máy có rảnh hay không. Cách này đơn giản nhưng dễ tạo ra kế hoạch đẹp trên giấy mà không thực hiện được. Lập lịch theo năng lực hữu hạn xếp lệnh vào đúng khe trống của từng máy, phản ánh thực tế tốt hơn nhưng đòi hỏi dữ liệu routing và năng lực chính xác hơn.
+
+      Một cách tiếp cận thực tế là: dùng MRP để tính vật tư, sau đó kiểm tra tải ở các nguồn lực nút cổ chai và chỉ áp dụng lập lịch hữu hạn cho những nguồn lực đó.
+
+      ## Vòng phản hồi từ xưởng
+
+      Kế hoạch chỉ sống khi có dữ liệu thực tế quay về: sản lượng hoàn thành, phế phẩm, thời gian dừng máy, vật tư tiêu hao thực tế. Ghi nhận ngay tại xưởng – bằng máy tính bảng, mã vạch hoặc kết nối thiết bị – giúp:
+
+      - Cập nhật tồn kho bán thành phẩm và thành phẩm kịp thời.
+      - So sánh tiêu hao thực tế với định mức để phát hiện thất thoát.
+      - Điều chỉnh kế hoạch các ngày tiếp theo khi có trễ tiến độ.
+      - Tính giá thành sản xuất sát thực tế hơn.
+
+      ## Đo lường chất lượng kế hoạch
+
+      Thay vì đánh giá theo cảm nhận, hãy theo dõi một nhóm chỉ số nhỏ lấy trực tiếp từ hệ thống:
+
+      - **Mức tuân thủ kế hoạch:** sản lượng thực tế bám sát kế hoạch đã phát hành đến đâu.
+      - **Giao hàng đúng hẹn:** nhà máy có giữ được cam kết của kế hoạch tổng thể với khách hàng hay không.
+      - **Số lần thiếu vật tư:** bao nhiêu lệnh sản xuất phải chờ vật tư.
+      - **Mức và tuổi tồn kho:** kế hoạch có giảm được cả thiếu hụt lẫn tồn thừa hay không.
+      - **Mức độ chữa cháy:** số lần mua gấp và tăng ca đột xuất.
+
+      Nên rà soát các chỉ số này hằng tháng cùng bán hàng, mua hàng và sản xuất, để mỗi bộ phận thấy chất lượng dữ liệu của mình ảnh hưởng đến bộ phận khác ra sao.
+
+      ## Vai trò trong quy trình lập kế hoạch
+
+      - **Bán hàng:** cung cấp đơn hàng, dự báo và thông tin thay đổi từ khách hàng.
+      - **Kế hoạch sản xuất:** chạy MPS, MRP, cân đối năng lực, phát lệnh.
+      - **Mua hàng:** chuyển đề xuất mua thành đơn mua, theo dõi ngày về.
+      - **Kho:** cấp phát vật tư theo lệnh, cập nhật nhập xuất.
+      - **Quản đốc xưởng:** xếp việc chi tiết, báo cáo sản lượng và sự cố.
+      - **Kỹ thuật, chất lượng:** duy trì BOM, routing và tiêu chuẩn kiểm tra.
+
+      ## Lỗi thường gặp
+
+      - **Triển khai MRP khi BOM chưa chuẩn:** hệ thống sẽ tính sai nhanh hơn bảng tính.
+      - **Bỏ qua thời gian chuẩn bị máy:** lịch trông khả thi nhưng thực tế luôn trễ.
+      - **Thay đổi kế hoạch liên tục:** nên có khung thời gian "đóng băng" gần nhất để xưởng ổn định.
+      - **Không ghi nhận thực tế:** thiếu phản hồi, kế hoạch nhanh chóng xa rời thực tế.
+      - **Tách kế hoạch khỏi tồn kho:** xem thêm bài [quản lý tồn kho bằng ERP](/vi/kien-thuc/quan-ly-ton-kho-bang-erp) để đồng bộ hai phần này.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp vừa có cần MRP không?
+
+      Khi sản phẩm có nhiều cấp bán thành phẩm, nhiều vật tư dùng chung hoặc thời gian mua hàng dài, việc tính tay rất dễ sai. Đó là dấu hiệu nên dùng MRP trên hệ thống.
+
+      ### Nên lập kế hoạch theo tuần hay theo ngày?
+
+      Thường kết hợp: kế hoạch tổng thể theo tuần cho tầm nhìn vài tháng, lịch chi tiết theo ngày hoặc theo ca cho tuần gần nhất.
+
+      ### Hệ thống có tự động tối ưu lịch sản xuất không?
+
+      Hệ thống có thể đề xuất lịch dựa trên quy tắc ưu tiên và năng lực, nhưng người lập kế hoạch vẫn cần xem xét các yếu tố mà dữ liệu chưa phản ánh hết.
+
+      ### Có thể bắt đầu từ đâu?
+
+      Bắt đầu chuẩn hóa BOM, routing và tồn kho, sau đó triển khai MRP cho nhóm sản phẩm chủ lực trước khi mở rộng.
+
+      ## Bước tiếp theo
+
+      Giải pháp [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep) của xFlow AI có thể được thiết kế để kết nối bán hàng, kế hoạch, mua hàng, kho và xưởng theo đặc thù [ngành sản xuất](/vi/nganh-nghe/san-xuat). [Đăng ký tư vấn](/vi/dang-ky-tu-van) để cùng rà soát quy trình lập kế hoạch tại nhà máy của bạn.
+  en:
+    slug: production-planning-for-manufacturers
+    title: "Production planning in software: balancing demand, capacity and materials"
+    seoTitle: "Production Planning: Demand, Capacity and Materials"
+    seoDescription: "A guide to production planning in software for manufacturers: demand, master schedule, material requirements, capacity checks and releasing work orders."
+    summary: "A production plan is only feasible when demand, machine and labor capacity and materials are calculated on the same data. Learn the process, master data and common mistakes."
+    tags: "Production planning, MRP, Manufacturing, Materials management, ERP"
+    figure:
+      type: cycle
+      title: "The production planning cycle in software"
+      alt: "Production planning cycle diagram: demand, master schedule, material requirements, capacity check, work orders and shop floor feedback"
+      caption: "Production planning is a continuous loop: actual data from the shop floor flows back to adjust the plan for the next period."
+      items:
+        - { title: "Demand", text: "Confirmed sales orders plus forecast by period" }
+        - { title: "Master schedule", text: "Finished goods quantities to produce by week or by day" }
+        - { title: "Material planning", text: "Net material needs from BOM, stock and open purchase orders" }
+        - { title: "Capacity check", text: "Compare load with machine, line and labor capacity" }
+        - { title: "Work orders", text: "Release orders, issue materials, schedule each operation" }
+        - { title: "Shop floor feedback", text: "Actual output, scrap and downtime to adjust the plan" }
+    body: |
+      In many factories, the production plan still lives in large spreadsheets owned by one or two people. The plan may be right on Monday morning, but one rush order, one late material delivery or one machine breakdown forces a full manual recalculation. Production planning in software lets manufacturers balance three things at once – demand, capacity and materials – and react quickly when reality changes.
+
+      This guide explains the planning levels, the master data you need, how to match the method to your production model and the common mistakes when moving from spreadsheets to a system.
+
+      ![Production planning cycle diagram covering demand, master schedule, materials, capacity, work orders and feedback](/images/blog/production-planning-for-manufacturers-en.webp)
+
+      ## Three questions every production plan must answer
+
+      - **What and how much?** Driven by confirmed orders and demand forecasts.
+      - **Can we make it in time?** Driven by machine, line, shift and labor capacity.
+      - **Do we have the materials?** Driven by bills of materials, stock, open purchase orders and lead times.
+
+      Spreadsheets handle each question separately, but struggle to answer all three together while data keeps changing. That is where a system earns its place.
+
+      ## Planning levels: from aggregate to detailed
+
+      - **Sales and operations planning:** leadership agrees volumes by product family for the coming months, balancing sales ambitions with plant capability, and decides on extra shifts, outsourcing or pre-season build-up.
+      - **Master production schedule (MPS):** converts demand into specific finished goods quantities by week or day. It is the plant's promise to sales.
+      - **Material requirements planning (MRP):** explodes the bill of materials (BOM), nets off stock and incoming supply, and proposes purchase and sub-assembly orders with need dates based on lead times.
+      - **Capacity planning:** each product follows a routing of operations on specific machines or work centers; the system sums load per resource against available capacity to expose bottlenecks.
+      - **Detailed scheduling:** on the shop floor, work orders are sequenced per machine and shift, including changeover times.
+
+      ## Master data: the prerequisite
+
+      A planning system is only as accurate as its inputs. Review these before go-live:
+
+      | Data | Content | Risk if wrong |
+      |---|---|---|
+      | Bill of materials | Components, quantities, standard scrap, sub-assembly levels | Widespread shortages or surplus |
+      | Routing | Operations, machines, standard and setup times | Plans that capacity cannot deliver |
+      | Resource capacity | Calendars, shifts, holidays, planned maintenance | Overloaded schedules |
+      | Inventory | Quantities by warehouse and lot, items in inspection | Over-buying or line stoppages |
+      | Purchasing lead times | By item and supplier | Materials arriving after the work order |
+      | Stock parameters | Safety stock, minimum lot, order multiples | Unrealistic purchase proposals |
+
+      Master data quality is the foundation; our guide to [master data governance](/en/insights/master-data-governance) explains how to assign ownership for each data type.
+
+      ## Matching the method to your production model
+
+      | Model | Characteristics | Planning focus |
+      |---|---|---|
+      | Make to stock | Standard products sold from stock | Forecasting, safety stock, batch production |
+      | Make to order | Standard or configurable, built on order | Delivery date promises, long-lead items prepared early |
+      | Engineer to order | Each order has its own design | Project-based control, order-specific BOM |
+      | Assemble to order | Standard sub-assemblies, final assembly on order | Forecast sub-assemblies, assemble against orders |
+
+      Many plants mix models across product lines, so the system should be configurable by product group.
+
+      ## Finite or infinite capacity?
+
+      Classic MRP assumes infinite capacity: it calculates materials and dates without checking whether machines are free. It is simple but can produce plans that look good on paper and fail in practice. Finite capacity scheduling places orders into actual free slots on each machine, which is more realistic but needs more accurate routing and capacity data.
+
+      A practical approach: use MRP for materials, check load on bottleneck resources, and apply finite scheduling only to those bottlenecks.
+
+      ## The shop floor feedback loop
+
+      A plan stays alive only when actual data flows back: completed output, scrap, downtime and actual material consumption. Capturing it on the floor with tablets, barcodes or machine connections helps you:
+
+      - Update work-in-progress and finished goods stock promptly.
+      - Compare actual consumption with standards to spot losses.
+      - Re-plan the following days when work falls behind.
+      - Calculate production cost closer to reality.
+
+      ## How to tell whether planning is improving
+
+      Track a small set of indicators from the system rather than relying on impressions:
+
+      - **Schedule adherence:** how closely actual output follows the released plan.
+      - **On-time delivery to customers:** whether the plant keeps the promises the master schedule made.
+      - **Material shortages:** how often work orders wait for components.
+      - **Inventory level and age:** whether planning reduces both shortages and excess stock.
+      - **Expediting effort:** how many rush purchases and overtime shifts are needed.
+
+      Review these monthly with sales, purchasing and production together, so each team sees how its data quality affects the others.
+
+      ## Roles in the planning process
+
+      - **Sales:** orders, forecasts and customer changes.
+      - **Production planning:** runs MPS and MRP, balances capacity, releases orders.
+      - **Purchasing:** converts proposals into purchase orders and tracks arrivals.
+      - **Warehouse:** issues materials against orders and records movements.
+      - **Shop floor supervisors:** detailed sequencing, output and incident reporting.
+      - **Engineering and quality:** maintain BOMs, routings and inspection standards.
+
+      ## Common mistakes
+
+      - **Running MRP on inaccurate BOMs:** the system just gets things wrong faster than a spreadsheet.
+      - **Ignoring setup times:** schedules look feasible but always run late.
+      - **Constant replanning:** keep a frozen window for the nearest days so the floor can work steadily.
+      - **No actuals captured:** without feedback, the plan drifts from reality.
+      - **Planning separate from inventory:** see [inventory management with ERP](/en/insights/inventory-management-with-erp) to keep them in sync.
+
+      ## Frequently asked questions
+
+      ### Does a mid-sized manufacturer need MRP?
+
+      When products have multiple sub-assembly levels, shared components or long purchasing lead times, manual calculation becomes error-prone. That is a strong signal.
+
+      ### Should we plan by week or by day?
+
+      Usually both: a weekly master schedule for a horizon of several months, and daily or shift-level schedules for the nearest week.
+
+      ### Will the system optimize the schedule automatically?
+
+      It can propose schedules based on priority rules and capacity, but planners still need to weigh factors the data does not fully capture.
+
+      ### Where should we start?
+
+      Clean up BOMs, routings and inventory first, then roll out MRP for your main product family before expanding.
+
+      ## Next steps
+
+      xFlow AI's [enterprise ERP](/en/solutions/enterprise-erp) solution can be designed to connect sales, planning, purchasing, warehouse and shop floor for the [manufacturing industry](/en/industries/manufacturing). [Book a consultation](/en/consultation) to review the planning process in your plant.
+
+- type: post
+  postKind: knowledge
+  key: blog-distribution-management-system
+  category: enterprise-technology
+  date: "2026-12-14"
+  sort: 149
+  cover: /images/blog/distribution-management-system.webp
+  coverIcon: Store
+  vi:
+    slug: quan-ly-kenh-phan-phoi-dms
+    title: "Quản lý kênh phân phối (DMS) cho doanh nghiệp bán lẻ – phân phối: hướng dẫn toàn diện"
+    seoTitle: "Quản lý kênh phân phối DMS cho doanh nghiệp phân phối"
+    seoDescription: "Tìm hiểu hệ thống quản lý kênh phân phối DMS: quản lý nhà phân phối, đội bán hàng, điểm bán, khuyến mãi và dữ liệu bán ra để ra quyết định nhanh hơn."
+    summary: "DMS giúp doanh nghiệp nhìn xuyên suốt từ nhà phân phối đến từng điểm bán: tồn kho, đơn hàng, tuyến bán hàng, khuyến mãi và hiệu quả kênh. Bài viết hướng dẫn cách triển khai thực tế."
+    tags: "DMS, Quản lý kênh phân phối, Bán lẻ, Nhà phân phối, Quản lý bán hàng"
+    figure:
+      type: compare
+      title: "Quản lý kênh phân phối: thủ công và có hệ thống DMS"
+      alt: "Sơ đồ so sánh quản lý kênh phân phối thủ công với quản lý bằng hệ thống DMS về dữ liệu bán ra, tồn kho nhà phân phối, khuyến mãi và đội bán hàng"
+      caption: "DMS biến kênh phân phối từ vùng mờ thành nguồn dữ liệu: biết hàng đang nằm ở đâu, bán ra thế nào và chương trình nào hiệu quả."
+      left:
+        title: "Quản lý thủ công"
+        points:
+          - "Chỉ biết doanh số bán vào nhà phân phối"
+          - "Tồn kho nhà phân phối báo cáo chậm, khó kiểm chứng"
+          - "Khuyến mãi đối soát bằng file, dễ tranh chấp"
+          - "Viếng thăm điểm bán khó kiểm tra thực tế"
+      right:
+        title: "Có hệ thống DMS"
+        points:
+          - "Thấy doanh số bán ra đến từng điểm bán"
+          - "Tồn kho nhà phân phối cập nhật theo giao dịch"
+          - "Khuyến mãi áp dụng và đối soát theo quy tắc"
+          - "Tuyến, check-in, đơn hàng ghi nhận tại điểm bán"
+    body: |
+      Với doanh nghiệp sản xuất và phân phối hàng tiêu dùng, vật liệu, dược phẩm hay thiết bị, phần lớn hàng hóa đến tay người mua thông qua nhiều tầng trung gian: nhà phân phối, đại lý, cửa hàng bán lẻ. Doanh nghiệp biết mình đã bán bao nhiêu cho nhà phân phối, nhưng thường không biết hàng đã bán ra thị trường đến đâu, còn tồn bao nhiêu và điểm bán nào đang bị bỏ sót. Hệ thống quản lý kênh phân phối (DMS – Distribution Management System) được xây dựng để lấp khoảng trống dữ liệu đó.
+
+      Bài viết giải thích DMS gồm những phân hệ nào, ai sử dụng, dữ liệu nào cần chuẩn hóa và cách triển khai để nhà phân phối thực sự dùng hệ thống.
+
+      ![Sơ đồ so sánh quản lý kênh phân phối thủ công và quản lý bằng hệ thống DMS](/images/blog/distribution-management-system-vi.webp)
+
+      ## DMS là gì và khác gì CRM, ERP
+
+      DMS tập trung vào hoạt động **bên ngoài doanh nghiệp**, tại nhà phân phối và điểm bán. ERP quản lý vận hành **bên trong** như mua hàng, kho, sản xuất, kế toán. CRM tập trung vào quan hệ và cơ hội bán hàng với từng khách hàng, phổ biến trong mô hình B2B dự án.
+
+      Ba khái niệm quan trọng để hiểu giá trị của DMS:
+
+      - **Bán vào (sell-in):** hàng doanh nghiệp bán cho nhà phân phối – thường đã có trong ERP.
+      - **Bán ra (sell-out):** hàng nhà phân phối bán cho điểm bán hoặc người tiêu dùng.
+      - **Tồn kênh:** lượng hàng đang nằm ở nhà phân phối và điểm bán.
+
+      Nếu chỉ nhìn bán vào, doanh nghiệp có thể thấy doanh số tăng trong khi hàng thực chất đang dồn ứ ở kênh – một rủi ro lớn khi lập kế hoạch sản xuất và khuyến mãi.
+
+      ## Các phân hệ chính của một hệ thống DMS
+
+      | Phân hệ | Chức năng chính | Người dùng |
+      |---|---|---|
+      | Quản lý nhà phân phối | Đơn đặt hàng, tồn kho, công nợ, bán ra của nhà phân phối | Nhà phân phối, giám sát kênh |
+      | Quản lý điểm bán | Hồ sơ, phân loại, vị trí, lịch sử mua hàng của từng điểm bán | Đội bán hàng, marketing |
+      | Đội bán hàng (SFA) | Tuyến viếng thăm, check-in, lấy đơn, chụp ảnh trưng bày | Nhân viên bán hàng, giám sát |
+      | Khuyến mãi và chương trình | Thiết lập, áp dụng tự động, đối soát, thanh toán hỗ trợ | Trade marketing, kế toán |
+      | Báo cáo và phân tích | Bán ra, độ phủ, tồn kênh, hiệu quả chương trình | Ban điều hành, quản lý vùng |
+      | Tích hợp ERP | Đồng bộ danh mục, giá, đơn bán vào, công nợ | IT, kế toán |
+
+      ## Quản lý đội bán hàng tại điểm bán
+
+      Đây thường là phần được nhìn thấy nhiều nhất. Một ngày làm việc của nhân viên bán hàng trên DMS gồm:
+
+      1. Mở ứng dụng, xem tuyến viếng thăm được phân công trong ngày.
+      2. Đến điểm bán, check-in bằng vị trí để xác nhận có mặt.
+      3. Kiểm tra tồn kho tại điểm bán, chụp ảnh trưng bày theo tiêu chuẩn.
+      4. Lấy đơn hàng với giá và khuyến mãi được áp dụng tự động.
+      5. Đơn được chuyển về nhà phân phối phụ trách để giao hàng.
+      6. Cuối ngày, giám sát xem báo cáo viếng thăm, đơn hàng và điểm bán bị bỏ sót.
+
+      Dữ liệu này giúp quản lý vùng đánh giá độ phủ thực tế, năng suất tuyến và đưa ra quyết định dựa trên thông tin thay vì báo cáo miệng.
+
+      ## Quản lý khuyến mãi và chương trình bán hàng
+
+      Khuyến mãi kênh là khoản chi lớn và cũng là nguồn tranh chấp phổ biến giữa doanh nghiệp và nhà phân phối. DMS giúp:
+
+      - Thiết lập chương trình với điều kiện rõ ràng: đối tượng, sản phẩm, thời gian, ngưỡng áp dụng.
+      - Áp dụng tự động trên đơn hàng, tránh sai sót và áp dụng sai đối tượng.
+      - Ghi nhận bằng chứng cho chương trình trưng bày bằng ảnh có thời gian và vị trí.
+      - Đối soát khoản hỗ trợ với nhà phân phối dựa trên giao dịch thực tế.
+      - Đánh giá hiệu quả bằng cách so sánh bán ra trong và ngoài thời gian chương trình.
+
+      ## Dữ liệu danh mục: nền móng của DMS
+
+      DMS chỉ hữu ích khi danh mục được chuẩn hóa và dùng chung giữa doanh nghiệp và nhà phân phối:
+
+      - **Sản phẩm:** mã, quy cách, đơn vị tính và quy đổi (thùng, lốc, chai).
+      - **Điểm bán:** mã duy nhất, địa chỉ, phân loại kênh, tuyến phụ trách – tránh một cửa hàng có nhiều mã ở nhiều nhà phân phối.
+      - **Địa bàn:** vùng, khu vực, tuyến, phân công nhân viên và nhà phân phối.
+      - **Bảng giá và chính sách:** theo kênh, theo vùng, theo thời gian.
+
+      Bài [quản trị dữ liệu danh mục](/vi/kien-thuc/quan-tri-du-lieu-danh-muc) hướng dẫn cách phân quyền tạo và duyệt danh mục để tránh trùng lặp.
+
+      ## Kết nối DMS với ERP và kế hoạch
+
+      DMS phát huy giá trị lớn nhất khi dữ liệu chảy vào các hệ thống còn lại thay vì nằm riêng trong một công cụ:
+
+      - **Danh mục và bảng giá** được quản lý một lần trên ERP rồi đồng bộ xuống DMS, để nhân viên bán hàng và nhà phân phối luôn dùng giá hiện hành.
+      - **Đơn đặt hàng của nhà phân phối** tạo trên DMS trở thành đơn bán vào trên ERP, hạn mức công nợ được kiểm tra tự động.
+      - **Bán ra và tồn kênh** là đầu vào cho dự báo nhu cầu và [lập kế hoạch sản xuất](/vi/kien-thuc/lap-ke-hoach-san-xuat), giúp nhà máy phản ứng theo sức mua thực của thị trường thay vì theo những đợt đặt hàng dồn dập.
+      - **Khoản hỗ trợ khuyến mãi** được duyệt trên DMS chuyển sang kế toán để trích trước và thanh toán.
+
+      Trước khi xây dựng, cần xác định với từng loại dữ liệu hệ thống nào là nguồn gốc và tần suất đồng bộ ra sao.
+
+      ## Triển khai DMS: thuyết phục nhà phân phối là chìa khóa
+
+      Khác với phần mềm nội bộ, DMS cần sự tham gia của các doanh nghiệp độc lập. Một số nguyên tắc thực tế:
+
+      - **Cho nhà phân phối lợi ích rõ ràng:** hệ thống phải giúp họ quản lý kho, công nợ, đội giao hàng tốt hơn, không chỉ là công cụ báo cáo cho hãng.
+      - **Thí điểm với nhóm nhà phân phối sẵn sàng:** chứng minh hiệu quả rồi mới mở rộng.
+      - **Hỗ trợ chuyển đổi dữ liệu ban đầu:** tồn kho, điểm bán, công nợ cần được nhập chuẩn.
+      - **Gắn chính sách với việc sử dụng hệ thống:** ví dụ, khoản hỗ trợ khuyến mãi được đối soát dựa trên dữ liệu trên DMS.
+      - **Ứng dụng đơn giản cho đội bán hàng:** ít thao tác, dùng được khi sóng yếu, đồng bộ khi có mạng.
+      - **Đào tạo và giám sát định kỳ:** người dùng kênh thay đổi thường xuyên, cần quy trình đào tạo lặp lại.
+
+      Kinh nghiệm thay đổi thói quen của đội bán hàng được phân tích kỹ hơn trong bài [để đội sales sử dụng CRM](/vi/kien-thuc/de-doi-sales-su-dung-crm) – nhiều nguyên tắc áp dụng tương tự cho DMS.
+
+      ## Những chỉ số nên theo dõi
+
+      - **Độ phủ:** số điểm bán có mua hàng so với tổng điểm bán trong địa bàn.
+      - **Bán ra theo sản phẩm, vùng, kênh:** phát hiện sản phẩm chậm luân chuyển.
+      - **Số ngày tồn kênh:** cảnh báo dồn hàng ở nhà phân phối.
+      - **Năng suất tuyến:** số điểm viếng thăm, số đơn, giá trị đơn bình quân.
+      - **Hiệu quả khuyến mãi:** bán ra tăng thêm so với chi phí chương trình.
+
+      ## Câu hỏi thường gặp
+
+      ### Doanh nghiệp quy mô vừa có cần DMS không?
+
+      Khi có nhiều nhà phân phối, đội bán hàng thị trường và chi phí khuyến mãi đáng kể, nhu cầu nhìn thấy dữ liệu bán ra sẽ trở nên cấp thiết. Có thể bắt đầu với phân hệ đội bán hàng và đơn hàng.
+
+      ### DMS có thay thế phần mềm kế toán của nhà phân phối không?
+
+      Không nhất thiết. DMS tập trung vào bán hàng, tồn kho và đơn hàng; dữ liệu có thể được kết nối với phần mềm kế toán mà nhà phân phối đang dùng.
+
+      ### Nên mua DMS có sẵn hay làm riêng?
+
+      Phụ thuộc vào mức độ đặc thù của chính sách kênh và nhu cầu tích hợp. Bài [phần mềm đóng gói hay hệ thống thiết kế riêng](/vi/kien-thuc/phan-mem-dong-goi-hay-he-thong-thiet-ke-rieng) đưa ra các câu hỏi giúp quyết định.
+
+      ### Dữ liệu nhà phân phối có được bảo mật không?
+
+      Cần phân quyền rõ: mỗi nhà phân phối chỉ thấy dữ liệu của mình, doanh nghiệp thấy dữ liệu tổng hợp theo thỏa thuận hợp tác.
+
+      ## Bước tiếp theo
+
+      xFlow AI có thể thiết kế hệ thống quản lý kênh phân phối kết nối với [ERP doanh nghiệp](/vi/giai-phap/erp-doanh-nghiep), phù hợp với đặc thù [ngành bán lẻ – phân phối](/vi/nganh-nghe/ban-le-phan-phoi). [Đăng ký tư vấn](/vi/dang-ky-tu-van) để trao đổi về mô hình kênh của doanh nghiệp bạn.
+  en:
+    slug: distribution-management-system
+    title: "Distribution management systems (DMS) for retail and distribution companies"
+    seoTitle: "Distribution Management System (DMS) Guide"
+    seoDescription: "Learn how a distribution management system (DMS) connects distributors, field sales, outlets, promotions and sell-out data so you can manage your channel."
+    summary: "A DMS gives brands visibility from distributors down to each outlet: stock, orders, sales routes, promotions and channel performance. This guide explains how to roll one out in practice."
+    tags: "DMS, Distribution management, Retail, Distributors, Field sales"
+    figure:
+      type: compare
+      title: "Channel management: manual versus a DMS"
+      alt: "Comparison diagram of manual channel management versus a distribution management system covering sell-out data, distributor stock, promotions and field sales"
+      caption: "A DMS turns the channel from a blind spot into a data source: where stock sits, how it sells out and which programs work."
+      left:
+        title: "Manual management"
+        points:
+          - "Only sell-in to distributors is visible"
+          - "Distributor stock reported late and hard to verify"
+          - "Promotions reconciled in spreadsheets, often disputed"
+          - "Outlet visits are hard to verify"
+      right:
+        title: "With a DMS"
+        points:
+          - "Sell-out visible down to each outlet"
+          - "Distributor stock updated by transaction"
+          - "Promotions applied and settled by rules"
+          - "Routes, check-ins and orders captured at outlets"
+    body: |
+      For companies that make or distribute consumer goods, building materials, pharmaceuticals or equipment, most products reach buyers through several layers of intermediaries: distributors, dealers and retail outlets. The company knows how much it sold to distributors, but often not how much has sold through to the market, how much stock is left in the channel or which outlets are being missed. A distribution management system (DMS) exists to close that data gap.
+
+      This guide explains the modules of a DMS, who uses them, which data must be standardized and how to roll it out so distributors actually use it.
+
+      ![Comparison diagram of manual channel management versus a distribution management system](/images/blog/distribution-management-system-en.webp)
+
+      ## What a DMS is and how it differs from CRM and ERP
+
+      A DMS focuses on activity **outside** the company, at distributors and outlets. ERP manages **internal** operations such as purchasing, warehousing, production and accounting. CRM focuses on relationships and opportunities with individual customers, common in project-based B2B sales.
+
+      Three concepts explain the value of a DMS:
+
+      - **Sell-in:** what the company sells to distributors, usually already in the ERP.
+      - **Sell-out:** what distributors sell to outlets or consumers.
+      - **Channel inventory:** stock sitting at distributors and outlets.
+
+      Looking only at sell-in, revenue may appear to grow while goods are piling up in the channel – a serious risk for production planning and promotions.
+
+      ## Core modules of a DMS
+
+      | Module | Main functions | Users |
+      |---|---|---|
+      | Distributor management | Orders, stock, receivables and sell-out at distributors | Distributors, channel supervisors |
+      | Outlet management | Profile, classification, location and purchase history per outlet | Field sales, marketing |
+      | Sales force automation | Visit routes, check-in, order taking, display photos | Sales reps, supervisors |
+      | Promotions and programs | Setup, automatic application, settlement, claims | Trade marketing, finance |
+      | Reporting and analytics | Sell-out, coverage, channel stock, program results | Leadership, regional managers |
+      | ERP integration | Sync of master data, prices, sell-in orders, receivables | IT, finance |
+
+      ## Managing field sales at the outlet
+
+      This is the most visible part. A sales rep's day in a DMS looks like this:
+
+      1. Open the app and see the assigned route for the day.
+      2. Arrive at the outlet and check in by location.
+      3. Check outlet stock and photograph displays against standards.
+      4. Take orders with prices and promotions applied automatically.
+      5. The order goes to the responsible distributor for delivery.
+      6. At day end, supervisors review visits, orders and missed outlets.
+
+      This data lets regional managers assess real coverage and route productivity, and decide based on facts rather than verbal reports.
+
+      ## Managing promotions and trade programs
+
+      Channel promotions are a major expense and a frequent source of disputes between brands and distributors. A DMS helps you:
+
+      - Define programs with clear conditions: eligible outlets, products, period and thresholds.
+      - Apply them automatically on orders, avoiding errors and misuse.
+      - Capture time- and location-stamped photo evidence for display programs.
+      - Settle distributor claims based on actual transactions.
+      - Measure impact by comparing sell-out during and outside the program period.
+
+      ## Master data: the foundation of a DMS
+
+      A DMS only works when master data is standardized and shared between the company and its distributors:
+
+      - **Products:** codes, pack sizes, units and conversions (case, pack, bottle).
+      - **Outlets:** a unique code, address, channel type and route, so one shop does not carry different codes at different distributors.
+      - **Territories:** regions, areas, routes and assignment of reps and distributors.
+      - **Price lists and policies:** by channel, region and period.
+
+      Our guide to [master data governance](/en/insights/master-data-governance) explains how to assign creation and approval rights to avoid duplicates.
+
+      ## Connecting the DMS with ERP and planning
+
+      A DMS delivers the most when its data flows into the rest of the business rather than sitting in a separate tool:
+
+      - **Master data and prices** are maintained once in the ERP and pushed to the DMS, so reps and distributors always quote current prices.
+      - **Distributor purchase orders** created in the DMS become sell-in sales orders in the ERP, with credit limits checked automatically.
+      - **Sell-out and channel stock** feed demand forecasting and [production planning](/en/insights/production-planning-for-manufacturers), so the plant responds to real market pull instead of order spikes.
+      - **Promotion claims** approved in the DMS flow to accounting as accruals and settlements.
+
+      Define for each data type which system is the source of truth and how often it synchronizes, before the build starts.
+
+      ## Rolling out a DMS: winning distributors over is the key
+
+      Unlike internal software, a DMS depends on independent businesses. Practical principles:
+
+      - **Give distributors clear benefits:** the system must help them manage stock, receivables and delivery better, not just report to the brand.
+      - **Pilot with willing distributors:** prove the value, then expand.
+      - **Support initial data migration:** stock, outlets and receivables must be loaded cleanly.
+      - **Link policy to system use:** for example, promotion claims are settled on DMS data.
+      - **Keep the sales app simple:** few taps, offline capable, syncing when back online.
+      - **Train regularly:** channel staff change often, so onboarding must be repeatable.
+
+      Lessons on changing sales team habits in [getting sales teams to adopt CRM](/en/insights/crm-adoption-by-sales-teams) apply equally to a DMS.
+
+      ## Metrics worth tracking
+
+      - **Numeric coverage:** outlets buying versus total outlets in the territory.
+      - **Sell-out by product, region and channel:** to spot slow movers.
+      - **Days of channel stock:** an early warning of overstocking at distributors.
+      - **Route productivity:** visits, orders and average order value.
+      - **Promotion effectiveness:** incremental sell-out versus program cost.
+
+      ## Frequently asked questions
+
+      ### Does a mid-sized company need a DMS?
+
+      Once you have several distributors, a field sales team and meaningful promotion spend, sell-out visibility becomes urgent. You can start with field sales and order management.
+
+      ### Does a DMS replace distributors' accounting software?
+
+      Not necessarily. A DMS focuses on sales, stock and orders; its data can be connected to the accounting software distributors already use.
+
+      ### Should we buy an off-the-shelf DMS or build one?
+
+      It depends on how distinctive your channel policies and integration needs are. [Packaged software or a custom-built system](/en/insights/packaged-software-or-custom-system) offers questions to guide the decision.
+
+      ### Is distributor data kept confidential?
+
+      Permissions must be clear: each distributor sees only its own data, while the brand sees aggregated data as agreed in the partnership.
+
+      ## Next steps
+
+      xFlow AI can design a distribution management system connected to your [enterprise ERP](/en/solutions/enterprise-erp), tailored to the [retail and distribution industry](/en/industries/retail-distribution). [Book a consultation](/en/consultation) to discuss your channel model.

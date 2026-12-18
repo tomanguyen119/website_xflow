@@ -2,6 +2,8 @@
   postKind: knowledge
   category: erp
   date: "2026-12-10"
+  cover: /images/blog/packaged-software-or-custom-system.webp
+  coverIcon: Puzzle
   sort: 1
   vi:
     slug: phan-mem-dong-goi-hay-he-thong-thiet-ke-rieng
@@ -70,6 +72,8 @@
   postKind: knowledge
   category: construction-technology
   date: "2026-12-03"
+  cover: /images/blog/construction-cost-control-with-industry-erp.webp
+  coverIcon: HardHat
   sort: 2
   vi:
     slug: kiem-soat-chi-phi-cong-trinh-bang-erp-xay-dung
@@ -134,6 +138,8 @@
   postKind: knowledge
   category: ai-automation
   date: "2026-11-26"
+  cover: /images/blog/enterprise-ai-agents-where-to-start.webp
+  coverIcon: Bot
   sort: 3
   vi:
     slug: ai-agent-trong-doanh-nghiep-bat-dau-tu-dau
@@ -198,6 +204,8 @@
   postKind: knowledge
   category: digital-transformation
   date: "2026-11-18"
+  cover: /images/blog/digital-transformation-roadmap-for-enterprises.webp
+  coverIcon: Route
   sort: 4
   vi:
     slug: lo-trinh-chuyen-doi-so-cho-doanh-nghiep-vua-va-lon
@@ -262,6 +270,8 @@
   postKind: knowledge
   category: hrm
   date: "2026-11-10"
+  cover: /images/blog/kpi-and-okr-in-hr-management-software.webp
+  coverIcon: Target
   sort: 5
   vi:
     slug: kpi-va-okr-trong-phan-mem-quan-tri-nhan-su
@@ -324,6 +334,8 @@
   postKind: news
   category: enterprise-technology
   date: "2026-12-18"
+  cover: /images/blog/xflow-ai-launches-official-website.webp
+  coverIcon: Sparkles
   sort: 1
   vi:
     slug: xflow-ai-ra-mat-website-chinh-thuc
