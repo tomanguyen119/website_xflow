@@ -68,6 +68,26 @@
           Từ những bài toán thực tế đó, xFlow AI được định hướng trở thành đơn vị kết hợp sản phẩm chuẩn hóa với năng lực thiết kế hệ thống riêng, đưa AI vào đúng vị trí trong quy trình vận hành của doanh nghiệp.
         visual: construction
         variant: left
+      - type: steps
+        variant: timeline
+        eyebrow: "HÀNH TRÌNH PHÁT TRIỂN"
+        title: "Các cột mốc của HrOnline"
+        subtitle: "HrOnline – nền tảng quản lý nhân sự toàn diện của xFlow AI – được phát triển liên tục từ năm 2016."
+        items:
+          - { subtitle: "2016", icon: flag, title: "Khởi đầu", description: "HrOnline ra đời từ quá trình nghiên cứu chuyên sâu các quy trình nghiệp vụ nhân sự đặc thù, khi chuyển đổi số tại Việt Nam còn là khái niệm mới." }
+          - { subtitle: "2018", icon: smartphone, title: "Nâng cấp và phát triển", description: "Ra mắt phiên bản ứng dụng di động HrOnline, đưa các nghiệp vụ nhân sự lên điện thoại của nhân viên và quản lý." }
+          - { subtitle: "2020", icon: award, title: "Thăng tiến", description: "HrOnline nhận giải thưởng \"Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng\"." }
+          - { subtitle: "2021", icon: trophy, title: "Bùng nổ", description: "HrOnline nhận giải thưởng \"Thương hiệu hàng đầu Việt Nam 2021\" (Vietnam Top Brand 2021)." }
+          - { subtitle: "2022", icon: medal, title: "Bứt phá", description: "HrOnline nhận giải thưởng Sao Khuê 2022 do Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA) tổ chức." }
+      - type: features
+        variant: cards
+        eyebrow: "GIẢI THƯỞNG"
+        title: "Giải thưởng và ghi nhận"
+        subtitle: "Các giải thưởng dành cho nền tảng quản lý nhân sự HrOnline."
+        items:
+          - { icon: medal, title: "Sao Khuê 2022", subtitle: "2022", description: "Giải thưởng Sao Khuê 2022 do Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA) tổ chức tại Hà Nội, trao cho sản phẩm Nền tảng quản lý nhân sự HrOnline." }
+          - { icon: trophy, title: "Thương hiệu hàng đầu Việt Nam 2021", subtitle: "2021", description: "Giải thưởng tại chương trình \"Thương hiệu hàng đầu Việt Nam – Vietnam Top Brand 2021\" do Asia Business Center tổ chức." }
+          - { icon: award, title: "Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng", subtitle: "2020", description: "Do Viện Khảo sát đánh giá, Liên hiệp Khoa học Phát triển Doanh nghiệp Việt Nam và Công ty Cổ phần Tư vấn và Đất Việt Media tổ chức trao tặng." }
       - type: features
         eyebrow: "DEVELOPMENT PHILOSOPHY"
         title: "Triết lý phát triển"
@@ -150,6 +170,26 @@
           Building on those real-world challenges, xFlow AI is positioned to combine standardized products with custom system design, placing AI exactly where it belongs in an organization's operations.
         visual: construction
         variant: left
+      - type: steps
+        variant: timeline
+        eyebrow: "OUR JOURNEY"
+        title: "HrOnline milestones"
+        subtitle: "HrOnline – xFlow AI's comprehensive HR management platform – has been in continuous development since 2016."
+        items:
+          - { subtitle: "2016", icon: flag, title: "The beginning", description: "HrOnline was born from in-depth research into specialized HR processes, at a time when digital transformation was still a new idea in Vietnam." }
+          - { subtitle: "2018", icon: smartphone, title: "Upgrade and growth", description: "Launch of the HrOnline mobile app, bringing HR tasks to the phones of employees and managers." }
+          - { subtitle: "2020", icon: award, title: "Recognition", description: "HrOnline received the \"Top 10 Reputable Brands – Quality Products – Trusted Services\" award." }
+          - { subtitle: "2021", icon: trophy, title: "Expansion", description: "HrOnline received the \"Vietnam Top Brand 2021\" award." }
+          - { subtitle: "2022", icon: medal, title: "Breakthrough", description: "HrOnline received the Sao Khue 2022 award, organized by the Vietnam Software and IT Services Association (VINASA)." }
+      - type: features
+        variant: cards
+        eyebrow: "AWARDS"
+        title: "Awards and recognition"
+        subtitle: "Awards received by the HrOnline HR management platform."
+        items:
+          - { icon: medal, title: "Sao Khue 2022", subtitle: "2022", description: "The Sao Khue 2022 award, organized by the Vietnam Software and IT Services Association (VINASA) in Hanoi, for the HrOnline HR management platform." }
+          - { icon: trophy, title: "Vietnam Top Brand 2021", subtitle: "2021", description: "Awarded at the \"Vietnam Top Brand 2021\" program organized by Asia Business Center." }
+          - { icon: award, title: "Top 10 Reputable Brands – Quality Products – Trusted Services", subtitle: "2020", description: "Presented by the Survey and Evaluation Institute, the Vietnam Union of Science for Enterprise Development and Dat Viet Media Consulting JSC." }
       - type: features
         eyebrow: "DEVELOPMENT PHILOSOPHY"
         title: "How we build"

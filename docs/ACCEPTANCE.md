@@ -22,7 +22,7 @@ Lệnh tái kiểm chứng ghi ở cột cuối.
 | 11 | Sitemap / robots | Đạt | `/sitemap.xml` có xhtml:alternate và loại trừ dự án demo. `/robots.txt` chặn `/admin` và `/api/`. Staging có noindex. |
 | 12 | Ảnh tối ưu | Đạt | Upload được chuyển sang WebP kèm nhiều kích thước. Ảnh lazy-load. Asset có hash, cache 1 năm. Bật nén Brotli/gzip. |
 | 13 | Không có link chết | Đạt | Crawl toàn site (144 URL) và kiểm tra 404 cho URL lạ. |
-| 14 | Không dữ liệu giả | Đạt | Thông tin liên hệ, công ty và MXH để trống, chờ nhập trong CMS. Không có khách hàng, đối tác, giải thưởng hay số liệu tự tạo: KPI trong hình minh họa hiển thị "—" và hình được gắn nhãn "Giao diện minh họa". Dự án mẫu gắn cờ Demo và không public. 24 case study HrOnline chỉ dùng dữ kiện từ bài gốc đã công bố trên hronline.vn và có ghi nguồn (`check_customers.py`). |
+| 14 | Không dữ liệu giả | Đạt | Thông tin liên hệ, công ty và MXH để trống, chờ nhập trong CMS. Không có khách hàng, đối tác, giải thưởng hay số liệu tự tạo. Cột mốc và giải thưởng trên trang Giới thiệu lấy từ hronline.vn/gioi-thieu theo yêu cầu của chủ doanh nghiệp; các con số quảng cáo trong nguồn không được đưa vào. KPI trong hình minh họa hiển thị "—" và hình được gắn nhãn "Giao diện minh họa". Dự án mẫu gắn cờ Demo và không public. 24 case study HrOnline chỉ dùng dữ kiện từ bài gốc đã công bố trên hronline.vn và có ghi nguồn (`check_customers.py`). |
 | 15 | Build production | Đạt | `npm run build` (tsc + vite) không lỗi. `dotnet publish -c Release` không lỗi. |
 | 16 | Không lỗi nghiêm trọng | Đạt | Crawl kiểm tra không có lỗi console. Có 41 xUnit, 4 Vitest và 13 Playwright test, tất cả pass. |
 | 17 | Tài liệu cài đặt | Đạt | `README.md` |

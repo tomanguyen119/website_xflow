@@ -10,7 +10,7 @@ export const SECTION_TYPES: Record<string, { vi: string; en: string; variants?: 
   hero: { vi: 'Hero (đầu trang)', en: 'Hero', variants: ['home', 'page', 'product', 'solution', 'industry', 'compact', 'thanks'], items: true, buttons: true, visual: true },
   features: { vi: 'Danh sách tính năng', en: 'Features', variants: ['cards', 'compact', 'numbered'], items: true, buttons: true },
   checklist: { vi: 'Checklist', en: 'Checklist', items: true, buttons: true, visual: true },
-  steps: { vi: 'Quy trình các bước', en: 'Process steps', items: true, buttons: true },
+  steps: { vi: 'Quy trình các bước', en: 'Process steps', variants: ['default', 'timeline'], items: true, buttons: true },
   groups: { vi: 'Nhóm hệ thống (A–G)', en: 'Groups (A–G)', items: true },
   split: { vi: 'Nội dung + hình minh họa', en: 'Text + visual', variants: ['right', 'left'], items: true, buttons: true, body: true, visual: true },
   richtext: { vi: 'Văn bản (Markdown)', en: 'Rich text (Markdown)', body: true },

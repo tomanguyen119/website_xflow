@@ -240,6 +240,8 @@ function Checklist({ s, tone }: SP) {
 /* ------------------------------ STEPS ------------------------------ */
 function Steps({ s, tone }: SP) {
   const items = s.items ?? []
+  // variant "timeline": each item's subtitle is a year/period shown in place of the step number
+  const timeline = s.variant === 'timeline'
   return (
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
@@ -247,11 +249,15 @@ function Steps({ s, tone }: SP) {
         {items.map((it, i) => (
           <Reveal as="li" key={i} delay={i * 60} className="relative flex flex-col rounded-2xl bg-white p-5 shadow-card ring-1 ring-line">
             <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-gradient font-display text-sm font-bold text-white">{i + 1}</span>
+              {timeline && it.subtitle ? (
+                <span className="rounded-full bg-brand-gradient px-3.5 py-1.5 font-display text-sm font-bold text-white">{it.subtitle}</span>
+              ) : (
+                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-gradient font-display text-sm font-bold text-white">{i + 1}</span>
+              )}
               {it.icon && <Icon name={it.icon} className="h-5 w-5 text-cobalt-400" />}
             </div>
             <h3 className="mt-4 font-display text-base font-bold leading-snug text-ink">{it.title}</h3>
-            {it.subtitle && <p className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-cobalt-500">{it.subtitle}</p>}
+            {it.subtitle && !timeline && <p className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-cobalt-500">{it.subtitle}</p>}
             {it.description && <p className="mt-2 text-sm leading-relaxed text-ink-muted">{it.description}</p>}
           </Reveal>
         ))}

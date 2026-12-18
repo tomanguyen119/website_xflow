@@ -5,6 +5,7 @@ import {
   FileText, ScanText, BookOpen, BrainCircuit, Workflow, Code2, Layers, Sparkles, Database, LineChart, Plug, Lock, Factory,
   Stethoscope, Hotel, Briefcase, Network, Search, Rocket, LifeBuoy, CheckCircle2, Server, Cloud, Cpu, MessageSquare, Globe,
   Settings, Compass, Puzzle, RefreshCw, UsersRound, Gauge, Zap, Link, FolderKanban, FileCheck, Mail, Phone, Utensils, Home,
+  Award, Trophy, Medal, Smartphone, Flag,
   type LucideIcon, type LucideProps,
 } from 'lucide-react'
 
@@ -22,6 +23,7 @@ const map: Record<string, LucideIcon> = {
   'message-square': MessageSquare, globe: Globe, settings: Settings, compass: Compass, puzzle: Puzzle, 'refresh-cw': RefreshCw,
   'users-round': UsersRound, gauge: Gauge, zap: Zap, link: Link, 'folder-kanban': FolderKanban, 'file-check': FileCheck,
   mail: Mail, phone: Phone, utensils: Utensils, home: Home,
+  award: Award, trophy: Trophy, medal: Medal, smartphone: Smartphone, flag: Flag,
 }
 
 export const iconNames = Object.keys(map).sort()
