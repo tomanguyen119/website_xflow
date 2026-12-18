@@ -159,7 +159,22 @@ cd frontend && npm run blog-images                    # sinh ảnh cho cả blog
 
 Quy tắc viết nằm trong `backend/tools/customers/WRITING_BRIEF.md`. Trước khi xuất bản, nên xác nhận khách hàng vẫn đồng ý cho công bố.
 
-## 7. Tài liệu khác
+## 7. Logo, số liệu, video sản phẩm và hồ sơ năng lực
+
+- Logo khách hàng (`frontend/public/images/clients/`), số liệu HrOnline (5.000+ khách hàng, 100+ tính năng, 150+ lĩnh vực, từ 2016), ảnh đội ngũ và các mốc/giải thưởng được lấy từ hronline.vn theo yêu cầu của chủ doanh nghiệp. Số liệu luôn được ghi là của HrOnline.
+- Nhận xét khách hàng trên trang chủ và trang HrOnline là trích nguyên văn từ các câu chuyện khách hàng đã công bố (Gemini Coffee, Y tế Minh Khang, Cường Thịnh Corp); bản EN là bản dịch.
+- Video giới thiệu 4 sản phẩm (VI/EN, khoảng 30 giây, không âm thanh) và ảnh poster nằm ở `frontend/public/videos/`. Giao diện trong video là hình minh họa trừu tượng.
+- Hồ sơ năng lực PDF: `frontend/public/downloads/xflow-ai-ho-so-nang-luc.pdf` và `xflow-ai-company-profile.pdf` (15 trang A4). Nội dung lấy từ seed YAML. Thông tin liên hệ lấy từ cấu hình CMS qua API.
+
+```bash
+cd frontend
+npm run product-videos              # sinh lại video (tùy chọn: hronline vi)
+npm run company-profile             # sinh lại hồ sơ năng lực VI + EN (API cần đang chạy để lấy thông tin liên hệ)
+```
+
+Sau khi nhập hotline, email, website và địa chỉ trong **Admin → Cấu hình website**, hãy chạy lại hai lệnh trên để PDF và video có thông tin liên hệ, rồi build và triển khai lại.
+
+## 8. Tài liệu khác
 
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): Docker, Nginx, IIS, cập nhật phiên bản.
 - [docs/SECURITY.md](docs/SECURITY.md): các biện pháp bảo mật, sao lưu và khôi phục.

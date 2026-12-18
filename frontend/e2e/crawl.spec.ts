@@ -29,6 +29,12 @@ test('all public pages render without errors and without dead links', async ({ p
     const key = path.split('#')[0]
     if (seen.has(key)) continue
     seen.add(key)
+    if (/\.(pdf|mp4|webm|zip|docx?)$/i.test(key)) {
+      // downloadable files (company profile, videos) are checked over HTTP, not rendered
+      const r = await request.get(key)
+      if (r.status() !== 200) problems.push(`${key} -> HTTP ${r.status()}`)
+      continue
+    }
     const res = await page.goto(key, { waitUntil: 'networkidle' })
     if (!res || res.status() !== 200) {
       problems.push(`${key} -> HTTP ${res?.status()}`)

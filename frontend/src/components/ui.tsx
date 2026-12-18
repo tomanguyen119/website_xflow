@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useEffect, useRef, useState, type ReactNode, type AnchorHTMLAttributes } from 'react'
 import { ArrowRight } from 'lucide-react'
-import { cn, isExternal } from '../lib/utils'
+import { cn, isExternal, isStaticFile } from '../lib/utils'
 
 export function Container({ className, children }: { className?: string; children: ReactNode }) {
   return <div className={cn('mx-auto w-full max-w-site px-5 sm:px-6 lg:px-8', className)}>{children}</div>
@@ -29,6 +29,13 @@ export function SmartLink({ href, children, className, ...rest }: { href?: strin
       </a>
     )
   }
+  // Static files (PDF profile, videos…) must bypass the SPA router.
+  if (isStaticFile(href))
+    return (
+      <a href={href} className={className} {...rest}>
+        {children}
+      </a>
+    )
   if (isExternal(href) || href.startsWith('mailto:') || href.startsWith('tel:'))
     return (
       <a href={href} className={className} {...(isExternal(href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})} {...rest}>

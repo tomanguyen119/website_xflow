@@ -21,10 +21,10 @@ Lệnh tái kiểm chứng ghi ở cột cuối.
 | 10 | SEO | Đạt | Server render title, description, canonical, OG, Twitter, JSON-LD, hreflang. Crawl kiểm tra mọi trang có đúng 1 thẻ h1. |
 | 11 | Sitemap / robots | Đạt | `/sitemap.xml` có xhtml:alternate và loại trừ dự án demo. `/robots.txt` chặn `/admin` và `/api/`. Staging có noindex. |
 | 12 | Ảnh tối ưu | Đạt | Upload được chuyển sang WebP kèm nhiều kích thước. Ảnh lazy-load. Asset có hash, cache 1 năm. Bật nén Brotli/gzip. |
-| 13 | Không có link chết | Đạt | Crawl toàn site (144 URL) và kiểm tra 404 cho URL lạ. |
-| 14 | Không dữ liệu giả | Đạt | Thông tin liên hệ, công ty và MXH để trống, chờ nhập trong CMS. Không có khách hàng, đối tác, giải thưởng hay số liệu tự tạo. Cột mốc và giải thưởng trên trang Giới thiệu lấy từ hronline.vn/gioi-thieu theo yêu cầu của chủ doanh nghiệp; các con số quảng cáo trong nguồn không được đưa vào. KPI trong hình minh họa hiển thị "—" và hình được gắn nhãn "Giao diện minh họa". Dự án mẫu gắn cờ Demo và không public. 24 case study HrOnline chỉ dùng dữ kiện từ bài gốc đã công bố trên hronline.vn và có ghi nguồn (`check_customers.py`). |
+| 13 | Không có link chết | Đạt | Crawl toàn site (310 URL, gồm kiểm tra file PDF và video) và kiểm tra 404 cho URL lạ. |
+| 14 | Không dữ liệu giả | Đạt | Thông tin liên hệ, công ty và MXH để trống, chờ nhập trong CMS. Không có khách hàng, đối tác, giải thưởng hay số liệu tự tạo. Cột mốc và giải thưởng trên trang Giới thiệu lấy từ hronline.vn/gioi-thieu theo yêu cầu của chủ doanh nghiệp; theo yêu cầu sau đó của chủ doanh nghiệp, logo khách hàng, số liệu HrOnline (5.000+ khách hàng, 100+ tính năng, 150+ lĩnh vực) và ảnh đội ngũ cũng được lấy từ hronline.vn, có ghi rõ là số liệu của HrOnline. Nhận xét khách hàng là trích nguyên văn từ các câu chuyện đã công bố, không tự viết. KPI trong hình minh họa hiển thị "—" và hình được gắn nhãn "Giao diện minh họa". Dự án mẫu gắn cờ Demo và không public. 24 case study HrOnline chỉ dùng dữ kiện từ bài gốc đã công bố trên hronline.vn và có ghi nguồn (`check_customers.py`). |
 | 15 | Build production | Đạt | `npm run build` (tsc + vite) không lỗi. `dotnet publish -c Release` không lỗi. |
-| 16 | Không lỗi nghiêm trọng | Đạt | Crawl kiểm tra không có lỗi console. Có 41 xUnit, 4 Vitest và 13 Playwright test, tất cả pass. |
+| 16 | Không lỗi nghiêm trọng | Đạt | Crawl kiểm tra không có lỗi console. Có 51 xUnit, 4 Vitest và 13 Playwright test, tất cả pass. |
 | 17 | Tài liệu cài đặt | Đạt | `README.md` |
 | 18 | Tài liệu triển khai | Đạt | `docs/DEPLOYMENT.md`, `docs/SECURITY.md` (bao gồm sao lưu), `docs/CMS-GUIDE.md` |
 
@@ -38,8 +38,9 @@ Các việc này không thể tự làm thay vì cần dữ liệu thật:
 2. Cấu hình SMTP và danh sách email nhận lead. Gửi một lead thử để kiểm tra email đến.
 3. (Tuỳ chọn) Cấu hình webhook CRM.
 4. Đổi mật khẩu admin khởi tạo và tạo tài khoản cho từng nhân sự.
-5. Rà soát và chỉnh nội dung seed (sản phẩm, giải pháp, ngành, bài viết) cho đúng thực tế. Thêm case study thật khi có sự đồng ý của khách hàng.
-6. Gửi sitemap lên Google Search Console. Đặt lịch sao lưu theo `docs/SECURITY.md`.
+5. Xác nhận các khách hàng có logo trên website đồng ý cho sử dụng logo. Sau khi nhập thông tin liên hệ, chạy lại `npm run company-profile` và `npm run product-videos`.
+6. Rà soát và chỉnh nội dung seed (sản phẩm, giải pháp, ngành, bài viết) cho đúng thực tế. Thêm case study thật khi có sự đồng ý của khách hàng.
+7. Gửi sitemap lên Google Search Console. Đặt lịch sao lưu theo `docs/SECURITY.md`.
 
 ## Ghi chú môi trường kiểm thử
 

@@ -11,6 +11,7 @@ export const LEAD_TYPES: Dict = {
   ai_consulting: ['Tư vấn AI', 'AI consulting'],
   custom_software: ['Thiết kế phần mềm', 'Custom software'],
   contact: ['Liên hệ', 'Contact'],
+  career: ['Ứng tuyển', 'Job application'],
 }
 export const LEAD_STATUSES: Dict = {
   new: ['Mới', 'New'],

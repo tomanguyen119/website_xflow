@@ -141,6 +141,10 @@ public sealed record Section
     public string? Subtitle { get; init; }
     public string? Body { get; init; }
     public string? Visual { get; init; }
+    /// <summary>Optional photo (split sections) or poster image (video sections).</summary>
+    public string? Image { get; init; }
+    /// <summary>Video file URL for "video" sections (site path or https).</summary>
+    public string? Video { get; init; }
     public string? Variant { get; init; }
     public string? Source { get; init; }
     public string? FormType { get; init; }
@@ -150,7 +154,8 @@ public sealed record Section
     public static readonly string[] Types =
     [
         "hero", "features", "checklist", "steps", "groups", "split", "richtext", "cta", "faq",
-        "statement", "form", "product-grid", "industry-grid", "solution-grid", "post-list", "project-grid", "showcase", "contact-info"
+        "statement", "form", "product-grid", "industry-grid", "solution-grid", "post-list", "project-grid", "showcase", "contact-info",
+        "stats", "logos", "testimonials", "video"
     ];
 }
 

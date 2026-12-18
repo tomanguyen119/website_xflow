@@ -25,7 +25,14 @@ export const SECTION_TYPES: Record<string, { vi: string; en: string; variants?: 
   'project-grid': { vi: 'Lưới dự án', en: 'Project grid' },
   showcase: { vi: 'Trình diễn giao diện minh họa', en: 'Illustration showcase', visual: true },
   'contact-info': { vi: 'Thông tin liên hệ (từ cấu hình)', en: 'Contact info (from settings)' },
+  stats: { vi: 'Con số nổi bật', en: 'Key figures', items: true },
+  logos: { vi: 'Logo khách hàng', en: 'Client logos', items: true, buttons: true },
+  testimonials: { vi: 'Nhận xét khách hàng', en: 'Testimonials', items: true, buttons: true },
+  video: { vi: 'Video', en: 'Video', buttons: true },
 }
+
+/** Section types that use the section-level image field (photo or video poster). */
+const IMAGE_TYPES = new Set(['split', 'video'])
 
 const blank = (type: string): Section => ({ type, title: '' })
 
@@ -153,6 +160,16 @@ function SectionForm({ s, onChange, disabled }: { s: Section; onChange: (s: Sect
             </Select>
           </Field>
         )}
+        {IMAGE_TYPES.has(s.type) && (
+          <Field label={s.type === 'video' ? L('Ảnh bìa video', 'Video poster') : L('Ảnh (thay cho hình minh họa)', 'Photo (replaces the visual)')}>
+            <Input placeholder="/uploads/... /images/..." value={s.image ?? ''} onChange={(e) => f('image', e.target.value)} />
+          </Field>
+        )}
+        {s.type === 'video' && (
+          <Field label={L('Tệp video (.mp4)', 'Video file (.mp4)')}>
+            <Input placeholder="/videos/....mp4" value={s.video ?? ''} onChange={(e) => f('video', e.target.value)} />
+          </Field>
+        )}
         {s.type === 'post-list' && (
           <Field label={L('Nguồn bài viết', 'Source')}>
             <Select value={s.source ?? 'knowledge'} onChange={(e) => f('source', e.target.value)}>
@@ -167,6 +184,7 @@ function SectionForm({ s, onChange, disabled }: { s: Section; onChange: (s: Sect
               <option value="consultation">{L('Đăng ký tư vấn / demo / báo giá', 'Consultation / demo / quote')}</option>
               <option value="custom_software">{L('Yêu cầu thiết kế phần mềm', 'Custom software request')}</option>
               <option value="contact">{L('Liên hệ', 'Contact')}</option>
+              <option value="career">{L('Ứng tuyển (kèm CV)', 'Job application (with CV)')}</option>
             </Select>
           </Field>
         )}

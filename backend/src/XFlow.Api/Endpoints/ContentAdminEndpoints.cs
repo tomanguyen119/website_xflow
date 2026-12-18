@@ -189,6 +189,8 @@ public static class ContentAdminEndpoints
     private static List<Section> CleanSections(List<Section>? sections) =>
         (sections ?? []).Where(s => Section.Types.Contains(s.Type)).Select(s => s with
         {
+            Image = SafeImage(s.Image),
+            Video = SafeImage(s.Video),
             Items = s.Items?.Select(i => i with { Link = SafeLink(i.Link), Image = SafeImage(i.Image) }).ToList(),
             Buttons = s.Buttons?.Select(b => b with { Link = SafeLink(b.Link) }).ToList(),
         }).ToList();

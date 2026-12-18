@@ -3,7 +3,7 @@ namespace XFlow.Api.Leads;
 public static class LeadTypes
 {
     public static readonly string[] All =
-        ["consultation", "demo", "quote", "custom_software", "erp_consulting", "ai_consulting", "contact"];
+        ["consultation", "demo", "quote", "custom_software", "erp_consulting", "ai_consulting", "contact", "career"];
 }
 
 public static class LeadStatuses

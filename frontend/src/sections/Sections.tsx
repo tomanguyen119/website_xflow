@@ -51,18 +51,22 @@ function Hero({ s }: SP) {
   if (v === 'compact' || v === 'thanks') {
     const code = v === 'thanks' ? params.get('code') : null
     const validCode = code && /^XF\d{6}-[A-Z0-9]{5}$/.test(code) ? code : null
+    // job applications land on the same thank-you page but need recruitment wording
+    const career = v === 'thanks' && params.get('type') === 'career'
+    const title = career ? t('thanks.careerTitle') : s.title
+    const subtitle = career ? t('thanks.careerSubtitle') : s.subtitle
     return (
       <section className="relative overflow-hidden bg-surface">
         <div className="pointer-events-none absolute inset-0 bg-brand-gradient-soft" aria-hidden="true" />
         <Container className={cn('relative py-14 md:py-20', v === 'thanks' && 'text-center')}>
           {s.eyebrow && <Eyebrow>{s.eyebrow}</Eyebrow>}
           <h1 className={cn('max-w-3xl font-display text-3xl font-bold leading-tight tracking-tight text-ink md:text-5xl md:leading-[1.1] [text-wrap:balance]', v === 'thanks' && 'mx-auto')}>
-            {s.title}
+            {title}
           </h1>
-          {s.subtitle && <p className={cn('mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted', v === 'thanks' && 'mx-auto')}>{s.subtitle}</p>}
+          {subtitle && <p className={cn('mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted', v === 'thanks' && 'mx-auto')}>{subtitle}</p>}
           {validCode && (
             <div className="mx-auto mt-8 inline-flex flex-col items-center rounded-2xl bg-white px-8 py-5 shadow-card ring-1 ring-line">
-              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-muted">{t('thanks.code')}</span>
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-muted">{career ? t('thanks.careerCode') : t('thanks.code')}</span>
               <span className="mt-1 font-display text-2xl font-bold tracking-wider text-cobalt" data-testid="lead-code">{validCode}</span>
             </div>
           )}
@@ -344,7 +348,13 @@ function Split({ s, tone }: SP) {
           )}
           <Buttons buttons={s.buttons} className="mt-8" />
         </div>
-        <Reveal className={cn(left && 'lg:order-1')}>{s.visual ? <Visual name={s.visual} /> : null}</Reveal>
+        <Reveal className={cn(left && 'lg:order-1')}>
+          {s.image ? (
+            <img src={s.image} alt={s.title ?? ''} loading="lazy" decoding="async" className="mx-auto w-full max-w-xl rounded-3xl object-cover shadow-lift ring-1 ring-line" />
+          ) : s.visual ? (
+            <Visual name={s.visual} />
+          ) : null}
+        </Reveal>
       </div>
     </Shell>
   )
@@ -816,6 +826,115 @@ function ContactInfo({ s, tone }: SP) {
   )
 }
 
+/* ------------------------------ STATS ------------------------------ */
+/** Key figures: item.title = value (e.g. "5.000+"), item.description = label. */
+function Stats({ s }: SP) {
+  const items = s.items ?? []
+  return (
+    <section className="relative overflow-hidden bg-hero-dark py-14 text-white md:py-16">
+      <div className="pointer-events-none absolute inset-0 bg-brand-gradient opacity-20" aria-hidden="true" />
+      <Container className="relative">
+        {(s.eyebrow || s.title) && (
+          <div className="mb-10 text-center">
+            {s.eyebrow && <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300">{s.eyebrow}</p>}
+            {s.title && <h2 className="mt-2 font-display text-2xl font-bold md:text-3xl">{s.title}</h2>}
+          </div>
+        )}
+        <dl className={cn('grid gap-8 text-center sm:grid-cols-2', items.length >= 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3')}>
+          {items.map((it, i) => (
+            <Reveal key={i} delay={i * 80} className="flex flex-col items-center">
+              <dt className="order-2 mt-2 max-w-[16rem] text-sm text-white/75">{it.description}</dt>
+              <dd className="order-1 bg-gradient-to-r from-white via-cyan-200 to-violet-200 bg-clip-text font-display text-4xl font-extrabold text-transparent md:text-5xl">{it.title}</dd>
+            </Reveal>
+          ))}
+        </dl>
+        {s.subtitle && <p className="mx-auto mt-8 max-w-2xl text-center text-xs text-white/55">{s.subtitle}</p>}
+      </Container>
+    </section>
+  )
+}
+
+/* ------------------------------ LOGOS ------------------------------ */
+function Logos({ s, tone }: SP) {
+  const items = (s.items ?? []).filter((it) => it.image)
+  return (
+    <Shell s={s} tone={tone}>
+      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
+      <ul className="flex flex-wrap justify-center gap-3">
+        {items.map((it, i) => {
+          const img = <img src={it.image} alt={it.title ?? ''} loading="lazy" decoding="async" width={360} height={180} className="h-full w-full object-contain" />
+          return (
+            <Reveal as="li" key={i} delay={(i % 6) * 40} className="flex aspect-[2/1] w-[calc(50%-0.375rem)] items-center justify-center rounded-xl bg-white p-3 ring-1 ring-line transition hover:shadow-card sm:w-[calc(33.333%-0.5rem)] md:w-[calc(25%-0.5625rem)] lg:w-[calc(16.666%-0.625rem)]">
+              {it.link ? (
+                <SmartLink href={it.link} className="block h-full w-full" aria-label={it.title}>
+                  {img}
+                </SmartLink>
+              ) : (
+                img
+              )}
+            </Reveal>
+          )
+        })}
+      </ul>
+      <Buttons buttons={s.buttons} className="mt-10 justify-center" />
+    </Shell>
+  )
+}
+
+/* ------------------------------ TESTIMONIALS ------------------------------ */
+/** item.description = quote, item.title = person, item.subtitle = role & company, item.link = case study. */
+function Testimonials({ s, tone }: SP) {
+  const { t } = useSite()
+  const items = s.items ?? []
+  return (
+    <Shell s={s} tone={tone}>
+      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
+      <div className={cn('grid gap-6', items.length >= 3 ? 'lg:grid-cols-3' : 'md:grid-cols-2')}>
+        {items.map((it, i) => (
+          <Reveal key={i} delay={i * 80} className="flex h-full flex-col rounded-2xl bg-white p-7 shadow-card ring-1 ring-line">
+            <Quote className="h-8 w-8 text-cyan-400" aria-hidden="true" />
+            <blockquote className="mt-4 flex-1 text-[15px] leading-relaxed text-ink-soft">{it.description}</blockquote>
+            <figcaption className="mt-6 flex items-center gap-3 border-t border-line pt-5">
+              {it.image ? (
+                <img src={it.image} alt="" loading="lazy" className="h-11 w-11 rounded-full object-cover ring-1 ring-line" />
+              ) : (
+                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-gradient font-display text-sm font-bold text-white" aria-hidden="true">
+                  {(it.title ?? '?').trim().split(/\s+/).slice(-1)[0]?.[0]}
+                </span>
+              )}
+              <span className="min-w-0">
+                <span className="block font-semibold text-ink">{it.title}</span>
+                {it.subtitle && <span className="block text-sm text-ink-muted">{it.subtitle}</span>}
+              </span>
+            </figcaption>
+            {it.link && (
+              <SmartLink href={it.link} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt hover:text-cyan-700">
+                {t('common.readCaseStudy')}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </SmartLink>
+            )}
+          </Reveal>
+        ))}
+      </div>
+      <Buttons buttons={s.buttons} className="mt-10 justify-center" />
+    </Shell>
+  )
+}
+
+/* ------------------------------ VIDEO ------------------------------ */
+function VideoSection({ s, tone }: SP) {
+  if (!s.video) return null
+  return (
+    <Shell s={s} tone={tone}>
+      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
+      <Reveal className="mx-auto max-w-4xl overflow-hidden rounded-3xl bg-navy shadow-lift ring-1 ring-line">
+        <video src={s.video} poster={s.image} controls playsInline preload="none" className="aspect-video w-full" aria-label={s.title} />
+      </Reveal>
+      <Buttons buttons={s.buttons} className="mt-10 justify-center" />
+    </Shell>
+  )
+}
+
 /* ------------------------------ RENDERER ------------------------------ */
 const renderers: Record<string, (p: SP) => JSX.Element | null> = {
   hero: Hero,
@@ -836,8 +955,12 @@ const renderers: Record<string, (p: SP) => JSX.Element | null> = {
   'project-grid': ProjectGrid,
   showcase: Showcase,
   'contact-info': ContactInfo,
+  stats: Stats,
+  logos: Logos,
+  testimonials: Testimonials,
+  video: VideoSection,
 }
-const selfBackground = new Set(['hero', 'cta', 'statement'])
+const selfBackground = new Set(['hero', 'cta', 'statement', 'stats'])
 
 export function Sections({ sections }: { sections: Section[] }) {
   let n = 0

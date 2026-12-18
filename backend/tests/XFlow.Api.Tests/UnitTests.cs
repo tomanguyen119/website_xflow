@@ -119,6 +119,20 @@ public class LeadValidationTests
     }
 
     [Fact]
+    public void Career_application_requires_position_and_cv_but_not_company()
+    {
+        var i = Valid(); i.Type = "career"; i.Company = null;
+        var e = LeadService.Validate(i, []);
+        Assert.Equal("required", e["jobTitle"]);
+        Assert.Equal("required", e["attachments"]);
+        Assert.DoesNotContain("company", e.Keys);
+
+        i.JobTitle = "Software Engineer";
+        var cv = new FormFile(new MemoryStream([1, 2, 3]), 0, 3, "attachments", "cv.pdf");
+        Assert.Empty(LeadService.Validate(i, [cv]));
+    }
+
+    [Fact]
     public void Disallowed_attachment_types_are_rejected()
     {
         var file = new FormFile(new MemoryStream([1, 2, 3]), 0, 3, "attachments", "setup.exe");

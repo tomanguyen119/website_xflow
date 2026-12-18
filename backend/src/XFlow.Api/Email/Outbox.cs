@@ -159,8 +159,9 @@ public static class EmailTemplates
         </table></td></tr></table></body></html>
         """;
 
-    public static EmailMessage CustomerConfirmation(string lang, string to, string name, string code, string typeLabel, string? replyTo)
+    public static EmailMessage CustomerConfirmation(string lang, string to, string name, string code, string typeLabel, string? replyTo, string? type = null)
     {
+        if (type == "career") return CareerConfirmation(lang, to, name, code, replyTo);
         if (lang == Langs.En)
         {
             var html = Layout("We have received your request", $"""
@@ -182,6 +183,29 @@ public static class EmailTemplates
             """, "Đây là email tự động từ xFlow AI – Enterprise AI Platform.");
         return new EmailMessage(to, $"[xFlow AI] Xác nhận yêu cầu tư vấn – {code}", htmlVi,
             $"Cảm ơn anh/chị {name}. xFlow AI đã nhận yêu cầu {typeLabel}. Mã yêu cầu: {code}. Chuyên viên sẽ liên hệ lại trong vòng một ngày làm việc.\n\nxFlow AI", replyTo);
+    }
+
+    private static EmailMessage CareerConfirmation(string lang, string to, string name, string code, string? replyTo)
+    {
+        if (lang == Langs.En)
+        {
+            var html = Layout("We have received your application", $"""
+                <h1 style="font-size:22px;margin:0 0 16px">Thank you, {E(name)}.</h1>
+                <p style="line-height:1.6">Thank you for your interest in xFlow AI. We have received your job application and CV. Our recruitment team will review it and contact you if your profile matches a suitable role.</p>
+                <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #00C2FF">Application reference: <strong style="font-size:18px;color:#0B3D91">{E(code)}</strong></p>
+                <p style="line-height:1.6">Best regards,<br><strong>The xFlow AI team</strong></p>
+                """, "This is an automated message from xFlow AI – Enterprise AI Platform.");
+            return new EmailMessage(to, $"[xFlow AI] We have received your application – {code}", html,
+                $"Thank you, {name}. We have received your job application. Reference: {code}. Our recruitment team will contact you if your profile matches a suitable role.\n\nxFlow AI", replyTo);
+        }
+        var htmlVi = Layout("xFlow AI đã nhận hồ sơ ứng tuyển của bạn", $"""
+            <h1 style="font-size:22px;margin:0 0 16px">Cảm ơn bạn {E(name)}.</h1>
+            <p style="line-height:1.6">Cảm ơn bạn đã quan tâm đến xFlow AI. Chúng tôi đã nhận được hồ sơ ứng tuyển và CV của bạn. Bộ phận tuyển dụng sẽ xem xét và liên hệ khi hồ sơ phù hợp với vị trí cần tuyển.</p>
+            <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #00C2FF">Mã hồ sơ: <strong style="font-size:18px;color:#0B3D91">{E(code)}</strong></p>
+            <p style="line-height:1.6">Trân trọng,<br><strong>Đội ngũ xFlow AI</strong></p>
+            """, "Đây là email tự động từ xFlow AI – Enterprise AI Platform.");
+        return new EmailMessage(to, $"[xFlow AI] Xác nhận đã nhận hồ sơ ứng tuyển – {code}", htmlVi,
+            $"Cảm ơn bạn {name}. xFlow AI đã nhận hồ sơ ứng tuyển của bạn. Mã hồ sơ: {code}. Bộ phận tuyển dụng sẽ liên hệ khi hồ sơ phù hợp.\n\nxFlow AI", replyTo);
     }
 
     public static EmailMessage SalesNotification(string to, Leads.Lead lead, string adminUrl, IEnumerable<string> attachmentNames)

@@ -98,6 +98,8 @@ menus:
           - { label: "Dự án", url: "/vi/du-an" }
           - { label: "Tin tức", url: "/vi/tin-tuc" }
           - { label: "Kiến thức công nghệ", url: "/vi/kien-thuc" }
+          - { label: "Tuyển dụng", url: "/vi/tuyen-dung" }
+          - { label: "Hồ sơ năng lực (PDF)", url: "/downloads/xflow-ai-ho-so-nang-luc.pdf" }
           - { label: "Liên hệ", url: "/vi/lien-he" }
       - label: "Pháp lý"
         children:
@@ -124,6 +126,8 @@ menus:
           - { label: "Projects", url: "/en/projects" }
           - { label: "News", url: "/en/news" }
           - { label: "Insights", url: "/en/insights" }
+          - { label: "Careers", url: "/en/careers" }
+          - { label: "Company profile (PDF)", url: "/downloads/xflow-ai-company-profile.pdf" }
           - { label: "Contact", url: "/en/contact" }
       - label: "Legal"
         children:

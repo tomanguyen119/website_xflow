@@ -32,6 +32,15 @@ Thao tác khác:
 - **Phiên bản**: mỗi lần lưu tạo một phiên bản. Có thể khôi phục về bất kỳ phiên bản nào.
 - **Section**: trang được ghép từ các khối (hero, tính năng, quy trình, FAQ, form, lưới sản phẩm, …). Có thể thêm, sắp xếp, nhân bản hoặc xóa khối.
 
+Các khối dùng để tăng độ tin cậy:
+- **Số liệu (stats)**: mỗi mục có Tiêu đề là con số (ví dụ `5.000+`) và Mô tả là nhãn. Phụ đề của khối là chú thích nguồn số liệu.
+- **Logo khách hàng (logos)**: mỗi mục có Tiêu đề (tên khách hàng, dùng làm alt), Ảnh (`/images/clients/...webp` hoặc ảnh trong Media) và Link tùy chọn tới câu chuyện khách hàng.
+- **Nhận xét khách hàng (testimonials)**: Mô tả là lời nhận xét, Tiêu đề là người nói, Phụ đề là chức vụ – công ty, Link là câu chuyện khách hàng. **Chỉ đăng lời nhận xét thật**, có nguồn và được khách hàng đồng ý.
+- **Video**: nhập đường dẫn file video (`/videos/...mp4`) và ảnh poster.
+- Khối **Chia đôi (split)** có thêm trường Ảnh: khi có ảnh, ảnh thay cho hình minh họa (dùng cho ảnh CEO, ảnh đội ngũ).
+
+Trang **Tuyển dụng** (`/vi/tuyen-dung`, `/en/careers`) dùng khối Form loại **Ứng tuyển (kèm CV)**: bắt buộc vị trí ứng tuyển và tệp CV (PDF/DOC/DOCX). Hồ sơ vào mục **Lead** với loại *Ứng tuyển*, CV tải về được từ trang chi tiết lead. Khi có vị trí tuyển dụng cụ thể, thêm khối mô tả vị trí vào trang này.
+
 Dự án:
 - Đánh dấu **Demo** cho dự án minh họa. Dự án demo chỉ xem được qua **Xem trước** trong CMS. Website công khai và sitemap không hiển thị dự án demo.
 - Câu chuyện khách hàng HrOnline (khóa `customer-*`) là dự án thật đã được công bố trên hronline.vn. Ngành nghề nằm ở trường Phụ đề và hiển thị trên thẻ dự án. Nếu khách hàng yêu cầu gỡ, chuyển bài về Nháp hoặc xóa trong CMS; lần khởi động sau API sẽ không nạp lại.

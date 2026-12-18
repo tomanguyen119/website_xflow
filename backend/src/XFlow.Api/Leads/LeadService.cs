@@ -83,6 +83,11 @@ public sealed class LeadService(Db db, OutboxService outbox, SiteService site, I
             case "contact":
                 if (string.IsNullOrWhiteSpace(i.Message)) e["message"] = "required";
                 break;
+            case "career":
+                // job application: the position goes in JobTitle, a CV attachment is mandatory
+                if (string.IsNullOrWhiteSpace(i.JobTitle)) e["jobTitle"] = "required";
+                if (files.Count == 0) e["attachments"] = "required";
+                break;
             default:
                 if (string.IsNullOrWhiteSpace(i.Company)) e["company"] = "required";
                 break;
@@ -180,7 +185,7 @@ public sealed class LeadService(Db db, OutboxService outbox, SiteService site, I
         var lead = await c.QuerySingleAsync<Lead>("SELECT * FROM Leads WHERE Id = @leadId", new { leadId }, tx);
         var replyTo = await site.GetSettingAsync("sales_email");
         await outbox.EnqueueEmailAsync(EmailTemplates.CustomerConfirmation(lead.Lang, lead.Email, lead.FullName, code, TypeLabel(lead.Type, lead.Lang),
-            string.IsNullOrWhiteSpace(replyTo) ? null : replyTo), leadId, c, tx);
+            string.IsNullOrWhiteSpace(replyTo) ? null : replyTo, lead.Type), leadId, c, tx);
 
         var recipients = (await site.GetSettingAsync("lead_notify_emails"))
             .Split([',', ';', '\n'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
@@ -214,6 +219,7 @@ public sealed class LeadService(Db db, OutboxService outbox, SiteService site, I
         ("erp_consulting", "en") => "ERP consulting", ("erp_consulting", _) => "tư vấn giải pháp ERP",
         ("ai_consulting", "en") => "AI consulting", ("ai_consulting", _) => "tư vấn AI cho doanh nghiệp",
         ("contact", "en") => "contact", ("contact", _) => "liên hệ",
+        ("career", "en") => "job application", ("career", _) => "ứng tuyển",
         (_, "en") => "consultation", _ => "tư vấn giải pháp",
     };
 

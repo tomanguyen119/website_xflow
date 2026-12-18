@@ -50,6 +50,12 @@
         visual: hr
         title: "Một màn hình tổng quan cho phòng nhân sự và ban lãnh đạo"
         subtitle: "Theo dõi biến động nhân sự, tình hình chấm công, chi phí lương và tiến độ mục tiêu theo thời gian thực."
+      - type: video
+        eyebrow: "VIDEO GIỚI THIỆU"
+        title: "HrOnline trong 30 giây"
+        subtitle: "Video giới thiệu ngắn về HrOnline và các phân hệ chính. Giao diện trong video là hình minh họa."
+        video: /videos/hronline-vi.mp4
+        image: /videos/hronline-vi.webp
       - type: features
         eyebrow: "PHÙ HỢP VỚI"
         title: "Ai sử dụng HrOnline?"
@@ -59,6 +65,51 @@
           - { icon: layout-dashboard, title: "Ban lãnh đạo", description: "Nắm bắt cơ cấu, biến động và chi phí nhân sự để ra quyết định." }
           - { icon: user-check, title: "Quản lý trực tiếp", description: "Phê duyệt đề xuất, theo dõi mục tiêu và hiệu suất của đội ngũ." }
           - { icon: users-round, title: "Người lao động", description: "Tra cứu thông tin cá nhân, bảng công, phiếu lương và gửi đề xuất." }
+      - type: stats
+        eyebrow: "HRONLINE TRONG CON SỐ"
+        title: "Nền tảng nhân sự được doanh nghiệp tin dùng"
+        subtitle: "Số liệu của nền tảng HrOnline theo công bố trên hronline.vn."
+        items:
+          - { title: "5.000+", description: "khách hàng đã tin dùng HrOnline" }
+          - { title: "100+", description: "tính năng quản trị nhân sự" }
+          - { title: "150+", description: "lĩnh vực ngành nghề đang sử dụng" }
+          - { title: "2016", description: "năm HrOnline bắt đầu phát triển" }
+      - type: logos
+        eyebrow: "KHÁCH HÀNG"
+        title: "Doanh nghiệp đang sử dụng HrOnline"
+        subtitle: "Một số khách hàng của HrOnline được công bố trên hronline.vn."
+        items:
+          - { title: "An Gia", image: /images/clients/an-gia.webp }
+          - { title: "Vissan", image: /images/clients/vissan.webp, link: "/vi/du-an/vissan-phan-mem-tuyen-dung-hronline" }
+          - { title: "Takako", image: /images/clients/takako.webp }
+          - { title: "Khải Hoàn Land", image: /images/clients/khai-hoan-land.webp }
+          - { title: "Gem Center", image: /images/clients/gem-center.webp }
+          - { title: "Gas South", image: /images/clients/gas-south.webp, link: "/vi/du-an/gas-south-trien-khai-phan-mem-quan-ly-nhan-su-hronline" }
+          - { title: "NTT Data", image: /images/clients/ntt-data.webp }
+          - { title: "AnyMind Group", image: /images/clients/anymind.webp, link: "/vi/du-an/anymind-group-quan-tri-muc-tieu-hronline" }
+          - { title: "White Palace", image: /images/clients/white-palace.webp, link: "/vi/du-an/white-palace-quan-ly-dao-tao-hronline" }
+          - { title: "Pi Group", image: /images/clients/pi-group.webp, link: "/vi/du-an/pi-group-quan-ly-dao-tao-hronline" }
+          - { title: "Tenpao", image: /images/clients/tenpao.webp, link: "/vi/du-an/tenpao-phan-mem-tinh-luong-hronline" }
+          - { title: "Phương Nam Corp", image: /images/clients/phuong-nam-corp.webp }
+          - { title: "Tân Thành Corporation", image: /images/clients/tan-thanh-corporation.webp }
+          - { title: "Sanest Yến Sào Khánh Hòa", image: /images/clients/sanest-yen-sao-khanh-hoa.webp }
+          - { title: "Schoeller-Bleckmann Việt Nam", image: /images/clients/schoeller-bleckmann-vietnam.webp }
+          - { title: "Iconic Group", image: /images/clients/iconic-group.webp }
+          - { title: "A25 Hotel", image: /images/clients/a25-hotel.webp }
+          - { title: "Falcon Game Studio", image: /images/clients/falcon-game-studio.webp }
+          - { title: "The Caterers", image: /images/clients/the-caterers.webp }
+          - { title: "Go Cafe", image: /images/clients/go-cafe.webp }
+          - { title: "AVCO Chem", image: /images/clients/avco-chem.webp }
+          - { title: "TVC", image: /images/clients/tvc.webp }
+          - { title: "Coin98 Finance", image: /images/clients/coin98-finance.webp }
+      - type: testimonials
+        eyebrow: "KHÁCH HÀNG NÓI GÌ"
+        title: "Nhận xét từ khách hàng HrOnline"
+        subtitle: "Trích nguyên văn từ các câu chuyện khách hàng đã được công bố."
+        items:
+          - { title: "Vũ Việt Anh", subtitle: "Nhà sáng lập chuỗi Gemini Coffee", description: "HrOnline đồng bộ tất cả các dữ liệu về nhân sự tại chuỗi Gemini Coffee trên cùng một hệ thống, giúp tôi dễ dàng quản lý thông tin nhân sự. Quản lý chi tiết giờ giấc làm việc của nhân viên, hỗ trợ tôi trong việc phân ca, kiểm soát chấm công nhân viên qua định vị GPS, tổng hợp công và tính lương chính xác.", link: "/vi/du-an/gemini-coffee-quan-ly-nhan-su-hronline" }
+          - { title: "Bà Đỗ Bích Quỳnh", subtitle: "Giám đốc Thiết bị Y tế Minh Khang", description: "Có đội ngũ nhân sự vững mạnh được đào tạo bài bản về kỹ năng, chúng tôi may mắn vì có HrOnline hỗ trợ… Việc của chúng tôi chỉ là hỗ trợ và chăm sóc khách hàng tận tâm dựa trên phần mềm là xong.", link: "/vi/du-an/y-te-minh-khang-quan-ly-nhan-su-hronline" }
+          - { title: "Đại diện Cường Thịnh Corp", subtitle: "Bất động sản Cường Thịnh", description: "Nhờ HrOnline mà giờ đây các công tác liên quan đến nhân sự tại các chi nhánh thuộc Cường Thịnh Corp trở nên đồng bộ và mang lại hiệu quả bất ngờ. Việc quản lý nhân viên trở nên chi tiết và chính xác hơn rất nhiều so với trước đây.", link: "/vi/du-an/cuong-thinh-bat-dong-san-quan-ly-nhan-su-hronline" }
       - type: cta
         variant: gradient
         title: "Xem HrOnline hoạt động với quy trình nhân sự của doanh nghiệp bạn"
@@ -110,6 +161,12 @@
         visual: hr
         title: "One overview for HR and leadership"
         subtitle: "Follow headcount changes, attendance, payroll cost and objective progress in real time."
+      - type: video
+        eyebrow: "PRODUCT VIDEO"
+        title: "HrOnline in 30 seconds"
+        subtitle: "A short introduction to HrOnline and its main modules. Screens shown in the video are illustrations."
+        video: /videos/hronline-en.mp4
+        image: /videos/hronline-en.webp
       - type: features
         eyebrow: "BUILT FOR"
         title: "Who uses HrOnline?"
@@ -119,6 +176,51 @@
           - { icon: layout-dashboard, title: "Executives", description: "Clear view of structure, workforce changes and people costs for decision-making." }
           - { icon: user-check, title: "Line managers", description: "Approve requests and follow the objectives and performance of their teams." }
           - { icon: users-round, title: "Employees", description: "Self-service access to personal data, timesheets, payslips and requests." }
+      - type: stats
+        eyebrow: "HRONLINE IN NUMBERS"
+        title: "An HR platform businesses rely on"
+        subtitle: "HrOnline platform figures as published on hronline.vn."
+        items:
+          - { title: "5,000+", description: "customers have trusted HrOnline" }
+          - { title: "100+", description: "HR management features" }
+          - { title: "150+", description: "industries using the platform" }
+          - { title: "2016", description: "year HrOnline development began" }
+      - type: logos
+        eyebrow: "CUSTOMERS"
+        title: "Organizations using HrOnline"
+        subtitle: "A selection of HrOnline customers as published on hronline.vn."
+        items:
+          - { title: "An Gia", image: /images/clients/an-gia.webp }
+          - { title: "Vissan", image: /images/clients/vissan.webp, link: "/en/projects/vissan-recruitment-software-hronline" }
+          - { title: "Takako", image: /images/clients/takako.webp }
+          - { title: "Khai Hoan Land", image: /images/clients/khai-hoan-land.webp }
+          - { title: "Gem Center", image: /images/clients/gem-center.webp }
+          - { title: "Gas South", image: /images/clients/gas-south.webp, link: "/en/projects/gas-south-hr-management-software-hronline" }
+          - { title: "NTT Data", image: /images/clients/ntt-data.webp }
+          - { title: "AnyMind Group", image: /images/clients/anymind.webp, link: "/en/projects/anymind-group-goal-management-hronline" }
+          - { title: "White Palace", image: /images/clients/white-palace.webp, link: "/en/projects/white-palace-training-management-hronline" }
+          - { title: "Pi Group", image: /images/clients/pi-group.webp, link: "/en/projects/pi-group-training-management-hronline" }
+          - { title: "Tenpao", image: /images/clients/tenpao.webp, link: "/en/projects/tenpao-payroll-software-hronline" }
+          - { title: "Phuong Nam Corp", image: /images/clients/phuong-nam-corp.webp }
+          - { title: "Tan Thanh Corporation", image: /images/clients/tan-thanh-corporation.webp }
+          - { title: "Sanest Khanh Hoa Bird's Nest", image: /images/clients/sanest-yen-sao-khanh-hoa.webp }
+          - { title: "Schoeller-Bleckmann Vietnam", image: /images/clients/schoeller-bleckmann-vietnam.webp }
+          - { title: "Iconic Group", image: /images/clients/iconic-group.webp }
+          - { title: "A25 Hotel", image: /images/clients/a25-hotel.webp }
+          - { title: "Falcon Game Studio", image: /images/clients/falcon-game-studio.webp }
+          - { title: "The Caterers", image: /images/clients/the-caterers.webp }
+          - { title: "Go Cafe", image: /images/clients/go-cafe.webp }
+          - { title: "AVCO Chem", image: /images/clients/avco-chem.webp }
+          - { title: "TVC", image: /images/clients/tvc.webp }
+          - { title: "Coin98 Finance", image: /images/clients/coin98-finance.webp }
+      - type: testimonials
+        eyebrow: "WHAT CUSTOMERS SAY"
+        title: "What HrOnline customers say"
+        subtitle: "Translated excerpts from published customer stories."
+        items:
+          - { title: "Vu Viet Anh", subtitle: "Founder, Gemini Coffee chain", description: "HrOnline brings all HR data across the Gemini Coffee chain into one system, making staff information easy for me to manage. It tracks employees' working hours in detail and helps me with shift scheduling, GPS-based attendance control, and accurate timesheet consolidation and payroll.", link: "/en/projects/gemini-coffee-hr-management-hronline" }
+          - { title: "Ms. Do Bich Quynh", subtitle: "Director, Minh Khang Medical Equipment", description: "With a strong team that is properly trained in skills, we are fortunate to have HrOnline's support… All we have to do is support and care for our customers wholeheartedly, with the software handling the rest.", link: "/en/projects/minh-khang-medical-hr-management-hronline" }
+          - { title: "Representative of Cuong Thinh Corp", subtitle: "Cuong Thinh Real Estate", description: "Thanks to HrOnline, HR work across Cuong Thinh Corp's branches is now synchronized and has delivered surprising results. Managing employees has become far more detailed and accurate than before.", link: "/en/projects/cuong-thinh-real-estate-hr-management-hronline" }
       - type: cta
         variant: gradient
         title: "See HrOnline working with your own HR processes"
@@ -179,6 +281,12 @@
         visual: construction
         title: "Toàn cảnh danh mục công trình trên một dashboard"
         subtitle: "Ban điều hành theo dõi tiến độ, chi phí so với dự toán và dòng tiền của từng dự án."
+      - type: video
+        eyebrow: "VIDEO GIỚI THIỆU"
+        title: "ConBase trong 30 giây"
+        subtitle: "Video giới thiệu ngắn về ConBase và các phân hệ chính. Giao diện trong video là hình minh họa."
+        video: /videos/conbase-vi.mp4
+        image: /videos/conbase-vi.webp
       - type: features
         eyebrow: "PHÙ HỢP VỚI"
         title: "Dành cho doanh nghiệp xây dựng"
@@ -240,6 +348,12 @@
         visual: construction
         title: "Your entire project portfolio on one dashboard"
         subtitle: "Leadership follows progress, cost versus estimate and cash flow for every project."
+      - type: video
+        eyebrow: "PRODUCT VIDEO"
+        title: "ConBase in 30 seconds"
+        subtitle: "A short introduction to ConBase and its main modules. Screens shown in the video are illustrations."
+        video: /videos/conbase-en.mp4
+        image: /videos/conbase-en.webp
       - type: features
         eyebrow: "BUILT FOR"
         title: "Designed for construction businesses"
@@ -309,6 +423,12 @@
         visual: realestate
         title: "Giỏ hàng trực quan cho chủ đầu tư và đại lý"
         subtitle: "Theo dõi trạng thái sản phẩm, doanh số và tiến độ thu tiền của từng dự án."
+      - type: video
+        eyebrow: "VIDEO GIỚI THIỆU"
+        title: "LandBase trong 30 giây"
+        subtitle: "Video giới thiệu ngắn về LandBase và các phân hệ chính. Giao diện trong video là hình minh họa."
+        video: /videos/landbase-vi.mp4
+        image: /videos/landbase-vi.webp
       - type: features
         eyebrow: "PHÙ HỢP VỚI"
         title: "Dành cho doanh nghiệp bất động sản"
@@ -370,6 +490,12 @@
         visual: realestate
         title: "A visual inventory for developers and agencies"
         subtitle: "Track unit status, sales and collection progress for every project."
+      - type: video
+        eyebrow: "PRODUCT VIDEO"
+        title: "LandBase in 30 seconds"
+        subtitle: "A short introduction to LandBase and its main modules. Screens shown in the video are illustrations."
+        video: /videos/landbase-en.mp4
+        image: /videos/landbase-en.webp
       - type: features
         eyebrow: "BUILT FOR"
         title: "Designed for real estate businesses"
@@ -438,6 +564,12 @@
         visual: logistics
         title: "Dashboard vận hành theo thời gian thực"
         subtitle: "Theo dõi đơn hàng, chuyến xe và tồn kho để điều phối kịp thời."
+      - type: video
+        eyebrow: "VIDEO GIỚI THIỆU"
+        title: "CrmLogistics trong 30 giây"
+        subtitle: "Video giới thiệu ngắn về CrmLogistics và các phân hệ chính. Giao diện trong video là hình minh họa."
+        video: /videos/crmlogistics-vi.mp4
+        image: /videos/crmlogistics-vi.webp
       - type: features
         eyebrow: "PHÙ HỢP VỚI"
         title: "Dành cho doanh nghiệp logistics và phân phối"
@@ -498,6 +630,12 @@
         visual: logistics
         title: "A real-time operations dashboard"
         subtitle: "Follow orders, trips and stock levels to dispatch on time."
+      - type: video
+        eyebrow: "PRODUCT VIDEO"
+        title: "CrmLogistics in 30 seconds"
+        subtitle: "A short introduction to CrmLogistics and its main modules. Screens shown in the video are illustrations."
+        video: /videos/crmlogistics-en.mp4
+        image: /videos/crmlogistics-en.webp
       - type: features
         eyebrow: "BUILT FOR"
         title: "Designed for logistics and distribution businesses"

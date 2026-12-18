@@ -22,6 +22,8 @@ export interface Section {
   subtitle?: string
   body?: string
   visual?: string
+  image?: string
+  video?: string
   variant?: string
   source?: string
   formType?: string

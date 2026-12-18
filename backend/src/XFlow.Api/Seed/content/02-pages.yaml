@@ -15,7 +15,7 @@
         subtitle: "xFlow AI nghiên cứu, phát triển và triển khai các nền tảng phần mềm quản trị doanh nghiệp, hệ thống ERP chuyên ngành, giải pháp AI Automation và phần mềm thiết kế riêng theo đặc thù vận hành của từng doanh nghiệp."
         buttons:
           - { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van", style: primary }
-          - { label: "Hệ sinh thái sản phẩm", link: "/vi/san-pham", style: secondary }
+          - { label: "Tải hồ sơ năng lực (PDF)", link: "/downloads/xflow-ai-ho-so-nang-luc.pdf", style: secondary }
       - type: split
         eyebrow: "ABOUT XFLOW AI"
         title: "Không chỉ cung cấp phần mềm – đồng hành trong toàn bộ quá trình chuyển đổi số"
@@ -63,11 +63,33 @@
         eyebrow: "LEADERSHIP"
         title: "Nguyễn Thành Danh – Founder & CEO"
         body: |
-          Nhà sáng lập xFlow AI định hướng phát triển công ty từ nền tảng kinh nghiệm trong lĩnh vực ERP và phần mềm quản trị doanh nghiệp, đặc biệt là kinh nghiệm triển khai hệ thống quản trị cho doanh nghiệp xây dựng – lĩnh vực có quy trình phức tạp về dự toán, thi công, vật tư, thầu phụ và tài chính dự án.
+          Anh Nguyễn Thành Danh là kỹ sư Khoa học Máy tính tốt nghiệp Trường Đại học Bách khoa TP.HCM, với hơn 15 năm kinh nghiệm trong lĩnh vực hệ thống ERP và phần mềm quản trị doanh nghiệp.
+
+          Anh đã trực tiếp tham gia triển khai hệ thống ERP cho nhiều doanh nghiệp lớn như An Gia, Thuận Việt, Cienco6, Takako, Khải Hoàn Land, TTCL, Vissan, InHolding, Gem Center… – trải rộng từ bất động sản, xây dựng, sản xuất đến thực phẩm. Những dự án này giúp anh hiểu sâu các quy trình phức tạp về dự toán, thi công, vật tư, bán hàng, nhân sự và tài chính.
 
           Từ những bài toán thực tế đó, xFlow AI được định hướng trở thành đơn vị kết hợp sản phẩm chuẩn hóa với năng lực thiết kế hệ thống riêng, đưa AI vào đúng vị trí trong quy trình vận hành của doanh nghiệp.
-        visual: construction
+        image: /images/team/ceo-nguyen-thanh-danh.webp
         variant: left
+      - type: split
+        eyebrow: "ĐỘI NGŨ"
+        title: "Đội ngũ phát triển và triển khai"
+        body: |
+          Đội ngũ xFlow AI gồm các kỹ sư phần mềm, chuyên viên nghiệp vụ và chuyên viên triển khai – những người trực tiếp xây dựng và đưa HrOnline cùng các nền tảng quản trị vào vận hành tại doanh nghiệp.
+
+          Mỗi dự án được đồng hành từ khảo sát, cấu hình, chuyển đổi dữ liệu, đào tạo người dùng đến hỗ trợ sau vận hành.
+        image: /images/team/doi-ngu-van-phong.webp
+        variant: right
+        buttons:
+          - { label: "Gia nhập xFlow AI", link: "/vi/tuyen-dung", style: ghost }
+      - type: stats
+        eyebrow: "HRONLINE TRONG CON SỐ"
+        title: "Nền tảng nhân sự được doanh nghiệp tin dùng"
+        subtitle: "Số liệu của nền tảng HrOnline theo công bố trên hronline.vn."
+        items:
+          - { title: "5.000+", description: "khách hàng đã tin dùng HrOnline" }
+          - { title: "100+", description: "tính năng quản trị nhân sự" }
+          - { title: "150+", description: "lĩnh vực ngành nghề đang sử dụng" }
+          - { title: "2016", description: "năm HrOnline bắt đầu phát triển" }
       - type: steps
         variant: timeline
         eyebrow: "HÀNH TRÌNH PHÁT TRIỂN"
@@ -88,6 +110,34 @@
           - { icon: medal, title: "Sao Khuê 2022", subtitle: "2022", image: /images/awards/sao-khue-2022.webp, description: "Giải thưởng Sao Khuê 2022 do Hiệp hội Phần mềm và Dịch vụ CNTT Việt Nam (VINASA) tổ chức tại Hà Nội, trao cho sản phẩm Nền tảng quản lý nhân sự HrOnline." }
           - { icon: trophy, title: "Thương hiệu hàng đầu Việt Nam 2021", subtitle: "2021", description: "Giải thưởng tại chương trình \"Thương hiệu hàng đầu Việt Nam – Vietnam Top Brand 2021\" do Asia Business Center tổ chức." }
           - { icon: award, title: "Top 10 thương hiệu uy tín – sản phẩm chất lượng – dịch vụ tin dùng", subtitle: "2020", image: /images/awards/top-10-thuong-hieu-uy-tin-2020.webp, description: "Do Viện Khảo sát đánh giá, Liên hiệp Khoa học Phát triển Doanh nghiệp Việt Nam và Công ty Cổ phần Tư vấn và Đất Việt Media tổ chức trao tặng." }
+      - type: logos
+        eyebrow: "KHÁCH HÀNG"
+        title: "Doanh nghiệp tin dùng HrOnline"
+        subtitle: "Một số khách hàng của HrOnline được công bố trên hronline.vn."
+        items:
+          - { title: "An Gia", image: /images/clients/an-gia.webp }
+          - { title: "Vissan", image: /images/clients/vissan.webp, link: "/vi/du-an/vissan-phan-mem-tuyen-dung-hronline" }
+          - { title: "Takako", image: /images/clients/takako.webp }
+          - { title: "Khải Hoàn Land", image: /images/clients/khai-hoan-land.webp }
+          - { title: "Gem Center", image: /images/clients/gem-center.webp }
+          - { title: "Gas South", image: /images/clients/gas-south.webp, link: "/vi/du-an/gas-south-trien-khai-phan-mem-quan-ly-nhan-su-hronline" }
+          - { title: "NTT Data", image: /images/clients/ntt-data.webp }
+          - { title: "AnyMind Group", image: /images/clients/anymind.webp, link: "/vi/du-an/anymind-group-quan-tri-muc-tieu-hronline" }
+          - { title: "White Palace", image: /images/clients/white-palace.webp, link: "/vi/du-an/white-palace-quan-ly-dao-tao-hronline" }
+          - { title: "Pi Group", image: /images/clients/pi-group.webp, link: "/vi/du-an/pi-group-quan-ly-dao-tao-hronline" }
+          - { title: "Tenpao", image: /images/clients/tenpao.webp, link: "/vi/du-an/tenpao-phan-mem-tinh-luong-hronline" }
+          - { title: "Phương Nam Corp", image: /images/clients/phuong-nam-corp.webp }
+          - { title: "Tân Thành Corporation", image: /images/clients/tan-thanh-corporation.webp }
+          - { title: "Sanest Yến Sào Khánh Hòa", image: /images/clients/sanest-yen-sao-khanh-hoa.webp }
+          - { title: "Schoeller-Bleckmann Việt Nam", image: /images/clients/schoeller-bleckmann-vietnam.webp }
+          - { title: "Iconic Group", image: /images/clients/iconic-group.webp }
+          - { title: "A25 Hotel", image: /images/clients/a25-hotel.webp }
+          - { title: "Falcon Game Studio", image: /images/clients/falcon-game-studio.webp }
+          - { title: "The Caterers", image: /images/clients/the-caterers.webp }
+          - { title: "Go Cafe", image: /images/clients/go-cafe.webp }
+          - { title: "AVCO Chem", image: /images/clients/avco-chem.webp }
+          - { title: "TVC", image: /images/clients/tvc.webp }
+          - { title: "Coin98 Finance", image: /images/clients/coin98-finance.webp }
       - type: features
         eyebrow: "DEVELOPMENT PHILOSOPHY"
         title: "Triết lý phát triển"
@@ -117,7 +167,7 @@
         subtitle: "xFlow AI researches, builds and delivers enterprise management platforms, industry-specific ERP systems, AI automation and custom software tailored to the way each organization operates."
         buttons:
           - { label: "Request a consultation", link: "/en/consultation", style: primary }
-          - { label: "Product ecosystem", link: "/en/products", style: secondary }
+          - { label: "Download company profile (PDF)", link: "/downloads/xflow-ai-company-profile.pdf", style: secondary }
       - type: split
         eyebrow: "ABOUT XFLOW AI"
         title: "More than software – a partner throughout your digital transformation"
@@ -165,11 +215,33 @@
         eyebrow: "LEADERSHIP"
         title: "Nguyen Thanh Danh – Founder & CEO"
         body: |
-          The founder of xFlow AI leads the company drawing on experience in ERP and enterprise management software, in particular implementing management systems for construction companies – a sector with complex processes around cost estimation, site execution, materials, subcontractors and project finance.
+          Nguyen Thanh Danh is a Computer Science engineer, a graduate of Ho Chi Minh City University of Technology (HCMUT), with more than 15 years of experience in ERP systems and enterprise management software.
+
+          He has personally taken part in ERP implementations for many large enterprises such as An Gia, Thuan Viet, Cienco6, Takako, Khai Hoan Land, TTCL, Vissan, InHolding and Gem Center… – spanning real estate, construction, manufacturing and food. These projects gave him a deep understanding of complex processes around cost estimation, site execution, materials, sales, HR and finance.
 
           Building on those real-world challenges, xFlow AI is positioned to combine standardized products with custom system design, placing AI exactly where it belongs in an organization's operations.
-        visual: construction
+        image: /images/team/ceo-nguyen-thanh-danh.webp
         variant: left
+      - type: split
+        eyebrow: "OUR TEAM"
+        title: "The people who build and deliver"
+        body: |
+          The xFlow AI team brings together software engineers, business analysts and implementation specialists – the people who build HrOnline and our management platforms and put them into operation inside client organizations.
+
+          Every project is supported from discovery, configuration and data migration to user training and post-go-live support.
+        image: /images/team/doi-ngu-van-phong.webp
+        variant: right
+        buttons:
+          - { label: "Join xFlow AI", link: "/en/careers", style: ghost }
+      - type: stats
+        eyebrow: "HRONLINE IN NUMBERS"
+        title: "An HR platform businesses rely on"
+        subtitle: "HrOnline platform figures as published on hronline.vn."
+        items:
+          - { title: "5,000+", description: "customers have trusted HrOnline" }
+          - { title: "100+", description: "HR management features" }
+          - { title: "150+", description: "industries using the platform" }
+          - { title: "2016", description: "year HrOnline development began" }
       - type: steps
         variant: timeline
         eyebrow: "OUR JOURNEY"
@@ -190,6 +262,34 @@
           - { icon: medal, title: "Sao Khue 2022", subtitle: "2022", image: /images/awards/sao-khue-2022.webp, description: "The Sao Khue 2022 award, organized by the Vietnam Software and IT Services Association (VINASA) in Hanoi, for the HrOnline HR management platform." }
           - { icon: trophy, title: "Vietnam Top Brand 2021", subtitle: "2021", description: "Awarded at the \"Vietnam Top Brand 2021\" program organized by Asia Business Center." }
           - { icon: award, title: "Top 10 Reputable Brands – Quality Products – Trusted Services", subtitle: "2020", image: /images/awards/top-10-thuong-hieu-uy-tin-2020.webp, description: "Presented by the Survey and Evaluation Institute, the Vietnam Union of Science for Enterprise Development and Dat Viet Media Consulting JSC." }
+      - type: logos
+        eyebrow: "CUSTOMERS"
+        title: "Organizations using HrOnline"
+        subtitle: "A selection of HrOnline customers as published on hronline.vn."
+        items:
+          - { title: "An Gia", image: /images/clients/an-gia.webp }
+          - { title: "Vissan", image: /images/clients/vissan.webp, link: "/en/projects/vissan-recruitment-software-hronline" }
+          - { title: "Takako", image: /images/clients/takako.webp }
+          - { title: "Khai Hoan Land", image: /images/clients/khai-hoan-land.webp }
+          - { title: "Gem Center", image: /images/clients/gem-center.webp }
+          - { title: "Gas South", image: /images/clients/gas-south.webp, link: "/en/projects/gas-south-hr-management-software-hronline" }
+          - { title: "NTT Data", image: /images/clients/ntt-data.webp }
+          - { title: "AnyMind Group", image: /images/clients/anymind.webp, link: "/en/projects/anymind-group-goal-management-hronline" }
+          - { title: "White Palace", image: /images/clients/white-palace.webp, link: "/en/projects/white-palace-training-management-hronline" }
+          - { title: "Pi Group", image: /images/clients/pi-group.webp, link: "/en/projects/pi-group-training-management-hronline" }
+          - { title: "Tenpao", image: /images/clients/tenpao.webp, link: "/en/projects/tenpao-payroll-software-hronline" }
+          - { title: "Phuong Nam Corp", image: /images/clients/phuong-nam-corp.webp }
+          - { title: "Tan Thanh Corporation", image: /images/clients/tan-thanh-corporation.webp }
+          - { title: "Sanest Khanh Hoa Bird's Nest", image: /images/clients/sanest-yen-sao-khanh-hoa.webp }
+          - { title: "Schoeller-Bleckmann Vietnam", image: /images/clients/schoeller-bleckmann-vietnam.webp }
+          - { title: "Iconic Group", image: /images/clients/iconic-group.webp }
+          - { title: "A25 Hotel", image: /images/clients/a25-hotel.webp }
+          - { title: "Falcon Game Studio", image: /images/clients/falcon-game-studio.webp }
+          - { title: "The Caterers", image: /images/clients/the-caterers.webp }
+          - { title: "Go Cafe", image: /images/clients/go-cafe.webp }
+          - { title: "AVCO Chem", image: /images/clients/avco-chem.webp }
+          - { title: "TVC", image: /images/clients/tvc.webp }
+          - { title: "Coin98 Finance", image: /images/clients/coin98-finance.webp }
       - type: features
         eyebrow: "DEVELOPMENT PHILOSOPHY"
         title: "How we build"
@@ -691,3 +791,111 @@
       - type: post-list
         source: knowledge
         title: "In the meantime, you may find these useful"
+
+- type: page
+  key: careers
+  sort: 11
+  vi:
+    slug: tuyen-dung
+    title: "Tuyển dụng"
+    summary: "Gia nhập xFlow AI – cùng xây dựng nền tảng quản trị doanh nghiệp thế hệ AI: HrOnline, ConBase, LandBase, CrmLogistics và các hệ thống ERP chuyên ngành."
+    seoTitle: "Tuyển dụng xFlow AI – Cơ hội nghề nghiệp phần mềm quản trị doanh nghiệp và AI"
+    sections:
+      - type: hero
+        variant: page
+        visual: ecosystem
+        eyebrow: "TUYỂN DỤNG"
+        title: "Cùng xFlow AI xây dựng phần mềm quản trị cho doanh nghiệp Việt"
+        subtitle: "Chúng tôi tìm kiếm những người yêu thích giải quyết bài toán vận hành thực tế bằng công nghệ – từ kỹ sư phần mềm, chuyên viên nghiệp vụ đến chuyên viên triển khai và kinh doanh giải pháp."
+        buttons:
+          - { label: "Gửi hồ sơ ứng tuyển", link: "#ung-tuyen", style: primary }
+          - { label: "Về xFlow AI", link: "/vi/gioi-thieu", style: secondary }
+      - type: split
+        eyebrow: "MÔI TRƯỜNG LÀM VIỆC"
+        title: "Làm việc trên những sản phẩm đang vận hành thật"
+        body: |
+          Tại xFlow AI, mỗi thành viên làm việc trực tiếp với các nền tảng đang được doanh nghiệp sử dụng hằng ngày như HrOnline, cùng các dự án ERP và phần mềm thiết kế riêng cho từng ngành.
+
+          Bạn sẽ hiểu nghiệp vụ nhân sự, xây dựng, bất động sản, bán hàng và logistics từ chính khách hàng – và thấy rõ công việc của mình tạo ra giá trị như thế nào.
+        image: /images/team/doi-ngu-van-phong.webp
+        variant: right
+      - type: features
+        eyebrow: "VÌ SAO CHỌN XFLOW AI"
+        title: "Điều bạn nhận được"
+        variant: cards
+        items:
+          - { icon: users, title: "Môi trường văn minh, cởi mở", description: "Đồng nghiệp tôn trọng, sẵn sàng chia sẻ; ý kiến của mỗi người đều được lắng nghe." }
+          - { icon: wallet, title: "Đãi ngộ tương xứng", description: "Thu nhập và chế độ phúc lợi theo năng lực, đóng góp và quy định của pháp luật lao động." }
+          - { icon: trending-up, title: "Lộ trình phát triển rõ ràng", description: "Được kèm cặp, đào tạo về sản phẩm và nghiệp vụ, có cơ hội đảm nhận vai trò lớn hơn theo năng lực." }
+          - { icon: sparkles, title: "Đổi mới cùng AI", description: "Tham gia đưa AI, tự động hóa và dữ liệu vào các sản phẩm quản trị doanh nghiệp." }
+      - type: features
+        eyebrow: "LĨNH VỰC CHUYÊN MÔN"
+        title: "Những lĩnh vực chúng tôi quan tâm"
+        subtitle: "Vị trí tuyển dụng cụ thể sẽ được cập nhật trên trang này. Bạn vẫn có thể gửi hồ sơ để xFlow AI liên hệ khi có vị trí phù hợp."
+        variant: compact
+        items:
+          - { icon: code-2, title: "Kỹ thuật phần mềm", description: "Phát triển web, ứng dụng di động, API và cơ sở dữ liệu cho hệ thống quản trị." }
+          - { icon: clipboard-list, title: "Tư vấn – triển khai ERP", description: "Khảo sát nghiệp vụ, cấu hình hệ thống, đào tạo người dùng và đồng hành vận hành." }
+          - { icon: brain-circuit, title: "AI & Dữ liệu", description: "Ứng dụng AI, tự động hóa quy trình, báo cáo và phân tích dữ liệu." }
+          - { icon: handshake, title: "Kinh doanh giải pháp", description: "Tư vấn giải pháp phần mềm quản trị cho doanh nghiệp và chăm sóc khách hàng." }
+      - type: form
+        formType: career
+        anchor: ung-tuyen
+        title: "Gửi hồ sơ ứng tuyển"
+        subtitle: "Các trường có dấu * là bắt buộc. Hồ sơ của bạn chỉ được dùng cho mục đích tuyển dụng."
+        items:
+          - { title: "Gửi hồ sơ", description: "Điền thông tin, vị trí quan tâm và đính kèm CV (PDF, DOC, DOCX)." }
+          - { title: "Xem xét hồ sơ", description: "Bộ phận tuyển dụng xem xét và liên hệ khi hồ sơ phù hợp." }
+          - { title: "Trao đổi – phỏng vấn", description: "Trao đổi về kinh nghiệm, kỳ vọng và công việc cụ thể." }
+  en:
+    slug: careers
+    title: "Careers"
+    summary: "Join xFlow AI and help build AI-era enterprise management platforms: HrOnline, ConBase, LandBase, CrmLogistics and industry ERP systems."
+    seoTitle: "Careers at xFlow AI – Enterprise management software and AI"
+    sections:
+      - type: hero
+        variant: page
+        visual: ecosystem
+        eyebrow: "CAREERS"
+        title: "Build management software for Vietnamese businesses with xFlow AI"
+        subtitle: "We are looking for people who enjoy solving real operational problems with technology – software engineers, business analysts, implementation specialists and solution sales."
+        buttons:
+          - { label: "Send your application", link: "#apply", style: primary }
+          - { label: "About xFlow AI", link: "/en/about", style: secondary }
+      - type: split
+        eyebrow: "WORKING HERE"
+        title: "Work on products that run in real businesses"
+        body: |
+          At xFlow AI, every team member works directly with platforms that organizations use every day, such as HrOnline, as well as ERP projects and custom software for specific industries.
+
+          You will learn HR, construction, real estate, sales and logistics processes from the customers themselves – and see clearly how your work creates value.
+        image: /images/team/doi-ngu-van-phong.webp
+        variant: right
+      - type: features
+        eyebrow: "WHY XFLOW AI"
+        title: "What you get"
+        variant: cards
+        items:
+          - { icon: users, title: "A respectful, open workplace", description: "Colleagues who respect each other and share knowledge; everyone's ideas are heard." }
+          - { icon: wallet, title: "Fair rewards", description: "Pay and benefits based on capability, contribution and labour regulations." }
+          - { icon: trending-up, title: "A clear growth path", description: "Mentoring and training on products and business domains, with room to take on bigger roles." }
+          - { icon: sparkles, title: "Innovating with AI", description: "Help bring AI, automation and data into enterprise management products." }
+      - type: features
+        eyebrow: "AREAS OF EXPERTISE"
+        title: "Areas we are interested in"
+        subtitle: "Specific openings will be posted on this page. You can still send your application and xFlow AI will contact you when a suitable role opens."
+        variant: compact
+        items:
+          - { icon: code-2, title: "Software engineering", description: "Web, mobile, API and database development for management systems." }
+          - { icon: clipboard-list, title: "ERP consulting & implementation", description: "Business discovery, system configuration, user training and go-live support." }
+          - { icon: brain-circuit, title: "AI & Data", description: "Applied AI, process automation, reporting and data analysis." }
+          - { icon: handshake, title: "Solution sales", description: "Advising organizations on management software and caring for customers." }
+      - type: form
+        formType: career
+        anchor: apply
+        title: "Send your application"
+        subtitle: "Fields marked with * are required. Your information is used for recruitment purposes only."
+        items:
+          - { title: "Apply", description: "Fill in your details and the role you are interested in, and attach your CV (PDF, DOC, DOCX)." }
+          - { title: "Review", description: "Our recruitment team reviews your application and contacts you if it is a match." }
+          - { title: "Conversation & interview", description: "We discuss your experience, expectations and the specific role." }

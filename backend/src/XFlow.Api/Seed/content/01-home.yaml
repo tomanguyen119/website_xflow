@@ -49,6 +49,45 @@
         title: "Bốn nền tảng chủ lực, một hệ sinh thái quản trị"
         subtitle: "Mỗi sản phẩm giải quyết trọn vẹn một miền nghiệp vụ và có thể kết nối với nhau hoặc với hệ thống hiện hữu của doanh nghiệp."
         variant: detailed
+      - type: stats
+        eyebrow: "HRONLINE TRONG CON SỐ"
+        title: "Nền tảng nhân sự được doanh nghiệp tin dùng"
+        subtitle: "Số liệu của nền tảng HrOnline theo công bố trên hronline.vn."
+        items:
+          - { title: "5.000+", description: "khách hàng đã tin dùng HrOnline" }
+          - { title: "100+", description: "tính năng quản trị nhân sự" }
+          - { title: "150+", description: "lĩnh vực ngành nghề đang sử dụng" }
+          - { title: "2016", description: "năm HrOnline bắt đầu phát triển" }
+      - type: logos
+        eyebrow: "KHÁCH HÀNG"
+        title: "Được hơn 5.000 khách hàng tin dùng HrOnline"
+        subtitle: "Một số doanh nghiệp sử dụng HrOnline – nền tảng quản trị nhân sự của xFlow AI."
+        items:
+          - { title: "An Gia", image: /images/clients/an-gia.webp }
+          - { title: "Vissan", image: /images/clients/vissan.webp, link: "/vi/du-an/vissan-phan-mem-tuyen-dung-hronline" }
+          - { title: "Takako", image: /images/clients/takako.webp }
+          - { title: "Khải Hoàn Land", image: /images/clients/khai-hoan-land.webp }
+          - { title: "Gem Center", image: /images/clients/gem-center.webp }
+          - { title: "Gas South", image: /images/clients/gas-south.webp, link: "/vi/du-an/gas-south-trien-khai-phan-mem-quan-ly-nhan-su-hronline" }
+          - { title: "NTT Data", image: /images/clients/ntt-data.webp }
+          - { title: "AnyMind Group", image: /images/clients/anymind.webp, link: "/vi/du-an/anymind-group-quan-tri-muc-tieu-hronline" }
+          - { title: "White Palace", image: /images/clients/white-palace.webp, link: "/vi/du-an/white-palace-quan-ly-dao-tao-hronline" }
+          - { title: "Pi Group", image: /images/clients/pi-group.webp, link: "/vi/du-an/pi-group-quan-ly-dao-tao-hronline" }
+          - { title: "Tenpao", image: /images/clients/tenpao.webp, link: "/vi/du-an/tenpao-phan-mem-tinh-luong-hronline" }
+          - { title: "Phương Nam Corp", image: /images/clients/phuong-nam-corp.webp }
+          - { title: "Tân Thành Corporation", image: /images/clients/tan-thanh-corporation.webp }
+          - { title: "Sanest Yến Sào Khánh Hòa", image: /images/clients/sanest-yen-sao-khanh-hoa.webp }
+          - { title: "Schoeller-Bleckmann Việt Nam", image: /images/clients/schoeller-bleckmann-vietnam.webp }
+          - { title: "Iconic Group", image: /images/clients/iconic-group.webp }
+          - { title: "A25 Hotel", image: /images/clients/a25-hotel.webp }
+          - { title: "Falcon Game Studio", image: /images/clients/falcon-game-studio.webp }
+          - { title: "The Caterers", image: /images/clients/the-caterers.webp }
+          - { title: "Go Cafe", image: /images/clients/go-cafe.webp }
+          - { title: "AVCO Chem", image: /images/clients/avco-chem.webp }
+          - { title: "TVC", image: /images/clients/tvc.webp }
+          - { title: "Coin98 Finance", image: /images/clients/coin98-finance.webp }
+        buttons:
+          - { label: "Xem câu chuyện khách hàng", link: "/vi/du-an", style: ghost }
       - type: split
         anchor: custom-software
         eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
@@ -107,6 +146,14 @@
           - { icon: workflow, title: "Flow", description: "Dòng chảy số, kết nối liền mạch toàn bộ hoạt động doanh nghiệp – từ nhân sự, dự án, bán hàng đến vận hành." }
           - { icon: sparkles, title: "AI", description: "Trí tuệ nhân tạo giúp tự động hóa công việc lặp lại và hỗ trợ ra quyết định dựa trên dữ liệu." }
           - { icon: layers, title: "xFlow AI", description: "Nền tảng hợp nhất, xây dựng hệ sinh thái phần mềm quản trị doanh nghiệp toàn diện và có khả năng mở rộng." }
+      - type: testimonials
+        eyebrow: "KHÁCH HÀNG NÓI GÌ"
+        title: "Nhận xét từ khách hàng HrOnline"
+        subtitle: "Trích nguyên văn từ các câu chuyện khách hàng đã được công bố."
+        items:
+          - { title: "Vũ Việt Anh", subtitle: "Nhà sáng lập chuỗi Gemini Coffee", description: "HrOnline đồng bộ tất cả các dữ liệu về nhân sự tại chuỗi Gemini Coffee trên cùng một hệ thống, giúp tôi dễ dàng quản lý thông tin nhân sự. Quản lý chi tiết giờ giấc làm việc của nhân viên, hỗ trợ tôi trong việc phân ca, kiểm soát chấm công nhân viên qua định vị GPS, tổng hợp công và tính lương chính xác.", link: "/vi/du-an/gemini-coffee-quan-ly-nhan-su-hronline" }
+          - { title: "Bà Đỗ Bích Quỳnh", subtitle: "Giám đốc Thiết bị Y tế Minh Khang", description: "Có đội ngũ nhân sự vững mạnh được đào tạo bài bản về kỹ năng, chúng tôi may mắn vì có HrOnline hỗ trợ… Việc của chúng tôi chỉ là hỗ trợ và chăm sóc khách hàng tận tâm dựa trên phần mềm là xong.", link: "/vi/du-an/y-te-minh-khang-quan-ly-nhan-su-hronline" }
+          - { title: "Đại diện Cường Thịnh Corp", subtitle: "Bất động sản Cường Thịnh", description: "Nhờ HrOnline mà giờ đây các công tác liên quan đến nhân sự tại các chi nhánh thuộc Cường Thịnh Corp trở nên đồng bộ và mang lại hiệu quả bất ngờ. Việc quản lý nhân viên trở nên chi tiết và chính xác hơn rất nhiều so với trước đây.", link: "/vi/du-an/cuong-thinh-bat-dong-san-quan-ly-nhan-su-hronline" }
       - type: post-list
         source: knowledge
         eyebrow: "KIẾN THỨC CÔNG NGHỆ"
@@ -168,6 +215,45 @@
         title: "Four flagship platforms, one management ecosystem"
         subtitle: "Each product covers a complete business domain and can connect with the others or with the systems you already run."
         variant: detailed
+      - type: stats
+        eyebrow: "HRONLINE IN NUMBERS"
+        title: "An HR platform businesses rely on"
+        subtitle: "HrOnline platform figures as published on hronline.vn."
+        items:
+          - { title: "5,000+", description: "customers have trusted HrOnline" }
+          - { title: "100+", description: "HR management features" }
+          - { title: "150+", description: "industries using the platform" }
+          - { title: "2016", description: "year HrOnline development began" }
+      - type: logos
+        eyebrow: "CUSTOMERS"
+        title: "Trusted by 5,000+ HrOnline customers"
+        subtitle: "Some of the organizations using HrOnline – the xFlow AI HR management platform."
+        items:
+          - { title: "An Gia", image: /images/clients/an-gia.webp }
+          - { title: "Vissan", image: /images/clients/vissan.webp, link: "/en/projects/vissan-recruitment-software-hronline" }
+          - { title: "Takako", image: /images/clients/takako.webp }
+          - { title: "Khai Hoan Land", image: /images/clients/khai-hoan-land.webp }
+          - { title: "Gem Center", image: /images/clients/gem-center.webp }
+          - { title: "Gas South", image: /images/clients/gas-south.webp, link: "/en/projects/gas-south-hr-management-software-hronline" }
+          - { title: "NTT Data", image: /images/clients/ntt-data.webp }
+          - { title: "AnyMind Group", image: /images/clients/anymind.webp, link: "/en/projects/anymind-group-goal-management-hronline" }
+          - { title: "White Palace", image: /images/clients/white-palace.webp, link: "/en/projects/white-palace-training-management-hronline" }
+          - { title: "Pi Group", image: /images/clients/pi-group.webp, link: "/en/projects/pi-group-training-management-hronline" }
+          - { title: "Tenpao", image: /images/clients/tenpao.webp, link: "/en/projects/tenpao-payroll-software-hronline" }
+          - { title: "Phuong Nam Corp", image: /images/clients/phuong-nam-corp.webp }
+          - { title: "Tan Thanh Corporation", image: /images/clients/tan-thanh-corporation.webp }
+          - { title: "Sanest Khanh Hoa Bird's Nest", image: /images/clients/sanest-yen-sao-khanh-hoa.webp }
+          - { title: "Schoeller-Bleckmann Vietnam", image: /images/clients/schoeller-bleckmann-vietnam.webp }
+          - { title: "Iconic Group", image: /images/clients/iconic-group.webp }
+          - { title: "A25 Hotel", image: /images/clients/a25-hotel.webp }
+          - { title: "Falcon Game Studio", image: /images/clients/falcon-game-studio.webp }
+          - { title: "The Caterers", image: /images/clients/the-caterers.webp }
+          - { title: "Go Cafe", image: /images/clients/go-cafe.webp }
+          - { title: "AVCO Chem", image: /images/clients/avco-chem.webp }
+          - { title: "TVC", image: /images/clients/tvc.webp }
+          - { title: "Coin98 Finance", image: /images/clients/coin98-finance.webp }
+        buttons:
+          - { label: "Customer stories", link: "/en/projects", style: ghost }
       - type: split
         anchor: custom-software
         eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
@@ -226,6 +312,14 @@
           - { icon: workflow, title: "Flow", description: "A seamless digital flow connecting every part of the business – from people and projects to sales and operations." }
           - { icon: sparkles, title: "AI", description: "Artificial intelligence that automates repetitive work and supports data-driven decisions." }
           - { icon: layers, title: "xFlow AI", description: "A unified platform for building a complete, scalable ecosystem of enterprise management software." }
+      - type: testimonials
+        eyebrow: "WHAT CUSTOMERS SAY"
+        title: "What HrOnline customers say"
+        subtitle: "Translated excerpts from published customer stories."
+        items:
+          - { title: "Vu Viet Anh", subtitle: "Founder, Gemini Coffee chain", description: "HrOnline brings all HR data across the Gemini Coffee chain into one system, making staff information easy for me to manage. It tracks employees' working hours in detail and helps me with shift scheduling, GPS-based attendance control, and accurate timesheet consolidation and payroll.", link: "/en/projects/gemini-coffee-hr-management-hronline" }
+          - { title: "Ms. Do Bich Quynh", subtitle: "Director, Minh Khang Medical Equipment", description: "With a strong team that is properly trained in skills, we are fortunate to have HrOnline's support… All we have to do is support and care for our customers wholeheartedly, with the software handling the rest.", link: "/en/projects/minh-khang-medical-hr-management-hronline" }
+          - { title: "Representative of Cuong Thinh Corp", subtitle: "Cuong Thinh Real Estate", description: "Thanks to HrOnline, HR work across Cuong Thinh Corp's branches is now synchronized and has delivered surprising results. Managing employees has become far more detailed and accurate than before.", link: "/en/projects/cuong-thinh-real-estate-hr-management-hronline" }
       - type: post-list
         source: knowledge
         eyebrow: "INSIGHTS"

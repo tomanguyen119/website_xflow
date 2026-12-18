@@ -52,7 +52,7 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
   const renderedAt = useRef(Date.now())
   const fileInput = useRef<HTMLInputElement>(null)
 
-  const fixedType = formType === 'custom_software' || formType === 'contact'
+  const fixedType = formType === 'custom_software' || formType === 'contact' || formType === 'career'
   const initialType = useMemo(() => {
     if (fixedType) return formType
     const q = params.get('type') ?? ''
@@ -87,8 +87,10 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
   const isCustom = type === 'custom_software'
   const isDemo = type === 'demo'
   const isContact = type === 'contact'
-  const companyRequired = !isContact
-  const showProduct = !isCustom && !isContact
+  const isCareer = type === 'career'
+  const companyRequired = !isContact && !isCareer
+  const showProduct = !isCustom && !isContact && !isCareer
+  const withFiles = isCustom || isCareer
 
   function addFiles(list: FileList | null) {
     if (!list) return
@@ -125,6 +127,10 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
       if (v('message').length < 20) e.message = 'min20'
     }
     if (isContact && !v('message')) e.message = 'required'
+    if (isCareer) {
+      if (!v('jobTitle')) e.jobTitle = 'required'
+      if (files.length === 0) e.attachments = 'required'
+    }
     if (isDemo && v('preferredDate')) {
       const today = new Date()
       today.setHours(0, 0, 0, 0)
@@ -143,7 +149,7 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
     fd.delete('systemTypes')
     systems.forEach((s) => fd.append('systemTypes', s))
     fd.delete('attachments')
-    if (isCustom) files.forEach((f) => fd.append('attachments', f))
+    if (withFiles) files.forEach((f) => fd.append('attachments', f))
     fd.set('lang', lang)
     fd.set('renderedAt', String(renderedAt.current))
     fd.set('sourcePage', location.pathname + location.search)
@@ -234,13 +240,15 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
         <Field id="lf-fullName" label={t('form.fullName')} required error={errText('fullName')}>
           <input id="lf-fullName" name="fullName" autoComplete="name" maxLength={200} className={inputCls} {...aria('fullName')} />
         </Field>
-        <Field id="lf-jobTitle" label={t('form.jobTitle')} required={isCustom} error={errText('jobTitle')}>
-          <input id="lf-jobTitle" name="jobTitle" autoComplete="organization-title" maxLength={200} className={inputCls} {...aria('jobTitle')} />
+        <Field id="lf-jobTitle" label={isCareer ? t('form.position') : t('form.jobTitle')} required={isCustom || isCareer} error={errText('jobTitle')}>
+          <input id="lf-jobTitle" name="jobTitle" autoComplete={isCareer ? 'off' : 'organization-title'} maxLength={200} className={inputCls} {...aria('jobTitle')} />
         </Field>
-        <Field id="lf-company" label={t('form.company')} required={companyRequired} error={errText('company')}>
-          <input id="lf-company" name="company" autoComplete="organization" maxLength={300} className={inputCls} {...aria('company')} />
-        </Field>
-        {isCustom ? (
+        {!isCareer && (
+          <Field id="lf-company" label={t('form.company')} required={companyRequired} error={errText('company')}>
+            <input id="lf-company" name="company" autoComplete="organization" maxLength={300} className={inputCls} {...aria('company')} />
+          </Field>
+        )}
+        {isCareer ? null : isCustom ? (
           <Field id="lf-website" label={t('form.website')} error={errText('website')}>
             <input id="lf-website" name="website" type="text" inputMode="url" maxLength={300} placeholder="https://" className={inputCls} {...aria('website')} />
           </Field>
@@ -266,7 +274,7 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
             </select>
           </Field>
         )}
-        {!isContact && (
+        {!isContact && !isCareer && (
           <Field id="lf-companySize" label={t('form.companySize')} error={errText('companySize')}>
             <select id="lf-companySize" name="companySize" defaultValue="" className={inputCls} {...aria('companySize')}>
               <option value="">{t('form.select')}</option>
@@ -331,8 +339,8 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
         </fieldset>
       )}
 
-      <Field id="lf-message" label={isCustom ? t('form.messageCustom') : t('form.message')} required={isCustom || isContact} error={errText('message')}>
-        <textarea id="lf-message" name="message" rows={isCustom ? 6 : 4} maxLength={8000} placeholder={t('form.messagePlaceholder')} className={inputCls} {...aria('message')} />
+      <Field id="lf-message" label={isCustom ? t('form.messageCustom') : isCareer ? t('form.messageCareer') : t('form.message')} required={isCustom || isContact} error={errText('message')}>
+        <textarea id="lf-message" name="message" rows={isCustom ? 6 : 4} maxLength={8000} placeholder={isCareer ? t('form.messageCareerPlaceholder') : t('form.messagePlaceholder')} className={inputCls} {...aria('message')} />
       </Field>
 
       {isCustom && (
@@ -354,43 +362,49 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
               </select>
             </Field>
           </div>
-          <div>
-            <p className="mb-1.5 text-sm font-medium text-ink-soft">{t('form.attachments')}</p>
-            <label
-              htmlFor="lf-attachments"
-              className="flex cursor-pointer flex-col items-center justify-center gap-1 rounded-xl border-2 border-dashed border-line bg-surface px-4 py-5 text-center text-sm text-ink-muted transition hover:border-cyan-400"
-              onDragOver={(e) => e.preventDefault()}
-              onDrop={(e) => {
-                e.preventDefault()
-                addFiles(e.dataTransfer.files)
-              }}
-            >
-              <Paperclip className="h-5 w-5 text-cobalt-500" aria-hidden="true" />
-              <span className="font-medium text-cobalt-600">{t('form.attachments')}</span>
-              <span className="text-xs">{t('form.attachmentsHint')}</span>
-            </label>
-            <input ref={fileInput} id="lf-attachments" type="file" multiple accept={ACCEPT} className="sr-only" onChange={(e) => addFiles(e.target.files)} />
-            {files.length > 0 && (
-              <ul className="mt-2 space-y-1.5">
-                {files.map((f, i) => (
-                  <li key={i} className="flex items-center justify-between rounded-lg bg-white px-3 py-2 text-xs ring-1 ring-line">
-                    <span className="truncate text-ink-soft">
-                      {f.name} <span className="text-ink-faint">· {(f.size / 1024 / 1024).toFixed(2)} MB</span>
-                    </span>
-                    <button type="button" onClick={() => setFiles(files.filter((_, j) => j !== i))} className="ml-2 rounded p-1 text-ink-faint hover:text-red-600" aria-label={`${t('form.removeFile')}: ${f.name}`}>
-                      <X className="h-3.5 w-3.5" aria-hidden="true" />
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {errText('attachments') && (
-              <p className="mt-1 text-xs font-medium text-red-600" role="alert">
-                {errText('attachments')}
-              </p>
-            )}
-          </div>
         </>
+      )}
+
+      {withFiles && (
+        <div>
+          <p className="mb-1.5 text-sm font-medium text-ink-soft">
+            {isCareer ? t('form.cv') : t('form.attachments')}
+            {isCareer && <span className="ml-0.5 text-red-500" aria-hidden="true">*</span>}
+          </p>
+          <label
+            htmlFor="lf-attachments"
+            className="flex cursor-pointer flex-col items-center justify-center gap-1 rounded-xl border-2 border-dashed border-line bg-surface px-4 py-5 text-center text-sm text-ink-muted transition hover:border-cyan-400"
+            onDragOver={(e) => e.preventDefault()}
+            onDrop={(e) => {
+              e.preventDefault()
+              addFiles(e.dataTransfer.files)
+            }}
+          >
+            <Paperclip className="h-5 w-5 text-cobalt-500" aria-hidden="true" />
+            <span className="font-medium text-cobalt-600">{isCareer ? t('form.cv') : t('form.attachments')}</span>
+            <span className="text-xs">{isCareer ? t('form.cvHint') : t('form.attachmentsHint')}</span>
+          </label>
+          <input ref={fileInput} id="lf-attachments" type="file" multiple accept={isCareer ? '.pdf,.doc,.docx' : ACCEPT} className="sr-only" onChange={(e) => addFiles(e.target.files)} />
+          {files.length > 0 && (
+            <ul className="mt-2 space-y-1.5">
+              {files.map((f, i) => (
+                <li key={i} className="flex items-center justify-between rounded-lg bg-white px-3 py-2 text-xs ring-1 ring-line">
+                  <span className="truncate text-ink-soft">
+                    {f.name} <span className="text-ink-faint">· {(f.size / 1024 / 1024).toFixed(2)} MB</span>
+                  </span>
+                  <button type="button" onClick={() => setFiles(files.filter((_, j) => j !== i))} className="ml-2 rounded p-1 text-ink-faint hover:text-red-600" aria-label={`${t('form.removeFile')}: ${f.name}`}>
+                    <X className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+          {errText('attachments') && (
+            <p id="attachments-error" className="mt-1 text-xs font-medium text-red-600" role="alert">
+              {errText('attachments')}
+            </p>
+          )}
+        </div>
       )}
 
       <div>
@@ -430,6 +444,8 @@ export function LeadForm({ formType = 'consultation' }: { formType?: string }) {
             </>
           ) : isContact ? (
             t('form.submitContact')
+          ) : isCareer ? (
+            t('form.submitCareer')
           ) : (
             t('form.submit')
           )}
