@@ -10,7 +10,7 @@
     subtitle: "CONSTRUCTION"
     summary: "Quản trị dự án, dự toán, vật tư, thầu phụ và tài chính công trình cho tổng thầu, nhà thầu và chủ đầu tư."
     sections:
-      - { type: hero, variant: industry, visual: construction, eyebrow: "CONSTRUCTION", title: "Giải pháp quản trị cho doanh nghiệp xây dựng", subtitle: "Kiểm soát chi phí, tiến độ và dòng tiền của từng công trình trên một hệ thống thống nhất – từ dự toán đến quyết toán.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=construction", style: primary }, { label: "Khám phá ConBase", link: "/vi/san-pham/conbase", style: secondary } ] }
+      - { type: hero, variant: industry, visual: construction, eyebrow: "XÂY DỰNG", title: "Giải pháp quản trị cho doanh nghiệp xây dựng", subtitle: "Kiểm soát chi phí, tiến độ và dòng tiền của từng công trình trên một hệ thống thống nhất – từ dự toán đến quyết toán.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=construction", style: primary }, { label: "Khám phá ConBase", link: "/vi/san-pham/conbase", style: secondary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Vận hành theo dự án, phân tán theo công trường"
@@ -109,7 +109,7 @@
     subtitle: "REAL ESTATE"
     summary: "Quản lý dự án, giỏ hàng, đại lý, booking, hợp đồng, thanh toán và hoa hồng cho chủ đầu tư và sàn giao dịch."
     sections:
-      - { type: hero, variant: industry, visual: realestate, eyebrow: "REAL ESTATE", title: "Giải pháp quản trị cho doanh nghiệp bất động sản", subtitle: "Đồng bộ giỏ hàng, hệ thống đại lý, hợp đồng và dòng tiền thu từ khách hàng trên một nền tảng.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=real-estate", style: primary }, { label: "Khám phá LandBase", link: "/vi/san-pham/landbase", style: secondary } ] }
+      - { type: hero, variant: industry, visual: realestate, eyebrow: "BẤT ĐỘNG SẢN", title: "Giải pháp quản trị cho doanh nghiệp bất động sản", subtitle: "Đồng bộ giỏ hàng, hệ thống đại lý, hợp đồng và dòng tiền thu từ khách hàng trên một nền tảng.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=real-estate", style: primary }, { label: "Khám phá LandBase", link: "/vi/san-pham/landbase", style: secondary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Tốc độ giao dịch cao, nhiều bên tham gia"
@@ -208,7 +208,7 @@
     subtitle: "MANUFACTURING"
     summary: "ERP sản xuất, kế hoạch sản xuất, kho, mua hàng, chất lượng và báo cáo quản trị cho doanh nghiệp sản xuất."
     sections:
-      - { type: hero, variant: industry, visual: erp, eyebrow: "MANUFACTURING", title: "Giải pháp quản trị cho doanh nghiệp sản xuất", subtitle: "Kết nối kế hoạch, mua hàng, kho, sản xuất và bán hàng để tối ưu tồn kho và năng lực sản xuất.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=manufacturing", style: primary }, { label: "Giải pháp ERP", link: "/vi/giai-phap/erp-doanh-nghiep", style: secondary } ] }
+      - { type: hero, variant: industry, visual: erp, eyebrow: "SẢN XUẤT", title: "Giải pháp quản trị cho doanh nghiệp sản xuất", subtitle: "Kết nối kế hoạch, mua hàng, kho, sản xuất và bán hàng để tối ưu tồn kho và năng lực sản xuất.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=manufacturing", style: primary }, { label: "Giải pháp ERP", link: "/vi/giai-phap/erp-doanh-nghiep", style: secondary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Nhiều công đoạn, nhiều ràng buộc"
@@ -402,7 +402,7 @@
     subtitle: "RETAIL & DISTRIBUTION"
     summary: "Quản lý chuỗi cửa hàng, nhà phân phối, đại lý, đơn hàng, kho và khách hàng cho doanh nghiệp bán lẻ và phân phối."
     sections:
-      - { type: hero, variant: industry, visual: dashboard, eyebrow: "RETAIL & DISTRIBUTION", title: "Giải pháp quản trị cho bán lẻ và phân phối", subtitle: "Đồng bộ dữ liệu bán hàng, kho, đại lý và khách hàng trên toàn chuỗi để ra quyết định nhanh hơn.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=retail", style: primary } ] }
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "BÁN LẺ & PHÂN PHỐI", title: "Giải pháp quản trị cho bán lẻ và phân phối", subtitle: "Đồng bộ dữ liệu bán hàng, kho, đại lý và khách hàng trên toàn chuỗi để ra quyết định nhanh hơn.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=retail", style: primary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Nhiều điểm bán, nhiều kênh"
@@ -499,7 +499,7 @@
     subtitle: "EDUCATION"
     summary: "Hệ thống quản lý trường học, học viên, đào tạo, tài chính học phí và nhân sự cho cơ sở giáo dục."
     sections:
-      - { type: hero, variant: industry, visual: dashboard, eyebrow: "EDUCATION", title: "Giải pháp quản trị cho cơ sở giáo dục", subtitle: "Số hóa quản lý tuyển sinh, học viên, lớp học, học phí và nhân sự trên một hệ thống thống nhất.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=education", style: primary } ] }
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "GIÁO DỤC", title: "Giải pháp quản trị cho cơ sở giáo dục", subtitle: "Số hóa quản lý tuyển sinh, học viên, lớp học, học phí và nhân sự trên một hệ thống thống nhất.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=education", style: primary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Vận hành theo năm học và chương trình đào tạo"
@@ -596,7 +596,7 @@
     subtitle: "HEALTHCARE"
     summary: "Hệ thống quản lý bệnh viện, phòng khám, vật tư y tế, nhân sự và báo cáo quản trị cho cơ sở y tế."
     sections:
-      - { type: hero, variant: industry, visual: dashboard, eyebrow: "HEALTHCARE", title: "Giải pháp quản trị cho cơ sở y tế", subtitle: "Hệ thống quản trị được thiết kế cho quy trình đặc thù của bệnh viện, phòng khám và chuỗi y tế.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=healthcare", style: primary } ] }
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "Y TẾ", title: "Giải pháp quản trị cho cơ sở y tế", subtitle: "Hệ thống quản trị được thiết kế cho quy trình đặc thù của bệnh viện, phòng khám và chuỗi y tế.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=healthcare", style: primary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Quy trình nghiêm ngặt, dữ liệu nhạy cảm"
@@ -693,7 +693,7 @@
     subtitle: "HOSPITALITY"
     summary: "Quản lý chuỗi nhà hàng, khách sạn, nhân sự theo ca, kho nguyên liệu, khách hàng và báo cáo vận hành."
     sections:
-      - { type: hero, variant: industry, visual: dashboard, eyebrow: "HOSPITALITY", title: "Giải pháp quản trị cho nhà hàng và khách sạn", subtitle: "Chuẩn hóa vận hành chuỗi, kiểm soát chi phí nguyên liệu, nhân sự và chăm sóc khách hàng.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=hospitality", style: primary } ] }
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "KHÁCH SẠN & NHÀ HÀNG", title: "Giải pháp quản trị cho nhà hàng và khách sạn", subtitle: "Chuẩn hóa vận hành chuỗi, kiểm soát chi phí nguyên liệu, nhân sự và chăm sóc khách hàng.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=hospitality", style: primary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Dịch vụ liên tục, chi phí biến động"
@@ -790,7 +790,7 @@
     subtitle: "PROFESSIONAL SERVICES"
     summary: "Quản lý dự án, nguồn lực, hợp đồng, khách hàng và hiệu suất cho doanh nghiệp tư vấn, kiểm toán, luật, kỹ thuật và dịch vụ."
     sections:
-      - { type: hero, variant: industry, visual: dashboard, eyebrow: "PROFESSIONAL SERVICES", title: "Giải pháp quản trị cho doanh nghiệp dịch vụ chuyên nghiệp", subtitle: "Quản lý dự án, nguồn lực chuyên gia, hợp đồng và khách hàng để tối ưu hiệu suất và biên lợi nhuận.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=professional-services", style: primary } ] }
+      - { type: hero, variant: industry, visual: dashboard, eyebrow: "DỊCH VỤ CHUYÊN NGHIỆP", title: "Giải pháp quản trị cho doanh nghiệp dịch vụ chuyên nghiệp", subtitle: "Quản lý dự án, nguồn lực chuyên gia, hợp đồng và khách hàng để tối ưu hiệu suất và biên lợi nhuận.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=professional-services", style: primary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Con người là tài sản chính"
@@ -887,7 +887,7 @@
     subtitle: "MULTI-INDUSTRY ENTERPRISE"
     summary: "Kiến trúc hệ thống quản trị cho tập đoàn đa ngành: hợp nhất dữ liệu, phân quyền đa công ty, báo cáo quản trị hợp nhất và tích hợp hệ thống."
     sections:
-      - { type: hero, variant: industry, visual: architecture, eyebrow: "MULTI-INDUSTRY ENTERPRISE", title: "Giải pháp quản trị cho tập đoàn đa ngành", subtitle: "Một kiến trúc thống nhất cho nhiều công ty thành viên, nhiều lĩnh vực – dữ liệu hợp nhất, quản trị tập trung, vận hành linh hoạt.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=multi-industry", style: primary } ] }
+      - { type: hero, variant: industry, visual: architecture, eyebrow: "DOANH NGHIỆP ĐA NGÀNH", title: "Giải pháp quản trị cho tập đoàn đa ngành", subtitle: "Một kiến trúc thống nhất cho nhiều công ty thành viên, nhiều lĩnh vực – dữ liệu hợp nhất, quản trị tập trung, vận hành linh hoạt.", buttons: [ { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van?industry=multi-industry", style: primary } ] }
       - type: features
         eyebrow: "ĐẶC THÙ VẬN HÀNH"
         title: "Nhiều đơn vị, một hệ thống quản trị"

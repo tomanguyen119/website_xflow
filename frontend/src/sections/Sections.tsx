@@ -9,6 +9,7 @@ import { Container, ButtonLink, SectionHeading, Reveal, Eyebrow, SmartLink } fro
 import { Icon } from '../components/Icon'
 import { ZaloIcon } from '../components/SocialIcons'
 import { Visual } from '../visuals/Visuals'
+import { Breadcrumbs } from '../components/Breadcrumbs'
 import { LeadForm } from '../forms/LeadForm'
 
 const PageCtx = createContext<ResolvedPage | null>(null)
@@ -19,6 +20,8 @@ type Tone = 'white' | 'surface'
 interface SP {
   s: Section
   tone: Tone
+  /** first section of the page: an inner-page hero then carries the breadcrumb trail */
+  first?: boolean
 }
 
 function Shell({ s, tone, children, className, id }: { s?: Section; tone: Tone; children: ReactNode; className?: string; id?: string }) {
@@ -44,10 +47,12 @@ function Buttons({ buttons, onDark, className }: { buttons?: SectionButton[]; on
 
 
 /* ------------------------------ HERO ------------------------------ */
-function Hero({ s }: SP) {
+function Hero({ s, first }: SP) {
   const v = s.variant ?? 'page'
   const { t } = useSite()
+  const page = usePage()
   const [params] = useSearchParams()
+  const crumbs = first && v !== 'home' && v !== 'thanks' ? page?.breadcrumbs : undefined
   if (v === 'compact' || v === 'thanks') {
     const code = v === 'thanks' ? params.get('code') : null
     const validCode = code && /^XF\d{6}-[A-Z0-9]{5}$/.test(code) ? code : null
@@ -58,7 +63,8 @@ function Hero({ s }: SP) {
     return (
       <section className="relative overflow-hidden bg-surface">
         <div className="pointer-events-none absolute inset-0 bg-brand-gradient-soft" aria-hidden="true" />
-        <Container className={cn('relative py-14 md:py-20', v === 'thanks' && 'text-center')}>
+        <Container className={cn('relative pb-14 md:pb-20', crumbs ? 'pt-8 md:pt-10' : 'pt-14 md:pt-20', v === 'thanks' && 'text-center')}>
+          {crumbs && <Breadcrumbs items={crumbs} inline />}
           {s.eyebrow && <Eyebrow>{s.eyebrow}</Eyebrow>}
           <h1 className={cn('max-w-3xl font-display text-3xl font-bold leading-tight tracking-tight text-ink md:text-5xl md:leading-[1.1] [text-wrap:balance]', v === 'thanks' && 'mx-auto')}>
             {title}
@@ -76,7 +82,7 @@ function Hero({ s }: SP) {
     )
   }
 
-  const isHome = v === 'home'
+  if (v !== 'home') return <PageHero s={s} crumbs={crumbs} />
   return (
     <section className="relative overflow-hidden bg-navy text-white">
       <div className="pointer-events-none absolute inset-0 bg-hero-dark" aria-hidden="true" />
@@ -84,16 +90,11 @@ function Hero({ s }: SP) {
         className="pointer-events-none absolute inset-0 opacity-[0.18] [background-image:linear-gradient(rgba(255,255,255,.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.08)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]"
         aria-hidden="true"
       />
-      <Container className={cn('relative grid items-center gap-12 lg:grid-cols-[1.05fr_1fr]', isHome ? 'py-16 md:py-24 lg:py-28' : 'py-14 md:py-20')}>
+      <Container className="relative grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1.05fr_1fr] lg:py-28">
         <div className="animate-fade-up">
           {s.eyebrow && <Eyebrow onDark>{s.eyebrow}</Eyebrow>}
-          <h1
-            className={cn(
-              'font-display font-extrabold tracking-tight [text-wrap:balance]',
-              isHome ? 'text-[2.15rem] uppercase leading-[1.1] sm:text-5xl lg:text-[3.1rem] xl:text-[3.35rem]' : 'text-3xl leading-tight sm:text-4xl lg:text-5xl lg:leading-[1.1]',
-            )}
-          >
-            {isHome ? <GradientTail text={s.title ?? ''} /> : s.title}
+          <h1 className="font-display text-[2.15rem] font-extrabold uppercase leading-[1.1] tracking-tight [text-wrap:balance] sm:text-5xl lg:text-[3.1rem] xl:text-[3.35rem]">
+            <GradientTail text={s.title ?? ''} />
           </h1>
           {s.subtitle && <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-300 md:text-lg">{s.subtitle}</p>}
           <Buttons buttons={s.buttons} onDark className="mt-8" />
@@ -113,6 +114,48 @@ function Hero({ s }: SP) {
             <Visual name={s.visual} />
           </div>
         )}
+      </Container>
+    </section>
+  )
+}
+
+/** Inner-page hero, laid out like the ConBase website: light background, breadcrumb trail on top, navy headline,
+ *  lead text, check-marked key points, actions; the illustration (if any) on the right. */
+function PageHero({ s, crumbs }: { s: Section; crumbs?: { title: string; url: string }[] }) {
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-b from-cobalt-50 via-surface to-white">
+      <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full bg-cyan/10 blur-3xl" aria-hidden="true" />
+      <Container className={cn('relative pb-14 md:pb-20', crumbs ? 'pt-8 md:pt-10' : 'pt-14 md:pt-20')}>
+        {crumbs && <Breadcrumbs items={crumbs} inline />}
+        <div className={s.visual ? 'grid grid-cols-1 items-center gap-12 lg:grid-cols-[1fr_1.1fr]' : 'max-w-3xl'}>
+          <div className="animate-fade-up">
+            {s.eyebrow && <Eyebrow>{s.eyebrow}</Eyebrow>}
+            <h1 className="font-display text-[2rem] font-bold leading-[1.15] tracking-[-0.02em] text-ink [text-wrap:balance] sm:text-[2.6rem] lg:text-[2.75rem]">{s.title}</h1>
+            {s.subtitle && <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted">{s.subtitle}</p>}
+            {!!s.items?.length && (
+              <ul className="mt-6 space-y-2.5">
+                {s.items.map((it, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-[15px] leading-snug text-ink-soft">
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-cobalt-500" strokeWidth={2.5} aria-hidden="true" />
+                    {it.title}
+                  </li>
+                ))}
+              </ul>
+            )}
+            <Buttons buttons={s.buttons} className="mt-8" />
+          </div>
+          {s.visual && (
+            <div
+              className={cn(
+                'relative animate-fade-up [animation-delay:150ms]',
+                // The ecosystem diagram is drawn for a dark surface.
+                s.visual === 'ecosystem' && 'rounded-3xl bg-navy bg-hero-dark p-5 shadow-card md:p-7',
+              )}
+            >
+              <Visual name={s.visual} />
+            </div>
+          )}
+        </div>
       </Container>
     </section>
   )
@@ -141,7 +184,7 @@ function Features({ s, tone }: SP) {
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
       {v === 'numbered' ? (
-        <ol className={cn('grid gap-5 sm:grid-cols-2', cols)}>
+        <ol className={cn('grid grid-cols-1 gap-5 sm:grid-cols-2', cols)}>
           {items.map((it, i) => (
             <Reveal as="li" key={i} delay={i * 60} className="relative rounded-2xl bg-white p-6 shadow-card ring-1 ring-line">
               <span className="font-display text-4xl font-extrabold text-transparent [-webkit-text-stroke:1.5px_#B3C9F1]">{String(i + 1).padStart(2, '0')}</span>
@@ -151,7 +194,7 @@ function Features({ s, tone }: SP) {
           ))}
         </ol>
       ) : v === 'compact' ? (
-        <div className={cn('grid gap-x-8 gap-y-8 sm:grid-cols-2', cols)}>
+        <div className={cn('grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2', cols)}>
           {items.map((it, i) => (
             <Reveal key={i} delay={i * 50} className="flex gap-4">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-gradient-soft text-cobalt-500 ring-1 ring-cobalt/10">
@@ -165,7 +208,7 @@ function Features({ s, tone }: SP) {
           ))}
         </div>
       ) : (
-        <div className={cn('grid gap-5 sm:grid-cols-2', cols)}>
+        <div className={cn('grid grid-cols-1 gap-5 sm:grid-cols-2', cols)}>
           {items.map((it, i) => {
             const inner = (
               <>
@@ -185,10 +228,10 @@ function Features({ s, tone }: SP) {
                     <Icon name={it.icon} className="h-20 w-20 text-cobalt-300" />
                   </div>
                 ) : null}
-                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-gradient text-white shadow-glow">
-                  <Icon name={it.icon} className="h-6 w-6" />
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-cobalt-50 text-cobalt-500 ring-1 ring-cobalt-100">
+                  <Icon name={it.icon} className="h-5 w-5" />
                 </span>
-                <h3 className="mt-5 font-display text-lg font-bold text-ink">{it.title}</h3>
+                <h3 className="mt-5 font-display text-lg font-bold leading-snug text-ink">{it.title}</h3>
                 {it.subtitle && <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-cobalt-500">{it.subtitle}</p>}
                 {it.description && <p className="mt-2.5 flex-1 text-sm leading-relaxed text-ink-muted">{it.description}</p>}
                 {it.link && (
@@ -227,15 +270,15 @@ function ReadMore() {
 /* ------------------------------ CHECKLIST ------------------------------ */
 function Checklist({ s, tone }: SP) {
   const items = s.items ?? []
-  const two = !s.visual && items.length > 5
+  const two = !s.visual && items.length > 3
   return (
     <Shell s={s} tone={tone}>
-      <div className={cn('grid items-center gap-12', s.visual && 'lg:grid-cols-2')}>
+      <div className={cn('grid grid-cols-1 items-center gap-12', s.visual && 'lg:grid-cols-2')}>
         <div>
           <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} className="mb-8 md:mb-10" />
-          <ul className={cn('grid gap-3', two && 'sm:grid-cols-2')}>
+          <ul className={cn('grid grid-cols-1 gap-3', two && 'sm:grid-cols-2')}>
             {items.map((it, i) => (
-              <li key={i} className="flex items-start gap-3 rounded-xl bg-white p-3.5 ring-1 ring-line">
+              <li key={i} className="flex items-start gap-3 rounded-xl bg-white px-4 py-3.5 shadow-card ring-1 ring-line">
                 <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-gradient text-white">
                   <Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" />
                 </span>
@@ -260,30 +303,32 @@ function Checklist({ s, tone }: SP) {
 
 /* ------------------------------ STEPS ------------------------------ */
 function Steps({ s, tone }: SP) {
+  const { lang } = useSite()
   const items = s.items ?? []
   // variant "timeline": each item's subtitle is a year/period shown in place of the step number
   const timeline = s.variant === 'timeline'
   return (
     <Shell s={s} tone={tone}>
-      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
-      <ol className={cn('relative grid gap-5 sm:grid-cols-2', items.length >= 7 ? 'lg:grid-cols-4 xl:grid-cols-7' : items.length === 6 ? 'lg:grid-cols-3' : items.length === 5 ? 'lg:grid-cols-5' : 'lg:grid-cols-4')}>
+      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
+      <ol className={cn('relative grid gap-4 sm:grid-cols-2', items.length >= 7 ? 'lg:grid-cols-4 xl:grid-cols-7' : items.length === 6 ? 'lg:grid-cols-3' : items.length === 5 ? 'lg:grid-cols-5' : 'lg:grid-cols-4')}>
         {items.map((it, i) => (
           <Reveal as="li" key={i} delay={i * 60} className="relative flex flex-col rounded-2xl bg-white p-5 shadow-card ring-1 ring-line">
             <div className="flex items-center gap-3">
               {timeline && it.subtitle ? (
                 <span className="rounded-full bg-brand-gradient px-3.5 py-1.5 font-display text-sm font-bold text-white">{it.subtitle}</span>
               ) : (
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-gradient font-display text-sm font-bold text-white">{i + 1}</span>
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-navy font-display text-sm font-bold text-white">{i + 1}</span>
               )}
               {it.icon && <Icon name={it.icon} className="h-5 w-5 text-cobalt-400" />}
             </div>
-            <h3 className="mt-4 font-display text-base font-bold leading-snug text-ink">{it.title}</h3>
+            {!timeline && <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-cobalt-500">{lang === 'vi' ? 'Bước' : 'Step'} {i + 1}</p>}
+            <h3 className={cn('font-display text-base font-bold leading-snug text-ink', timeline ? 'mt-4' : 'mt-1')}>{it.title}</h3>
             {it.subtitle && !timeline && <p className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-cobalt-500">{it.subtitle}</p>}
             {it.description && <p className="mt-2 text-sm leading-relaxed text-ink-muted">{it.description}</p>}
           </Reveal>
         ))}
       </ol>
-      <Buttons buttons={s.buttons} className="mt-10 justify-center" />
+      <Buttons buttons={s.buttons} className="mt-10" />
     </Shell>
   )
 }
@@ -293,7 +338,7 @@ function Groups({ s, tone }: SP) {
   return (
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
-      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
         {(s.items ?? []).map((it, i) => (
           <Reveal key={i} delay={(i % 3) * 60} className="group relative flex flex-col overflow-hidden rounded-2xl bg-white p-6 shadow-card ring-1 ring-line transition hover:shadow-lift">
             <span className="pointer-events-none absolute -right-2 -top-6 font-display text-[7rem] font-extrabold leading-none text-cobalt-50 transition group-hover:text-cyan-50" aria-hidden="true">
@@ -330,7 +375,7 @@ function Split({ s, tone }: SP) {
   const left = s.variant === 'left'
   return (
     <Shell s={s} tone={tone}>
-      <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+      <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <div className={cn(left && 'lg:order-2')}>
           {s.eyebrow && <Eyebrow>{s.eyebrow}</Eyebrow>}
           {s.title && <h2 className="font-display text-3xl font-bold leading-tight tracking-tight text-ink md:text-4xl [text-wrap:balance]">{s.title}</h2>}
@@ -376,31 +421,29 @@ function RichText({ s, tone }: SP) {
 function Cta({ s }: SP) {
   const dark = s.variant === 'dark'
   return (
-    <section id={s.anchor} className="bg-white py-16 md:py-20">
-      <Container>
-        <div className={cn('relative overflow-hidden rounded-3xl px-6 py-12 text-center sm:px-12 md:py-16', dark ? 'bg-navy' : 'bg-brand-gradient')}>
-          <div className={cn('pointer-events-none absolute inset-0', dark ? 'bg-hero-dark' : 'bg-[radial-gradient(600px_300px_at_85%_0%,rgba(255,255,255,0.25),transparent_60%)]')} aria-hidden="true" />
-          <div className="relative mx-auto max-w-3xl">
-            {s.eyebrow && <Eyebrow onDark className="justify-center text-white/80">{s.eyebrow}</Eyebrow>}
-            <h2 className="font-display text-2xl font-bold leading-tight text-white md:text-4xl [text-wrap:balance]">{s.title}</h2>
-            {s.subtitle && <p className="mt-4 text-base text-white/85 md:text-lg">{s.subtitle}</p>}
-            {!!s.buttons?.length && (
-              <div className="mt-8 flex flex-wrap justify-center gap-3">
-                {s.buttons.map((b, i) => (
-                  <ButtonLink
-                    key={i}
-                    href={b.link}
-                    style={i === 0 ? 'secondary' : 'onDark'}
-                    className={i === 0 ? '!bg-white !text-cobalt-700 !ring-0 hover:!bg-cobalt-50' : ''}
-                    arrow={i === 0}
-                  >
-                    {b.label}
-                  </ButtonLink>
-                ))}
-              </div>
-            )}
-          </div>
+    <section id={s.anchor} className={cn('relative overflow-hidden text-white', dark ? 'bg-navy' : 'bg-brand-gradient')}>
+      <div className={cn('pointer-events-none absolute inset-0', dark ? 'bg-hero-dark' : 'bg-[radial-gradient(700px_320px_at_90%_0%,rgba(255,255,255,0.18),transparent_60%)]')} aria-hidden="true" />
+      <Container className="relative grid items-center gap-8 py-14 md:py-20 lg:grid-cols-[1.5fr_1fr] lg:gap-16">
+        <div>
+          {s.eyebrow && <Eyebrow onDark>{s.eyebrow}</Eyebrow>}
+          <h2 className="font-display text-[1.75rem] font-bold leading-tight tracking-[-0.02em] [text-wrap:balance] md:text-[2.25rem]">{s.title}</h2>
+          {s.subtitle && <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/80 md:text-lg">{s.subtitle}</p>}
         </div>
+        {!!s.buttons?.length && (
+          <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
+            {s.buttons.map((b, i) => (
+              <ButtonLink
+                key={i}
+                href={b.link}
+                style={i === 0 ? 'secondary' : 'onDark'}
+                className={cn('w-full justify-center', i === 0 && '!bg-white !text-cobalt-700 !ring-0 hover:!bg-cobalt-50')}
+                arrow={i === 0}
+              >
+                {b.label}
+              </ButtonLink>
+            ))}
+          </div>
+        )}
       </Container>
     </section>
   )
@@ -411,7 +454,7 @@ function Faq({ s, tone }: SP) {
   const [open, setOpen] = useState<number | null>(0)
   return (
     <Shell s={s} tone={tone}>
-      <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr]">
         <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
         <div className="divide-y divide-line rounded-2xl bg-white ring-1 ring-line">
           {(s.items ?? []).map((it, i) => {
@@ -468,7 +511,7 @@ function FormSection({ s, tone }: SP) {
   const isContact = s.formType === 'contact'
   return (
     <Shell s={s} tone={tone === 'white' ? 'surface' : 'white'}>
-      <div className={cn('grid gap-10', !isContact && 'lg:grid-cols-[0.85fr_1.15fr]')}>
+      <div className={cn('grid grid-cols-1 gap-10', !isContact && 'lg:grid-cols-[0.85fr_1.15fr]')}>
         {!isContact && (
           <div>
             <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} className="mb-6" />
@@ -561,7 +604,7 @@ function ProductGrid({ s, tone }: SP) {
   return (
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
-      <div className={cn('grid gap-5 sm:grid-cols-2', s.variant !== 'detailed' && 'lg:grid-cols-4')}>
+      <div className={cn('grid grid-cols-1 gap-5 sm:grid-cols-2', s.variant !== 'detailed' && 'lg:grid-cols-4')}>
         {products.map((p, i) => (
           <Reveal key={p.id} delay={i * 60}>
             <ProductCard p={p} detailed={s.variant === 'detailed'} />
@@ -608,7 +651,7 @@ function SolutionGrid({ s, tone }: SP) {
   return (
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
-      <div className="grid gap-5 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
         {(site?.solutions ?? []).map((it, i) => (
           <Reveal key={it.id} delay={i * 60}>
             <Link to={it.url} className="group flex h-full gap-5 rounded-2xl bg-white p-6 shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift">
@@ -704,7 +747,7 @@ function PostList({ s, tone }: SP) {
         </nav>
       )}
       {data?.items.length ? (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {data.items.map((c, i) => (
             <Reveal key={c.id} delay={(i % 3) * 60}>
               <PostCard c={c} />
@@ -752,7 +795,7 @@ function ProjectGrid({ s, tone }: SP) {
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
       {items.length ? (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((c) => (
             <PostCard key={c.id} c={c} />
           ))}
@@ -810,7 +853,7 @@ function JobList({ s, tone }: SP) {
     <Shell s={s} tone={tone}>
       <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
       {items.length ? (
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {items.map((c) => (
             <JobCard key={c.id} c={c} />
           ))}
@@ -827,13 +870,15 @@ function JobList({ s, tone }: SP) {
 function Showcase({ s, tone }: SP) {
   return (
     <Shell s={s} tone={tone} className="overflow-hidden">
-      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
-      <Reveal className="relative mx-auto max-w-4xl">
-        <div className="pointer-events-none absolute -inset-10 -z-0 rounded-[3rem] bg-brand-gradient-soft blur-2xl" aria-hidden="true" />
-        <div className="relative">
-          <Visual name={s.visual} />
-        </div>
-      </Reveal>
+      <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
+        <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} className="!mb-0" />
+        <Reveal className="relative">
+          <div className="pointer-events-none absolute -inset-10 -z-0 rounded-[3rem] bg-brand-gradient-soft blur-2xl" aria-hidden="true" />
+          <div className="relative">
+            <Visual name={s.visual} />
+          </div>
+        </Reveal>
+      </div>
     </Shell>
   )
 }
@@ -856,8 +901,8 @@ function ContactInfo({ s, tone }: SP) {
   return (
     <Shell s={s} tone={tone} className="!pb-0">
       {s.title && <h2 className="mb-8 font-display text-2xl font-bold text-ink md:text-3xl">{s.title}</h2>}
-      <div className={cn('grid gap-6', safeMap && 'lg:grid-cols-2')}>
-        <ul className="grid gap-3 sm:grid-cols-2">
+      <div className={cn('grid grid-cols-1 gap-6', safeMap && 'lg:grid-cols-2')}>
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {rows.map(({ I, label, value, href }, i) => (
             <li key={i} className="flex items-start gap-3 rounded-2xl bg-white p-5 shadow-card ring-1 ring-line">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-gradient-soft text-cobalt-500">
@@ -896,7 +941,7 @@ function Stats({ s }: SP) {
             {s.title && <h2 className="mt-2 font-display text-2xl font-bold md:text-3xl">{s.title}</h2>}
           </div>
         )}
-        <dl className={cn('grid gap-8 text-center sm:grid-cols-2', items.length >= 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3')}>
+        <dl className={cn('grid grid-cols-1 gap-8 text-center sm:grid-cols-2', items.length >= 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3')}>
           {items.map((it, i) => (
             <Reveal key={i} delay={i * 80} className="flex flex-col items-center">
               <dt className="order-2 mt-2 max-w-[16rem] text-sm text-white/75">{it.description}</dt>
@@ -944,8 +989,8 @@ function Testimonials({ s, tone }: SP) {
   const items = s.items ?? []
   return (
     <Shell s={s} tone={tone}>
-      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
-      <div className={cn('grid gap-6', items.length >= 3 ? 'lg:grid-cols-3' : 'md:grid-cols-2')}>
+      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
+      <div className={cn('grid grid-cols-1 gap-6', items.length >= 3 ? 'lg:grid-cols-3' : 'md:grid-cols-2')}>
         {items.map((it, i) => (
           <Reveal key={i} delay={i * 80} className="flex h-full flex-col rounded-2xl bg-white p-7 shadow-card ring-1 ring-line">
             <Quote className="h-8 w-8 text-cyan-400" aria-hidden="true" />
@@ -982,11 +1027,15 @@ function VideoSection({ s, tone }: SP) {
   if (!s.video) return null
   return (
     <Shell s={s} tone={tone}>
-      <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} center />
-      <Reveal className="mx-auto max-w-4xl overflow-hidden rounded-3xl bg-navy shadow-lift ring-1 ring-line">
-        <video src={s.video} poster={s.image} controls playsInline preload="none" className="aspect-video w-full" aria-label={s.title} />
-      </Reveal>
-      <Buttons buttons={s.buttons} className="mt-10 justify-center" />
+      <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
+        <div>
+          <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} className="!mb-0" />
+          <Buttons buttons={s.buttons} className="mt-8" />
+        </div>
+        <Reveal className="overflow-hidden rounded-3xl bg-navy shadow-lift ring-1 ring-line">
+          <video src={s.video} poster={s.image} controls playsInline preload="none" className="aspect-video w-full" aria-label={s.title} />
+        </Reveal>
+      </div>
     </Shell>
   )
 }
@@ -1031,7 +1080,7 @@ export function Sections({ sections }: { sections: Section[] }) {
           tone = n % 2 === 0 ? 'white' : 'surface'
           n++
         } else n = 0
-        return <R key={i} s={s} tone={tone} />
+        return <R key={i} s={s} tone={tone} first={i === 0} />
       })}
     </>
   )

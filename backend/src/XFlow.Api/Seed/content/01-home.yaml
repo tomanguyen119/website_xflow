@@ -90,7 +90,7 @@
           - { label: "Xem câu chuyện khách hàng", link: "/vi/du-an", style: ghost }
       - type: split
         anchor: custom-software
-        eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+        eyebrow: "PHẦN MỀM THIẾT KẾ THEO YÊU CẦU"
         title: "Mỗi doanh nghiệp có một cách vận hành riêng. Hệ thống công nghệ cũng cần được thiết kế riêng."
         body: "xFlow AI khảo sát, phân tích nghiệp vụ, thiết kế kiến trúc, phát triển và triển khai phần mềm theo quy trình vận hành thực tế của từng doanh nghiệp – từ ERP tổng thể đến các ứng dụng AI chuyên biệt."
         visual: custom
@@ -107,7 +107,7 @@
           - { label: "Tìm hiểu dịch vụ", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau", style: primary }
           - { label: "Gửi yêu cầu xây dựng hệ thống", link: "/vi/giai-phap/thiet-ke-phan-mem-theo-yeu-cau#yeu-cau", style: secondary }
       - type: split
-        eyebrow: "AI & AUTOMATION"
+        eyebrow: "AI & TỰ ĐỘNG HÓA"
         title: "AI không chỉ để trả lời câu hỏi. AI còn giúp doanh nghiệp thực hiện công việc."
         body: "xFlow AI đưa AI vào đúng chỗ trong quy trình: đọc và xử lý chứng từ, tổng hợp báo cáo, hỗ trợ phê duyệt, trả lời nghiệp vụ dựa trên tri thức nội bộ – với quyền truy cập và nhật ký kiểm soát rõ ràng."
         visual: ai

@@ -93,7 +93,7 @@ export function SectionHeading({ eyebrow, title, subtitle, center, onDark, class
   return (
     <div className={cn('mb-10 max-w-3xl md:mb-14', center && 'mx-auto text-center', className)}>
       {eyebrow && <Eyebrow onDark={onDark}>{eyebrow}</Eyebrow>}
-      {title && <h2 className={cn('font-display text-3xl font-bold leading-tight tracking-tight md:text-[2.5rem] md:leading-[1.15]', onDark ? 'text-white' : 'text-ink')}>{title}</h2>}
+      {title && <h2 className={cn('font-display text-[1.9rem] font-bold leading-tight tracking-[-0.02em] md:text-[2.5rem] md:leading-[1.15] [text-wrap:balance]', onDark ? 'text-white' : 'text-ink')}>{title}</h2>}
       {subtitle && <p className={cn('mt-4 text-lg leading-relaxed', onDark ? 'text-slate-300' : 'text-ink-muted')}>{subtitle}</p>}
     </div>
   )

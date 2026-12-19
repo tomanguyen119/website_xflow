@@ -1,14 +1,14 @@
 import { useEffect, useMemo } from 'react'
 import { useLocation, useParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
-import { Calendar, Clock, Eye, AlertTriangle, ArrowLeft, Send, CheckCircle2 } from 'lucide-react'
+import { Calendar, Clock, Eye, AlertTriangle, ArrowLeft, ArrowRight, Send, CheckCircle2 } from 'lucide-react'
 import { api, ApiError } from '../lib/api'
 import { useSite } from '../lib/site'
 import { useAlternates } from '../lib/alternates'
 import { applySeo, setSimpleTitle } from '../lib/seo'
 import { takeInitialPage } from '../lib/initialData'
 import { renderMarkdown } from '../lib/markdown'
-import { formatDate } from '../lib/utils'
+import { cn, formatDate } from '../lib/utils'
 import type { Card, ResolvedPage } from '../lib/types'
 import { Sections, PageProvider, PostCard, JobCard } from '../sections/Sections'
 import { LeadForm } from '../forms/LeadForm'
@@ -82,10 +82,12 @@ function PageView({ page, preview }: { page: ResolvedPage; preview?: boolean }) 
   const lastCta = sections.length && sections[sections.length - 1].type === 'cta' ? sections.length - 1 : sections.length
   const main = sections.slice(0, lastCta)
   const tail = sections.slice(lastCta)
+  // posts, projects and jobs draw their own header, with the breadcrumb trail inside it
+  const ownHeader = page.item.type === 'post' || page.item.type === 'project' || page.item.type === 'job'
 
   return (
     <PageProvider value={page}>
-      {!isHome && <Breadcrumbs items={page.breadcrumbs} />}
+      {!isHome && !ownHeader && sections[0]?.type !== 'hero' && <Breadcrumbs items={page.breadcrumbs} />}
       {page.item.type === 'post' ? (
         <PostLayout page={page} />
       ) : page.item.type === 'project' ? (
@@ -113,7 +115,7 @@ function RelatedBlock({ page }: { page: ResolvedPage }) {
     <section className="bg-surface py-16 md:py-20">
       <Container>
         <SectionHeading title={title} className="!mb-8" />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {page.related.map((c) => (
             <RelatedCard key={c.id} c={c} />
           ))}
@@ -123,16 +125,20 @@ function RelatedBlock({ page }: { page: ResolvedPage }) {
   )
 }
 
+/** Related product / industry / solution, as the ConBase "related modules" cards. */
 function RelatedCard({ c }: { c: Card }) {
+  const { t } = useSite()
   return (
-    <Link to={c.url} className="group flex h-full items-start gap-4 rounded-2xl bg-white p-5 shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift">
-      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white" style={{ background: c.color ?? 'linear-gradient(110deg,#0B1F4B,#06B6D4)' }}>
+    <Link to={c.url} className="group flex h-full flex-col rounded-2xl bg-white p-6 shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift">
+      <span className="flex h-11 w-11 items-center justify-center rounded-xl text-white" style={{ background: c.color ?? 'linear-gradient(110deg,#0B1F4B,#2563EB)' }}>
         <Icon name={c.icon} className="h-5 w-5" />
       </span>
-      <div className="min-w-0">
-        <h3 className="font-display font-bold text-ink group-hover:text-cobalt">{c.title}</h3>
-        {c.summary && <p className="mt-1 line-clamp-2 text-sm text-ink-muted">{c.summary}</p>}
-      </div>
+      {c.subtitle && <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.14em] text-cobalt-500">{c.subtitle}</p>}
+      <h3 className={cn('font-display text-lg font-bold text-ink group-hover:text-cobalt', c.subtitle ? 'mt-1' : 'mt-5')}>{c.title}</h3>
+      {c.summary && <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-ink-muted">{c.summary}</p>}
+      <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-500">
+        {t('common.learnMore')} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden="true" />
+      </span>
     </Link>
   )
 }
@@ -149,16 +155,16 @@ function PostLayout({ page }: { page: ResolvedPage }) {
   return (
     <>
       <article>
-        <header className="relative overflow-hidden bg-surface">
-          <div className="pointer-events-none absolute inset-0 bg-brand-gradient-soft" aria-hidden="true" />
-          <Container className="relative py-12 md:py-16">
+        <header className="relative overflow-hidden bg-gradient-to-b from-cobalt-50 via-surface to-white">
+          <Container className="relative pb-12 pt-8 md:pb-16 md:pt-10">
             <div className="mx-auto max-w-3xl">
+              <Breadcrumbs items={page.breadcrumbs} inline />
               {it.category && (
                 <Link to={`/${lang}/${lang === 'vi' ? 'kien-thuc' : 'insights'}?category=${it.category.slug}`} className="inline-block">
                   <Eyebrow>{it.category.name}</Eyebrow>
                 </Link>
               )}
-              <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-ink md:text-[2.6rem] md:leading-[1.15] [text-wrap:balance]">{it.title}</h1>
+              <h1 className="font-display text-[2rem] font-bold leading-[1.15] tracking-[-0.02em] text-ink [text-wrap:balance] md:text-[2.6rem]">{it.title}</h1>
               {it.summary && <p className="mt-5 text-lg leading-relaxed text-ink-muted">{it.summary}</p>}
               <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-muted">
                 {it.author && (
@@ -209,7 +215,7 @@ function PostLayout({ page }: { page: ResolvedPage }) {
         <section className="bg-surface py-16">
           <Container>
             <SectionHeading title={t('common.relatedArticles')} className="!mb-8" />
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {page.related.map((c) => (
                 <PostCard key={c.id} c={c} />
               ))}
@@ -234,10 +240,11 @@ function ProjectLayout({ page }: { page: ResolvedPage }) {
         </div>
       )}
       {it.sections.length > 0 && it.sections[0].type === 'hero' ? null : (
-        <header className="bg-surface">
-          <Container className="py-12 md:py-16">
-            {it.subtitle && <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-cobalt">{it.subtitle}</p>}
-            <h1 className="max-w-3xl font-display text-3xl font-bold leading-tight text-ink md:text-5xl">{it.title}</h1>
+        <header className="bg-gradient-to-b from-cobalt-50 via-surface to-white">
+          <Container className="pb-12 pt-8 md:pb-16 md:pt-10">
+            <Breadcrumbs items={page.breadcrumbs} inline />
+            {it.subtitle && <Eyebrow>{it.subtitle}</Eyebrow>}
+            <h1 className="max-w-3xl font-display text-[2rem] font-bold leading-[1.15] tracking-[-0.02em] text-ink [text-wrap:balance] md:text-[2.6rem]">{it.title}</h1>
             {it.summary && <p className="mt-4 max-w-2xl text-lg text-ink-muted">{it.summary}</p>}
           </Container>
         </header>
@@ -274,16 +281,16 @@ function JobLayout({ page }: { page: ResolvedPage }) {
   const listUrl = lang === 'vi' ? '/vi/tuyen-dung' : '/en/careers'
   return (
     <>
-      <header className="relative overflow-hidden bg-navy text-white">
-        <div className="pointer-events-none absolute inset-0 bg-hero-dark" aria-hidden="true" />
-        <Container className="relative py-14 md:py-20">
-          {it.subtitle && <Eyebrow onDark>{it.subtitle}</Eyebrow>}
-          <h1 className="max-w-3xl font-display text-3xl font-bold leading-tight md:text-5xl md:leading-[1.1]">{it.title}</h1>
-          {it.summary && <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/80">{it.summary}</p>}
+      <header className="relative overflow-hidden bg-gradient-to-b from-cobalt-50 via-surface to-white">
+        <Container className="relative pb-12 pt-8 md:pb-16 md:pt-10">
+          <Breadcrumbs items={page.breadcrumbs} inline />
+          {it.subtitle && <Eyebrow>{it.subtitle}</Eyebrow>}
+          <h1 className="max-w-3xl font-display text-[2rem] font-bold leading-[1.15] tracking-[-0.02em] text-ink [text-wrap:balance] md:text-[2.6rem]">{it.title}</h1>
+          {it.summary && <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted">{it.summary}</p>}
           {it.tags.length > 0 && (
             <ul className="mt-6 flex flex-wrap gap-2">
               {it.tags.map((tag) => (
-                <li key={tag} className="rounded-full bg-white/10 px-3 py-1.5 text-sm text-white ring-1 ring-white/20">
+                <li key={tag} className="rounded-full bg-white px-3 py-1.5 text-sm text-ink-soft ring-1 ring-line">
                   {tag}
                 </li>
               ))}
@@ -293,13 +300,13 @@ function JobLayout({ page }: { page: ResolvedPage }) {
             <ButtonLink href={`#${anchor}`} style="primary">
               <Send className="h-4 w-4" aria-hidden="true" /> {t('jobs.applyNow')}
             </ButtonLink>
-            <ButtonLink href={listUrl} style="secondary" onDark>
+            <ButtonLink href={listUrl} style="secondary">
               <ArrowLeft className="h-4 w-4" aria-hidden="true" /> {t('jobs.all')}
             </ButtonLink>
           </div>
         </Container>
       </header>
-      <Container className="grid gap-10 py-12 md:py-16 lg:grid-cols-[1fr_320px]">
+      <Container className="grid grid-cols-1 gap-10 py-12 md:py-16 lg:grid-cols-[1fr_320px]">
         <div className="prose-xf min-w-0" dangerouslySetInnerHTML={{ __html: html }} />
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <div className="rounded-2xl bg-surface p-6 ring-1 ring-line">
@@ -334,7 +341,7 @@ function JobLayout({ page }: { page: ResolvedPage }) {
         <section className="py-16 md:py-20">
           <Container>
             <SectionHeading title={t('jobs.other')} className="!mb-8" />
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
               {page.related.map((c) => (
                 <JobCard key={c.id} c={c} />
               ))}
@@ -353,7 +360,7 @@ function RelatedProducts({ related }: { related: Card[] }) {
     <section className="bg-surface py-16">
       <Container>
         <SectionHeading title={t('common.relatedProducts')} className="!mb-8" />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {related.map((c) => (
             <RelatedCard key={c.id} c={c} />
           ))}

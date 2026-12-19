@@ -8,7 +8,7 @@
     sections:
       - type: hero
         variant: compact
-        eyebrow: "LEGAL"
+        eyebrow: "PHÁP LÝ"
         title: "Chính sách bảo mật"
         subtitle: "Cách xFlow AI thu thập, sử dụng và bảo vệ dữ liệu cá nhân khi anh/chị sử dụng website này."
       - type: richtext
@@ -112,7 +112,7 @@
     sections:
       - type: hero
         variant: compact
-        eyebrow: "LEGAL"
+        eyebrow: "PHÁP LÝ"
         title: "Điều khoản sử dụng"
         subtitle: "Vui lòng đọc kỹ các điều khoản dưới đây trước khi sử dụng website xFlow AI."
       - type: richtext

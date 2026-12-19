@@ -17,7 +17,7 @@
           - { label: "Đăng ký tư vấn", link: "/vi/dang-ky-tu-van", style: primary }
           - { label: "Tải hồ sơ năng lực (PDF)", link: "/downloads/xflow-ai-ho-so-nang-luc.pdf", style: secondary }
       - type: split
-        eyebrow: "ABOUT XFLOW AI"
+        eyebrow: "VỀ XFLOW AI"
         title: "Không chỉ cung cấp phần mềm – đồng hành trong toàn bộ quá trình chuyển đổi số"
         body: |
           Nhiều doanh nghiệp đã đầu tư phần mềm nhưng dữ liệu vẫn rời rạc giữa các phòng ban, báo cáo vẫn tổng hợp thủ công và quy trình vẫn phụ thuộc vào email, bảng tính. Nguyên nhân thường không nằm ở công nghệ, mà ở việc hệ thống không được thiết kế theo cách doanh nghiệp thực sự vận hành.
@@ -26,14 +26,14 @@
         visual: dashboard
         variant: right
       - type: features
-        eyebrow: "VISION & MISSION"
+        eyebrow: "TẦM NHÌN & SỨ MỆNH"
         title: "Tầm nhìn và sứ mệnh"
         variant: cards
         items:
           - { icon: compass, title: "Tầm nhìn", description: "Trở thành nền tảng công nghệ quản trị doanh nghiệp thế hệ AI được các doanh nghiệp Việt Nam và quốc tế tin chọn cho hành trình chuyển đổi số dài hạn." }
           - { icon: rocket, title: "Sứ mệnh", description: "Giúp doanh nghiệp vận hành minh bạch, tự động và dựa trên dữ liệu bằng các hệ thống phần mềm được thiết kế đúng với nghiệp vụ thực tế." }
       - type: features
-        eyebrow: "CORE VALUES"
+        eyebrow: "GIÁ TRỊ CỐT LÕI"
         title: "Giá trị cốt lõi"
         variant: compact
         items:
@@ -45,7 +45,7 @@
           - { icon: handshake, title: "Long-term Partnership", description: "Đồng hành dài hạn từ tư vấn, triển khai đến vận hành và phát triển." }
       - type: features
         anchor: nang-luc
-        eyebrow: "TECHNOLOGY CAPABILITIES"
+        eyebrow: "NĂNG LỰC CÔNG NGHỆ"
         title: "Năng lực công nghệ"
         subtitle: "Ba trụ cột năng lực giúp xFlow AI xây dựng những hệ thống quản trị phức tạp cho doanh nghiệp vừa, lớn và tập đoàn."
         variant: numbered
@@ -60,7 +60,7 @@
             title: "Digital Transformation"
             description: "Phương pháp khảo sát, đánh giá mức độ trưởng thành số, thiết kế lộ trình theo giai đoạn và quản lý thay đổi, giúp hệ thống mới được sử dụng thực sự sau khi triển khai."
       - type: split
-        eyebrow: "LEADERSHIP"
+        eyebrow: "BAN LÃNH ĐẠO"
         title: "Nguyễn Thành Danh – Founder & CEO"
         body: |
           Anh Nguyễn Thành Danh là kỹ sư Khoa học Máy tính tốt nghiệp Trường Đại học Bách khoa TP.HCM, với hơn 15 năm kinh nghiệm trong lĩnh vực hệ thống ERP và phần mềm quản trị doanh nghiệp.
@@ -139,7 +139,7 @@
           - { title: "TVC", image: /images/clients/tvc.webp }
           - { title: "Coin98 Finance", image: /images/clients/coin98-finance.webp }
       - type: features
-        eyebrow: "DEVELOPMENT PHILOSOPHY"
+        eyebrow: "TRIẾT LÝ PHÁT TRIỂN"
         title: "Triết lý phát triển"
         variant: compact
         items:
@@ -318,7 +318,7 @@
       - type: hero
         variant: page
         visual: ecosystem
-        eyebrow: "XFLOW AI ECOSYSTEM"
+        eyebrow: "HỆ SINH THÁI XFLOW AI"
         title: "Hệ sinh thái sản phẩm quản trị doanh nghiệp"
         subtitle: "Bốn nền tảng chủ lực bao phủ các miền nghiệp vụ quan trọng, có thể triển khai độc lập hoặc kết nối thành một hệ thống quản trị thống nhất."
         buttons:
@@ -388,7 +388,7 @@
       - type: hero
         variant: page
         visual: custom
-        eyebrow: "ENTERPRISE SOLUTIONS"
+        eyebrow: "GIẢI PHÁP DOANH NGHIỆP"
         title: "Giải pháp công nghệ cho toàn bộ hoạt động doanh nghiệp"
         subtitle: "Từ ERP tổng thể, hệ thống điều hành nội bộ đến ứng dụng AI chuyên biệt – xFlow AI thiết kế giải pháp dựa trên quy trình thực tế và mục tiêu quản trị của từng doanh nghiệp."
         buttons:
@@ -470,7 +470,7 @@
       - type: hero
         variant: page
         visual: dashboard
-        eyebrow: "INDUSTRY SOLUTIONS"
+        eyebrow: "GIẢI PHÁP THEO NGÀNH"
         title: "Giải pháp được thiết kế theo đặc thù từng ngành"
         subtitle: "Mỗi ngành có quy trình, chứng từ và chỉ số quản trị riêng. xFlow AI kết hợp sản phẩm chủ lực với năng lực thiết kế hệ thống riêng để đáp ứng đúng nhu cầu vận hành."
         buttons:
@@ -520,13 +520,13 @@
       - type: hero
         variant: page
         visual: architecture
-        eyebrow: "PROJECTS & DELIVERY"
+        eyebrow: "DỰ ÁN & TRIỂN KHAI"
         title: "Năng lực triển khai hệ thống quản trị doanh nghiệp"
         subtitle: "xFlow AI triển khai các dự án phần mềm quản trị theo phương pháp có kiểm soát: phạm vi rõ ràng, giao hàng theo giai đoạn và nghiệm thu dựa trên vận hành thực tế."
         buttons:
           - { label: "Thảo luận dự án", link: "/vi/dang-ky-tu-van", style: primary }
       - type: project-grid
-        eyebrow: "CASE STUDIES"
+        eyebrow: "DỰ ÁN TIÊU BIỂU"
         title: "Dự án tiêu biểu"
         subtitle: "Các dự án được công bố khi có sự đồng ý của khách hàng. Thông tin chi tiết về năng lực triển khai có thể được trình bày trực tiếp trong buổi tư vấn."
       - type: features
@@ -613,7 +613,7 @@
     sections:
       - type: hero
         variant: compact
-        eyebrow: "INSIGHTS"
+        eyebrow: "KIẾN THỨC CÔNG NGHỆ"
         title: "Kiến thức công nghệ doanh nghiệp"
         subtitle: "Kinh nghiệm thực tế về ERP, phần mềm quản trị, AI và chuyển đổi số từ đội ngũ xFlow AI."
       - type: post-list
@@ -655,7 +655,7 @@
     sections:
       - type: hero
         variant: compact
-        eyebrow: "NEWS"
+        eyebrow: "TIN TỨC"
         title: "Tin tức xFlow AI"
         subtitle: "Cập nhật sản phẩm, hoạt động và thông báo chính thức từ xFlow AI."
       - type: post-list
@@ -687,7 +687,7 @@
     sections:
       - type: hero
         variant: compact
-        eyebrow: "CONTACT"
+        eyebrow: "LIÊN HỆ"
         title: "Liên hệ với xFlow AI"
         subtitle: "Gửi câu hỏi hoặc nhu cầu của doanh nghiệp – đội ngũ xFlow AI sẽ phản hồi trong thời gian sớm nhất."
       - type: contact-info
@@ -727,7 +727,7 @@
     sections:
       - type: hero
         variant: compact
-        eyebrow: "CONSULTATION"
+        eyebrow: "ĐĂNG KÝ TƯ VẤN"
         title: "Đăng ký tư vấn giải pháp"
         subtitle: "Cho chúng tôi biết về doanh nghiệp và nhu cầu của anh/chị. Chuyên viên tư vấn sẽ liên hệ trong vòng một ngày làm việc."
       - type: form

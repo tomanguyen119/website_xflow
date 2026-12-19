@@ -1,0 +1,11 @@
+-- Vietnamese industry pages showed the English hero label (CONSTRUCTION, REAL ESTATE, ...).
+-- Only the untouched seed value is replaced; labels edited in the CMS are left alone.
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"CONSTRUCTION"', N'"eyebrow":"XÂY DỰNG"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"CONSTRUCTION"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"REAL ESTATE"', N'"eyebrow":"BẤT ĐỘNG SẢN"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"REAL ESTATE"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"MANUFACTURING"', N'"eyebrow":"SẢN XUẤT"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"MANUFACTURING"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"RETAIL & DISTRIBUTION"', N'"eyebrow":"BÁN LẺ & PHÂN PHỐI"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"RETAIL & DISTRIBUTION"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"EDUCATION"', N'"eyebrow":"GIÁO DỤC"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"EDUCATION"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"HEALTHCARE"', N'"eyebrow":"Y TẾ"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"HEALTHCARE"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"HOSPITALITY"', N'"eyebrow":"KHÁCH SẠN & NHÀ HÀNG"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"HOSPITALITY"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"PROFESSIONAL SERVICES"', N'"eyebrow":"DỊCH VỤ CHUYÊN NGHIỆP"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"PROFESSIONAL SERVICES"%';
+UPDATE ContentTranslations SET Sections = REPLACE(Sections, N'"eyebrow":"MULTI-INDUSTRY ENTERPRISE"', N'"eyebrow":"DOANH NGHIỆP ĐA NGÀNH"') WHERE Lang = 'vi' AND ContentType = 'industry' AND Sections LIKE N'%"type":"hero","eyebrow":"MULTI-INDUSTRY ENTERPRISE"%';

@@ -17,7 +17,7 @@
       - type: hero
         variant: solution
         visual: custom
-        eyebrow: "CUSTOM ENTERPRISE SOFTWARE DEVELOPMENT"
+        eyebrow: "PHẦN MỀM THIẾT KẾ THEO YÊU CẦU"
         title: "Hệ thống riêng. Quy trình riêng. Giải pháp công nghệ riêng."
         subtitle: "Không phải doanh nghiệp nào cũng có thể vận hành hiệu quả bằng một phần mềm đóng gói. xFlow AI giúp doanh nghiệp chuyển đổi các quy trình vận hành đặc thù thành hệ thống phần mềm chuyên nghiệp, bảo mật, linh hoạt và có khả năng mở rộng."
         buttons:
@@ -249,7 +249,7 @@
       - type: hero
         variant: solution
         visual: ai
-        eyebrow: "AI & AUTOMATION SOLUTIONS"
+        eyebrow: "GIẢI PHÁP AI & TỰ ĐỘNG HÓA"
         title: "AI không chỉ để trả lời câu hỏi. AI còn giúp doanh nghiệp thực hiện công việc."
         subtitle: "xFlow AI thiết kế và tích hợp các giải pháp AI vào đúng quy trình nghiệp vụ – với dữ liệu của doanh nghiệp, quyền truy cập được kiểm soát và kết quả có thể đo lường."
         buttons:
@@ -375,7 +375,7 @@
       - type: hero
         variant: solution
         visual: erp
-        eyebrow: "ENTERPRISE ERP"
+        eyebrow: "ERP DOANH NGHIỆP"
         title: "ERP được thiết kế theo cấu trúc và quy trình của doanh nghiệp"
         subtitle: "xFlow AI tư vấn, thiết kế và triển khai hệ thống ERP kết nối tài chính, mua hàng, bán hàng, kho, sản xuất và báo cáo quản trị – từ một đơn vị đến mô hình tập đoàn đa công ty."
         buttons:
@@ -469,7 +469,7 @@
       - type: hero
         variant: solution
         visual: transformation
-        eyebrow: "DIGITAL TRANSFORMATION"
+        eyebrow: "CHUYỂN ĐỔI SỐ"
         title: "Chuyển đổi số bắt đầu từ lộ trình đúng"
         subtitle: "xFlow AI giúp doanh nghiệp đánh giá hiện trạng, xác định ưu tiên và xây dựng lộ trình chuyển đổi số khả thi – kết nối con người, quy trình, dữ liệu và công nghệ."
         buttons:

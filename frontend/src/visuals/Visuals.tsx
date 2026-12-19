@@ -13,10 +13,10 @@ import { useSite } from '../lib/site'
 import { cn } from '../lib/utils'
 import { LogoMark } from '../components/Logo'
 
-function Label({ dark }: { dark?: boolean }) {
+function Label({ dark, inline }: { dark?: boolean; inline?: boolean }) {
   const { t } = useSite()
   return (
-    <span className={cn('absolute right-3 top-3 z-10 rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider', dark ? 'bg-white/10 text-slate-300 ring-1 ring-white/15' : 'bg-white/90 text-ink-muted ring-1 ring-line')}>
+    <span className={cn(inline ? 'ml-auto shrink-0 whitespace-nowrap' : 'absolute right-3 top-3 z-10', 'rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider', dark ? 'bg-white/10 text-slate-300 ring-1 ring-white/15' : 'bg-white/90 text-ink-muted ring-1 ring-line')}>
       {t('common.illustration')}
     </span>
   )
@@ -38,9 +38,10 @@ function Window({ title, children, dark, className }: { title: string; children:
         <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F57]" />
         <span className="h-2.5 w-2.5 rounded-full bg-[#FEBC2E]" />
         <span className="h-2.5 w-2.5 rounded-full bg-[#28C840]" />
-        <span className={cn('ml-3 truncate text-xs font-semibold', dark ? 'text-slate-300' : 'text-ink-soft')}>{title}</span>
+        <span className={cn('ml-3 min-w-0 truncate text-xs font-semibold', dark ? 'text-slate-300' : 'text-ink-soft')}>{title}</span>
+        {/* In the title bar rather than floating over it, so a long title never runs under the label. */}
+        <Label dark={dark} inline />
       </div>
-      <Label dark={dark} />
       <div className="p-4 sm:p-5">{children}</div>
     </figure>
   )
@@ -56,7 +57,12 @@ function Kpi({ icon: I, label, value, tone = 'cobalt' }: { icon: typeof Users; l
         </span>
         <span className="text-[11px] font-medium text-ink-muted">{label}</span>
       </div>
-      <p className="mt-2 font-display text-lg font-bold text-ink">{value}</p>
+      {value === '—' ? (
+        // illustration only: no invented business figures, a neutral placeholder bar instead
+        <span className="mt-3 block h-2.5 w-16 rounded-full bg-gradient-to-r from-cobalt-100 to-surface" aria-hidden="true" />
+      ) : (
+        <p className="mt-2 font-display text-lg font-bold text-ink">{value}</p>
+      )}
     </div>
   )
 }
