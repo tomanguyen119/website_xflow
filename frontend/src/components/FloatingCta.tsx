@@ -32,7 +32,7 @@ export function FloatingCta() {
               {t('cta.email')}
             </a>
           )}
-          <SmartLink href={consultPath(lang)} className="m-1.5 flex items-center justify-center gap-2 rounded-xl bg-brand-gradient px-3 text-sm font-semibold text-white">
+          <SmartLink href={consultPath(lang)} className="m-1.5 flex min-h-11 items-center justify-center gap-2 rounded-xl bg-brand-gradient px-3 py-2.5 text-sm font-semibold text-white">
             <MessageSquareText className="h-4 w-4" aria-hidden="true" />
             {t('nav.consult')}
           </SmartLink>

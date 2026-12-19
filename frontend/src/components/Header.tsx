@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { ChevronDown, Menu, X, ArrowRight, Languages } from 'lucide-react'
 import { useSite } from '../lib/site'
@@ -185,7 +186,7 @@ export function Header() {
   }
 
   return (
-    <header className={cn('sticky top-0 z-50 transition-all duration-300', scrolled ? 'bg-white/90 shadow-[0_1px_0_rgba(11,31,75,0.08),0_8px_30px_-12px_rgba(11,31,75,0.18)] backdrop-blur-xl' : 'bg-white/70 backdrop-blur-md')}>
+    <header className={cn('sticky top-0 z-50 transition-all duration-300', scrolled ? 'bg-white/90 shadow-[0_1px_0_rgba(11,31,75,0.08),0_8px_30px_-12px_rgba(11,31,75,0.18)] backdrop-blur-xl' : 'bg-white/95 backdrop-blur-md')}>
       <Container className="flex h-[72px] items-center justify-between gap-4">
         <Link to={`/${lang}`} className="shrink-0">
           <Logo src={setting('logo_dark_url') || undefined} className="h-8" />
@@ -252,11 +253,12 @@ export function Header() {
         </div>
       )}
 
-      {/* Mobile drawer */}
-      {mobile && (
-        <div className="fixed inset-0 z-50 xl:hidden" role="dialog" aria-modal="true" aria-label={t('nav.menu')}>
+      {/* Mobile drawer: portalled to <body>. Inside the header it would be positioned against the header box, because
+          backdrop-filter makes the header the containing block of fixed children (the menu collapsed on iOS Safari). */}
+      {mobile && createPortal(
+        <div className="fixed inset-0 z-[60] xl:hidden" role="dialog" aria-modal="true" aria-label={t('nav.menu')}>
           <div className="absolute inset-0 bg-navy/50 backdrop-blur-sm" onClick={() => setMobile(false)} />
-          <div className="absolute inset-y-0 right-0 flex w-full max-w-sm flex-col bg-white shadow-2xl">
+          <div className="absolute inset-y-0 right-0 flex h-[100dvh] w-full max-w-sm flex-col bg-white pb-[env(safe-area-inset-bottom)] shadow-2xl">
             <div className="flex h-[72px] items-center justify-between border-b border-line px-5">
               <Logo className="h-7" src={setting('logo_dark_url') || undefined} />
               <button type="button" className="rounded-lg p-2" aria-label={t('nav.close')} onClick={() => setMobile(false)}>
@@ -306,7 +308,8 @@ export function Header() {
               </ButtonLink>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
     </header>
   )
