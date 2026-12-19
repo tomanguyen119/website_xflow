@@ -102,7 +102,21 @@ test('content editor role can save drafts but cannot publish', async ({ playwrig
   await editor.dispose()
 })
 
-test('lead handling: status, assignment, notes, CSV export', async ({ page }) => {
+test('lead handling: status, assignment, notes, CSV export', async ({ page, request, playwright, baseURL }) => {
+  // A fresh database has no leads yet: submit one through the public form API
+  const admin = await playwright.request.newContext({ baseURL })
+  await apiLogin(admin, ADMIN.email, ADMIN.password)
+  if ((await (await admin.get('/api/admin/leads')).json()).items.length === 0) {
+    const r = await request.post('/api/public/leads', {
+      multipart: {
+        type: 'consultation', fullName: 'E2E Lead', company: 'E2E Co', email: 'e2e-lead@example.com', phone: '0900000000',
+        message: 'E2E lead for the admin lead handling test.', consent: 'true', renderedAt: String(Date.now() - 10_000),
+      },
+    })
+    expect(r.ok()).toBeTruthy()
+  }
+  await admin.dispose()
+  const noteText = `E2E: đã gọi điện tư vấn ${Date.now().toString(36)}.`
   await login(page, ADMIN.email, ADMIN.password)
   await page.goto('/admin/leads')
   await page.locator('table tbody a').first().click()
@@ -113,9 +127,9 @@ test('lead handling: status, assignment, notes, CSV export', async ({ page }) =>
   await statusSel.selectOption(target)
   await page.getByRole('button', { name: 'Cập nhật' }).click()
   await expect(page.getByText('Đã cập nhật lead.')).toBeVisible()
-  await page.getByPlaceholder('Ghi chú cuộc gọi, email, kết quả trao đổi...').fill('E2E: đã gọi điện tư vấn.')
+  await page.getByPlaceholder('Ghi chú cuộc gọi, email, kết quả trao đổi...').fill(noteText)
   await page.getByRole('button', { name: 'Thêm', exact: true }).click()
-  await expect(page.getByText('E2E: đã gọi điện tư vấn.')).toBeVisible()
+  await expect(page.getByRole('paragraph').filter({ hasText: noteText })).toBeVisible()
   await expect(page.getByText(`${current} → ${target}`).first()).toBeVisible()
   const csv = await page.request.get('/api/admin/leads/export')
   expect(csv.status()).toBe(200)

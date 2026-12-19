@@ -1,0 +1,159 @@
+GÓI CÀI ĐẶT WEBSITE xFlow AI (xflow.vn) CHO WINDOWS SERVER 2016 + SQL SERVER 2014
+==================================================================================
+
+Gói này đã build sẵn (website + quản trị CMS + nội dung mẫu song ngữ VI/EN).
+Máy chủ KHÔNG cần cài Node.js, .NET SDK hay Git.
+
+Cách chạy trên máy chủ:
+  - 1 site IIS tên "xflow" (xflow.vn và www.xflow.vn);
+  - 1 cơ sở dữ liệu riêng tên XFlowWebsite trên SQL Server có sẵn;
+  - đăng nhập SQL bằng tài khoản Windows của App Pool, KHÔNG dùng mật khẩu SQL.
+Script KHÔNG sửa các site IIS khác (ví dụ ERP đang chạy) và KHÔNG đụng cơ sở dữ liệu khác.
+
+Thư mục trên máy chủ (tự tạo):
+  C:\xflow\app            website đang chạy
+  C:\xflow\app-previous   bản trước đó (tự quay lại nếu bản mới lỗi)
+  C:\xflow\data           ảnh/tài liệu tải lên, file đính kèm của khách, khóa mã hóa
+  C:\xflow\secrets        appsettings.Production.json (cấu hình bí mật, chỉ Administrators đọc được)
+  C:\xflow\backups        bản sao lưu hằng ngày
+  C:\xflow\logs           nhật ký cài đặt, sao lưu
+  C:\xflow\tools          backup.ps1, restore.ps1
+
+LƯU Ý BẢO MẬT
+  - Windows Server 2016 hết hỗ trợ bảo mật ngày 12/01/2027.
+  - SQL Server 2014 đã hết hỗ trợ bảo mật từ 09/07/2024.
+  Website chạy tốt trên cấu hình này, nhưng nên lên kế hoạch chuyển sang
+  Windows Server 2022/2025 và SQL Server 2022 (các bước cài giống hệt).
+
+
+BƯỚC 1. Chuẩn bị (chỉ làm một lần)
+----------------------------------
+a) SQL Server 2014: nên cập nhật lên Service Pack 3 (bản cuối, hỗ trợ TLS 1.2).
+   Kiểm tra trong SQL Server Management Studio:
+       SELECT @@VERSION
+   Kết quả có "SP3" (hoặc số phiên bản từ 12.0.6024 trở lên) là đạt.
+   Bản cũ hơn vẫn cài được, script sẽ cảnh báo.
+
+b) Tài khoản Windows dùng để cài phải là quản trị SQL (sysadmin).
+   Kiểm tra trong SSMS (đăng nhập bằng Windows Authentication):
+       SELECT IS_SRVROLEMEMBER('sysadmin')     -- phải ra 1
+
+c) Tên instance SQL: mở PowerShell, gõ
+       Get-Service MSSQL*
+     - thấy MSSQLSERVER    -> instance mặc định, ghi là "."
+     - thấy MSSQL$TENKHAC  -> instance có tên, ghi là ".\TENKHAC"
+   Nếu máy chỉ có 1 instance, script tự nhận, không cần ghi.
+
+d) ASP.NET Core 8 Hosting Bundle: script tự tải và cài.
+   Máy chủ không ra được Internet: tải "ASP.NET Core 8.0 Runtime - Windows Hosting Bundle"
+   (file dotnet-hosting-8.x.x-win.exe) ở trang chính thức của Microsoft bằng máy khác,
+   tạo thư mục prereqs trong gói này và chép file vào đó.
+
+e) Cổng 80 và 443 của máy chủ phải mở từ Internet (tường lửa/router/cloud).
+   Script tự mở tường lửa Windows.
+
+
+BƯỚC 2. Chép gói lên máy chủ
+----------------------------
+Giải nén file zip vào một thư mục bất kỳ, ví dụ C:\cai-dat\xflow
+
+
+BƯỚC 3. Trỏ tên miền (nên làm trước bước 4)
+-------------------------------------------
+Tại nơi quản lý DNS của xflow.vn, sửa bản ghi A:
+  @   -> IP máy chủ
+  www -> IP máy chủ
+KHÔNG sửa bản ghi MX/TXT của email.
+Kiểm tra: nslookup xflow.vn  phải ra IP máy chủ.
+
+
+BƯỚC 4. Chạy cài đặt
+--------------------
+Mở PowerShell bằng "Run as administrator", gõ:
+
+    cd C:\cai-dat\xflow
+    powershell -ExecutionPolicy Bypass -File .\cai-dat.ps1
+
+Nếu máy có nhiều instance SQL, thêm -SqlInstance (xem bước 1c), ví dụ:
+    powershell -ExecutionPolicy Bypass -File .\cai-dat.ps1 -SqlInstance "."
+    powershell -ExecutionPolicy Bypass -File .\cai-dat.ps1 -SqlInstance ".\SQL2014"
+
+Nếu DNS chưa trỏ về máy chủ, thêm -SkipSsl (cài trước bằng http, bật https sau):
+    powershell -ExecutionPolicy Bypass -File .\cai-dat.ps1 -SkipSsl
+
+Script sẽ hỏi:
+  - email và mật khẩu người quản trị website đầu tiên
+    (ít nhất 10 ký tự, có chữ hoa, chữ thường và chữ số), dùng đăng nhập trang /admin;
+  - email nhận thông báo chứng chỉ SSL (Let's Encrypt).
+
+Script tự làm:
+  - kiểm tra SQL Server (phiên bản, quyền sysadmin) TRƯỚC khi thay đổi gì;
+  - bật IIS, cài ASP.NET Core 8 Hosting Bundle;
+  - tạo cơ sở dữ liệu XFlowWebsite, tạo bảng và nạp nội dung song ngữ (1-3 phút lần đầu);
+  - tạo App Pool + site IIS "xflow";
+  - xin chứng chỉ HTTPS miễn phí Let's Encrypt (win-acme, tự gia hạn);
+  - bật chuyển hướng http -> https và www.xflow.vn -> xflow.vn khi đã có HTTPS;
+  - đặt lịch sao lưu hằng ngày lúc 02:00 (giữ 14 ngày).
+Thấy dòng "DONE" là xong. Mở https://xflow.vn và https://xflow.vn/admin
+
+Sau khi tạo xong tài khoản quản trị, script tự XÓA mật khẩu khỏi file cấu hình.
+
+
+BƯỚC 5. Bật email thông báo (khi có tài khoản SMTP)
+---------------------------------------------------
+Chưa làm bước này website vẫn nhận và lưu yêu cầu tư vấn/đặt lịch demo,
+xem tại https://xflow.vn/admin
+
+Để gửi email báo có yêu cầu tư vấn/đặt lịch demo mới:
+  1. Mở Notepad bằng "Run as administrator", mở file
+       C:\xflow\secrets\appsettings.Production.json
+  2. Trong phần "Smtp" điền:
+       "Host": "<máy chủ SMTP>",
+       "Port": 587,
+       "User": "<tài khoản SMTP>",
+       "Password": "<mật khẩu SMTP>",
+       "FromEmail": "<địa chỉ gửi thật, ví dụ no-reply@xflow.vn>"
+  3. Chạy lại cai-dat.ps1 (như bước 4).
+  4. Trong /admin -> Cấu hình website, nhập email nhận thông báo khách hàng mới
+     (mục "Email nhận thông báo lead", nhiều email cách nhau bằng dấu phẩy).
+
+Thông tin liên hệ hiển thị trên website (hotline, email, địa chỉ, mạng xã hội)
+nhập trong trang quản trị: /admin -> Cấu hình website. Website không tự tạo thông tin liên hệ.
+
+
+CẬP NHẬT PHIÊN BẢN MỚI
+----------------------
+Giải nén gói mới, chạy lại cai-dat.ps1 như bước 4. Script:
+  - sao lưu cơ sở dữ liệu và file tải lên TRƯỚC khi cập nhật;
+  - không hỏi lại mật khẩu, giữ nguyên cấu hình và dữ liệu;
+  - nội dung/bài viết mới trong gói được thêm vào, bài đã sửa trong CMS được giữ nguyên;
+  - nếu bản mới không khởi động được: tự đưa bản cũ trở lại.
+
+
+SAO LƯU VÀ KHÔI PHỤC
+--------------------
+Hằng ngày 02:00, bản sao lưu ghi vào C:\xflow\backups:
+  xflow_<ngày>.bak      cơ sở dữ liệu
+  appdata_<ngày>.zip    file tải lên và khóa mã hóa
+Nên chép thư mục này sang máy khác hoặc ổ lưu trữ của công ty.
+
+Sao lưu ngay:
+    powershell -ExecutionPolicy Bypass -File C:\xflow\tools\backup.ps1
+Xem danh sách và khôi phục (ghi đè dữ liệu hiện tại, script tự sao lưu dữ liệu hiện tại trước):
+    powershell -ExecutionPolicy Bypass -File C:\xflow\tools\restore.ps1
+    powershell -ExecutionPolicy Bypass -File C:\xflow\tools\restore.ps1 -Stamp 2026-12-20_020000
+
+Lưu ý: bản .bak chỉ khôi phục được lên SQL Server CÙNG hoặc MỚI HƠN.
+Bản sao lưu từ SQL Server 2019/2022 KHÔNG khôi phục được lên SQL Server 2014.
+
+
+GẶP LỖI
+-------
+  - Nhật ký: C:\xflow\logs\cai-dat-<ngày>.log
+  - Event Viewer -> Windows Logs -> Application (nguồn "IIS AspNetCore Module V2")
+  - Xem lỗi chi tiết của website: mở C:\xflow\app\web.config, đổi stdoutLogEnabled="false"
+    thành "true", chạy lại site, xem C:\xflow\app\logs (xong nhớ đổi lại "false").
+  - "Cannot connect to SQL Server": sai tên instance (bước 1c) hoặc dịch vụ SQL chưa chạy.
+  - "not sysadmin": đăng nhập Windows bằng tài khoản quản trị SQL (bước 1b).
+  - Website không khởi động với SQL Server 2014 cũ: cài Service Pack 3 (bước 1a).
+  - HTTPS lỗi: kiểm tra DNS (bước 3) và cổng 80 mở từ Internet, rồi chạy lại cai-dat.ps1.

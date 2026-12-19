@@ -68,7 +68,7 @@ Môi trường staging:
 
 ## B. IIS (Windows Server 2016/2019/2022)
 
-Dùng gói build sẵn `xflow-website-windows-*.zip` và script `install.ps1`. Script tự bật IIS, cài .NET 8 Hosting Bundle, cài SQL Server Express (nếu chưa có), tạo site/App Pool, database (Windows Authentication), SSL Let's Encrypt (win-acme) và lịch sao lưu.
+Dùng gói build sẵn `xflow-website-windows-*.zip` (cùng cách đóng gói với website ConBase) và một script `cai-dat.ps1` cho cả cài mới lẫn cập nhật. Hỗ trợ SQL Server 2014 SP3 trở lên (dùng instance có sẵn). Script tự bật IIS, cài .NET 8 Hosting Bundle, tạo site/App Pool, database (Windows Authentication), SSL Let's Encrypt (win-acme), lịch sao lưu; sao lưu trước khi cập nhật và tự quay lại bản cũ nếu bản mới không khởi động.
 
 - Tạo gói: `bash deploy/windows/package.sh` (cần Node 20+ và .NET 8 SDK trên máy build).
 - Hướng dẫn từng bước: [INSTALL-WINDOWS.md](INSTALL-WINDOWS.md).
