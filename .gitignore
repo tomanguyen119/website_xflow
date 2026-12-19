@@ -23,3 +23,5 @@ frontend/test-results/
 frontend/playwright-report/
 __pycache__/
 *.pyc
+# Release packages (deploy/package.sh)
+release/

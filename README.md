@@ -82,7 +82,9 @@ Secrets (mật khẩu DB, SMTP, admin) **không** commit vào Git. Tùy môi tr�
 
 ## 3. Triển khai
 
-Xem chi tiết trong [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). Tóm tắt:
+Cài lên máy chủ chính thức `xflow.vn` (Ubuntu): xem [docs/INSTALL-XFLOW-VN.md](docs/INSTALL-XFLOW-VN.md). Đóng gói bằng `bash deploy/package.sh`, trên máy chủ chạy `sudo bash deploy/install.sh`.
+
+Các cách triển khai khác xem trong [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). Tóm tắt:
 
 ```bash
 cp .env.example .env    # điền mật khẩu, SMTP, domain
@@ -180,6 +182,7 @@ Sau khi nhập hotline, email, website và địa chỉ trong **Admin → Cấu 
 
 ## 9. Tài liệu khác
 
+- [docs/INSTALL-XFLOW-VN.md](docs/INSTALL-XFLOW-VN.md): cài đặt máy chủ chính thức xflow.vn, vận hành, sao lưu, cập nhật.
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): Docker, Nginx, IIS, cập nhật phiên bản.
 - [docs/SECURITY.md](docs/SECURITY.md): các biện pháp bảo mật, sao lưu và khôi phục.
 - [docs/CMS-GUIDE.md](docs/CMS-GUIDE.md): hướng dẫn sử dụng CMS và phân quyền.

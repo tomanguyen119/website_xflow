@@ -2,6 +2,9 @@
 #   cp .env.example .env   # fill in secrets
 #   docker compose up -d --build
 # Local email testing: docker compose --profile dev up -d   (Mailpit UI on http://localhost:8025, set SMTP_HOST=mailpit SMTP_PORT=1025 SMTP_SECURITY=None)
+# Fixed project name: volumes are always xflow_sqldata / xflow_appdata, whatever the folder is called.
+name: xflow
+
 services:
   db:
     image: mcr.microsoft.com/mssql/server:2022-latest
@@ -40,7 +43,7 @@ services:
       Smtp__User: ${SMTP_USER:-}
       Smtp__Password: ${SMTP_PASSWORD:-}
       Smtp__Security: ${SMTP_SECURITY:-StartTls}
-      Smtp__FromEmail: ${SMTP_FROM_EMAIL:-no-reply@xflow.ai}
+      Smtp__FromEmail: ${SMTP_FROM_EMAIL:-no-reply@xflow.vn}
       Smtp__FromName: ${SMTP_FROM_NAME:-xFlow AI}
     volumes:
       - appdata:/data

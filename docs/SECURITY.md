@@ -32,16 +32,18 @@
 
 ## Sao lưu
 
+Trên máy chủ cài bằng `deploy/install.sh`, sao lưu đã chạy tự động lúc 02:00 hằng ngày (`deploy/backup.sh`). Khôi phục bằng `deploy/restore.sh <stamp>`; xem [INSTALL-XFLOW-VN.md](INSTALL-XFLOW-VN.md). Các lệnh thủ công tương đương ở dưới.
+
 Cần sao lưu ba thứ: **database**, **thư mục media/private** và **thư mục keys**.
 
 ```bash
 # 1. Database: full backup hằng ngày, giữ 14 ngày. File nằm ở ./backups (đã mount vào container db).
 docker compose exec db /opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P "$MSSQL_SA_PASSWORD" \
-  -Q "BACKUP DATABASE XFlowWebsite TO DISK='/var/opt/mssql/backup/xflow_$(date +%F).bak' WITH COMPRESSION, INIT"
+  -Q "BACKUP DATABASE XFlowWebsite TO DISK='/var/opt/mssql/backup/xflow_$(date +%F).bak' WITH INIT"
 find ./backups -name 'xflow_*.bak' -mtime +14 -delete
 
 # 2. File upload và khóa
-docker run --rm -v website_xflow_appdata:/data -v "$PWD/backups":/out alpine \
+docker run --rm -v xflow_appdata:/data -v "$PWD/backups":/out alpine \
   tar czf /out/appdata_$(date +%F).tgz -C /data .
 ```
 
@@ -55,7 +57,7 @@ docker run --rm -v website_xflow_appdata:/data -v "$PWD/backups":/out alpine \
 docker compose stop app
 docker compose exec db /opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P "$MSSQL_SA_PASSWORD" \
   -Q "RESTORE DATABASE XFlowWebsite FROM DISK='/var/opt/mssql/backup/xflow_YYYY-MM-DD.bak' WITH REPLACE"
-docker run --rm -v website_xflow_appdata:/data -v "$PWD/backups":/in alpine \
+docker run --rm -v xflow_appdata:/data -v "$PWD/backups":/in alpine \
   sh -c 'rm -rf /data/* && tar xzf /in/appdata_YYYY-MM-DD.tgz -C /data'
 docker compose start app
 ```

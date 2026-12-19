@@ -9,6 +9,8 @@
 
 > Ở môi trường Production, cookie đăng nhập và CSRF đều là `Secure`. Website **phải** chạy sau HTTPS: Nginx/IIS terminate TLS và gửi header `X-Forwarded-Proto: https`. Nếu truy cập trực tiếp bằng HTTP, admin sẽ không đăng nhập được.
 
+> **Cài lên máy chủ chính thức xflow.vn:** làm theo [INSTALL-XFLOW-VN.md](INSTALL-XFLOW-VN.md). Script `deploy/install.sh` tự làm toàn bộ mục A dưới đây (Docker, SQL Server, Nginx, SSL, sao lưu).
+
 ## A. Docker Compose + Nginx (Linux, khuyến nghị)
 
 1. Cài Docker Engine và plugin compose, sau đó clone repository.
@@ -32,7 +34,7 @@
    ```bash
    cp deploy/nginx/xflow.conf /etc/nginx/sites-available/
    ln -s /etc/nginx/sites-available/xflow.conf /etc/nginx/sites-enabled/
-   certbot --nginx -d xflow.ai -d www.xflow.ai
+   certbot --nginx -d xflow.vn -d www.xflow.vn
    nginx -t && systemctl reload nginx
    ```
 5. Đăng nhập `https://<domain>/admin`.
