@@ -66,32 +66,13 @@ Môi trường staging:
 - đặt `SITE_ALLOW_INDEXING=false`. Khi đó `robots.txt` chặn toàn bộ và mọi response có `X-Robots-Tag: noindex`.
 - test email bằng `docker compose --profile dev up -d mailpit`, rồi đặt `SMTP_HOST=mailpit`, `SMTP_PORT=1025`, `SMTP_SECURITY=None`.
 
-## B. IIS (Windows Server)
+## B. IIS (Windows Server 2016/2019/2022)
 
-1. Cài:
-   - **ASP.NET Core 8 Hosting Bundle**;
-   - module **URL Rewrite**;
-   - SQL Server (2019/2022, Express trở lên).
-2. Build trên máy có Node 20+ và .NET 8 SDK:
-   ```powershell
-   cd frontend; npm ci; npm run build; cd ..
-   dotnet publish backend/src/XFlow.Api/XFlow.Api.csproj -c Release -o C:\inetpub\xflow
-   ```
-3. Tạo website trong IIS:
-   - Physical path: `C:\inetpub\xflow`;
-   - binding HTTPS kèm chứng chỉ.
-4. Cấu hình App Pool:
-   - **No Managed Code**;
-   - Identity: `ApplicationPoolIdentity`;
-   - cấp quyền *Modify* trên `C:\inetpub\xflow\App_Data`, hoặc trỏ `Storage__*` sang thư mục dữ liệu riêng ngoài thư mục site.
-5. Thay `web.config` do publish sinh ra bằng `deploy/iis/web.config`. Đặt secrets (`ConnectionStrings__Default`, `Smtp__*`, `Admin__*`) làm biến môi trường của App Pool:
-   ```
-   appcmd set config -section:system.applicationHost/applicationPools /+"[name='xflow'].environmentVariables.[name='ConnectionStrings__Default',value='...']" /commit:apphost
-   ```
-6. Kiểm tra cấu hình:
-   - SQL login cần quyền `db_owner` trên database `XFlowWebsite` để migration chạy được;
-   - hoặc đặt `Database__AutoMigrate=false` rồi tự chạy `backend/src/XFlow.Api/Data/Migrations/*.sql`.
-7. Thực hiện các bước 5 đến 8 của mục A.
+Dùng gói build sẵn `xflow-website-windows-*.zip` và script `install.ps1`. Script tự bật IIS, cài .NET 8 Hosting Bundle, cài SQL Server Express (nếu chưa có), tạo site/App Pool, database (Windows Authentication), SSL Let's Encrypt (win-acme) và lịch sao lưu.
+
+- Tạo gói: `bash deploy/windows/package.sh` (cần Node 20+ và .NET 8 SDK trên máy build).
+- Hướng dẫn từng bước: [INSTALL-WINDOWS.md](INSTALL-WINDOWS.md).
+- Cấu hình nằm trong `C:\xflow\app\appsettings.Production.json`. Chuyển hướng `http → https` và `www → apex` do ứng dụng làm (`Site:CanonicalRedirect=true`), không cần module URL Rewrite.
 
 ## C. Kiểm tra sau triển khai
 

@@ -127,6 +127,7 @@ if (config.GetValue("Database:AutoMigrate", true))
 }
 
 app.UseForwardedHeaders();
+app.UseCanonicalRedirect(config);
 if (!config.GetValue("Site:AllowIndexing", true))
 {
     // Staging / development: keep every response out of search engines.

@@ -295,3 +295,19 @@ public class BlogContentTests
         }
     }
 }
+
+public class CanonicalRedirectTests
+{
+    private static readonly Uri Canonical = new("https://xflow.vn");
+
+    [Theory]
+    [InlineData(false, "xflow.vn", "/vi?a=1", "https://xflow.vn/vi?a=1")]
+    [InlineData(false, "www.xflow.vn", "/", "https://xflow.vn/")]
+    [InlineData(true, "WWW.xflow.vn", "/en/insights", "https://xflow.vn/en/insights")]
+    [InlineData(true, "xflow.vn", "/vi", null)]
+    [InlineData(false, "localhost", "/api/health", null)]
+    [InlineData(false, "10.0.0.5", "/admin", null)]
+    [InlineData(false, "xflow.vn", "/.well-known/acme-challenge/abc", null)]
+    public void Redirects_http_and_www_to_canonical_https(bool https, string host, string path, string? expected) =>
+        Assert.Equal(expected, XFlow.Api.Infrastructure.CanonicalRedirect.Location(Canonical, https, host, path));
+}

@@ -92,7 +92,7 @@ docker compose up -d --build
 # Đặt Nginx phía trước: deploy/nginx/xflow.conf (TLS, gzip, giới hạn upload 40MB)
 ```
 
-Với IIS, xem mục IIS trong `docs/DEPLOYMENT.md` và file mẫu `deploy/iis/web.config`.
+Windows Server 2016/2019/2022 (IIS + SQL Server Express): xem [docs/INSTALL-WINDOWS.md](docs/INSTALL-WINDOWS.md). Đóng gói bằng `bash deploy/windows/package.sh`, trên máy chủ chạy `install.ps1`.
 
 ## 4. Kiểm thử
 
@@ -183,6 +183,7 @@ Sau khi nhập hotline, email, website và địa chỉ trong **Admin → Cấu 
 ## 9. Tài liệu khác
 
 - [docs/INSTALL-XFLOW-VN.md](docs/INSTALL-XFLOW-VN.md): cài đặt máy chủ chính thức xflow.vn, vận hành, sao lưu, cập nhật.
+- [docs/INSTALL-WINDOWS.md](docs/INSTALL-WINDOWS.md): cài đặt trên Windows Server 2016+ (IIS, SQL Server Express).
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): Docker, Nginx, IIS, cập nhật phiên bản.
 - [docs/SECURITY.md](docs/SECURITY.md): các biện pháp bảo mật, sao lưu và khôi phục.
 - [docs/CMS-GUIDE.md](docs/CMS-GUIDE.md): hướng dẫn sử dụng CMS và phân quyền.
