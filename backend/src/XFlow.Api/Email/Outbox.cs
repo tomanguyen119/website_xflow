@@ -147,11 +147,11 @@ public static class EmailTemplates
 
     private static string Layout(string title, string bodyHtml, string footer) => $$"""
         <!DOCTYPE html><html><head><meta charset="utf-8"><title>{{E(title)}}</title></head>
-        <body style="margin:0;background:#F5F8FF;font-family:Inter,Segoe UI,Arial,sans-serif;color:#07152F">
+        <body style="margin:0;background:#F5F8FF;font-family:Inter,Segoe UI,Arial,sans-serif;color:#0B1F4B">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F5F8FF;padding:32px 0"><tr><td align="center">
         <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #E3E9F7">
-        <tr><td style="background:linear-gradient(120deg,#07152F,#0B3D91 60%,#8B5CF6);padding:28px 32px">
-          <div style="font-size:26px;font-weight:800;font-style:italic;color:#ffffff;letter-spacing:-0.5px">xFlow <span style="color:#00C2FF">AI</span></div>
+        <tr><td style="background:linear-gradient(120deg,#0B1F4B,#0B1F4B 60%,#8B5CF6);padding:28px 32px">
+          <div style="font-size:26px;font-weight:800;font-style:italic;color:#ffffff;letter-spacing:-0.5px">xFlow <span style="color:#06B6D4">AI</span></div>
           <div style="font-size:11px;letter-spacing:4px;color:#BFD3FF;margin-top:4px">ENTERPRISE AI PLATFORM</div>
         </td></tr>
         <tr><td style="padding:32px">{{bodyHtml}}</td></tr>
@@ -167,7 +167,7 @@ public static class EmailTemplates
             var html = Layout("We have received your request", $"""
                 <h1 style="font-size:22px;margin:0 0 16px">Thank you, {E(name)}.</h1>
                 <p style="line-height:1.6">We have received your <strong>{E(typeLabel)}</strong> request. A xFlow AI solution consultant will review your needs and get back to you within one business day.</p>
-                <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #00C2FF">Your request reference: <strong style="font-size:18px;color:#0B3D91">{E(code)}</strong></p>
+                <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #06B6D4">Your request reference: <strong style="font-size:18px;color:#0B1F4B">{E(code)}</strong></p>
                 <p style="line-height:1.6">Please quote this reference in any follow-up communication. If you have additional documents describing your business processes, simply reply to this email.</p>
                 <p style="line-height:1.6">Best regards,<br><strong>The xFlow AI team</strong></p>
                 """, "This is an automated message from xFlow AI – Enterprise AI Platform.");
@@ -177,7 +177,7 @@ public static class EmailTemplates
         var htmlVi = Layout("xFlow AI đã nhận yêu cầu của bạn", $"""
             <h1 style="font-size:22px;margin:0 0 16px">Cảm ơn anh/chị {E(name)}.</h1>
             <p style="line-height:1.6">xFlow AI đã nhận được yêu cầu <strong>{E(typeLabel)}</strong> của anh/chị. Chuyên viên tư vấn giải pháp sẽ nghiên cứu nhu cầu và liên hệ lại trong vòng một ngày làm việc.</p>
-            <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #00C2FF">Mã yêu cầu tư vấn: <strong style="font-size:18px;color:#0B3D91">{E(code)}</strong></p>
+            <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #06B6D4">Mã yêu cầu tư vấn: <strong style="font-size:18px;color:#0B1F4B">{E(code)}</strong></p>
             <p style="line-height:1.6">Vui lòng sử dụng mã này khi trao đổi tiếp theo. Nếu có thêm tài liệu mô tả quy trình nghiệp vụ, anh/chị có thể phản hồi trực tiếp email này.</p>
             <p style="line-height:1.6">Trân trọng,<br><strong>Đội ngũ xFlow AI</strong></p>
             """, "Đây là email tự động từ xFlow AI – Enterprise AI Platform.");
@@ -192,7 +192,7 @@ public static class EmailTemplates
             var html = Layout("We have received your application", $"""
                 <h1 style="font-size:22px;margin:0 0 16px">Thank you, {E(name)}.</h1>
                 <p style="line-height:1.6">Thank you for your interest in xFlow AI. We have received your job application and CV. Our recruitment team will review it and contact you if your profile matches a suitable role.</p>
-                <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #00C2FF">Application reference: <strong style="font-size:18px;color:#0B3D91">{E(code)}</strong></p>
+                <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #06B6D4">Application reference: <strong style="font-size:18px;color:#0B1F4B">{E(code)}</strong></p>
                 <p style="line-height:1.6">Best regards,<br><strong>The xFlow AI team</strong></p>
                 """, "This is an automated message from xFlow AI – Enterprise AI Platform.");
             return new EmailMessage(to, $"[xFlow AI] We have received your application – {code}", html,
@@ -201,7 +201,7 @@ public static class EmailTemplates
         var htmlVi = Layout("xFlow AI đã nhận hồ sơ ứng tuyển của bạn", $"""
             <h1 style="font-size:22px;margin:0 0 16px">Cảm ơn bạn {E(name)}.</h1>
             <p style="line-height:1.6">Cảm ơn bạn đã quan tâm đến xFlow AI. Chúng tôi đã nhận được hồ sơ ứng tuyển và CV của bạn. Bộ phận tuyển dụng sẽ xem xét và liên hệ khi hồ sơ phù hợp với vị trí cần tuyển.</p>
-            <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #00C2FF">Mã hồ sơ: <strong style="font-size:18px;color:#0B3D91">{E(code)}</strong></p>
+            <p style="margin:24px 0;padding:16px 20px;background:#F5F8FF;border-radius:12px;border-left:4px solid #06B6D4">Mã hồ sơ: <strong style="font-size:18px;color:#0B1F4B">{E(code)}</strong></p>
             <p style="line-height:1.6">Trân trọng,<br><strong>Đội ngũ xFlow AI</strong></p>
             """, "Đây là email tự động từ xFlow AI – Enterprise AI Platform.");
         return new EmailMessage(to, $"[xFlow AI] Xác nhận đã nhận hồ sơ ứng tuyển – {code}", htmlVi,
@@ -226,7 +226,7 @@ public static class EmailTemplates
             <h1 style="font-size:20px;margin:0 0 16px">Khách hàng tiềm năng mới · New lead {E(lead.Code)}</h1>
             <table role="presentation" style="font-size:14px;border-collapse:collapse">{table}</table>
             <p style="margin-top:20px;white-space:pre-wrap;padding:16px;background:#F5F8FF;border-radius:12px">{E(lead.Message)}</p>
-            <p style="margin-top:24px"><a href="{E(adminUrl)}" style="display:inline-block;background:#0B3D91;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600">Mở trong CMS / Open in CMS</a></p>
+            <p style="margin-top:24px"><a href="{E(adminUrl)}" style="display:inline-block;background:#0B1F4B;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600">Mở trong CMS / Open in CMS</a></p>
             """, "xFlow AI Lead Management");
         return new EmailMessage(to, $"[Lead] {lead.Code} · {lead.Type} · {lead.Company ?? lead.FullName}", html,
             $"New lead {lead.Code} ({lead.Type})\n{lead.FullName} <{lead.Email}> {lead.Phone}\n{lead.Company}\n\n{lead.Message}\n\n{adminUrl}", lead.Email);

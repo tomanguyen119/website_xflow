@@ -71,7 +71,7 @@ function Bars({ values, className }: { values: number[]; className?: string }) {
   )
 }
 
-function Line({ className, color = '#00C2FF' }: { className?: string; color?: string }) {
+function Line({ className, color = '#06B6D4' }: { className?: string; color?: string }) {
   return (
     <svg viewBox="0 0 200 60" className={cn('h-16 w-full', className)} preserveAspectRatio="none" aria-hidden="true">
       <defs>
@@ -122,12 +122,12 @@ export function EcosystemVisual() {
       <svg viewBox="0 0 400 380" className="absolute inset-0 h-full w-full" aria-hidden="true">
         <defs>
           <linearGradient id="eco-line" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#00C2FF" />
+            <stop offset="0" stopColor="#06B6D4" />
             <stop offset="1" stopColor="#8B5CF6" />
           </linearGradient>
           <radialGradient id="eco-glow">
-            <stop offset="0" stopColor="#00C2FF" stopOpacity="0.45" />
-            <stop offset="1" stopColor="#00C2FF" stopOpacity="0" />
+            <stop offset="0" stopColor="#06B6D4" stopOpacity="0.45" />
+            <stop offset="1" stopColor="#06B6D4" stopOpacity="0" />
           </radialGradient>
         </defs>
         <circle cx="200" cy="190" r="150" fill="url(#eco-glow)" />
@@ -290,15 +290,15 @@ export function LogisticsVisual() {
       <div className="grid gap-3 sm:grid-cols-5">
         <div className="relative overflow-hidden rounded-xl bg-surface p-3 ring-1 ring-line sm:col-span-3">
           <svg viewBox="0 0 240 130" className="h-36 w-full" aria-hidden="true">
-            <path d="M20 110 C 60 90, 70 40, 120 50 S 190 20, 220 24" fill="none" stroke="#1F56B8" strokeWidth="2.5" strokeDasharray="6 6" className="animate-dash" />
+            <path d="M20 110 C 60 90, 70 40, 120 50 S 190 20, 220 24" fill="none" stroke="#2563EB" strokeWidth="2.5" strokeDasharray="6 6" className="animate-dash" />
             {[
               [20, 110],
               [120, 50],
               [220, 24],
             ].map(([x, y], i) => (
               <g key={i}>
-                <circle cx={x} cy={y} r="9" fill={i === 1 ? '#00C2FF' : '#0B3D91'} opacity="0.18" />
-                <circle cx={x} cy={y} r="4.5" fill={i === 1 ? '#00C2FF' : '#0B3D91'} />
+                <circle cx={x} cy={y} r="9" fill={i === 1 ? '#06B6D4' : '#0B1F4B'} opacity="0.18" />
+                <circle cx={x} cy={y} r="4.5" fill={i === 1 ? '#06B6D4' : '#0B1F4B'} />
               </g>
             ))}
           </svg>

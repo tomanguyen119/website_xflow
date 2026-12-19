@@ -48,7 +48,7 @@ const icon = (name, size, color, stroke = 1.75) =>
   renderToStaticMarkup(React.createElement(lucide[name] ?? lucide.Sparkles, { size, color, strokeWidth: stroke }))
 
 const wordmark = (h = 38) => `<svg viewBox="0 0 236 60" height="${h}" width="${(h * 236) / 60}" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="lg${h}" x1="0" y1="0" x2="1" y2="0.2"><stop offset="0" stop-color="#33CEFF"/><stop offset=".55" stop-color="#00C2FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+  <defs><linearGradient id="lg${h}" gradientUnits="userSpaceOnUse" x1="150" y1="8" x2="226" y2="44"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
   <text x="0" y="44" font-family="Montserrat" font-weight="800" font-style="italic" font-size="46" letter-spacing="-1.5" fill="#fff">xFlow<tspan dx="8" letter-spacing="-1" fill="url(#lg${h})">AI</tspan></text></svg>`
 
 // ---------------------------------------------------------------------------------------------------------
@@ -56,7 +56,7 @@ const wordmark = (h = 38) => `<svg viewBox="0 0 236 60" height="${h}" width="${(
 // ---------------------------------------------------------------------------------------------------------
 const PRODUCTS = {
   hronline: {
-    name: 'HrOnline', icon: 'Users', color: '#2F80ED', color2: '#00C2FF', subtitle: 'HR MANAGEMENT PLATFORM',
+    name: 'HrOnline', icon: 'Users', color: '#2F80ED', color2: '#06B6D4', subtitle: 'HR MANAGEMENT PLATFORM',
     tagline: { vi: 'Hệ sinh thái quản trị nhân sự doanh nghiệp', en: 'The enterprise HR management ecosystem' },
     scenes: [
       { icon: 'Users', art: 'org', vi: ['Hồ sơ nhân sự & tổ chức', 'Hồ sơ, hợp đồng, quyết định và sơ đồ tổ chức.'], en: ['Employee records & org chart', 'Records, contracts, decisions and the organization chart.'] },
@@ -95,7 +95,7 @@ const PRODUCTS = {
     ],
   },
   crmlogistics: {
-    name: 'CrmLogistics', icon: 'Truck', color: '#8B5CF6', color2: '#00C2FF', subtitle: 'CRM & LOGISTICS MANAGEMENT',
+    name: 'CrmLogistics', icon: 'Truck', color: '#8B5CF6', color2: '#06B6D4', subtitle: 'CRM & LOGISTICS MANAGEMENT',
     tagline: { vi: 'Quản trị khách hàng và vận hành logistics trên một nền tảng', en: 'Customer and logistics management on one platform' },
     scenes: [
       { icon: 'Contact', art: 'funnel', vi: ['Khách hàng & cơ hội', 'Hồ sơ, người liên hệ, phễu bán hàng, dự báo doanh thu.'], en: ['Customers & opportunities', 'Profiles, contacts, sales pipeline and revenue forecast.'] },
@@ -164,7 +164,7 @@ function art(sc, s, p) {
           <div style="height:8px;width:60%;border-radius:4px;background:${ci === 2 ? c2 : 'rgba(255,255,255,.45)'};margin:4px 0 6px"></div>${cards}</div>`
       }).join('')
       return box(`<div style="display:flex;gap:14px;height:100%">${cols}</div>
-        <div style="position:absolute;left:356px;top:330px;width:40px;height:40px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center;${an('pop', s + 1.7)}">${icon('Check', 24, '#0B1F4D', 3)}</div>`)
+        <div style="position:absolute;left:356px;top:330px;width:40px;height:40px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center;${an('pop', s + 1.7)}">${icon('Check', 24, '#0B1F4B', 3)}</div>`)
     }
     case 'rings': {
       const ring = (cx, r, pct, col, d) => `<circle cx="${cx}" cy="170" r="${r}" stroke="rgba(255,255,255,.14)" stroke-width="16" fill="none"/>
@@ -197,7 +197,7 @@ function art(sc, s, p) {
       const rows = [0, 1, 2, 3, 4].map((k) => `<div style="display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,${k % 2 ? 0.05 : 0.1});${an('slideL', s + 0.45 + k * 0.14)}">
         <div style="width:34px;height:34px;border-radius:10px;background:${k === 1 ? `linear-gradient(135deg,${c},${c2})` : 'rgba(255,255,255,.25)'}"></div>
         ${bar([150, 120, 170, 110, 140][k], 0.45)}<div style="flex:1"></div>${bar([70, 90, 60, 80, 74][k], 0.25)}
-        <div style="width:30px;height:30px;border-radius:50%;background:${k < 3 ? c2 : 'rgba(255,255,255,.18)'};display:flex;align-items:center;justify-content:center;${an('pop', s + 1.4 + k * 0.15)}">${k < 3 ? icon('Check', 18, '#0B1F4D', 3) : ''}</div></div>`).join('')
+        <div style="width:30px;height:30px;border-radius:50%;background:${k < 3 ? c2 : 'rgba(255,255,255,.18)'};display:flex;align-items:center;justify-content:center;${an('pop', s + 1.4 + k * 0.15)}">${k < 3 ? icon('Check', 18, '#0B1F4B', 3) : ''}</div></div>`).join('')
       return box(`<div style="position:absolute;inset:0;${glass};${an('fadeIn', s + 0.2, 0.6)}"></div>
         <div style="position:absolute;inset:24px;display:flex;flex-direction:column;gap:10px">
           <div style="display:flex;gap:12px;margin-bottom:6px">${bar(120, 0.6, 12)}${bar(60, 0.3, 12)}</div>${rows}</div>`)
@@ -254,7 +254,7 @@ function art(sc, s, p) {
         <div style="width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.85);flex:none"></div>${bar(w * 0.35, 0.6)}</div>`).join('')
       return box(`<div style="position:absolute;inset:0;${glass};${an('fadeIn', s + 0.2, 0.6)}"></div>
         <div style="position:absolute;inset:40px 40px;display:flex;flex-direction:column;gap:14px">${layers}</div>
-        <div style="position:absolute;left:236px;bottom:20px;width:48px;height:48px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center;${an('pop', s + 1.4)}">${icon('Handshake', 26, '#0B1F4D', 2.2)}</div>`)
+        <div style="position:absolute;left:236px;bottom:20px;width:48px;height:48px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center;${an('pop', s + 1.4)}">${icon('Handshake', 26, '#0B1F4B', 2.2)}</div>`)
     }
     case 'route': {
       const d = 'M60 360 C 140 360, 120 230, 220 220 S 330 120, 460 90'
@@ -264,10 +264,10 @@ function art(sc, s, p) {
           <path d="${d}" stroke="rgba(255,255,255,.18)" stroke-width="12" fill="none" stroke-linecap="round"/>
           <path d="${d}" pathLength="1" stroke="${c2}" stroke-width="6" fill="none" stroke-dasharray="1" stroke-linecap="round" style="${an('draw', s + 0.5, 2.0, '').replace(ease, 'linear')}"/></svg>
         <div style="position:absolute;left:36px;top:336px;width:48px;height:48px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;${an('pop', s + 0.3)}">${icon('Warehouse', 26, c, 2.2)}</div>
-        <div style="position:absolute;left:436px;top:62px;width:52px;height:52px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center;${an('pop', s + 2.3)}">${icon('MapPin', 28, '#0B1F4D', 2.2)}</div>
+        <div style="position:absolute;left:436px;top:62px;width:52px;height:52px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center;${an('pop', s + 2.3)}">${icon('MapPin', 28, '#0B1F4B', 2.2)}</div>
         <div style="position:absolute;left:0;top:0;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:16px;background:linear-gradient(135deg,${c},#8B5CF6);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);offset-path:path('${d}');offset-rotate:0deg;animation:move 1.75s linear ${(s + 0.5).toFixed(3)}s both">${icon('Truck', 30, '#fff', 2)}</div>
         <div style="position:absolute;left:330px;top:300px;width:150px;padding:14px;${glass};border-radius:14px;display:flex;gap:10px;align-items:center;${an('slideL', s + 2.4)}">
-          <div style="width:28px;height:28px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center">${icon('Check', 18, '#0B1F4D', 3)}</div>${bar(70, 0.5)}</div>`)
+          <div style="width:28px;height:28px;border-radius:50%;background:${c2};display:flex;align-items:center;justify-content:center">${icon('Check', 18, '#0B1F4B', 3)}</div>${bar(70, 0.5)}</div>`)
     }
     case 'shelves': {
       const shelf = (y, k) => `<div style="position:absolute;left:30px;right:30px;top:${y}px;height:96px">
@@ -278,7 +278,7 @@ function art(sc, s, p) {
           <div style="position:absolute;left:0;top:300px;width:200px;height:110px;${an('driveIn', s + 1.2, 1.1)}">
             <div style="position:absolute;left:0;top:0;width:130px;height:80px;border-radius:12px;background:linear-gradient(135deg,${c},#8B5CF6)"></div>
             <div style="position:absolute;left:134px;top:24px;width:56px;height:56px;border-radius:12px 18px 8px 8px;background:${c2}"></div>
-            ${[30, 150].map((x) => `<div style="position:absolute;left:${x}px;top:72px;width:34px;height:34px;border-radius:50%;background:#0B1F4D;border:6px solid #fff"></div>`).join('')}</div></div>
+            ${[30, 150].map((x) => `<div style="position:absolute;left:${x}px;top:72px;width:34px;height:34px;border-radius:50%;background:#0B1F4B;border:6px solid #fff"></div>`).join('')}</div></div>
         <div style="position:absolute;left:300px;top:310px;width:190px;padding:16px;${glass};border-radius:14px;display:flex;flex-direction:column;gap:10px;${an('slideL', s + 1.8)}">${bar(130, 0.55)}${bar(90, 0.25, 8)}</div>`)
     }
     case 'timeline': {
@@ -316,7 +316,7 @@ function buildPage(key, lang, contact) {
     if (s.kind === 'intro') {
       return wrap(s, `<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
         <div style="${an('riseIn', a + 0.15)}">${wordmark(56)}</div>
-        <div style="width:110px;height:5px;border-radius:3px;background:linear-gradient(90deg,#00C2FF,#8B5CF6);margin:26px 0 34px;transform-origin:center;${an('growX', a + 0.45, 0.6)}"></div>
+        <div style="width:110px;height:5px;border-radius:3px;background:linear-gradient(90deg,#2563EB,#06B6D4);margin:26px 0 34px;transform-origin:center;${an('growX', a + 0.45, 0.6)}"></div>
         <div style="display:flex;align-items:center;gap:28px;${an('zoomIn', a + 0.6, 0.8)}">
           <div style="width:104px;height:104px;border-radius:30px;background:linear-gradient(140deg,${p.color},${p.color2});display:flex;align-items:center;justify-content:center;box-shadow:0 20px 50px ${p.color}66">${icon(p.icon, 58, '#fff', 1.8)}</div>
           <div style="font:800 96px/1 Montserrat;letter-spacing:-2.5px;color:#fff">${esc(p.name)}</div></div>
@@ -355,7 +355,7 @@ function buildPage(key, lang, contact) {
           <div style="font:800 46px Montserrat;color:#fff;letter-spacing:-1px">${esc(p.name)}</div></div>
         <div style="margin-top:30px;font:800 50px/1.2 Montserrat;letter-spacing:-1px;color:#fff;max-width:1100px;${an('riseIn', a + 0.35)}">${esc(ui.ctaLead(p.name))}</div>
         <div style="margin-top:16px;font:500 30px/1.35 Inter;color:rgba(255,255,255,.85);${an('riseIn', a + 0.5)}">${esc(ui.ctaSub)}</div>
-        <div style="margin-top:40px;display:inline-flex;align-items:center;gap:16px;padding:24px 46px;border-radius:999px;background:linear-gradient(90deg,#00C2FF,#8B5CF6);box-shadow:0 20px 50px rgba(0,194,255,.35);font:800 34px Montserrat;color:#fff;${an('zoomIn', a + 0.75, 0.8)}">
+        <div style="margin-top:40px;display:inline-flex;align-items:center;gap:16px;padding:24px 46px;border-radius:999px;background:linear-gradient(90deg,#2563EB,#06B6D4);box-shadow:0 20px 50px rgba(6,182,212,.35);font:800 34px Montserrat;color:#fff;${an('zoomIn', a + 0.75, 0.8)}">
           ${esc(ui.cta)}${icon('ArrowRight', 36, '#fff', 2.6)}</div>
         ${extra.length ? `<div style="margin-top:26px;font:600 26px Inter;color:rgba(255,255,255,.85);${an('fadeIn', a + 1.1)}">${extra.map(esc).join('  ·  ')}</div>` : ''}
         <div style="margin-top:${extra.length ? 34 : 54}px;${an('fadeIn', a + 1.2)}">${wordmark(52)}</div></div>`)
@@ -368,14 +368,14 @@ function buildPage(key, lang, contact) {
       <div style="display:flex;align-items:center;gap:12px;padding:10px 20px 10px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)">
         <div style="width:36px;height:36px;border-radius:11px;background:linear-gradient(140deg,${p.color},${p.color2});display:flex;align-items:center;justify-content:center">${icon(p.icon, 20, '#fff', 2)}</div>
         <span style="font:700 22px Montserrat;color:#fff">${esc(p.name)}</span></div></div>
-    <div style="position:absolute;left:0;bottom:0;height:6px;width:100%;background:linear-gradient(90deg,#00C2FF,#8B5CF6);transform-origin:left;animation:growX ${total}s linear 0s both"></div>`
+    <div style="position:absolute;left:0;bottom:0;height:6px;width:100%;background:linear-gradient(90deg,#2563EB,#06B6D4);transform-origin:left;animation:growX ${total}s linear 0s both"></div>`
 
   // background: brand gradient + grid + drifting glows in the product colour
-  const bg = `<div style="position:absolute;inset:0;background:linear-gradient(135deg,#071a45 0%,#0B3D91 55%,#1c1450 100%)"></div>
+  const bg = `<div style="position:absolute;inset:0;background:linear-gradient(135deg,#071a45 0%,#0B1F4B 55%,#1c1450 100%)"></div>
     <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(circle at 60% 40%,#000 0%,transparent 75%)"></div>
     <div style="position:absolute;left:640px;top:-260px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,${p.color}55 0%,transparent 62%);animation:drift1 14s ease-in-out 0s infinite alternate both"></div>
     <div style="position:absolute;left:-320px;top:220px;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,#8B5CF64d 0%,transparent 64%);animation:drift2 16s ease-in-out 0s infinite alternate both"></div>
-    <svg width="${W}" height="${H}" style="position:absolute;inset:0;opacity:.6"><defs><linearGradient id="wv" x1="0" x2="1"><stop offset="0" stop-color="#00C2FF" stop-opacity="0"/><stop offset=".45" stop-color="#00C2FF" stop-opacity=".7"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".2"/></linearGradient></defs>
+    <svg width="${W}" height="${H}" style="position:absolute;inset:0;opacity:.6"><defs><linearGradient id="wv" x1="0" x2="1"><stop offset="0" stop-color="#06B6D4" stop-opacity="0"/><stop offset=".45" stop-color="#06B6D4" stop-opacity=".7"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".2"/></linearGradient></defs>
       ${[0, 1, 2].map((k) => `<path d="M-40 ${610 + k * 30} C 300 ${540 + k * 26}, 700 ${700 - k * 10}, 1320 ${560 + k * 34}" stroke="url(#wv)" stroke-width="${2.4 - k * 0.6}" fill="none"/>`).join('')}</svg>`
 
   const css = `${fontCss}

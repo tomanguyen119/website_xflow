@@ -364,7 +364,7 @@ export default function ContentEditor() {
                 </Field>
                 <Field label={L('Màu nhấn', 'Accent color')}>
                   <div className="flex gap-1.5">
-                    <input type="color" aria-label={L('Màu nhấn', 'Accent color')} className="h-9 w-10 rounded border border-line" value={item.color || '#0B3D91'} onChange={(e) => setI('color', e.target.value)} />
+                    <input type="color" aria-label={L('Màu nhấn', 'Accent color')} className="h-9 w-10 rounded border border-line" value={item.color || '#0B1F4B'} onChange={(e) => setI('color', e.target.value)} />
                     <Input value={item.color ?? ''} onChange={(e) => setI('color', e.target.value)} />
                   </div>
                 </Field>

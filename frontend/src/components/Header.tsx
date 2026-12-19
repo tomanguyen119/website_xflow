@@ -49,7 +49,7 @@ function ProductMega({ products, onNavigate }: { products: NavItem[]; onNavigate
       <div className="grid gap-2 sm:grid-cols-2">
         {products.map((p) => (
           <Link key={p.id} to={p.url} onClick={onNavigate} className="group flex gap-4 rounded-xl p-4 transition hover:bg-surface">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white shadow-sm" style={{ background: p.color ?? '#0B3D91' }}>
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white shadow-sm" style={{ background: p.color ?? '#0B1F4B' }}>
               <Icon name={p.icon} className="h-5 w-5" />
             </span>
             <span>
@@ -185,7 +185,7 @@ export function Header() {
   }
 
   return (
-    <header className={cn('sticky top-0 z-50 transition-all duration-300', scrolled ? 'bg-white/90 shadow-[0_1px_0_rgba(11,61,145,0.08),0_8px_30px_-12px_rgba(11,61,145,0.18)] backdrop-blur-xl' : 'bg-white/70 backdrop-blur-md')}>
+    <header className={cn('sticky top-0 z-50 transition-all duration-300', scrolled ? 'bg-white/90 shadow-[0_1px_0_rgba(11,31,75,0.08),0_8px_30px_-12px_rgba(11,31,75,0.18)] backdrop-blur-xl' : 'bg-white/70 backdrop-blur-md')}>
       <Container className="flex h-[72px] items-center justify-between gap-4">
         <Link to={`/${lang}`} className="shrink-0">
           <Logo src={setting('logo_dark_url') || undefined} className="h-8" />
@@ -218,7 +218,7 @@ export function Header() {
                       </button>
                     )}
                   </div>
-                  {active && <span className="absolute inset-x-3 -bottom-[17px] h-0.5 rounded-full bg-brand-gradient" aria-hidden="true" />}
+                  {active && <span className="absolute inset-x-3 -bottom-[17px] h-0.5 rounded-full bg-ai-gradient" aria-hidden="true" />}
                 </li>
               )
             })}

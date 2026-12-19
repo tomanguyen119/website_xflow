@@ -526,9 +526,9 @@ function ProductCard({ p, detailed }: { p: NavItem; detailed?: boolean }) {
   const { t } = useSite()
   return (
     <Link to={p.url} className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white p-6 shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift">
-      <span className="absolute inset-x-0 top-0 h-1" style={{ background: p.color ?? '#00C2FF' }} aria-hidden="true" />
+      <span className="absolute inset-x-0 top-0 h-1" style={{ background: p.color ?? '#06B6D4' }} aria-hidden="true" />
       <div className="flex items-center gap-3">
-        <span className="flex h-12 w-12 items-center justify-center rounded-2xl text-white" style={{ background: p.color ?? '#0B3D91' }}>
+        <span className="flex h-12 w-12 items-center justify-center rounded-2xl text-white" style={{ background: p.color ?? '#0B1F4B' }}>
           <Icon name={p.icon} className="h-6 w-6" />
         </span>
         <div>
@@ -612,7 +612,7 @@ function SolutionGrid({ s, tone }: SP) {
         {(site?.solutions ?? []).map((it, i) => (
           <Reveal key={it.id} delay={i * 60}>
             <Link to={it.url} className="group flex h-full gap-5 rounded-2xl bg-white p-6 shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift">
-              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-white" style={{ background: it.color ?? '#0B3D91' }}>
+              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-white" style={{ background: it.color ?? '#0B1F4B' }}>
                 <Icon name={it.icon} className="h-7 w-7" />
               </span>
               <div>

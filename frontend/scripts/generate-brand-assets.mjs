@@ -22,30 +22,28 @@ const fontCss = [
 ].join('')
 
 const wordmark = (light) => `
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 60" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 54" width="100%" height="100%">
   <defs>
-    <linearGradient id="ai" x1="0" y1="0" x2="1" y2="0.2"><stop offset="0" stop-color="${light ? '#33CEFF' : '#1F56B8'}"/><stop offset="0.55" stop-color="#00C2FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00C2FF" stop-opacity="0"/><stop offset="0.35" stop-color="#00C2FF"/><stop offset="1" stop-color="#1F56B8" stop-opacity="0.2"/></linearGradient>
+    <linearGradient id="ai" gradientUnits="userSpaceOnUse" x1="152" y1="8" x2="224" y2="44"><stop offset="0" stop-color="${light ? '#3B82F6' : '#2563EB'}"/><stop offset="1" stop-color="${light ? '#22D3EE' : '#06B6D4'}"/></linearGradient>
   </defs>
-  <text x="0" y="40" font-family="${font}" font-weight="800" font-style="italic" font-size="42" letter-spacing="-1.5" fill="${light ? '#fff' : '#0B1F4D'}">xFlow<tspan dx="8" letter-spacing="-1" fill="url(#ai)">AI</tspan></text>
-  <path d="M40 50 C 70 40, 95 58, 140 44" fill="none" stroke="url(#wave)" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="0" y="42" font-family="${font}" font-weight="800" font-style="italic" font-size="44" letter-spacing="-1.8" fill="${light ? '#fff' : '#0B1F4B'}">xFlow<tspan dx="9" letter-spacing="-1" fill="url(#ai)">AI</tspan></text>
 </svg>`
 
 const jobs = [
   { file: 'apple-touch-icon.png', w: 180, h: 180, html: `<div style="width:180px;height:180px">${mark.replace('<svg ', '<svg width="180" height="180" ')}</div>` },
   { file: 'icon-192.png', w: 192, h: 192, html: mark.replace('<svg ', '<svg width="192" height="192" ') },
   { file: 'icon-512.png', w: 512, h: 512, html: mark.replace('<svg ', '<svg width="512" height="512" ') },
-  { file: 'xflow-ai-logo.png', w: 944, h: 240, transparent: true, html: `<div style="width:944px;height:240px">${wordmark(false)}</div>` },
+  { file: 'xflow-ai-logo.png', w: 912, h: 216, transparent: true, html: `<div style="width:912px;height:216px">${wordmark(false)}</div>` },
   {
     file: 'og-default.png', w: 1200, h: 630,
     html: `<div style="width:1200px;height:630px;box-sizing:border-box;padding:84px;font-family:${font};color:#fff;
-      background:radial-gradient(900px 500px at 85% -10%, rgba(139,92,246,.45), transparent 60%), radial-gradient(800px 400px at 0% 110%, rgba(0,194,255,.3), transparent 60%), linear-gradient(180deg,#07152F,#0A1E45);display:flex;flex-direction:column;justify-content:space-between">
-      <div style="width:420px;height:107px">${wordmark(true)}</div>
+      background:radial-gradient(900px 500px at 85% -10%, rgba(37,99,235,.45), transparent 60%), radial-gradient(800px 400px at 0% 110%, rgba(6,182,212,.22), transparent 60%), linear-gradient(180deg,#0B1F4B,#081739);display:flex;flex-direction:column;justify-content:space-between">
+      <div style="width:456px;height:108px">${wordmark(true)}</div>
       <div>
-        <div style="font-size:22px;letter-spacing:.35em;color:#66DAFF;font-weight:700">ENTERPRISE AI PLATFORM</div>
-        <div style="margin-top:18px;font-family:Inter,sans-serif;font-size:54px;line-height:1.15;font-weight:800;max-width:960px">Nền tảng phần mềm quản trị doanh nghiệp thế hệ AI</div>
+        <div style="font-size:22px;letter-spacing:.35em;color:#CBD5E1;font-weight:600">ENTERPRISE AI PLATFORM</div>
+        <div style="margin-top:18px;font-family:Inter,sans-serif;font-size:54px;line-height:1.15;font-weight:800;max-width:960px">Nền tảng phần mềm quản trị doanh nghiệp <span style="background:linear-gradient(100deg,#3B82F6,#22D3EE);-webkit-background-clip:text;color:transparent;font-style:italic;padding-right:8px">thế hệ AI</span></div>
       </div>
-      <div style="height:8px;width:260px;border-radius:8px;background:linear-gradient(90deg,#0B3D91,#00C2FF,#8B5CF6)"></div>
+      <div style="height:8px;width:260px;border-radius:8px;background:linear-gradient(90deg,#2563EB,#06B6D4)"></div>
     </div>`,
   },
 ]

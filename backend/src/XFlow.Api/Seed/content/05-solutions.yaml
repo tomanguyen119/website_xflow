@@ -2,7 +2,7 @@
   key: custom-software
   sort: 1
   icon: code-2
-  color: "#0B3D91"
+  color: "#0B1F4B"
   visual: custom
   featured: true
   related: "hronline,conbase,landbase,crmlogistics"
@@ -361,7 +361,7 @@
   key: enterprise-erp
   sort: 3
   icon: database
-  color: "#00C2FF"
+  color: "#06B6D4"
   visual: erp
   featured: true
   related: "conbase,hronline,crmlogistics"
@@ -456,7 +456,7 @@
   key: digital-transformation
   sort: 4
   icon: refresh-cw
-  color: "#00A3D9"
+  color: "#0891B2"
   visual: transformation
   featured: true
   vi:

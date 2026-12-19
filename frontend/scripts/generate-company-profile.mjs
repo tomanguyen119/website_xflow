@@ -236,7 +236,7 @@ async function loadSettings(lang) {
 
 // ---------- design primitives ----------
 const W = 794, H = 1123 // A4 at 96 dpi
-const C = { navy: '#0B3D91', cyan: '#00C2FF', violet: '#8B5CF6', light: '#F5F8FF', ink: '#0F172A', body: '#475569', muted: '#64748B', line: '#E3E9F6', deep: '#0B1F4D' }
+const C = { navy: '#0B1F4B', cyan: '#06B6D4', violet: '#8B5CF6', light: '#F4F7FD', ink: '#0F172A', body: '#475569', muted: '#64748B', line: '#E3E9F6', deep: '#0B1F4B' }
 const GRAD = `linear-gradient(90deg, ${C.cyan}, ${C.violet})`
 
 // White "xFlow" + gradient "AI" wordmark for dark pages. Pre-rendered to a transparent PNG (see renderWordmark),
@@ -247,7 +247,7 @@ async function renderWordmark(browser) {
   const page = await browser.newPage({ deviceScaleFactor: 3 })
   await page.setContent(`<html><head><style>${fontCss} body{margin:0;background:transparent}</style></head><body>
     <div id="wm" style="display:inline-block;padding:4px 10px 10px 4px;font:italic 800 120px/1 Montserrat;letter-spacing:-4px;white-space:nowrap">
-    <span style="color:#fff">xFlow</span><span style="margin-left:22px;letter-spacing:-3px;padding-right:8px;background:linear-gradient(100deg,#33CEFF 0%,#00C2FF 45%,#8B5CF6 100%);-webkit-background-clip:text;background-clip:text;color:transparent">AI</span></div></body></html>`)
+    <span style="color:#fff">xFlow</span><span style="margin-left:22px;letter-spacing:-3px;padding-right:8px;background:linear-gradient(100deg,#3B82F6 0%,#22D3EE 100%);-webkit-background-clip:text;background-clip:text;color:transparent">AI</span></div></body></html>`)
   await page.evaluate(() => document.fonts.ready)
   const buf = await page.locator('#wm').screenshot({ omitBackground: true })
   await page.close()
@@ -258,7 +258,7 @@ const eyebrow = (t, light = false) =>
   `<div class="eyebrow" style="color:${light ? '#7DDCFF' : C.navy}"><span class="bar"></span>${esc(t)}</div>`
 const h2 = (t, light = false, size = 28) => `<h2 style="font-size:${size}px;color:${light ? '#fff' : C.deep}">${esc(t)}</h2>`
 const lead = (t, light = false) => (t ? `<p class="lead" style="color:${light ? 'rgba(255,255,255,.82)' : C.body}">${esc(t)}</p>` : '')
-const iconTile = (name, size = 40, bg = `linear-gradient(135deg, ${C.navy}, #1F56B8)`, color = '#fff', radius = 12) =>
+const iconTile = (name, size = 40, bg = `linear-gradient(135deg, ${C.navy}, #2563EB)`, color = '#fff', radius = 12) =>
   `<div style="flex:none;width:${size}px;height:${size}px;border-radius:${radius}px;background:${bg};display:flex;align-items:center;justify-content:center">${icon(name, Math.round(size * 0.5), color, 1.9)}</div>`
 const paragraphs = (body, style = '') =>
   String(body || '').trim().split(/\n\s*\n/).map((p) => `<p style="margin:0 0 12px;${style}">${esc(p.trim())}</p>`).join('')
@@ -287,7 +287,7 @@ function orbit(cx, cy, centerIcon, sats, r = 150) {
     return { ...s, x: cx + Math.cos(a) * r * 1.18, y: cy + Math.sin(a) * r }
   })
   return `<svg width="${W}" height="${H}" style="position:absolute;inset:0" xmlns="http://www.w3.org/2000/svg">
-      <defs><linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#00C2FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+      <defs><linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs>
       <ellipse cx="${cx}" cy="${cy}" rx="${r * 1.18}" ry="${r}" stroke="#fff" stroke-opacity=".16" fill="none"/>
       <ellipse cx="${cx}" cy="${cy}" rx="${r * 1.6}" ry="${r * 1.36}" stroke="#fff" stroke-opacity=".09" fill="none" stroke-dasharray="4 10"/>
       ${nodes.map((nd) => `<path d="M${cx},${cy} L${nd.x},${nd.y}" stroke="url(#og)" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="5 7"/>`).join('')}
@@ -337,14 +337,14 @@ function aboutPage(lang, data, img) {
         ${paragraphs(a.split.body)}
       </div>
       <figure style="margin:0">
-        <img src="${img.office}" style="width:100%;height:290px;object-fit:cover;border-radius:18px;display:block;box-shadow:0 14px 34px rgba(11,61,145,.18)">
+        <img src="${img.office}" style="width:100%;height:290px;object-fit:cover;border-radius:18px;display:block;box-shadow:0 14px 34px rgba(11,31,75,.18)">
         <figcaption style="font:500 11px Inter;color:${C.muted};margin-top:8px;display:flex;align-items:center;gap:6px">${icon('camera', 13, C.muted)}${esc(L[lang].officeCaption)}</figcaption>
       </figure>
     </div>
     <div style="margin-top:26px">${eyebrow(a.vision.eyebrow)}${h2(a.vision.title, false, 22)}</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px">
       ${vm.map((it, i) => `<div style="border-radius:20px;padding:24px 24px 22px;${i === 0 ? `background:${darkBg};color:#fff` : `background:${C.light};border:1px solid ${C.line}`}">
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">${iconTile(it.icon, 42, i === 0 ? 'rgba(255,255,255,.14)' : `linear-gradient(135deg, ${C.navy}, #1F56B8)`)}
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">${iconTile(it.icon, 42, i === 0 ? 'rgba(255,255,255,.14)' : `linear-gradient(135deg, ${C.navy}, #2563EB)`)}
         <div style="font:800 19px Montserrat;color:${i === 0 ? '#fff' : C.deep}">${esc(it.title)}</div></div>
         <div style="font:400 13.5px/1.6 Inter;color:${i === 0 ? 'rgba(255,255,255,.86)' : C.body}">${esc(it.description)}</div>
       </div>`).join('')}
@@ -388,7 +388,7 @@ function leaderPage(lang, data, img) {
         </div>
         <div style="margin-top:28px;font:700 12px Montserrat;letter-spacing:1.5px;color:${C.navy};text-transform:uppercase">${esc(t.ceoErp)}</div>
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
-          ${f.erpClients.map((c) => `<span style="padding:7px 13px;border-radius:10px;background:#fff;border:1px solid ${C.line};box-shadow:0 4px 12px rgba(11,61,145,.06);font:600 12.5px Inter;color:${C.deep}">${esc(c)}</span>`).join('')}
+          ${f.erpClients.map((c) => `<span style="padding:7px 13px;border-radius:10px;background:#fff;border:1px solid ${C.line};box-shadow:0 4px 12px rgba(11,31,75,.06);font:600 12.5px Inter;color:${C.deep}">${esc(c)}</span>`).join('')}
         </div>
       </div>
     </div>
@@ -555,7 +555,7 @@ function processPage(lang, data) {
     <div style="position:relative;margin-top:20px">
       <div style="position:absolute;left:21px;top:14px;bottom:14px;width:3px;border-radius:2px;background:linear-gradient(180deg, ${C.cyan}, ${C.violet})"></div>
       ${pr.items.map((it, i) => `<div style="display:flex;gap:18px;align-items:center;margin-bottom:9px;position:relative">
-        <div style="flex:none;width:45px;height:45px;border-radius:14px;background:linear-gradient(135deg, ${C.navy}, #1F56B8);color:#fff;font:800 17px Montserrat;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px #fff">${i + 1}</div>
+        <div style="flex:none;width:45px;height:45px;border-radius:14px;background:linear-gradient(135deg, ${C.navy}, #2563EB);color:#fff;font:800 17px Montserrat;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px #fff">${i + 1}</div>
         <div class="card" style="flex:1;padding:10px 16px;display:grid;grid-template-columns:200px 1fr;gap:14px;align-items:center;box-shadow:none">
           <div><div style="font:800 13.5px Montserrat;color:${C.deep}">${esc(it.title)}</div><div style="font:600 11px Inter;color:${C.navy};margin-top:2px">${esc(it.subtitle)}</div></div>
           <div style="font:400 11.8px/1.5 Inter;color:${C.body}">${esc(it.description)}</div></div>
@@ -645,7 +645,7 @@ function css() {
   .eyebrow .bar{display:inline-block;width:26px;height:3px;border-radius:2px;background:${GRAD}}
   h2{font-family:Montserrat;font-weight:800;line-height:1.22;margin:0;letter-spacing:-.2px}
   .lead{font:400 13.5px/1.6 Inter;margin:10px 0 0;max-width:640px}
-  .card{background:#fff;border:1px solid ${C.line};border-radius:18px;box-shadow:0 8px 24px rgba(11,61,145,.07)}
+  .card{background:#fff;border:1px solid ${C.line};border-radius:18px;box-shadow:0 8px 24px rgba(11,31,75,.07)}
   .subhead{display:flex;align-items:center;gap:8px;font:800 14px Montserrat;color:${C.deep};margin:16px 0 9px}
   .subhead span{font:500 11.5px Inter;color:${C.muted}}
   `

@@ -126,7 +126,7 @@ function RelatedBlock({ page }: { page: ResolvedPage }) {
 function RelatedCard({ c }: { c: Card }) {
   return (
     <Link to={c.url} className="group flex h-full items-start gap-4 rounded-2xl bg-white p-5 shadow-card ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift">
-      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white" style={{ background: c.color ?? 'linear-gradient(110deg,#0B3D91,#00C2FF)' }}>
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white" style={{ background: c.color ?? 'linear-gradient(110deg,#0B1F4B,#06B6D4)' }}>
         <Icon name={c.icon} className="h-5 w-5" />
       </span>
       <div className="min-w-0">
